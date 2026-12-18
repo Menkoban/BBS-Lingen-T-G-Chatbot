@@ -82,20 +82,20 @@
   .sa { --sa-red: ${CFG.color}; --sa-red-dark: color-mix(in srgb, var(--sa-red) 82%, #000);
         --sa-red-soft: color-mix(in srgb, var(--sa-red) 8%, #fff);
         --sa-ink: #2b2b2b; --sa-muted: #676767; --sa-line: #e3e3e1; --sa-panel: #f4f4f3; --sa-bg: #fff;
-        font: 15px/1.5 Arial, Helvetica, sans-serif; color: var(--sa-ink);
+        font: 14.5px/1.5 Arial, Helvetica, sans-serif; color: var(--sa-ink);
         position: fixed; right: 20px; bottom: 20px; z-index: 2147483000; }
   button { font: inherit; cursor: pointer; }
   svg { width: 100%; height: 100%; display: block; }
 
   /* Name im Kopf: T · g · l hervorgehoben */
-  .brand { letter-spacing: .6px; font-size: 20px !important; line-height: 1.15; }
+  .brand { letter-spacing: .6px; font-size: 18px !important; line-height: 1.15; }
   .brand .hl-0 { font-weight: 500; color: var(--sa-ink); }
   .brand .hl-1 { font-weight: 800; color: var(--sa-red); }      /* T – Technik (Schulblau) */
   .brand .hl-2 { font-weight: 800; color: #5fa82a; }             /* g – Gestaltung (Grün aus dem Schullogo) */
   .brand .hl-3 { font-weight: 800; color: ${CFG.color2}; }       /* l – Lingen (Hellblau) */
 
   /* Launcher */
-  .launcher { width: 64px; height: 64px; border-radius: 50%; border: 0; color: #fff;
+  .launcher { width: 56px; height: 56px; border-radius: 50%; border: 0; color: #fff;
     background: linear-gradient(160deg, #1874b8 0%, #3f8fa6 55%, #86bd4b 100%);
     box-shadow: 0 8px 24px rgba(24,116,184,.42), 0 2px 6px rgba(0,0,0,.12); display: grid; place-items: center;
     transition: transform .2s ease, filter .2s ease; position: relative; animation: sa-float 3.2s ease-in-out infinite; }
@@ -104,14 +104,14 @@
   @keyframes sa-float { 50% { transform: translateY(-5px); } }
   @media (prefers-reduced-motion: reduce) { .launcher { animation: none; } }
   .launcher:focus-visible, .icon-btn:focus-visible, .chip:focus-visible, .send:focus-visible { outline: 3px solid #1a73e8; outline-offset: 2px; }
-  .launcher .ic { width: 42px; height: 42px; transition: transform .25s ease, opacity .2s ease; position: absolute; }
+  .launcher .ic { width: 36px; height: 36px; transition: transform .25s ease, opacity .2s ease; position: absolute; }
   .launcher .ic-close { width: 24px; height: 24px; opacity: 0; transform: rotate(-90deg); }
   .sa.open .launcher .ic-chat { opacity: 0; transform: rotate(90deg); }
   .sa.open .launcher .ic-close { opacity: 1; transform: none; }
   .badge { position: absolute; top: 2px; right: 2px; width: 14px; height: 14px; border-radius: 50%; background: #2ecc71; border: 2px solid #fff; }
   .sa.open .badge, .sa.seen .badge { display: none; }
 
-  .teaser { position: absolute; right: 74px; bottom: 10px; width: max-content; max-width: 240px; background: #fff; color: var(--sa-ink);
+  .teaser { position: absolute; right: 66px; bottom: 10px; width: max-content; max-width: 240px; background: #fff; color: var(--sa-ink);
     padding: 10px 30px 10px 14px; border-radius: 14px 14px 4px 14px; box-shadow: 0 6px 24px rgba(0,0,0,.16); font-size: 14px;
     animation: pop .35s ease both; border: 1px solid var(--sa-line); }
   .teaser b { color: var(--sa-red); }
@@ -119,7 +119,8 @@
   .sa.open .teaser { display: none; }
 
   /* Panel */
-  .panel { position: absolute; right: 0; bottom: 78px; width: 390px; height: min(640px, calc(100vh - 110px));
+  /* Größe (optimiert 12/2026): 360 px breit, höchstens 560 px bzw. 75 % der Fensterhöhe → Menü der Website bleibt frei */
+  .panel { position: absolute; right: 0; bottom: 70px; width: 360px; height: min(560px, 75vh, calc(100vh - 100px));
     background: var(--sa-bg); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column;
     box-shadow: 0 18px 50px rgba(0,0,0,.25), 0 4px 12px rgba(0,0,0,.1); border: 1px solid var(--sa-line);
     transform-origin: bottom right; transform: scale(.92) translateY(10px); opacity: 0; visibility: hidden;
@@ -224,11 +225,16 @@
   @keyframes pop { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
   @keyframes blink { 0%, 80%, 100% { opacity: .3; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-3px); } }
 
+  /* Smartphone: Icon kleiner und tiefer in der Ecke; Chat als Fenster von unten (86 % hoch), oben bleibt die Seite sichtbar */
   @media (max-width: 480px) {
-    .sa { right: 14px; bottom: 14px; }
-    .panel { position: fixed; inset: 0; width: 100vw; height: 100dvh; border-radius: 0; border: 0; }
+    .sa { right: 10px; bottom: 10px; }
+    .launcher { width: 50px; height: 50px; }
+    .launcher .ic { width: 32px; height: 32px; }
+    .badge { width: 12px; height: 12px; }
+    .panel { position: fixed; left: 0; right: 0; bottom: 0; top: auto; width: 100vw; height: 86dvh;
+      border-radius: 18px 18px 0 0; border: 0; box-shadow: 0 -10px 40px rgba(0,0,0,.28); transform-origin: bottom center; }
     .sa.open .launcher { display: none; }
-    .teaser { max-width: 200px; }
+    .teaser { max-width: 200px; right: 58px; }
   }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
   `;
