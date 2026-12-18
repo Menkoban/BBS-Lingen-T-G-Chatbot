@@ -1,0 +1,47 @@
+[
+  {
+    "geraet": "1-smartphone",
+    "vw": 390,
+    "vh": 664,
+    "pw": 390,
+    "ph": 664,
+    "fab": 0,
+    "anteil": 100
+  },
+  {
+    "geraet": "2-tablet-hochkant",
+    "vw": 810,
+    "vh": 1080,
+    "pw": 390,
+    "ph": 640,
+    "fab": 64,
+    "anteil": 29
+  },
+  {
+    "geraet": "3-tablet-quer",
+    "vw": 1080,
+    "vh": 810,
+    "pw": 390,
+    "ph": 640,
+    "fab": 64,
+    "anteil": 29
+  },
+  {
+    "geraet": "4-laptop",
+    "vw": 1366,
+    "vh": 768,
+    "pw": 390,
+    "ph": 640,
+    "fab": 64,
+    "anteil": 24
+  },
+  {
+    "geraet": "5-pc",
+    "vw": 1920,
+    "vh": 1080,
+    "pw": 390,
+    "ph": 640,
+    "fab": 64,
+    "anteil": 12
+  }
+]

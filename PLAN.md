@@ -311,3 +311,20 @@ Konten mit **neuer Funktions-E-Mail** (Limits gelten pro Konto).
 Bildungsgänge* (z. B. „Metalltechnik“, „Berufliches Gymnasium“) sind oft 2018 angelegt, aber bis heute die
 gültigen Inhalte der Bildungsangebot-Seiten – die bleiben drin (sonst fehlten fast alle Berufe). Ebenso ältere
 PDFs, die dort noch verlinkt sind.
+
+---
+
+## 15. Offene Punkte (Stand 18.12.2026, nach Geräte-Vorschau)
+
+**Entschieden:** Name **Tegel** (T·g·l hervorgehoben), Icon **KI-Funke** im Blau-Grün-Verlauf des BBS-Logos.
+Geräte-Vorschau: `docs/geraete/` (Smartphone = Vollbild, Tablet 29 %, Laptop 24 %, PC 12 % der Bildschirmfläche).
+
+1. **Antwortqualität:** FOG-Frage („Was brauche ich für die FOS Gestaltung?“) wurde ausweichend beantwortet
+   („keine spezifischen Voraussetzungen in den Quellen“) → Aufnahmevoraussetzungen der FOS prüfen (PDF „Anmeldungen2026“,
+   FOG-Beitrag), ggf. eigene Ergänzung in `09_eigene_ergaenzungen` anlegen; abgelaufene Fristen deutlich markieren.
+2. **Laptop:** Fenster (640 px hoch) überdeckt rechts das Menü (Schulleben/Service) → Höhe auf ca. 80 % begrenzen, ggf. 360 px breit.
+3. **Smartphone:** schwebendes Icon liegt über den blauen Buttons am rechten Rand → etwas kleiner (56 px) oder weiter nach rechts unten.
+4. **Bildungsgang-Finder** (Klick-Dialog) und **seitenbezogene Vorschläge** bauen.
+5. **Live-Schaltung:** Funktions-E-Mail anlegen, Cloudflare-Konto, mind. ein KI-Schlüssel; Entscheidung gratis vs. ~5–8 €/Monat (EU).
+6. **Wissens-Manager** (Web-Oberfläche) bauen.
+7. **Livegang:** Datenschutz mit Schulleitung abstimmen, Textbaustein Datenschutzerklärung, Einbau-Anleitung an die Website-Betreuung schicken.
