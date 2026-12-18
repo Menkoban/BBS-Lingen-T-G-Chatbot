@@ -317,13 +317,13 @@ PDFs, die dort noch verlinkt sind.
 ## 15. Offene Punkte (Stand 18.12.2026, nach Geräte-Vorschau)
 
 **Entschieden:** Name **Tegel** (T·g·l hervorgehoben), Icon **KI-Funke** im Blau-Grün-Verlauf des BBS-Logos.
-Geräte-Vorschau: `docs/geraete/` (nach Optimierung: Smartphone 86 %, Tablet 23 %, Laptop 19 %, PC 10 % der Bildschirmfläche).
+Geräte-Vorschau: `docs/geraete/` (Standardmaße: Smartphone Vollbild, Tablet 27 %, Laptop 22 %, PC 11 % der Bildschirmfläche).
 
 1. **Antwortqualität:** FOG-Frage („Was brauche ich für die FOS Gestaltung?“) wurde ausweichend beantwortet
    („keine spezifischen Voraussetzungen in den Quellen“) → Aufnahmevoraussetzungen der FOS prüfen (PDF „Anmeldungen2026“,
    FOG-Beitrag), ggf. eigene Ergänzung in `09_eigene_ergaenzungen` anlegen; abgelaufene Fristen deutlich markieren.
-2. ✅ **Größen optimiert:** Fenster 360 × max. 560 px (höchstens 75 % der Höhe) – Menü bleibt frei; Icon 56 px.
-3. ✅ **Smartphone:** Icon 50 px, tiefer in der Ecke; Chat öffnet als Fenster von unten (86 % hoch), oben bleibt die Seite sichtbar.
+2. ✅ **Größen an Branchenstandard angepasst** (Intercom, Zendesk, HubSpot, Tidio, tawk.to): Fenster 380 × max. 620 px, Icon 60 px, 20 px vom Rand.
+3. ✅ **Smartphone:** wie bei allen großen Anbietern Vollbild-Chat; Icon 56 px, 16 px vom Rand.
 4. **Bildungsgang-Finder** (Klick-Dialog) und **seitenbezogene Vorschläge** bauen.
 5. **Live-Schaltung:** Funktions-E-Mail anlegen, Cloudflare-Konto, mind. ein KI-Schlüssel; Entscheidung gratis vs. ~5–8 €/Monat (EU).
 6. **Wissens-Manager** (Web-Oberfläche) bauen.
