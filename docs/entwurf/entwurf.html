@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entwurf: Chat-Assistent BBS Lingen T&amp;G</title>
+<style>
+  :root { --blau:#1e73be; --hell:#0095eb; --dunkel:#0f4c85; --grau:#3d3d3d; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; color:var(--grau); background:#f1f1f1; }
+  /* --- angedeutete Schul-Website --- */
+  .top { background:#fff; box-shadow:0 1px 4px rgba(0,0,0,.08); padding:14px 40px; display:flex; align-items:center; gap:28px; }
+  .logo { font-weight:800; color:var(--blau); font-size:20px; letter-spacing:.3px; }
+  .logo small { display:block; font-weight:500; color:#888; font-size:12px; }
+  .nav { display:flex; gap:22px; font-size:14px; color:#555; }
+  .hero { height:260px; background:linear-gradient(120deg,var(--dunkel),var(--blau) 55%,var(--hell)); color:#fff; padding:60px 40px; }
+  .hero h1 { margin:0 0 10px; font-size:34px; } .hero p { margin:0; opacity:.9; }
+  .inhalt { padding:30px 40px; display:grid; grid-template-columns:repeat(3,1fr); gap:20px; max-width:900px; }
+  .karte { background:#fff; border-radius:8px; height:140px; padding:16px; font-weight:600; color:var(--blau); }
+
+  /* --- Varianten-Leiste --- */
+  .varianten { position:absolute; left:40px; top:520px; background:#fff; border-radius:14px; padding:18px 22px; box-shadow:0 6px 24px rgba(0,0,0,.08); width:560px; }
+  .varianten h2 { margin:0 0 12px; font-size:16px; color:var(--dunkel); }
+  .var { display:flex; align-items:center; gap:14px; padding:8px 0; border-top:1px solid #eee; }
+  .var:first-of-type { border-top:0; }
+  .var b { color:var(--dunkel); } .var span { font-size:13px; color:#666; }
+  .mini { width:48px; height:48px; flex:none; }
+
+  /* --- Das eigentliche Widget --- */
+  .fab { position:fixed; right:28px; bottom:28px; width:64px; height:64px; border-radius:50%; border:0; cursor:pointer;
+         background:linear-gradient(135deg,var(--hell),var(--blau) 60%,var(--dunkel)); box-shadow:0 8px 24px rgba(30,115,190,.45);
+         display:grid; place-items:center; animation:schweben 3.2s ease-in-out infinite; }
+  .fab svg { width:34px; height:34px; }
+  .fab .punkt { position:absolute; top:4px; right:4px; width:14px; height:14px; border-radius:50%; background:#2ecc71; border:2px solid #fff; }
+  @keyframes schweben { 50% { transform:translateY(-5px); } }
+
+  .chat { position:fixed; right:28px; bottom:108px; width:380px; height:560px; border-radius:20px; overflow:hidden; background:#fff;
+          box-shadow:0 18px 50px rgba(15,76,133,.28); display:flex; flex-direction:column; }
+  .kopf { background:linear-gradient(120deg,var(--dunkel),var(--blau)); color:#fff; padding:16px 18px; display:flex; align-items:center; gap:12px; }
+  .kopf .ava { width:42px; height:42px; border-radius:50%; background:rgba(255,255,255,.15); display:grid; place-items:center; }
+  .kopf .ava svg { width:28px; height:28px; }
+  .kopf b { display:block; font-size:16px; } .kopf small { opacity:.85; font-size:12px; }
+  .kopf .x { margin-left:auto; font-size:22px; opacity:.8; }
+  .verlauf { flex:1; padding:16px; background:#f6f9fc; overflow:hidden; display:flex; flex-direction:column; gap:10px; font-size:14px; line-height:1.45; }
+  .bot, .ich { max-width:85%; padding:10px 13px; border-radius:16px; }
+  .bot { background:#fff; border:1px solid #e3ebf3; border-bottom-left-radius:4px; }
+  .ich { background:var(--blau); color:#fff; align-self:flex-end; border-bottom-right-radius:4px; }
+  .quelle { display:inline-block; margin-top:6px; font-size:12px; color:var(--blau); background:#eaf3fb; padding:2px 8px; border-radius:10px; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; }
+  .chip { font-size:12.5px; border:1px solid var(--blau); color:var(--blau); padding:5px 10px; border-radius:14px; background:#fff; }
+  .eingabe { display:flex; gap:8px; padding:12px; border-top:1px solid #e8eef4; }
+  .eingabe div { flex:1; border:1px solid #d5e0ea; border-radius:22px; padding:10px 14px; color:#999; font-size:14px; }
+  .eingabe button { width:42px; height:42px; border-radius:50%; border:0; background:var(--blau); color:#fff; font-size:18px; }
+  .hinweis { font-size:10.5px; color:#999; text-align:center; padding:0 12px 8px; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="logo">BBS Lingen<small>Technik und Gestaltung</small></div>
+    <div class="nav"><span>Start</span><span>Aktuell</span><span>Bildungsangebote</span><span>Schulleben</span><span>Teams</span><span>Service</span></div>
+  </div>
+  <div class="hero"><h1>Willkommen an der BBS Lingen T&amp;G</h1><p>(angedeutete Schul-Website – der Chat schwebt darüber)</p></div>
+  <div class="inhalt"><div class="karte">Ausbildungsberufe</div><div class="karte">Vollzeit-Schulformen</div><div class="karte">Weiterbildung</div></div>
+
+  <div class="varianten">
+    <h2>Namens- und Icon-Vorschläge</h2>
+    <div class="var">
+      <svg class="mini" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#1e73be"/><path d="M13 15h22a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-9l-7 6v-6h-6a4 4 0 0 1-4-4V19a4 4 0 0 1 4-4z" fill="#fff"/><path d="M24 18l1.8 4.2L30 24l-4.2 1.8L24 30l-1.8-4.2L18 24l4.2-1.8z" fill="#0095eb"/></svg>
+      <div><b>„Lina“</b> – <span>Lingen-Info-Assistentin. Freundlich, kurz, gut merkbar. Sprechblase mit Funken.</span></div>
+    </div>
+    <div class="var">
+      <svg class="mini" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#0f4c85"/><g fill="none" stroke="#fff" stroke-width="2.6"><circle cx="20" cy="22" r="7"/><path d="M20 11v3M20 30v3M9 22h3M28 22h3M12.2 14.2l2.1 2.1M25.7 27.7l2.1 2.1M12.2 29.8l2.1-2.1M25.7 16.3l2.1-2.1"/></g><path d="M30 36l8-14 3 1.7-8 14-3.8 1.6z" fill="#0095eb"/></svg>
+      <div><b>„Tegi“</b> – <span>aus <b>Te</b>chnik und <b>G</b>estaltung. Zahnrad + Zeichenstift = genau das Profil der Schule.</span></div>
+    </div>
+    <div class="var">
+      <svg class="mini" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#0095eb"/><circle cx="24" cy="24" r="13" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M24 13l4 11-4 11-4-11z" fill="#fff"/><path d="M24 13l4 11h-8z" fill="#0f4c85"/></svg>
+      <div><b>„BBS-Lotse“</b> – <span>Wegweiser durch Bildungsgänge und Schulformen. Kompass-Icon.</span></div>
+    </div>
+  </div>
+
+  <!-- geöffnetes Chatfenster (Variante „Tegi“) -->
+  <div class="chat">
+    <div class="kopf">
+      <div class="ava"><svg viewBox="0 0 48 48"><g fill="none" stroke="#fff" stroke-width="3"><circle cx="20" cy="22" r="7"/><path d="M20 11v3M20 30v3M9 22h3M28 22h3M12.2 14.2l2.1 2.1M25.7 27.7l2.1 2.1M12.2 29.8l2.1-2.1M25.7 16.3l2.1-2.1"/></g><path d="M30 36l8-14 3 1.7-8 14-3.8 1.6z" fill="#7cc4ff"/></svg></div>
+      <div><b>Tegi</b><small>Assistent der BBS Lingen T&amp;G · online</small></div>
+      <div class="x">×</div>
+    </div>
+    <div class="verlauf">
+      <div class="bot">Hallo! 👋 Ich bin Tegi. Frag mich alles zu Bildungsgängen, Anmeldung, Terminen oder Ansprechpartnern der BBS Lingen T&amp;G.</div>
+      <div class="chips"><span class="chip">Welche Schulform passt zu mir?</span><span class="chip">Wie melde ich mich an?</span><span class="chip">Bücherliste FOS</span></div>
+      <div class="ich">Was brauche ich für die Fachoberschule Gestaltung?</div>
+      <div class="bot">Für die <b>FOS Gestaltung (Klasse 11)</b> brauchst du den <b>Realschulabschluss</b> und einen <b>Praktikumsplatz</b> im gestalterischen Bereich. Die Anmeldung läuft online über das Anmeldeportal der Schule.<br><span class="quelle">📄 FOG – Fachoberschule Gestaltung</span> <span class="quelle">📄 FOG Praktikumspartner (PDF)</span></div>
+    </div>
+    <div class="eingabe"><div>Deine Frage …</div><button>➤</button></div>
+    <div class="hinweis">KI-generiert – bitte Quellen prüfen. Keine persönlichen Daten eingeben.</div>
+  </div>
+  <!-- schwebendes Icon: öffnet und schließt den Chat -->
+  <button class="fab" aria-label="Chat öffnen">
+    <svg viewBox="0 0 48 48"><g fill="none" stroke="#fff" stroke-width="3"><circle cx="20" cy="22" r="7"/><path d="M20 11v3M20 30v3M9 22h3M28 22h3M12.2 14.2l2.1 2.1M25.7 27.7l2.1 2.1M12.2 29.8l2.1-2.1M25.7 16.3l2.1-2.1"/></g><path d="M30 36l8-14 3 1.7-8 14-3.8 1.6z" fill="#7cc4ff"/></svg>
+    <span class="punkt"></span>
+  </button>
+</body>
+</html>

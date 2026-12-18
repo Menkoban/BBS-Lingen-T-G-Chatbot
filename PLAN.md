@@ -32,7 +32,7 @@ der vorhandene Crawler lässt sich weitgehend übernehmen.
 1. **Viel Altbestand.** Über die Hälfte der Beiträge ist von 2017–2020 (u. a. Kategorie „Corona“).
    → Jeder Abschnitt bekommt ein Datum; neuere Quellen werden in der Suche bevorzugt, und der Bot
    nennt bei älteren Infos das Datum („Stand: 2019 – bitte im Sekretariat nachfragen“).
-   Kategorien wie *Corona* werden ausgeschlossen oder stark abgewertet.
+   **Entschieden:** Beiträge vor 2022 und die Kategorie *Corona* kommen nicht in die Wissensbasis.
 2. **Viele PDF-Versionen desselben Dokuments** (z. B. `260327Orgaplan2026.pdf` und
    `261123Orgaplan2026.pdf`, Bücherlisten mit `-1`, `-2`). → Versionserkennung: pro Dokument nur
    die neueste Fassung in die Wissensbasis.
@@ -43,7 +43,7 @@ der vorhandene Crawler lässt sich weitgehend übernehmen.
 4. **Schul-Abkürzungen** (BES, BFS, BFS dual, BITA/ITA, FOS/FOT/FOG, BG, F2T/Technikerschule, TZ,
    BVJ, SV, RDL …) → eigenes Abkürzungs- und Synonymverzeichnis für die Suche.
 5. **Nicht öffentliche Bereiche:** Kategorie `_unsichtbar` (48 Beiträge) und passwortgeschützter
-   Lehrkräfte-Stundenplan → standardmäßig **ausgeschlossen**, bis die Schule etwas anderes sagt.
+   Lehrkräfte-Stundenplan → **ausgeschlossen** (entschieden).
 6. **Gescannte PDFs** (Flyer, alte Formulare) enthalten oft keinen Text → optional Texterkennung (OCR)
    mit Tesseract im wöchentlichen Update.
 
@@ -88,7 +88,7 @@ knowledge/
 ├── 07_service/           Bücherlisten, Stundentafeln, Formulare, Praktikum, E-Learning/IServ
 ├── 08_termine/           aus dem Kalender (iCal), nur kommende + aktuelles Schuljahr
 ├── 09_eigene_ergaenzungen/  von Hand gepflegte FAQ – wird nie überschrieben, hat Vorrang
-└── 99_archiv/            alte Beiträge (vor 2022) – abgewertet, nur als Fallback
+├── 10_social_media/      Instagram-Beiträge (Texte), YouTube-Videos (Titel/Beschreibung)
 ```
 
 Jede Datei ist Markdown mit Kopfdaten (Titel, Quelle-URL, Datum, Bildungsgang, Typ), z. B.:
@@ -190,22 +190,111 @@ Später optional eigene Domain, z. B. `chat.bbs-lingen-tg.de`.
 | Phase | Inhalt | Ergebnis |
 |---|---|---|
 | **1 Grundgerüst** | Code aus dem Seminar-Repo übernehmen, `config/schule.json`, Branding | lokal lauffähiger Bot mit Demo-Seite |
-| **2 Crawler & Wissensbasis** | Crawler umbauen (Kategorien, PDF-Versionen, Kalender, OCR, Ausschlüsse), Abkürzungen, Datums-Gewichtung | vollständige `knowledge/` + Index |
+| **2 Crawler & Wissensbasis** | Crawler umbauen (Kategorien, PDF-Versionen, Kalender, Instagram, OCR, Ausschlüsse), Abkürzungen, Datums-Gewichtung | vollständige `knowledge/` + Index |
+| **2b Extras** | Bildungsgang-Finder, Mehrsprachigkeit, seitenbezogene Vorschläge | |
 | **3 Qualität** | 40–60 Testfragen (Anmeldung, FOS, Techniker, Bücherlisten, Termine, Kontakt …), Faktencheck, Prompt-Feinschliff | Testbericht |
 | **4 Betrieb** | Cloudflare Worker + Schlüssel, wöchentliches Update, Vorschau auf GitHub Pages | Demo-Link für die Schulleitung |
 | **5 Wissens-Manager** | Admin-Oberfläche (Funktionen 1–6), optional Windows-Programm | Pflege ohne Programmierkenntnisse |
-| **6 Livegang** | Datenschutz-Abstimmung, Einbau in WordPress, Anleitung `SCHRITT-FUER-SCHRITT.md` | Bot auf bbs-lingen-tg.de |
+| **6 Livegang** | Datenschutz-Abstimmung, Einbau durch Website-Betreuung nach `docs/EINBAU-ANLEITUNG.md`, Anleitung `SCHRITT-FUER-SCHRITT.md` | Bot auf bbs-lingen-tg.de |
 
 Phasen 1–4 sind in dieser Cloud-Umgebung direkt umsetzbar (Internetzugriff auf die Website
 funktioniert). Für 4 und 6 brauchen wir deine Zugänge (Cloudflare, API-Schlüssel, WordPress).
 
 ---
 
-## 9. Offene Fragen an dich
+## 9. Entscheidungen (18.12.2026)
 
-1. **Zielgruppe:** Vor allem Schüler:innen/Eltern/Betriebe – oder auch Lehrkräfte (dann evtl. interne Infos)?
-2. **`_unsichtbar`-Beiträge (48):** draußen lassen? (Empfehlung: ja)
-3. **Altbestand:** Beiträge vor 2022 abgewertet behalten (Empfehlung) oder ganz weglassen?
-4. **Wissens-Manager:** Web-Oberfläche (Empfehlung) oder installierbares Windows-Programm?
-5. **Zugänge:** Gibt es Zugriff auf das WordPress-Backend der Schule bzw. eine Ansprechperson?
-6. **Name/Persona** des Bots (z. B. „BBS-Lotse“) und Kontakt-E-Mail für Rückmeldungen?
+| Frage | Entscheidung |
+|---|---|
+| Darstellung | **Schwebendes Icon unten rechts**, öffnet/schließt ein kleines Chatfenster, das über der Seite liegt – kein neuer Tab, keine neue Seite. Mobil: Fenster füllt den Bildschirm. Entwurf: [`docs/entwurf/entwurf.png`](docs/entwurf/entwurf.png) |
+| Zielgruppe | **alle** (Schüler:innen, Eltern, Betriebe, Interessierte, Lehrkräfte) – nur öffentliche Inhalte |
+| `_unsichtbar` | bleibt draußen |
+| Beiträge vor 2022 | kommen nicht in die Wissensbasis |
+| Name + Icon | noch offen – Vorschläge „Lina“, „Tegi“, „BBS-Lotse“ (siehe Entwurf); Name, Farben, Icon stehen in `config/schule.json` und sind jederzeit änderbar |
+| Wissens-Manager | Web-Oberfläche (Empfehlung) |
+| WordPress-Zugang | **keiner** → wir liefern eine fertige **Einbau-Anleitung für die Website-Betreuung** ([`docs/EINBAU-ANLEITUNG.md`](docs/EINBAU-ANLEITUNG.md)), die du weiterleitest |
+
+---
+
+## 10. Social Media
+
+Gefunden auf der Website: **Instagram `@bbs_lingen_tg`** (aktiv, auf der Startseite eingebunden),
+**TikTok `@bbs.lingen.tg`**, einzelne **YouTube**-Videos in Beiträgen. Facebook, LinkedIn o. Ä.: nicht verlinkt.
+
+**Instagram – so lösen wir es:** Auf der Startseite der Schule läuft das Plugin *Smash Balloon
+Instagram Feed*. Es schreibt die **4 neuesten Beiträge mit vollem Text** direkt in den Seitenquelltext.
+Der Crawler liest sie dort aus (ohne Instagram selbst abzufragen – kein Login, kein Verstoß gegen
+Instagrams Nutzungsbedingungen) und **sammelt sie dauerhaft** in `10_social_media/instagram/`.
+Damit kein Beitrag verloren geht, prüft eine kleine Action diesen Teil **täglich**
+(der Rest bleibt wöchentlich). Ältere Beiträge vor dem Start fehlen dabei.
+
+**Optional, für die komplette Historie:** offizielle *Instagram Graph API* – braucht einen
+Zugangsschlüssel vom Instagram-Konto der Schule (Business-/Creator-Konto + Meta-App). Lohnt sich,
+falls die Schule mitmacht; die Anleitung dafür liefern wir mit.
+
+- **TikTok:** kein sinnvoller Zugang ohne Login/Scraping → nur verlinken („Mehr auf TikTok …“).
+- **YouTube:** Titel und Beschreibung der verlinkten Videos über die offene oEmbed-Schnittstelle.
+- **Bild-Inhalte** (Text auf Instagram-Grafiken, Flyer-Bilder): optional OCR – nur wenn nötig.
+
+Social-Media-Texte werden in der Suche **niedriger gewichtet** als offizielle Seiten/PDFs und
+verfallen nach 12 Monaten (Veranstaltungs-Posts veralten schnell).
+
+---
+
+## 11. KI-Modelle: Kette prüfen, erweitern, neue Konten
+
+**Ja, komplett neue Konten** – empfohlen mit einer eigenen Funktions-Adresse (z. B. `chatbot@…`).
+Grund: Die Gratis-Kontingente gelten **pro Konto**. Würden beide Bots dieselben Schlüssel nutzen,
+teilen sie sich die Limits; außerdem bleibt die Verantwortung sauber getrennt (Seminar ↔ Schule).
+
+Stand der Recherche (Dez. 2026, Angaben schwanken – wird bei der Einrichtung mit unserem
+Testskript `test:kette` live geprüft):
+
+| Platz | Anbieter | Gratis-Umfang (ca.) | Datenschutz | Bewertung |
+|---|---|---|---|---|
+| 1 | **Groq** (gpt-oss-120b u. a.) | ~1.000 Anfr./Tag pro Modell | USA, kein Training | schnell, Hauptpferd |
+| 2 | **Cloudflare Workers AI** | 10.000 Neurons/Tag, läuft im selben Konto wie der Server | gut | stabiler Zweitweg, kein extra Konto |
+| 3 | **Mistral** (EU) | Free-Tarif „Experiment“ | EU, **aber Gratis-Tarif kann Training mit Eingaben bedeuten** | vor Einrichtung prüfen; ggf. Einstieg in Bezahltarif (sehr günstig) für EU-Datenschutz |
+| 4 | **OpenRouter** (Gratis-Modelle) | 50/Tag, 1.000/Tag nach einmalig 10 $ | je nach Modell; „kein Training“-Filter einstellen | Reserve |
+| 5 | **GitHub Models** *(neu)* | kleines Tageskontingent | Microsoft/Azure | zusätzliche Reserve, Konto existiert ohnehin |
+| 6 | **OVHcloud AI Endpoints** | ohne Konto, 2/Min. | EU | Notnagel |
+| – | Suchmodus | unbegrenzt | lokal | zeigt Fundstellen, wenn alle KIs aus sind |
+
+**Nicht aufnehmen:** Google Gemini Free (laut Bedingungen nicht für Dienste an Nutzer:innen in der
+EU gedacht, Eingaben dienen der Produktverbesserung), Cerebras (nur 30-Tage-Test).
+
+Erwartete Last einer Schul-Website: grob 50–300 Fragen/Tag, am Tag der offenen Tür / vor
+Anmeldeschluss mehr. Mit Antwortspeicher (häufige Fragen) + Kette ist das gratis abdeckbar.
+**Empfehlung für den Echtbetrieb:** Gespräch mit Schulleitung, ob ~5 €/Monat für einen
+EU-Bezahltarif (Mistral) drin sind – das löst die Datenschutzfrage am saubersten.
+
+---
+
+## 12. Verbesserungsvorschläge (über den Seminar-Bot hinaus)
+
+1. **Bildungsgang-Finder** ⭐ – geführter Dialog per Klick-Antworten: „Welchen Abschluss hast du?“ →
+   „Was interessiert dich: Technik, Gestaltung, IT …?“ → „Ausbildung vorhanden?“ → passende Schulformen
+   mit Link. Für eine BBS mit 15+ Schulformen der größte Nutzen.
+2. **Seitenbezogene Vorschläge** – auf der FOS-Seite schlägt der Bot FOS-Fragen vor, auf der
+   Technikerschule Techniker-Fragen (das Widget kennt die aktuelle URL).
+3. **Mehrsprachig** ⭐ – antwortet automatisch in der Sprache der Frage (Arabisch, Ukrainisch,
+   Türkisch, Englisch, Russisch …). Passt zu BES-S „Sprache und Integration“ und zu Eltern ohne
+   Deutschkenntnisse. Dazu ein Schalter **„Leichte Sprache“**.
+4. **Termine-Antworten** – „Was ist diese Woche?“, „Wann sind Zeugnisse?“ aus dem Schulkalender.
+5. **Weiterleiten an Menschen** – bei Unsicherheit: passende Ansprechperson + vorbereitete E-Mail
+   (mailto, nichts wird gespeichert) bzw. Telefon/Bürozeiten.
+6. **Anonyme Themen-Statistik** – welche Themen häufig gefragt werden und wo der Bot nichts fand
+   (ohne Chattexte, ohne IP). Zeigt der Schule, welche Infos auf der Website fehlen.
+7. **Sofort testbar ohne Website-Einbau** – Demo-Link + **QR-Code** für Plakate/Infotag, eigene
+   Vollbild-Chatseite. So kann der Bot vorgeführt werden, bevor er auf der Website ist.
+8. **Barrierefreiheit** – Tastatur, Screenreader, Kontraste nach WCAG 2.1 AA.
+9. **Eigene Subdomain** später (z. B. `chat.bbs-lingen-tg.de`) – wirkt offizieller.
+
+---
+
+## 13. Was du von mir bekommst, um es weiterzugeben
+
+- **`docs/EINBAU-ANLEITUNG.md`** – kurze Anleitung für die Website-Betreuung (2 Varianten:
+  Plugin „WPCode“ oder Theme-Feld bei BeTheme), mit dem fertigen Code-Schnipsel und Testschritten.
+- Demo-Link + QR-Code zum Vorführen.
+- Textbaustein für die Datenschutzerklärung.
