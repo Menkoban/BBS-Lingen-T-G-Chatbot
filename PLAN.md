@@ -241,32 +241,26 @@ verfallen nach 12 Monaten (Veranstaltungs-Posts veralten schnell).
 
 ---
 
-## 11. KI-Modelle: Kette prüfen, erweitern, neue Konten
+## 11. KI-Modelle: Kette (aktualisiert nach Tiefenrecherche 18.12.2026)
 
-**Ja, komplett neue Konten** – empfohlen mit einer eigenen Funktions-Adresse (z. B. `chatbot@…`).
-Grund: Die Gratis-Kontingente gelten **pro Konto**. Würden beide Bots dieselben Schlüssel nutzen,
-teilen sie sich die Limits; außerdem bleibt die Verantwortung sauber getrennt (Seminar ↔ Schule).
+Ausführlich mit Quellen: [`docs/KI-ANBIETER-RECHERCHE.md`](docs/KI-ANBIETER-RECHERCHE.md).
 
-Stand der Recherche (Dez. 2026, Angaben schwanken – wird bei der Einrichtung mit unserem
-Testskript `test:kette` live geprüft):
+**Was sich seit dem Seminar-Bot (11/2026) geändert hat:**
+- **Mistral:** im Gratis-Modus keine API mehr (HTTP 402) – nur mit Guthaben/Abo.
+- **Groq:** stark gekürzt (ca. 10/Min, 100/Tag je Modell) – nur noch Reserve.
+- **GitHub Models** (seit 30.07.2026) und **Cerebras** (nur noch Test) fallen weg.
+- **Gemini Free:** bestätigt nicht für Nutzer:innen in der EU zulässig.
+- Weiter gratis: **Cloudflare Workers AI** (10.000 Neurons/Tag ≈ 150 Fragen mit Gemma 4, gut mehrsprachig) und **OpenRouter**.
+- Neu: **Hetzner Inference** (Deutschland, kein Training, ab ~7 €/Monat).
 
-| Platz | Anbieter | Gratis-Umfang (ca.) | Datenschutz | Bewertung |
-|---|---|---|---|---|
-| 1 | **Groq** (gpt-oss-120b u. a.) | ~1.000 Anfr./Tag pro Modell | USA, kein Training | schnell, Hauptpferd |
-| 2 | **Cloudflare Workers AI** | 10.000 Neurons/Tag, läuft im selben Konto wie der Server | gut | stabiler Zweitweg, kein extra Konto |
-| 3 | **Mistral** (EU) | Free-Tarif „Experiment“ | EU, **aber Gratis-Tarif kann Training mit Eingaben bedeuten** | vor Einrichtung prüfen; ggf. Einstieg in Bezahltarif (sehr günstig) für EU-Datenschutz |
-| 4 | **OpenRouter** (Gratis-Modelle) | 50/Tag, 1.000/Tag nach einmalig 10 $ | je nach Modell; „kein Training“-Filter einstellen | Reserve |
-| 5 | **GitHub Models** *(neu)* | kleines Tageskontingent | Microsoft/Azure | zusätzliche Reserve, Konto existiert ohnehin |
-| 6 | **OVHcloud AI Endpoints** | ohne Konto, 2/Min. | EU | Notnagel |
-| – | Suchmodus | unbegrenzt | lokal | zeigt Fundstellen, wenn alle KIs aus sind |
+**Im Code umgesetzt** (`public/core/llm.js`, Reihenfolge; ohne Schlüssel wird ein Anbieter übersprungen):
+`ovh-eu` (OVHcloud mit Schlüssel, EU, ~6 €/Monat) → `workers-ai` (Gemma 4, gratis) → `groq` → `openrouter` →
+`groq-lite` → `sambanova` → `ovh` (anonym) → `pollinations` → Suchmodus.
+Der Bot läuft also **auch mit 0 Konten** – getestet am 18.12.2026 lokal über OVHcloud anonym.
 
-**Nicht aufnehmen:** Google Gemini Free (laut Bedingungen nicht für Dienste an Nutzer:innen in der
-EU gedacht, Eingaben dienen der Produktverbesserung), Cerebras (nur 30-Tage-Test).
-
-Erwartete Last einer Schul-Website: grob 50–300 Fragen/Tag, am Tag der offenen Tür / vor
-Anmeldeschluss mehr. Mit Antwortspeicher (häufige Fragen) + Kette ist das gratis abdeckbar.
-**Empfehlung für den Echtbetrieb:** Gespräch mit Schulleitung, ob ~5 €/Monat für einen
-EU-Bezahltarif (Mistral) drin sind – das löst die Datenschutzfrage am saubersten.
+**Empfehlung:** Für den Echtbetrieb ~5–8 €/Monat für einen EU-Anbieter (OVHcloud oder Hetzner) – das ist
+die einzige Variante, die dauerhaft stabil **und** datenschutzfreundlich ist. Gratis-Variante möglich, aber ohne Garantie.
+Konten mit **neuer Funktions-E-Mail** (Limits gelten pro Konto).
 
 ---
 
@@ -298,3 +292,22 @@ EU-Bezahltarif (Mistral) drin sind – das löst die Datenschutzfrage am saubers
   Plugin „WPCode“ oder Theme-Feld bei BeTheme), mit dem fertigen Code-Schnipsel und Testschritten.
 - Demo-Link + QR-Code zum Vorführen.
 - Textbaustein für die Datenschutzerklärung.
+
+---
+
+## 14. Stand der Umsetzung (18.12.2026)
+
+| Phase | Stand |
+|---|---|
+| 1 Grundgerüst | ✅ Code übernommen, `config/schule.json`, Widget „TeGi“ in Schulfarben mit schwebendem Icon |
+| 2 Crawler & Wissensbasis | ✅ 173 Beiträge, 182 PDFs (neueste Fassung), 14 Seiten, Instagram-Feed → 373 Dokumente / 1.641 Abschnitte |
+| 2b Extras | ✅ Mehrsprachigkeit (Übersetzung für die Suche), Du-Form, Bildungsgang-Rückfrage im Prompt · ⏳ Bildungsgang-Finder (Klick-Dialog), seitenbezogene Vorschläge |
+| 3 Qualität | ⏳ 18/18 Suchtests ✓; Antworttests mit echten Schlüsseln stehen aus (z. B. abgelaufene Fristen deutlicher markieren) |
+| 4 Betrieb | ⏳ braucht Cloudflare-Konto + Schlüssel |
+| 5 Wissens-Manager | ⏳ |
+| 6 Livegang | ⏳ Anleitung für die Website-Betreuung liegt bereit |
+
+**Hinweis zu „vor 2022 raus“:** Neuigkeiten vor 2022 sind draußen (134 Beiträge). Die *Beschreibungen der
+Bildungsgänge* (z. B. „Metalltechnik“, „Berufliches Gymnasium“) sind oft 2018 angelegt, aber bis heute die
+gültigen Inhalte der Bildungsangebot-Seiten – die bleiben drin (sonst fehlten fast alle Berufe). Ebenso ältere
+PDFs, die dort noch verlinkt sind.

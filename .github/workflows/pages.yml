@@ -1,0 +1,34 @@
+# Veröffentlicht ./public kostenlos auf GitHub Pages (statischer Modus, ohne Server).
+# Einmalig aktivieren: Settings → Pages → Source: "GitHub Actions".
+name: Demo auf GitHub Pages
+
+# Nur manuell: GitHub Pages ist für private Repositories im Free-Tarif nicht verfügbar (Läufe schlugen fehl).
+# Wird das Repository öffentlich, hier wieder automatische Auslöser ergänzen (push auf main, workflow_run).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4

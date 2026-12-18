@@ -1,0 +1,163 @@
+{
+  "_hinweis": "Alles Schulspezifische steht hier. Für eine andere Schule genügt (fast) eine neue Datei.",
+  "schule": {
+    "name": "BBS Lingen – Technik und Gestaltung",
+    "kurzname": "BBS Lingen T&G",
+    "website": "https://www.bbs-lingen-tg.de",
+    "adresse": "Beckstraße 23, 49809 Lingen (Ems)",
+    "telefon": "0591 710020",
+    "email": "buero@bbs-lingen-tg.eu",
+    "datenschutz_url": "https://www.bbs-lingen-tg.de/datenschutz/",
+    "anmeldung_url": "https://bbs-lingen-tg.anmeldung.schule/index.php",
+    "mensa_url": "http://s474939800.website-start.de/speiseplan/",
+    "instagram": "https://www.instagram.com/bbs_lingen_tg/",
+    "tiktok": "https://www.tiktok.com/@bbs.lingen.tg"
+  },
+  "bot": {
+    "name": "TeGi",
+    "untertitel": "Assistent der BBS Lingen T&G",
+    "farbe": "#1e73be",
+    "farbe_hell": "#0095eb",
+    "farbe_dunkel": "#0f4c85",
+    "begruessung": "Hallo! 👋 Ich bin TeGi, der digitale Assistent der BBS Lingen – Technik und Gestaltung. Frag mich alles zu Ausbildungsberufen, Schulformen, Anmeldung, Ansprechpartnern oder zum Schulleben. Du kannst mir auch in deiner Sprache schreiben.",
+    "vorschlaege": [
+      "Welche Schulform passt zu mir?",
+      "Wie melde ich mich an?",
+      "Wann ist das Sekretariat geöffnet?"
+    ]
+  },
+  "crawler": {
+    "user_agent": "BBS-Lingen-TG-Chatbot-Crawler/1.0 (+Wissensbasis fuer Schul-Chatbot)",
+    "beitraege_ab": "2022-01-01",
+    "kategorien_ausschliessen": [
+      "_unsichtbar",
+      "corona"
+    ],
+    "zeitlose_kategorien_hinweis": "Beiträge in Bildungsgang-Kategorien (tz-*, vz-*, weiterbildung) sind die Inhalte der Bildungsangebot-Seiten und bleiben unabhängig vom Datum erhalten.",
+    "zeitlose_kategorien": [
+      "tz-",
+      "vz-",
+      "cisco-networking-academy",
+      "pearsonvue",
+      "learning-institut",
+      "steinbeis-transferzentrum",
+      "e-learning",
+      "leitstelle",
+      "beratung-sozialarbeit",
+      "gleichstellungsbeauftragte",
+      "anregungen-beschwerden",
+      "personalvertretung",
+      "fachgruppen",
+      "schuelerfirmen",
+      "partner",
+      "fog-boewering",
+      "sv-schuelervertretung"
+    ],
+    "ordner": {
+      "tz-bau": "03_teilzeit_berufsschule/bautechnik",
+      "tz-chemie": "03_teilzeit_berufsschule/chemietechnik",
+      "tz-elektro": "03_teilzeit_berufsschule/elektrotechnik",
+      "tz-fahrzeug": "03_teilzeit_berufsschule/fahrzeugtechnik",
+      "tz-farb-raum": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung",
+      "tz-holz": "03_teilzeit_berufsschule/holztechnik",
+      "tz-it": "03_teilzeit_berufsschule/it_berufe",
+      "tz-kfr": "03_teilzeit_berufsschule/koerperpflege",
+      "tz-metall": "03_teilzeit_berufsschule/metalltechnik",
+      "tz-alle": "03_teilzeit_berufsschule",
+      "vz-bes-alle": "04_vollzeit/bes",
+      "vz-bes1": "04_vollzeit/bes",
+      "vz-bes1-s": "04_vollzeit/bes",
+      "vz-bes2": "04_vollzeit/bes",
+      "vz-bfs": "04_vollzeit/bfs",
+      "vz-bfsdual": "04_vollzeit/bfs_dual",
+      "vz-bita": "04_vollzeit/bita",
+      "vz-fos": "04_vollzeit/fos",
+      "fog-boewering": "04_vollzeit/fos",
+      "vz-bg": "04_vollzeit/bg",
+      "vz-f2t": "04_vollzeit/technikerschule",
+      "vz-bvj": "04_vollzeit/bvj",
+      "vz-bek": "04_vollzeit/bek",
+      "vz-alle": "04_vollzeit",
+      "cisco-networking-academy": "05_weiterbildung",
+      "pearsonvue": "05_weiterbildung",
+      "learning-institut": "05_weiterbildung",
+      "steinbeis-transferzentrum": "05_weiterbildung",
+      "weiterbildung-kurse": "05_weiterbildung",
+      "e-learning": "07_service",
+      "projekte-ags": "06_schulleben",
+      "schuelerfirmen": "06_schulleben",
+      "internationales": "06_schulleben",
+      "klassenfahrten-ausfluege": "06_schulleben",
+      "sv-schuelervertretung": "06_schulleben",
+      "fachgruppen": "06_schulleben",
+      "leitstelle": "06_schulleben",
+      "schulleben": "06_schulleben",
+      "beratung-sozialarbeit": "02_anmeldung_beratung",
+      "anregungen-beschwerden": "02_anmeldung_beratung",
+      "gleichstellungsbeauftragte": "01_schule",
+      "personalvertretung": "01_schule",
+      "partner": "01_schule",
+      "stellen": "01_schule",
+      "newsletter": "08_aktuelles",
+      "aktuelles": "08_aktuelles"
+    },
+    "seiten": {
+      "kontakt": "00_stammdaten",
+      "impressum": "00_stammdaten",
+      "geschichte": "00_stammdaten",
+      "datenschutz": "00_stammdaten",
+      "unser-team": "01_schule",
+      "schulvorstand": "01_schule",
+      "schuelervertretung": "06_schulleben",
+      "partnerschulen": "06_schulleben",
+      "partner_und_sponsoren": "01_schule",
+      "service": "07_service",
+      "stundenplan": "07_service",
+      "steinbeis-transferzentrum": "05_weiterbildung",
+      "e-learning": "07_service"
+    },
+    "seiten_ausschliessen": [
+      "stundenplan-lehrkraefte",
+      "stundenplan-lehrkraefte-passwort",
+      "corona",
+      "fog-medienpool"
+    ],
+    "pdf_ausschliessen": [
+      "Stundenplan.*Lehrk",
+      "Freundebuch",
+      "Corona",
+      "Hygiene",
+      "Schutzma",
+      "RHP",
+      "Quarant",
+      "Testpflicht",
+      "Impf"
+    ],
+    "pdf_ordner": [
+      [
+        "buecherliste|bucherliste",
+        "07_service/buecherlisten"
+      ],
+      [
+        "stundentafel",
+        "07_service/stundentafeln"
+      ],
+      [
+        "praktikum|praktikums",
+        "07_service/praktikum"
+      ],
+      [
+        "orgaplan|organisationsplan|schulordnung|schulprogramm|leitbild",
+        "01_schule"
+      ],
+      [
+        "flyer|broschuere|brosch",
+        "07_service/flyer"
+      ],
+      [
+        "anmeld|aufnahme",
+        "02_anmeldung_beratung"
+      ]
+    ]
+  }
+}

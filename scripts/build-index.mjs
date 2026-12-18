@@ -1,0 +1,157 @@
+#!/usr/bin/env node
+/**
+ * Zerlegt die Markdown-Wissensbasis (./knowledge) in Text-Abschnitte ("Chunks")
+ * und schreibt sie nach ./public/data/index.json.
+ *
+ * Aufruf: npm run index
+ */
+import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
+import path from 'node:path';
+import { createIndex } from '../public/core/rag.js';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const KB = path.join(ROOT, 'knowledge');
+const OUT = path.join(ROOT, 'public', 'data', 'index.json');
+
+const MAX = 1100; // Zeichen pro Chunk (≈ 250–300 Tokens)
+const OVERLAP = 150;
+
+async function walk(dir) {
+  const entries = await readdir(dir, { withFileTypes: true });
+  const files = await Promise.all(entries.map((e) => {
+    const p = path.join(dir, e.name);
+    return e.isDirectory() ? walk(p) : p;
+  }));
+  return files.flat().filter((f) => f.endsWith('.md') && !/README|CRAWL_REPORT|VORLAGE/i.test(path.basename(f)));
+}
+
+function parse(md) {
+  const m = md.match(/^---\n([\s\S]*?)\n---\n/);
+  const meta = {};
+  if (m) {
+    for (const line of m[1].split('\n')) {
+      const kv = line.match(/^(\w+):\s*"?(.*?)"?\s*$/);
+      if (kv) meta[kv[1]] = kv[2].replace(/\\"/g, '"');
+    }
+  }
+  return { meta, body: m ? md.slice(m[0].length) : md };
+}
+
+/** Teilt einen Abschnitt in überlappende Stücke an Absatz-/Satzgrenzen. */
+function split(text) {
+  if (text.length <= MAX) return [text];
+  const parts = [];
+  let start = 0;
+  while (start < text.length) {
+    let end = Math.min(text.length, start + MAX);
+    if (end < text.length) {
+      const window = text.slice(start, end);
+      const cut = Math.max(window.lastIndexOf('\n\n'), window.lastIndexOf('. '), window.lastIndexOf('\n'));
+      if (cut > MAX * 0.5) end = start + cut + 1;
+    }
+    parts.push(text.slice(start, end).trim());
+    if (end >= text.length) break;
+    start = Math.max(end - OVERLAP, start + 1);
+    // auf Wortanfang springen
+    const ws = text.indexOf(' ', start);
+    if (ws !== -1 && ws - start < 30) start = ws + 1;
+  }
+  return parts.filter(Boolean);
+}
+
+function chunkMarkdown(body) {
+  const lines = body.split('\n');
+  const sections = [];
+  const path_ = [];
+  let buf = [];
+  const flush = () => {
+    const text = buf.join('\n').trim();
+    const h = path_.filter(Boolean).join(' › ');
+    // Auch reine Überschriften behalten (z. B. Listen-Seiten wie „Fachrichtungen“) – sie werden unten zusammengeführt
+    if (text.length > 30 || (h && path_.length)) sections.push({ h, text });
+    buf = [];
+  };
+  for (const line of lines) {
+    // Inhaltsverzeichnis-Zeilen aus PDFs („Versäumnis ........ 12“) enthalten keine Antwort, drängen aber
+    // echte Abschnitte aus den Suchtreffern → weglassen
+    if (/(\.\s?){8,}\s*\d*\s*$/.test(line)) continue;
+    const h = line.match(/^(#{1,4})\s+(.*)$/);
+    if (h) {
+      flush();
+      const level = h[1].length;
+      path_.length = level;
+      path_[level - 1] = h[2].replace(/[*_\[\]]/g, '').replace(/\(http[^)]*\)/g, '').trim();
+      continue;
+    }
+    buf.push(line);
+  }
+  flush();
+
+  // Sehr kurze aufeinanderfolgende Abschnitte zusammenführen
+  const merged = [];
+  for (const s of sections) {
+    const last = merged[merged.length - 1];
+    if (last && last.text.length + s.text.length < MAX * 0.6) {
+      last.text += `\n\n${s.h && s.h !== last.h ? `**${s.h.split(' › ').pop()}**\n` : ''}${s.text}`;
+    } else merged.push({ ...s, text: s.text || `**${s.h.split(' › ').pop()}**` });
+  }
+  return merged.filter((s) => s.text.replace(/\*/g, '').trim().length > 2).flatMap((s) => split(s.text).map((t) => ({ h: s.h, t })));
+}
+
+const files = (await walk(KB)).sort();
+const docs = [];
+const chunks = [];
+for (const file of files) {
+  const { meta, body } = parse(await readFile(file, 'utf8'));
+  const d = docs.length;
+  docs.push({
+    title: meta.titel || path.basename(file, '.md'),
+    url: meta.quelle || '',
+    type: meta.typ || 'Webseite',
+    date: meta.stand || '',
+    path: path.relative(KB, file),
+  });
+  // Erste Zeile "# Titel" entfernen (steckt schon im Dokumenttitel)
+  // PDF-Seitenmarken („<!-- Seite N -->“) entfernen, aber merken, wo jede Seite beginnt → Seite je Abschnitt (c.p)
+  const marked = body.replace(/^# .*\n/, '');
+  const starts = [{ at: 0, p: 1 }];
+  let plain = '';
+  let last = 0;
+  for (const m of marked.matchAll(/\n*<!-- Seite (\d+) -->\n*/g)) {
+    plain += marked.slice(last, m.index) + '\n\n';
+    starts.push({ at: plain.length, p: +m[1] });
+    last = m.index + m[0].length;
+  }
+  plain += marked.slice(last);
+  const pageAt = (pos) => starts.filter((s) => s.at <= pos).pop().p;
+  let searchFrom = 0;
+  for (const c of chunkMarkdown(plain)) {
+    const chunk = { d, h: c.h, t: c.t };
+    if (starts.length > 1) {
+      // Abschnitt im Text wiederfinden: erstes Stück (40 Zeichen, alle 30 Zeichen versetzt), das ab der letzten
+      // Fundstelle vorkommt; daraus den Anfang des Abschnitts zurückrechnen → Seite, auf der er beginnt
+      const body = c.t.replace(/^\*\*[^*]+\*\*\n/, '');
+      let start = -1;
+      for (let i = 0; i + 40 <= body.length && start < 0; i += 30) {
+        const pos = plain.indexOf(body.slice(i, i + 40), Math.max(0, searchFrom - 3000));
+        if (pos >= 0) start = Math.max(0, pos - i);
+      }
+      if (start < 0) start = searchFrom;
+      chunk.p = pageAt(start);
+      // Seitenwechsel innerhalb des Abschnitts: [[Zeichenposition im Abschnittstext, Seite], …] → Link auf die Seite
+      // des zitierten Satzes statt auf die erste Seite des Abschnitts
+      const off = c.t.length - body.length; // vorangestellte Überschrift
+      const inside = starts.filter((x) => x.at > start && x.at < start + body.length).map((x) => [x.at - start + off, x.p]);
+      if (inside.length) chunk.pp = inside;
+      searchFrom = start;
+    }
+    chunks.push(chunk);
+  }
+}
+
+await mkdir(path.dirname(OUT), { recursive: true });
+const json = JSON.stringify({ version: 1, built: new Date().toISOString(), docs, chunks });
+await writeFile(OUT, json);
+
+const idx = createIndex({ docs, chunks });
+console.log(`✓ ${docs.length} Dokumente → ${idx.size} Chunks → ${path.relative(ROOT, OUT)} (${(json.length / 1024).toFixed(0)} KB)`);

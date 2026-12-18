@@ -1,0 +1,74 @@
+# Aktualisiert die Wissensbasis jede Woche automatisch (kostenlos über GitHub Actions):
+#   Website + Beiträge + PDFs neu einlesen → Index bauen → Qualitätstest → speichern (montags).
+#   Täglich zusätzlich nur den Instagram-Feed der Startseite einsammeln (der Feed zeigt nur die 4 neuesten Beiträge).
+# Danach startet automatisch „Server aktualisieren“.
+# Fällt eine Quelle aus oder passt eine eigene FAQ-Angabe nicht mehr zu den Quellen, wird ein Issue
+# „Wissensbasis prüfen“ geöffnet – GitHub benachrichtigt dann per E-Mail.
+name: Wissensbasis aktualisieren
+
+on:
+  schedule:
+    - cron: '17 4 * * 1'   # jeden Montag, 04:17 UTC: alles
+    - cron: '43 5 * * *'   # täglich 05:43 UTC: nur Instagram
+  workflow_dispatch:        # manuell über "Actions" → "Run workflow"
+  push:
+    branches: [main]
+    paths: ['knowledge/09_eigene_ergaenzungen/**']
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: knowledge
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: PDF-Werkzeug installieren
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: npm ci
+      - name: Crawlen (nur bei Zeitplan/manuell) und Index bauen
+        run: |
+          if [ "${{ github.event.schedule }}" = "43 5 * * *" ]; then npm run crawl:instagram
+          elif [ "${{ github.event_name }}" != "push" ]; then npm run crawl; fi
+          npm run index
+      - name: Qualitätstest der Suche
+        run: npm test
+      - name: Eigene FAQ-Angaben gegen die Quellen prüfen
+        run: npm run check
+      - name: Änderungen speichern
+        run: |
+          git config user.name "wissensbasis-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add knowledge public/data/index.json
+          if git diff --cached --quiet; then echo "Keine Änderungen." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          git diff --cached --stat | tail -1 >> "$GITHUB_STEP_SUMMARY"
+          git commit -m "Wissensbasis automatisch aktualisiert ($(date -u +%Y-%m-%d))"
+          git push
+      - name: Bei Auffälligkeiten ein Issue öffnen
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          W=$(cat .cache/crawl-warnungen.txt .cache/beleg-warnungen.txt 2>/dev/null | sed '/^$/d')
+          if [ "${{ job.status }}" != "success" ]; then W="${W}
+          Der automatische Lauf ist fehlgeschlagen: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; fi
+          [ -z "$(echo "$W" | sed '/^\s*$/d')" ] && { echo "Keine Auffälligkeiten."; exit 0; }
+          BODY="Beim automatischen Update der Wissensbasis ist Folgendes aufgefallen:
+
+          $(echo "$W" | sed '/^\s*$/d; s/^\s*/- /')
+
+          **Was tun?** Meist hat sich die Website geändert (neue Angaben, umgebaute Seiten). Betroffene Datei in
+          \`knowledge/09_eigene_ergaenzungen/\` anpassen bzw. \`belege.json\` aktualisieren – oder Claude bitten, das zu übernehmen.
+          Bis dahin bleibt der bisherige Stand der betroffenen Quelle erhalten; der Chatbot läuft normal weiter."
+          gh label create wissensbasis-pruefen --color 1E73BE --description "Automatischer Hinweis" --force > /dev/null
+          NR=$(gh issue list --label wissensbasis-pruefen --state open --json number --jq '.[0].number')
+          if [ -n "$NR" ]; then gh issue comment "$NR" --body "$BODY"; else gh issue create --title "Wissensbasis prüfen" --label wissensbasis-pruefen --body "$BODY"; fi

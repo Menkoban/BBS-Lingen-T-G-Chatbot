@@ -1,0 +1,10 @@
+# Cloudflare: Widget, Such-Kern und Index dürfen von anderen Seiten (z. B. der Schul-Website) geladen werden.
+# Nötig für den Ausweichweg, bei dem der Browser selbst sucht und die KI direkt anfragt.
+/widget.js
+  Access-Control-Allow-Origin: *
+/core/*
+  Access-Control-Allow-Origin: *
+/data/*
+  Access-Control-Allow-Origin: *
+/manifest.webmanifest
+  Access-Control-Allow-Origin: *

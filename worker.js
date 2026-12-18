@@ -1,0 +1,147 @@
+/**
+ * Cloudflare Worker (kostenloser Tarif: 100.000 Anfragen/Tag).
+ *   - liefert ./public als statische Assets aus
+ *   - POST /api/chat → RAG-Antwort (Schlüssel als Worker-Secrets, nie im Browser!)
+ *
+ * Deploy:  npx wrangler deploy      (siehe README → „Variante B“)
+ */
+import { createIndex } from './public/core/rag.js';
+import { answer } from './public/core/chat.js';
+import { probe } from './public/core/llm.js';
+import { cacheKey, cacheable, createMemoryCache, toCached } from './public/core/cache.js';
+
+let indexPromise;
+const getIndex = (env, req) => (indexPromise ||= env.ASSETS.fetch(new URL('/data/index.json', req.url))
+  .then((r) => r.json()).then((raw) => Object.assign(createIndex(raw), { version: raw.built || '' })));
+
+// Antwortspeicher: im Arbeitsspeicher der Worker-Instanz + (falls verfügbar) Cloudflare-Cache über Instanzen hinweg.
+// Hinweis: Auf *.workers.dev-Adressen ist der Cloudflare-Cache u. U. wirkungslos – dann greift nur der Arbeitsspeicher.
+const memory = createMemoryCache({ max: 500, ttlMs: 24 * 3600e3 });
+const CACHE_TTL_S = 24 * 3600;
+/** Kurzer Verlauf der Kette für die Fehlersuche, z. B. „groq:429 openrouter:Timeout workers-ai:ok“ (keine Inhalte) */
+function trace(result) {
+  return (result.attempts || []).filter((a) => !a.skipped || a.skipped === 'Zeitbudget')
+    .map((a) => `${a.provider}:${a.ok ? 'ok' : a.error || a.skipped}${a.ms ? `(${Math.round(a.ms / 100) / 10}s)` : ''}`).join(' ') || undefined;
+}
+
+async function edgeKey(key) {
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key));
+  const hex = [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  return new Request(`https://antwortspeicher.tegi-assistent.invalid/${hex}`);
+}
+async function cacheGet(key) {
+  const hit = memory.get(key);
+  if (hit) return hit;
+  try {
+    const res = await caches.default.match(await edgeKey(key));
+    if (res) { const v = await res.json(); memory.set(key, v); return v; }
+  } catch { /* Cache nicht verfügbar */ }
+  return null;
+}
+async function cachePut(key, value, ctx) {
+  memory.set(key, value);
+  try {
+    const put = caches.default.put(await edgeKey(key), new Response(JSON.stringify(value), {
+      headers: { 'Content-Type': 'application/json', 'Cache-Control': `max-age=${CACHE_TTL_S}` } }));
+    if (ctx?.waitUntil) ctx.waitUntil(put); else await put;
+  } catch { /* Cache nicht verfügbar */ }
+}
+
+const hits = new Map(); // Best-effort-Rate-Limit pro Worker-Instanz
+
+function corsHeaders(req, env) {
+  const allowed = (env.ALLOWED_ORIGINS || '*').split(',').map((s) => s.trim());
+  const origin = req.headers.get('Origin');
+  const allow = allowed.includes('*') ? '*' : allowed.includes(origin) ? origin : allowed[0];
+  return { 'Access-Control-Allow-Origin': allow, 'Access-Control-Allow-Methods': 'POST, GET, OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type', Vary: 'Origin' };
+}
+
+const json = (body, status, headers) => new Response(JSON.stringify(body), {
+  status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...headers } });
+
+export default {
+  async fetch(req, env, ctx) {
+    const url = new URL(req.url);
+    const h = corsHeaders(req, env);
+    if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: h });
+
+    if (url.pathname === '/api/health') {
+      const index = await getIndex(env, req);
+      // Live-Prüfung aller KI-Anbieter – nur mit geheimem Prüfschlüssel (setzt der Workflow „Server aktualisieren“)
+      if (url.searchParams.get('probe') === '1') {
+        if (!env.PROBE_TOKEN || req.headers.get('X-Probe-Token') !== env.PROBE_TOKEN) return json({ error: 'nicht erlaubt' }, 403, h);
+        return json({ ok: true, chunks: index.size, anbieter: await probe(env) }, 200, h);
+      }
+      return json({ ok: true, chunks: index.size }, 200, h);
+    }
+
+    if (url.pathname === '/api/chat' && req.method === 'POST') {
+      const ip = req.headers.get('CF-Connecting-IP') || 'x';
+      const now = Date.now();
+      const list = (hits.get(ip) || []).filter((t) => now - t < 300e3);
+      list.push(now);
+      hits.set(ip, list);
+      if (list.length > Number(env.RATE_LIMIT || 30)) return json({ error: 'Zu viele Anfragen – bitte kurz warten.' }, 429, h);
+
+      const body = await req.json().catch(() => ({}));
+      const index = await getIndex(env, req);
+      const history = Array.isArray(body.history) ? body.history : [];
+      // Schlüssel enthält die Server-Version: Jede Veröffentlichung (neue Regeln, neue Suche) verwirft alte Antworten
+      const key = !history.length && env.ANSWER_CACHE !== 'off' ? cacheKey(body.question, `${index.version}|${env.CF_VERSION_METADATA?.id || ''}`) : null;
+      const cached = key ? await cacheGet(key) : null;
+
+      // Wort für Wort (body.stream): Antwort als Server-Sent Events – „delta“ (Textstück), „reset“ (bisherigen Text
+      // verwerfen, nächstes Modell übernimmt) und zum Schluss „done“ mit der fertigen Antwort samt Quellen.
+      if (body.stream) {
+        const { readable, writable } = new TransformStream();
+        const writer = writable.getWriter();
+        const enc = new TextEncoder();
+        const send = (event, data) => writer.write(enc.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`)).catch(() => {});
+        const work = (async () => {
+          try {
+            let result = cached ? { ...cached, cached: true } : null;
+            if (!result) {
+              result = await answer({
+                question: body.question, history, index, env, contactEmail: env.CONTACT_EMAIL, bot: { name: env.BOT_NAME },
+                onDelta: (t) => send('delta', { t }), onReset: () => send('reset', {}),
+              });
+              if (key && cacheable(result, history)) await cachePut(key, toCached(result), ctx);
+            }
+            result.trace = trace(result);
+            if (env.DEBUG !== '1') delete result.attempts;
+            await send('done', result);
+          } catch (err) {
+            await send('done', { error: 'Serverfehler', mode: 'fehler' });
+          } finally {
+            await writer.close().catch(() => {});
+          }
+        })();
+        ctx.waitUntil(work);
+        return new Response(readable, {
+          status: 200,
+          headers: { ...h, 'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-cache', 'X-Accel-Buffering': 'no' },
+        });
+      }
+
+      if (cached) return json({ ...cached, cached: true }, 200, h);
+      const result = await answer({ question: body.question, history, index, env, contactEmail: env.CONTACT_EMAIL, bot: { name: env.BOT_NAME } });
+      if (key && cacheable(result, history)) await cachePut(key, toCached(result), ctx);
+      result.trace = trace(result);
+      if (env.DEBUG !== '1') delete result.attempts;
+      return json(result, 200, h);
+    }
+
+    if (url.pathname === '/') return env.ASSETS.fetch(new Request(new URL('/index.html', url), req));
+
+    // Statische Dateien. Widget, Such-Kern und Index dürfen von anderen Seiten (z. B. der Schul-Website) geladen
+    // werden – nötig für den Ausweichweg, bei dem der Browser selbst sucht und die KI direkt anfragt.
+    const res = await env.ASSETS.fetch(req);
+    if (/^\/(widget\.js|core\/|data\/)/.test(url.pathname)) {
+      const out = new Response(res.body, res);
+      out.headers.set('Access-Control-Allow-Origin', '*');
+      return out;
+    }
+    return res;
+  },
+};

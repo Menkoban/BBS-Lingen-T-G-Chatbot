@@ -1,0 +1,28 @@
+# Schnelle Tests bei jeder Änderung (ohne echte KI-Aufrufe, ca. 1 Minute)
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Suche (18 Kernfragen)
+        run: npm test
+      - name: Modell-Kette (14 simulierte Störfälle)
+        run: npm run test:kette
+      - name: Eigene FAQ-Angaben gegen die Quellen
+        run: npm run check
+      - name: Syntax Server/Worker/Widget
+        run: |
+          node --check server.mjs
+          node --check worker.js
+          node -e "new Function(require('fs').readFileSync('public/widget.js','utf8'))"

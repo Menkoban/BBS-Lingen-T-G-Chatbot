@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TeGi – Chat-Assistent der BBS Lingen T&amp;G (Demo)</title>
+  <meta name="description" content="Demo des KI-Chat-Assistenten für die BBS Lingen – Technik und Gestaltung.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='24' fill='%231e73be'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round'%3E%3Ccircle cx='20' cy='22' r='7'/%3E%3Cpath d='M20 11v3M20 30v3M9 22h3M28 22h3'/%3E%3C/g%3E%3Cpath d='M30 36l8-14 3 1.7-8 14-3.8 1.6z' fill='%237cc4ff'/%3E%3C/svg%3E">
+  <style>
+    :root { --blau: #1e73be; --hell: #0095eb; --dunkel: #0f4c85; --ink: #2b2b2b; --muted: #666; --line: #e3e8ee; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--ink); background: #f4f6f9; }
+    .demo-bar { background: #fff4d6; color: #6b5200; font-size: 14px; padding: 8px 20px; text-align: center; border-bottom: 1px solid #f0dfa6; }
+    header { background: linear-gradient(120deg, var(--dunkel), var(--blau) 55%, var(--hell)); color: #fff; padding: 56px 20px 64px; }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { font-size: clamp(28px, 4vw, 40px); margin: 0 0 10px; }
+    .lead { font-size: 18px; opacity: .92; max-width: 640px; margin: 0 0 22px; }
+    .btn { display: inline-flex; gap: 8px; align-items: center; background: #fff; color: var(--dunkel); border: 0; border-radius: 30px;
+      padding: 12px 22px; font: inherit; font-weight: 600; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+    main { padding: 34px 20px 80px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+    .card b { display: block; font-size: 28px; color: var(--blau); }
+    .card span { color: var(--muted); font-size: 14px; }
+    h2 { color: var(--dunkel); margin: 36px 0 12px; font-size: 22px; }
+    .try { display: flex; flex-wrap: wrap; gap: 8px; }
+    .try button { border: 1px solid var(--blau); color: var(--blau); background: #fff; border-radius: 18px; padding: 7px 14px; font: inherit; font-size: 14px; cursor: pointer; }
+    .try button:hover { background: #eaf3fb; }
+    #mode { color: rgba(255,255,255,.8); font-size: 14px; margin-top: 10px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding: 24px; }
+    a { color: var(--blau); }
+  </style>
+</head>
+<body>
+  <div class="demo-bar"><b>Demo / Prototyp</b> – nicht die offizielle Website der Schule. Inhalte stammen von <a href="https://www.bbs-lingen-tg.de/">bbs-lingen-tg.de</a>.</div>
+  <header>
+    <div class="wrap">
+      <h1>TeGi – dein Assistent der BBS Lingen T&amp;G</h1>
+      <p class="lead">Fragen zu Ausbildungsberufen, Schulformen, Anmeldung, Bücherlisten oder Ansprechpersonen? TeGi antwortet rund um die Uhr – mit Quellen von der Schul-Website und in deiner Sprache.</p>
+      <button class="btn" type="button" onclick="window.TeGi && TeGi.open()">💬 Chat öffnen</button>
+      <div id="mode"></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="grid">
+      <div class="card"><b id="s-docs">–</b><span>Dokumente in der Wissensbasis (Seiten, Beiträge, PDFs, Instagram)</span></div>
+      <div class="card"><b id="s-chunks">–</b><span>durchsuchbare Textabschnitte</span></div>
+      <div class="card"><b>0 €</b><span>Betrieb mit kostenlosen KI-Modellen und Ausweich-Kette</span></div>
+    </div>
+
+    <h2>Probier's aus</h2>
+    <div class="try">
+      <button>Welche Schulform passt zu mir?</button>
+      <button>Was brauche ich für die Fachoberschule Gestaltung?</button>
+      <button>Wie lange dauert die Technikerschule?</button>
+      <button>Wann ist das Büro geöffnet?</button>
+      <button>Wo finde ich die Bücherliste für die BITA?</button>
+      <button>How can I register for the vocational school?</button>
+      <button>Як записатися до школи?</button>
+    </div>
+
+    <h2>So funktioniert's</h2>
+    <p>Ein Crawler liest jede Woche die öffentlichen Inhalte der Schul-Website (Seiten, Beiträge, PDF-Dokumente) und täglich den Instagram-Feed der Startseite. TeGi sucht zu jeder Frage die passenden Abschnitte und lässt eine KI daraus eine Antwort mit Quellenangaben formulieren. Ist keine KI erreichbar, zeigt TeGi die besten Fundstellen direkt an.</p>
+  </main>
+  <footer>Prototyp „TeGi“ · Inhalte: <a href="https://www.bbs-lingen-tg.de/">bbs-lingen-tg.de</a></footer>
+
+  <script>
+    fetch('data/index.json').then((r) => r.json()).then((d) => {
+      document.getElementById('s-docs').textContent = d.docs.length;
+      document.getElementById('s-chunks').textContent = d.chunks.length.toLocaleString('de-DE');
+    }).catch(() => {});
+
+    // Backend vorhanden (lokaler Server / Cloudflare Worker)? Sonst statischer Modus (z. B. GitHub Pages)
+    (async () => {
+      let api = '';
+      try {
+        const ctrl = new AbortController();
+        setTimeout(() => ctrl.abort(), 2500);
+        const r = await fetch('api/health', { signal: ctrl.signal });
+        if (r.ok && (await r.json()).ok) api = new URL('api/chat', location.href).href;
+      } catch (_) { /* statisch */ }
+      document.getElementById('mode').innerHTML = api
+        ? 'Modus: <b>Server</b> – Modell-Kette mit Fallback.'
+        : 'Modus: <b>Statisch</b> – Suche im Browser.';
+      const s = document.createElement('script');
+      s.src = 'widget.js';
+      if (api) s.dataset.api = api;
+      document.body.appendChild(s);
+    })();
+
+    document.querySelectorAll('.try button').forEach((b) => b.addEventListener('click', () => window.TeGi?.ask(b.textContent)));
+  </script>
+</body>
+</html>

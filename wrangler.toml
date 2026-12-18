@@ -1,0 +1,36 @@
+# Cloudflare Worker – kostenloser Tarif reicht vollständig aus.
+name = "chat-bbs-lingen-tg"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+# Dateien exakt unter ihrem Namen ausliefern (kein Umleiten von app.html → /app; Umleitungen stören installierte Web-Apps)
+html_handling = "none"
+# "/" leitet der Worker auf die Demo-Seite (index.html), /api/* beantwortet er selbst
+run_worker_first = ["/api/*", "/"]
+
+# Cloudflare Workers AI (optional, 10.000 Neurons/Tag kostenlos) – einfach aktiviert lassen
+[ai]
+binding = "AI"
+
+# Kennung der aktuellen Server-Version (für den Antwortspeicher: neue Version = alte Antworten verfallen)
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[vars]
+# Reihenfolge laut docs/KI-ANBIETER-RECHERCHE.md (12/2026). Anbieter ohne Schlüssel werden übersprungen.
+LLM_CHAIN = "ovh-eu,workers-ai,groq,openrouter,groq-lite,sambanova,ovh,pollinations"
+# Gesamtzeit-Budget pro Frage (ms): danach Suchmodus bzw. Ausweichweg über das Gerät.
+# 30 s, weil die OpenRouter-Gratis-Modelle für ausführliche Antworten oft 15–20 s brauchen.
+LLM_DEADLINE_MS = "30000"
+CONTACT_EMAIL = "buero@bbs-lingen-tg.eu"
+BOT_NAME = "TeGi"
+# Nach dem Livegang auf die Schul-Domain begrenzen: "https://www.bbs-lingen-tg.de,https://bbs-lingen-tg.de"
+ALLOWED_ORIGINS = "*"
+
+# Schlüssel NIE hier eintragen, sondern als Secret:
+#   npx wrangler secret put OVH_AI_TOKEN
+#   npx wrangler secret put GROQ_API_KEY
+#   npx wrangler secret put OPENROUTER_API_KEY   (usw., siehe .env.example)
