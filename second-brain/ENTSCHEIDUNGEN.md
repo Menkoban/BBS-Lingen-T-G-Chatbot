@@ -12,3 +12,4 @@
 | 18.12.2026 | **Betrieb gratis** (Gratis-KI-Kette) | später auf EU-Bezahlanbieter umstellbar (ca. 5–8 €/Monat) – eine Einstellung |
 | 18.12.2026 | **Server: Cloudflare Workers** (kostenlos, wartungsfrei) | unabhängig vom WordPress-Server |
 | 18.12.2026 | Einbau in WordPress durch die **Website-Betreuung** per Anleitung (Andre hat keinen Backend-Zugang) | |
+| 18.12.2026 | **OpenRouter über Andres bestehendes Konto** (eigener Schlüssel „Tegel BBS Lingen“, Credit limit 0) | frühere Einzahlung ≥ 10 $ → 1.000 Gratis-Anfragen/Tag; nur `:free`-Modelle, Guthaben bleibt unberührt; Limit gilt pro Konto (ggf. geteilt mit Seminar-Bot) |

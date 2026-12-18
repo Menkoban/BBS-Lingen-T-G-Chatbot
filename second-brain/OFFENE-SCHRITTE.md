@@ -9,9 +9,9 @@
 - [ ] Funktions-E-Mail anlegen
 - [ ] Cloudflare-Konto → API-Token + Account-ID als GitHub-Secrets
 - [ ] Groq-Konto → Schlüssel als Secret
-- [ ] OpenRouter-Konto (Datenschutz: trainierende Anbieter ausschließen) → Schlüssel als Secret
+- [ ] OpenRouter: **bestehendes Konto von Andre** – Guthaben/Einzahlung prüfen, Schlüssel „Tegel BBS Lingen“ mit Credit limit 0, Training aus, Secret `OPENROUTER_API_KEY`
 - [ ] optional SambaNova → Schlüssel als Secret
-- [ ] optional einmalig 10 $ OpenRouter-Guthaben (hebt 50 → 1.000 Anfragen/Tag) – nur falls Kapazität knapp wird
+- [x] ~~einmalig 10 $ OpenRouter~~ – entfällt, Andre hat bereits eingezahlt (1.000/Tag)
 
 ## Schritt 3 – Antwortqualität (🤖, 👤 prüft)
 - [ ] FOS-Gestaltung-Frage: Aufnahmevoraussetzungen sicher finden
