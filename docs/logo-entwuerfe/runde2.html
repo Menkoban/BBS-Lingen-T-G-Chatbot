@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Tegel – Logo-Entwürfe Runde 2</title>
+<style>
+  body { margin:0; padding:36px 40px; background:#eef1f5; font-family:"Segoe UI",system-ui,Roboto,Arial,sans-serif; color:#2b2b2b; }
+  h1 { margin:0 0 4px; font-size:26px; color:#0f4c85; } .sub { margin:0 0 26px; color:#666; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .card { background:#fff; border-radius:18px; padding:20px 22px 18px; box-shadow:0 4px 18px rgba(0,0,0,.06); }
+  .card h2 { margin:0 0 2px; font-size:18px; } .card p { margin:0 0 14px; font-size:13px; color:#666; min-height:36px; }
+  .row { display:flex; align-items:center; gap:18px; }
+  .big { width:120px; height:120px; flex:none; display:grid; place-items:center; }
+  .site { position:relative; flex:1; height:120px; border-radius:10px; overflow:hidden; background:#f1f1f1; border:1px solid #e3e3e3; }
+  .site .bar { position:absolute; left:10px; height:14px; border-radius:3px; background:#1e73be; }
+  .fabpos { position:absolute; right:10px; bottom:10px; }
+  .head { margin-top:14px; display:flex; align-items:center; gap:10px; border:1px solid #e6eaef; border-radius:12px; padding:10px 12px; }
+  .name { font-size:21px; letter-spacing:.6px; font-weight:500; line-height:1; }
+  .name b { font-weight:850; } .T { color:#1874b8; } .g { color:#5fa82a; } .l { color:#0095eb; }
+  .name small { display:block; font-size:12px; color:#777; letter-spacing:0; margin-top:4px; font-weight:400; }
+  .grad { background:linear-gradient(160deg,#1874b8 0%,#3f8fa6 55%,#86bd4b 100%); }
+  .shadow { box-shadow:0 6px 16px rgba(24,116,184,.35); }
+  /* Pill */
+  .pill { display:inline-flex; align-items:center; gap:8px; color:#fff; border-radius:999px; padding:8px 16px 8px 8px; font-weight:700; font-size:15px; white-space:nowrap; }
+  .pill .dot { width:30px; height:30px; border-radius:50%; background:#fff; display:grid; place-items:center; }
+</style></head>
+<body>
+<h1>Tegel – Logo-Entwürfe, Runde 2</h1>
+<p class="sub">Gleiche Farben (Blau → Grün aus dem BBS-Logo), andere Formen: schlicht, modern, sofort als Chat erkennbar.</p>
+<div class="grid" id="grid"></div>
+<script>
+const W = '#fff';
+const ico = {
+  // 1 Klassische Doppel-Sprechblase
+  G: (s) => `<svg width="${s}" height="${s}" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="url(#gg)"/>
+    <path d="M11 14.5c0-2 1.6-3.5 3.5-3.5h14c2 0 3.5 1.6 3.5 3.5v8c0 2-1.6 3.5-3.5 3.5H19l-5 4v-4h0.5c-2 0-3.5-1.6-3.5-3.5z" fill="${W}"/>
+    <path d="M35 21.5h.5c2 0 3.5 1.6 3.5 3.5v7c0 2-1.6 3.5-3.5 3.5H35v3.5l-4.5-3.5H25c-2 0-3.5-1.6-3.5-3.5v-1.5h7c3.6 0 6.5-2.9 6.5-6.5z" fill="${W}" opacity=".7"/>
+    <circle cx="16.5" cy="18.5" r="1.6" fill="#1874b8"/><circle cx="21.5" cy="18.5" r="1.6" fill="#3f8fa6"/><circle cx="26.5" cy="18.5" r="1.6" fill="#86bd4b"/></svg>`,
+  // 2 KI-Funke (modern AI)
+  H: (s) => `<svg width="${s}" height="${s}" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="url(#gg)"/>
+    <path d="M22 10c1 6.5 4.5 10 11 11-6.5 1-10 4.5-11 11-1-6.5-4.5-10-11-11 6.5-1 10-4.5 11-11z" fill="${W}"/>
+    <path d="M34 28c.5 3 2 4.5 5 5-3 .5-4.5 2-5 5-.5-3-2-4.5-5-5 3-.5 4.5-2 5-5z" fill="#d9f7a6"/></svg>`,
+  // 3 Freundlicher Roboter-Kopf (Linien)
+  I: (s) => `<svg width="${s}" height="${s}" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="url(#gg)"/>
+    <rect x="12.5" y="16" width="23" height="18" rx="6" fill="none" stroke="${W}" stroke-width="2.8"/>
+    <path d="M24 16v-4" stroke="${W}" stroke-width="2.8" stroke-linecap="round"/><circle cx="24" cy="10.5" r="2.2" fill="#d9f7a6"/>
+    <circle cx="19.5" cy="24" r="2.3" fill="${W}"/><circle cx="28.5" cy="24" r="2.3" fill="${W}"/>
+    <path d="M20.5 29c2 1.4 5 1.4 7 0" fill="none" stroke="${W}" stroke-width="2.2" stroke-linecap="round"/></svg>`,
+  // 4 App-Icon: abgerundetes Quadrat mit T + Sprechpunkt
+  J: (s) => `<svg width="${s}" height="${s}" viewBox="0 0 48 48"><rect x="1" y="1" width="46" height="46" rx="14" fill="url(#gg)"/>
+    <path d="M14 15h20" stroke="${W}" stroke-width="5" stroke-linecap="round"/><path d="M24 15v19" stroke="${W}" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="34.5" cy="33" r="4" fill="#d9f7a6"/></svg>`,
+  // 5 Sprechblase aus Linie, offen (Outline modern)
+  K: (s) => `<svg width="${s}" height="${s}" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="url(#gg)"/>
+    <path d="M24 12c7.2 0 13 4.9 13 11s-5.8 11-13 11c-1.6 0-3.1-.2-4.5-.7L13 36l1.6-5.3C12.4 28.8 11 26 11 23c0-6.1 5.8-11 13-11z" fill="none" stroke="${W}" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M18 23h12M18 27.5h7" stroke="${W}" stroke-width="2.6" stroke-linecap="round"/></svg>`,
+};
+const pill = `<span class="pill grad shadow"><span class="dot">${ico.H(30).replace('<circle cx="24" cy="24" r="24" fill="url(#gg)"/>','').replace(/fill="#fff"/g,'fill="#1874b8"').replace('#d9f7a6','#86bd4b')}</span>Frag Tegel</span>`;
+const V = [
+  ['G', '1 · Doppel-Sprechblase', 'Das bekannte Chat-Symbol, drei Punkte in den Farben Blau → Grün. Jeder erkennt es sofort.'],
+  ['H', '2 · KI-Funke', 'Der Stern-Funke, den man von modernen KI-Assistenten kennt. Signalisiert „KI“ auf einen Blick.'],
+  ['I', '3 · Freundlicher Roboter', 'Ein schlichter Roboterkopf in Linien. Nahbar, technisch – passt zu einer Technik-Schule.'],
+  ['J', '4 · App-Icon „T“', 'Abgerundetes Quadrat wie eine App, klares T, grüner Punkt als „Ich bin da“.'],
+  ['K', '5 · Sprechblase mit Text', 'Offene Sprechblase mit Textzeilen. Ruhig und zeitlos.'],
+  ['P', '6 · Text-Button „Frag Tegel“', 'Statt eines runden Icons ein Knopf mit Text. Am klarsten, was passiert – nimmt etwas mehr Platz.'],
+];
+const nm = '<span class="name"><b class="T">T</b>e<b class="g">g</b>e<b class="l">l</b><small>Assistent der BBS Lingen T&amp;G</small></span>';
+const defs = '<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="gg" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#1874b8"/><stop offset=".55" stop-color="#3f8fa6"/><stop offset="1" stop-color="#86bd4b"/></linearGradient></defs></svg>';
+document.getElementById('grid').innerHTML = defs + V.map(([id, t, d]) => {
+  const big = id === 'P' ? pill.replace('font-size:15px','') : ico[id](120);
+  const fab = id === 'P' ? pill : `<span style="display:inline-block;border-radius:${id==='J'?'14px':'50%'};box-shadow:0 6px 14px rgba(24,116,184,.35);line-height:0">${ico[id](52)}</span>`;
+  const av = id === 'P' ? ico.H(40) : ico[id](40);
+  return `<div class="card"><h2>${t}</h2><p>${d}</p>
+    <div class="row"><div class="big">${big}</div>
+      <div class="site"><div class="bar" style="top:12px;width:45%"></div><div class="bar" style="top:34px;width:60%;background:#d6d6d6"></div><div class="bar" style="top:56px;width:52%;background:#d6d6d6"></div>
+        <div class="fabpos">${fab}</div></div></div>
+    <div class="head">${av}${nm}</div></div>`;
+}).join('');
+</script>
+</body></html>
