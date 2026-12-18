@@ -60,6 +60,9 @@ flowchart LR
 
 ## Teil B – Was noch aussteht (Reihenfolge zum Abarbeiten)
 
+> **Aktueller Stand der Checkliste:** [`second-brain/OFFENE-SCHRITTE.md`](../second-brain/OFFENE-SCHRITTE.md) – dort wird abgehakt.
+> Entschieden am 18.12.2026: **gratis** und **Cloudflare**.
+
 Legende: 👤 = du · 🤖 = Claude · 🏫 = Schule (Schulleitung, Website-Betreuung, Datenschutz)
 
 ### Schritt 1 – Entscheidungen (👤, 10 Min.)

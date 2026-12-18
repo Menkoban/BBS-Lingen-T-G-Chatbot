@@ -1,0 +1,14 @@
+# Entscheidungen – Tegel
+
+| Datum | Entscheidung | Begründung / Hinweis |
+|---|---|---|
+| 18.12.2026 | Zielgruppe: **alle** (Schüler:innen, Eltern, Betriebe, Interessierte, Lehrkräfte), nur öffentliche Inhalte | |
+| 18.12.2026 | Kategorie `_unsichtbar` und Neuigkeiten **vor 2022** raus; Bildungsgang-Beschreibungen bleiben (sind die aktuellen Seiteninhalte) | |
+| 18.12.2026 | Instagram über den Feed auf der Schul-Startseite einsammeln (täglich) | ohne Login, ohne Instagram-API |
+| 18.12.2026 | Name **„Tegel“** – T, g, l farbig hervorgehoben (Technik · Gestaltung · Lingen) | |
+| 18.12.2026 | Icon **KI-Funke** im Blau-Grün-Verlauf des BBS-Logos | Logo-Runden 1+2 in `docs/logo-entwuerfe/` |
+| 18.12.2026 | Größen nach Branchenstandard: 380 × max. 620 px, Button 60 px; Smartphone Vollbild | Vergleich Intercom, Zendesk, HubSpot, Tidio, tawk.to |
+| 18.12.2026 | Antworten in **Du-Form** und in der **Sprache der Frage** | |
+| 18.12.2026 | **Betrieb gratis** (Gratis-KI-Kette) | später auf EU-Bezahlanbieter umstellbar (ca. 5–8 €/Monat) – eine Einstellung |
+| 18.12.2026 | **Server: Cloudflare Workers** (kostenlos, wartungsfrei) | unabhängig vom WordPress-Server |
+| 18.12.2026 | Einbau in WordPress durch die **Website-Betreuung** per Anleitung (Andre hat keinen Backend-Zugang) | |
