@@ -1,7 +1,7 @@
-# TeGi – KI-Chat-Assistent der BBS Lingen – Technik und Gestaltung
+# Tegel – KI-Chat-Assistent der BBS Lingen – Technik und Gestaltung
 
 Ein Chatbot als **schwebendes Pop-up unten rechts** auf www.bbs-lingen-tg.de. Ein Klick auf das Icon öffnet ein
-kleines Chatfenster über der Seite, ein zweiter Klick schließt es. TeGi beantwortet Fragen zu Ausbildungsberufen,
+kleines Chatfenster über der Seite, ein zweiter Klick schließt es. Tegel beantwortet Fragen zu Ausbildungsberufen,
 Schulformen, Anmeldung, Bücherlisten, Ansprechpersonen und zum Schulleben. Die Antworten enthalten Quellen von der
 Schul-Website und kommen **in der Sprache der Frage**.
 

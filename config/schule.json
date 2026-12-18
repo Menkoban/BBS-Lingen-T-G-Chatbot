@@ -14,17 +14,30 @@
     "tiktok": "https://www.tiktok.com/@bbs.lingen.tg"
   },
   "bot": {
-    "name": "TeGi",
+    "name": "Tegel",
     "untertitel": "Assistent der BBS Lingen T&G",
     "farbe": "#1e73be",
     "farbe_hell": "#0095eb",
     "farbe_dunkel": "#0f4c85",
-    "begruessung": "Hallo! 👋 Ich bin TeGi, der digitale Assistent der BBS Lingen – Technik und Gestaltung. Frag mich alles zu Ausbildungsberufen, Schulformen, Anmeldung, Ansprechpartnern oder zum Schulleben. Du kannst mir auch in deiner Sprache schreiben.",
+    "begruessung": "Hallo! 👋 Ich bin Tegel, der digitale Assistent der BBS Lingen – Technik und Gestaltung. Frag mich alles zu Ausbildungsberufen, Schulformen, Anmeldung, Ansprechpartnern oder zum Schulleben. Du kannst mir auch in deiner Sprache schreiben.",
     "vorschlaege": [
       "Welche Schulform passt zu mir?",
       "Wie melde ich mich an?",
       "Wann ist das Sekretariat geöffnet?"
-    ]
+    ],
+    "hervorheben": {
+      "positionen": [
+        0,
+        2,
+        4
+      ],
+      "bedeutung": "T = Technik, g = Gestaltung, l = Lingen",
+      "farben": [
+        "#1e73be",
+        "#f39200",
+        "#0095eb"
+      ]
+    }
   },
   "crawler": {
     "user_agent": "BBS-Lingen-TG-Chatbot-Crawler/1.0 (+Wissensbasis fuer Schul-Chatbot)",

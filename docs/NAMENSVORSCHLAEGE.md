@@ -1,5 +1,8 @@
 # Namensvorschläge für den Chat-Assistenten
 
+> **Entschieden (18.12.2026): „Tegel“**: **T**echnik · **G**estaltung · **L**ingen. Geschrieben „Tegel“; T, g und l werden farbig und fett hervorgehoben
+> (T = Schulblau, g = Orange, l = Hellblau). Einstellbar über `data-highlight` im Einbau-Code bzw. `config/schule.json`.
+
 Grundlage: die Schulgeschichte (www.bbs-lingen-tg.de/geschichte), das Schulprofil
 „Technik **und** Gestaltung“, die Stadt Lingen und das Emsland.
 ⭐ = meine Favoriten. Die Schreibweise ist bewusst gewählt: Die Großbuchstaben

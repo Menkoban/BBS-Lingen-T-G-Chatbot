@@ -26,7 +26,7 @@ LLM_CHAIN = "ovh-eu,workers-ai,groq,openrouter,groq-lite,sambanova,ovh,pollinati
 # 30 s, weil die OpenRouter-Gratis-Modelle für ausführliche Antworten oft 15–20 s brauchen.
 LLM_DEADLINE_MS = "30000"
 CONTACT_EMAIL = "buero@bbs-lingen-tg.eu"
-BOT_NAME = "TeGi"
+BOT_NAME = "Tegel"
 # Nach dem Livegang auf die Schul-Domain begrenzen: "https://www.bbs-lingen-tg.de,https://bbs-lingen-tg.de"
 ALLOWED_ORIGINS = "*"
 

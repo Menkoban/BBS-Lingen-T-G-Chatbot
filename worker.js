@@ -27,7 +27,7 @@ function trace(result) {
 async function edgeKey(key) {
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(key));
   const hex = [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('');
-  return new Request(`https://antwortspeicher.tegi-assistent.invalid/${hex}`);
+  return new Request(`https://antwortspeicher.tegel-assistent.invalid/${hex}`);
 }
 async function cacheGet(key) {
   const hit = memory.get(key);

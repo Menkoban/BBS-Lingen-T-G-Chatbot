@@ -112,7 +112,7 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`TeGi (BBS Lingen T&G) läuft auf http://localhost:${PORT}  (${index.size} Chunks aus ${index.docs.length} Dokumenten)`);
+  console.log(`Tegel (BBS Lingen T&G) läuft auf http://localhost:${PORT}  (${index.size} Chunks aus ${index.docs.length} Dokumenten)`);
   const chain = env.LLM_CHAIN?.split(',') || DEFAULT_CHAIN;
   console.log('Modell-Kette:', chain.map((n) => `${n}${PROVIDERS[n]?.binding ? ' (nur im Worker)' : PROVIDERS[n]?.keyEnv && !keyFor(PROVIDERS[n], env) ? ' (kein Schlüssel)' : ''}`).join(' → '), '→ Suchmodus');
 });

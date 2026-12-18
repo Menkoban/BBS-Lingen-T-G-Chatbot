@@ -299,7 +299,7 @@ Konten mit **neuer Funktions-E-Mail** (Limits gelten pro Konto).
 
 | Phase | Stand |
 |---|---|
-| 1 Grundgerüst | ✅ Code übernommen, `config/schule.json`, Widget „TeGi“ in Schulfarben mit schwebendem Icon |
+| 1 Grundgerüst | ✅ Code übernommen, `config/schule.json`, Widget „Tegel“ in Schulfarben mit schwebendem Icon |
 | 2 Crawler & Wissensbasis | ✅ 173 Beiträge, 182 PDFs (neueste Fassung), 14 Seiten, Instagram-Feed → 373 Dokumente / 1.641 Abschnitte |
 | 2b Extras | ✅ Mehrsprachigkeit (Übersetzung für die Suche), Du-Form, Bildungsgang-Rückfrage im Prompt · ⏳ Bildungsgang-Finder (Klick-Dialog), seitenbezogene Vorschläge |
 | 3 Qualität | ⏳ 18/18 Suchtests ✓; Antworttests mit echten Schlüsseln stehen aus (z. B. abgelaufene Fristen deutlicher markieren) |

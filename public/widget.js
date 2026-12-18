@@ -1,5 +1,5 @@
 /*!
- * TeGi – Chat-Widget der BBS Lingen – Technik und Gestaltung (Pop-up, schwebt über der Seite)
+ * Tegel – Chat-Widget der BBS Lingen – Technik und Gestaltung (Pop-up, schwebt über der Seite)
  *
  * Einbindung (eine Zeile, z. B. in WordPress über „Code-Snippet“ / Footer):
  *   <script src="https://IHR-HOST/widget.js" data-api="https://IHR-HOST/api/chat" defer></script>
@@ -12,8 +12,8 @@
  */
 (function () {
   'use strict';
-  if (window.__tegiAssistent) return;
-  window.__tegiAssistent = true;
+  if (window.__tegelAssistent) return;
+  window.__tegelAssistent = true;
 
   const script = document.currentScript || document.querySelector('script[src*="widget.js"]');
   const ds = (script && script.dataset) || {};
@@ -23,13 +23,15 @@
     // auf iPhone/Mac nur die langsamen Gratis-Modelle direkt vom Gerät fragen statt der ganzen Ausweichkette
     api: ds.api === 'auto' ? (/^https?:$/.test(location.protocol) ? new URL('api/chat', location.href).href : '') : (ds.api || ''),
     // Standardwerte = config/schule.json (BBS Lingen T&G); per data-Attribut im Einbau-Code überschreibbar
-    title: ds.title || 'TeGi',
+    title: ds.title || 'Tegel',
+    // Hervorgehobene Buchstaben im Namen: T(echnik) · g(estaltung) · L(ingen) → Positionen 0, 2, 4 in „Tegel“
+    highlight: (ds.highlight || '0,2,4').split(',').map(Number).filter((n) => n >= 0),
     subtitle: ds.subtitle || 'Assistent der BBS Lingen T&G',
     contact: ds.contact || 'buero@bbs-lingen-tg.eu',
     color: ds.color || '#1e73be',
     color2: ds.color2 || '#0095eb',
     privacyUrl: ds.privacyUrl || 'https://www.bbs-lingen-tg.de/datenschutz/',
-    greeting: ds.greeting || 'Hallo! 👋 Ich bin TeGi, der digitale Assistent der BBS Lingen – Technik und Gestaltung. Frag mich alles zu Ausbildungsberufen, Schulformen, Anmeldung, Ansprechpartnern oder zum Schulleben – mit Quellen von unserer Website. Du kannst mir auch in deiner Sprache schreiben. 🌍',
+    greeting: ds.greeting || 'Hallo! 👋 Ich bin Tegel, der digitale Assistent der BBS Lingen – Technik und Gestaltung. Frag mich alles zu Ausbildungsberufen, Schulformen, Anmeldung, Ansprechpartnern oder zum Schulleben – mit Quellen von unserer Website. Du kannst mir auch in deiner Sprache schreiben. 🌍',
     open: ds.open === 'true',
     // App-Modus: Vollbild ohne Pop-up-Button, Einstellungen (Server-Adresse) im Kopfbereich
     fullscreen: ds.fullscreen === 'true',
@@ -38,7 +40,7 @@
     installHint: ds.installHint === 'true',
   };
   const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
-  const API_KEY_STORE = 'tegi-assistent-api';
+  const API_KEY_STORE = 'tegel-assistent-api';
   const storage = CFG.fullscreen ? window.localStorage : window.sessionStorage;
   /** Wirksame Server-Adresse: in den Einstellungen gespeichert > data-api > keine (statisch) */
   function apiUrl() {
@@ -51,7 +53,7 @@
     'Welche Ausbildungsberufe gibt es?',
     'Wo finde ich die Bücherlisten?',
   ];
-  const STORE = 'tegi-assistent-chat-v1';
+  const STORE = 'tegel-assistent-chat-v1';
 
   // ---------------------------------------------------------------- Zustand
   let messages = [];
@@ -61,7 +63,7 @@
 
   // ---------------------------------------------------------------- Icons
   const I = {
-    // TeGi-Zeichen: Zahnrad (Technik) + Zeichenstift (Gestaltung)
+    // Tegel-Zeichen: Zahnrad (Technik) + Zeichenstift (Gestaltung)
     chat: '<svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><circle cx="20" cy="22" r="7"/><path d="M20 11v3M20 30v3M9 22h3M28 22h3M12.2 14.2l2.1 2.1M25.7 27.7l2.1 2.1M12.2 29.8l2.1-2.1M25.7 16.3l2.1-2.1"/></g><path d="M30 36l8-14 3 1.7-8 14-3.8 1.6z" fill="var(--sa-accent, #7cc4ff)"/></svg>',
     close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>',
     send: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10.1 15 12 3.4 13.9z"/></svg>',
@@ -70,7 +72,7 @@
     gear: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></g></svg>',
     doc: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h8l4 4v14H6zM14 3v4h4"/></svg>',
   };
-  // Avatar im Kopf des Chatfensters: TeGi-Zeichen auf hellem Kreis
+  // Avatar im Kopf des Chatfensters: Tegel-Zeichen auf hellem Kreis
   const SIGNET = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="var(--sa-red)"/><g transform="translate(4 3) scale(.84)" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"><circle cx="20" cy="22" r="7"/><path d="M20 11v3M20 30v3M9 22h3M28 22h3M12.2 14.2l2.1 2.1M25.7 27.7l2.1 2.1M12.2 29.8l2.1-2.1M25.7 16.3l2.1-2.1"/></g><path transform="translate(4 3) scale(.84)" d="M30 36l8-14 3 1.7-8 14-3.8 1.6z" fill="#7cc4ff"/></svg>';
 
   // ---------------------------------------------------------------- Styles
@@ -84,6 +86,13 @@
         position: fixed; right: 20px; bottom: 20px; z-index: 2147483000; }
   button { font: inherit; cursor: pointer; }
   svg { width: 100%; height: 100%; display: block; }
+
+  /* Name im Kopf: T · g · l hervorgehoben */
+  .brand { letter-spacing: .6px; font-size: 20px !important; line-height: 1.15; }
+  .brand .hl-0 { font-weight: 500; color: var(--sa-ink); }
+  .brand .hl-1 { font-weight: 800; color: var(--sa-red); }      /* T – Technik (Schulblau) */
+  .brand .hl-2 { font-weight: 800; color: #f39200; }             /* g – Gestaltung (warmes Orange) */
+  .brand .hl-3 { font-weight: 800; color: ${CFG.color2}; }       /* l – Lingen (Hellblau) */
 
   /* Launcher */
   .launcher { width: 64px; height: 64px; border-radius: 50%; border: 0; color: #fff;
@@ -225,6 +234,15 @@
   `;
 
   // ---------------------------------------------------------------- Markdown (sicher)
+  /** Name mit farbig hervorgehobenen Anfangsbuchstaben (Tegel: T = Technik, g = Gestaltung, l = Lingen) */
+  function brandName(name) {
+    const cls = ['hl-1', 'hl-2', 'hl-3'];
+    return [...name].map((ch, i) => {
+      const k = CFG.highlight.indexOf(i);
+      return k >= 0 ? `<span class="${cls[k] || 'hl-1'}" aria-hidden="true">${esc(ch)}</span>` : `<span class="hl-0" aria-hidden="true">${esc(ch)}</span>`;
+    }).join('');
+  }
+
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   function inline(s) {
     return esc(s)
@@ -268,14 +286,14 @@
 
   // ---------------------------------------------------------------- DOM
   const host = document.createElement('div');
-  host.id = 'tegi-assistent';
+  host.id = 'tegel-assistent';
   const root = host.attachShadow({ mode: 'open' });
   root.innerHTML = `<style>${CSS}</style>
   <div class="sa" part="widget">
     <section class="panel" role="dialog" aria-modal="false" aria-label="${esc(CFG.title)} – Chat">
       <header>
         <div class="logo">${SIGNET}</div>
-        <div class="t"><h2>${esc(CFG.title)}</h2><p><span class="dot"></span>${esc(CFG.subtitle)}</p></div>
+        <div class="t"><h2 class="brand" aria-label="${esc(CFG.title)}">${brandName(CFG.title)}</h2><p><span class="dot"></span>${esc(CFG.subtitle)}</p></div>
         <button class="icon-btn reset" title="Neues Gespräch" aria-label="Neues Gespräch beginnen">${I.reset}</button>
         ${CFG.settings ? `<button class="icon-btn gear" title="Einstellungen" aria-label="Einstellungen">${I.gear}</button>` : ''}
         <button class="icon-btn close" title="Schließen" aria-label="Chat schließen">${I.close}</button>
@@ -305,7 +323,7 @@
         </form>
       </div>
     </section>
-    <div class="teaser" role="status" hidden><button class="x" aria-label="Hinweis schließen">${I.close}</button><b>Fragen zur BBS?</b><br>Ich bin TeGi – frag mich einfach!</div>
+    <div class="teaser" role="status" hidden><button class="x" aria-label="Hinweis schließen">${I.close}</button><b>Fragen zur BBS?</b><br>Ich bin Tegel – frag mich einfach!</div>
     <button class="launcher" aria-label="Chat mit dem ${esc(CFG.title)} öffnen" aria-expanded="false">
       <span class="ic ic-chat">${I.chat}</span><span class="ic ic-close">${I.close}</span><span class="badge"></span>
     </button>
@@ -635,7 +653,7 @@
   // Hinweis „Als App installieren“ – passend zum Gerät (iPhone/iPad, Mac, PC/Android-Browser)
   if (CFG.installHint && !NATIVE) {
     const box = $('.install');
-    const HINT_KEY = 'tegi-assistent-install-hint-weg';
+    const HINT_KEY = 'tegel-assistent-install-hint-weg';
     const standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
     let dismissed = false;
     try { dismissed = !!localStorage.getItem(HINT_KEY); } catch (_) { /* egal */ }
@@ -666,7 +684,7 @@
     sa.classList.add('fs', 'seen');
     setOpen(true);
     input.blur();
-    window.TeGi = { open: () => {}, close: () => {}, ask: (q) => ask(q) };
+    window.Tegel = { open: () => {}, close: () => {}, ask: (q) => ask(q) };
     return;
   }
 
@@ -677,5 +695,6 @@
   else if (!seen) setTimeout(() => { if (!sa.classList.contains('open')) teaser.hidden = false; }, 2500);
 
   // Öffentliche Mini-API, z. B. für einen Button „Chat öffnen“ auf der Seite
-  window.TeGi = { open: () => setOpen(true), close: () => setOpen(false), ask: (q) => { setOpen(true); ask(q); } };
+  window.Tegel = { open: () => setOpen(true), close: () => setOpen(false), ask: (q) => { setOpen(true); ask(q); } };
+  window.TeGi = window.Tegel; // alter Name (Entwurf) – bleibt als Alias
 })();

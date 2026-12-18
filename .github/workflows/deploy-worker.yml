@@ -102,7 +102,7 @@ jobs:
             fi
           done
           # Prüfschlüssel für den wöchentlichen Server-Check (wird aus dem Cloudflare-Token abgeleitet, kein Extra-Secret nötig)
-          printf '%s' "$(printf '%s' "tegi-probe:$CLOUDFLARE_API_TOKEN" | sha256sum | cut -c1-40)" | npx --yes wrangler@4 secret put PROBE_TOKEN > /dev/null && echo "✓ PROBE_TOKEN hinterlegt"
+          printf '%s' "$(printf '%s' "tegel-probe:$CLOUDFLARE_API_TOKEN" | sha256sum | cut -c1-40)" | npx --yes wrangler@4 secret put PROBE_TOKEN > /dev/null && echo "✓ PROBE_TOKEN hinterlegt"
       - name: Funktionstest
         if: steps.check.outputs.skip != 'true'
         run: |

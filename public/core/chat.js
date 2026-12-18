@@ -12,7 +12,7 @@ const today = () => new Date().toLocaleDateString('de-DE', { day: '2-digit', mon
 
 /** Name des Bots + Stammdaten der Schule kommen aus config/schule.json (über worker.js/server.mjs → env). */
 export function systemPrompt(contactEmail, bot = {}) {
-  const name = bot.name || 'TeGi';
+  const name = bot.name || 'Tegel';
   const school = bot.school || 'BBS Lingen – Technik und Gestaltung';
   const office = bot.office || 'das Büro der Schule (Tel. 0591 710020)';
   return `Du bist „${name}“, der digitale Auskunfts-Chatbot der ${school} (Berufsbildende Schulen in Lingen (Ems)). Zielgruppen: Schülerinnen und Schüler, Interessierte, Eltern, Ausbildungsbetriebe, Lehrkräfte und Gäste.
