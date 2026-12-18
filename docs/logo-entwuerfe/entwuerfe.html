@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Tegel – Logo-Entwürfe</title>
+<style>
+  body { margin:0; padding:36px 40px; background:#eef1f5; font-family:"Segoe UI",system-ui,Roboto,Arial,sans-serif; color:#2b2b2b; }
+  h1 { margin:0 0 4px; font-size:26px; color:#0f4c85; } .sub { margin:0 0 26px; color:#666; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .card { background:#fff; border-radius:18px; padding:20px 22px 18px; box-shadow:0 4px 18px rgba(0,0,0,.06); }
+  .card h2 { margin:0 0 2px; font-size:18px; } .card p { margin:0 0 14px; font-size:13px; color:#666; min-height:36px; }
+  .row { display:flex; align-items:center; gap:18px; }
+  .big { width:120px; height:120px; flex:none; }
+  .site { position:relative; flex:1; height:120px; border-radius:10px; overflow:hidden; background:#f1f1f1; border:1px solid #e3e3e3; }
+  .site .bar { position:absolute; left:10px; right:10px; height:14px; border-radius:3px; background:#1e73be; }
+  .site .fab { position:absolute; right:10px; bottom:10px; width:52px; height:52px; filter:drop-shadow(0 5px 10px rgba(24,116,184,.35)); }
+  .head { margin-top:14px; display:flex; align-items:center; gap:10px; border:1px solid #e6eaef; border-radius:12px; padding:10px 12px; }
+  .head svg { width:40px; height:40px; flex:none; }
+  .name { font-size:21px; letter-spacing:.6px; font-weight:500; line-height:1; }
+  .name b { font-weight:850; } .T { color:#1874b8; } .g { color:#5fa82a; } .l { color:#0095eb; }
+  .name small { display:block; font-size:12px; color:#777; letter-spacing:0; margin-top:4px; font-weight:400; }
+</style></head>
+<body>
+<h1>Tegel – Logo-Entwürfe</h1>
+<p class="sub">Je Entwurf: Icon groß · schwebendes Icon auf der Schulseite · Kopfzeile im Chat. Farben aus dem BBS-Logo (Blau #1874b8 → Grün #86bd4b, Lime-Blatt, blauer Schwung).</p>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1874b8"/><stop offset=".55" stop-color="#3f8fa6"/><stop offset="1" stop-color="#86bd4b"/></linearGradient>
+    <linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f4c85"/><stop offset="1" stop-color="#1874b8"/></linearGradient>
+
+    <!-- A: Monogramm T mit Blatt-Querbalken -->
+    <symbol id="A" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="24" fill="url(#bg)"/>
+      <path d="M12 13.5c4-2.6 9.5-3 12-1.2 2.5-1.8 8-1.4 12 1.2-3.6 2.6-8.4 3.4-12 2-3.6 1.4-8.4.6-12-2z" fill="#a6ea3c"/>
+      <rect x="21.2" y="15" width="5.6" height="22" rx="2.8" fill="#fff"/>
+      <path d="M30 18c-3 3-3.2 8-1 12" fill="none" stroke="#1d4fd6" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- B: Sprechblase als Form, darin „Tgl“ -->
+    <symbol id="B" viewBox="0 0 48 48">
+      <path d="M8 4h32a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H22l-10 9v-9H8a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z" fill="url(#bg)"/>
+      <text x="24" y="27.5" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="800" fill="#fff" letter-spacing=".5">T<tspan fill="#c8f57a">g</tspan><tspan fill="#bfe6ff">l</tspan></text>
+    </symbol>
+
+    <!-- C: Überlappende Flächen wie im BBS-Logo -->
+    <symbol id="C" viewBox="0 0 48 48">
+      <rect x="3" y="9" width="27" height="22" rx="5" fill="#1874b8" opacity=".95"/>
+      <rect x="12" y="5" width="27" height="20" rx="5" fill="#65dafe" opacity=".75"/>
+      <rect x="17" y="15" width="28" height="22" rx="5" fill="#86bd4b" opacity=".85"/>
+      <path d="M22 37l-4 7 10-7z" fill="#86bd4b" opacity=".85"/>
+      <text x="24.5" y="29" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="900" fill="#fff">T</text>
+    </symbol>
+
+    <!-- D: Figur „Tegel“ aus Blatt + Schwung (Maskottchen) -->
+    <symbol id="D" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="24" fill="url(#bg)"/>
+      <ellipse cx="18.5" cy="26" rx="7.5" ry="11" transform="rotate(-12 18.5 26)" fill="#a6ea3c"/>
+      <ellipse cx="29.5" cy="26" rx="7.5" ry="11" transform="rotate(12 29.5 26)" fill="#a6ea3c"/>
+      <path d="M30 11c-5.5 3-6.5 9-5.4 13.5.9 4-.3 8.5-3.6 12" fill="none" stroke="#1d4fd6" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="18" cy="24" r="2.2" fill="#163a6b"/><circle cx="30" cy="24" r="2.2" fill="#163a6b"/>
+      <circle cx="18.7" cy="23.3" r=".7" fill="#fff"/><circle cx="30.7" cy="23.3" r=".7" fill="#fff"/>
+      <path d="M20.5 30c2 2 5 2 7 0" fill="none" stroke="#163a6b" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- E: Minimal – weiß mit farbigem Ring, Buchstaben T·g·l -->
+    <symbol id="E" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22.5" fill="#fff" stroke="url(#bg)" stroke-width="3"/>
+      <text x="24" y="30.5" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="800" letter-spacing=".3"><tspan fill="#1874b8">T</tspan><tspan fill="#5fa82a">g</tspan><tspan fill="#0095eb">l</tspan></text>
+    </symbol>
+
+    <!-- F: Zahnrad + Pinselstrich in Sprechblase (Technik & Gestaltung) -->
+    <symbol id="F" viewBox="0 0 48 48">
+      <rect x="2" y="2" width="44" height="44" rx="14" fill="url(#bgd)"/>
+      <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><circle cx="19" cy="21" r="6"/>
+      <path d="M19 11.5v2.5M19 28v2.5M9.5 21H12M26 21h2.5M12.3 14.3l1.8 1.8M23.9 25.9l1.8 1.8M12.3 27.7l1.8-1.8M23.9 16.1l1.8-1.8"/></g>
+      <path d="M24 37c5-1 9-5 12-11 1.5-3 4-4.5 5.5-3.3 1.3 1.1.2 3.8-2 5.6C35 31.6 30 35 24 37z" fill="#a6ea3c"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="grid" id="grid"></div>
+<script>
+  const V = [
+    ['A', 'A · Monogramm „T“', 'Großes T, der Querbalken ist das grüne Blatt aus dem Logo. Klar, ruhig, wirkt wie ein Signet.'],
+    ['B', 'B · Sprechblase „Tgl“', 'Das ganze Icon ist eine Sprechblase im Logo-Verlauf, darin die drei Anfangsbuchstaben.'],
+    ['C', 'C · Überlappende Flächen', 'Die versetzten Farbflächen des BBS-Logos bilden eine Sprechblase. Sehr nah am Schullogo.'],
+    ['D', 'D · Figur „Tegel“', 'Blatt + blauer Schwung werden zu einem freundlichen Gesicht – ein Maskottchen für Schüler:innen.'],
+    ['E', 'E · Minimal', 'Weißer Knopf mit Farbring, die Buchstaben T·g·l in den drei Farben. Dezent, modern.'],
+    ['F', 'F · Technik & Gestaltung', 'Zahnrad (Technik) und Pinselstrich (Gestaltung) im abgerundeten Quadrat. Erzählt das Schulprofil.'],
+  ];
+  const nm = '<span class="name"><b class="T">T</b>e<b class="g">g</b>e<b class="l">l</b><small>Assistent der BBS Lingen T&amp;G</small></span>';
+  document.getElementById('grid').innerHTML = V.map(([id, t, d]) => `
+    <div class="card"><h2>${t}</h2><p>${d}</p>
+      <div class="row"><svg class="big"><use href="#${id}"/></svg>
+        <div class="site"><div class="bar" style="top:12px;width:45%"></div><div class="bar" style="top:34px;width:60%;background:#d6d6d6"></div><div class="bar" style="top:56px;width:52%;background:#d6d6d6"></div>
+          <svg class="fab"><use href="#${id}"/></svg></div></div>
+      <div class="head"><svg><use href="#${id}"/></svg>${nm}</div>
+    </div>`).join('');
+</script>
+</body></html>
