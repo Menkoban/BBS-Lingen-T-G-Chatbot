@@ -56,6 +56,7 @@ const FOLLOWUP_RE = /^(und|aber|oder|auch|ok(ay)?|ja|nein|genau|danke,? (und|abe
 const ALL_JOBS_RE = /(welche|was für|alle)\s+(\w+\s+)?(ausbildungs)?berufe|ausbildungsberufe (gibt|habt|bietet)|welche ausbildungen|was kann (man|ich) (bei euch|hier|an der bbs)[^?]*(lernen|machen)/i;
 const EVENT_RE = /infoveranstaltung|infotag|infoabend|informationsabend|informationsveranstaltung|schnuppertag|tag der offenen|veranstaltung|was steht an|\btermine?\b|wann (ist|sind|findet|finden|gibt)[^?]*(nächste|wieder)|(jetzt|aktuell|immer|gerade) noch anmelden|noch anmelden|anmelde(schluss|frist)|bis wann[^?]*(anmeld|bewerb)|wann[^?]*(anmelden|bewerben)/i;
 const WORRY_RE = /stress|sorgen|kummer|mobbing|gemobbt|ärger (zu ?hause|daheim|mit)|probleme? (zu ?hause|daheim|mit|in der|bei)|mit wem[^?]*(reden|sprechen)|jemand\w* zum reden|geht(’|'| e)?s mir nicht gut|geht mir (nicht gut|schlecht)|weiß nicht (mehr )?weiter|sozialarbeit|beratungslehr|vertrauenslehr/i;
+const SCHOOLDAY_RE = /berufsschultag|schultag|unterrichtstag|an welche[nm] tag|welche[rn]? (wochen)?tag|wann (hat|habe|hab|haben|ist|muss|müssen)[^?]*(berufsschule|schule|unterricht)|wie oft[^?]*(schule|berufsschule)|block(unterricht|plan|wochen)?\b|in welchem raum/i;
 const HISTORY_RE = /seit wann (gibt|besteht|existiert)[^?]*(schule|bbs|euch)|wie alt ist die (schule|bbs)|wann wurde die (schule|bbs)[^?]*(gegründet|gebaut|eröffnet)|gründung|schulgeschichte|geschichte (der|eurer|unserer|von der) (schule|bbs)/i;
 const LEAD_FIRST_RE = /abteilungsleit|schulleit|\bleitung\b|wer leitet|hausmeister|personalrat|personalvertretung|gleichstellung|schulassisten|\bteam\b|\bchef(in)?\b|direktor|rektor/i;
 const LEAD_RE = new RegExp(`${LEAD_FIRST_RE.source}|zuständig|verantwortlich|ansprechp`, 'i');
@@ -127,6 +128,19 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = n
     const team = [...index.docChunks('01_schule/leitung-uebersicht.md'), ...index.docChunks('01_schule/unser-team.md')];
     const rest = hits.filter((h) => !/01_schule\/(unser-team|leitung-uebersicht)\.md$/.test(h.doc.path));
     if (team.length) hits = LEAD_FIRST_RE.test(qq) || !rest.length ? [...team, ...rest.slice(0, 3)] : [...rest.slice(0, 2), ...team, ...rest.slice(2, 4)];
+  }
+  // Fragen nach Berufsschultagen/Block → die passenden Zeilen der Liste „Berufsschultage“ zuerst (dort stehen Tag, Block und Raum je Klasse).
+  // Die Berufsseiten selbst nennen die Tage oft nicht (Praxistest: „mein Azubi lernt Mechatroniker, wann hat er Berufsschule?“).
+  if (SCHOOLDAY_RE.test(qq) && index.docChunks) {
+    const all = index.docChunks('02_anmeldung_beratung/berufsschultage.md');
+    // Zeilen der Liste heraussuchen, die ein Wort der Frage enthalten (Beruf, Kürzel, Klasse); so passt auch eine lange Liste ins Budget
+    const words = [...new Set(qq.toLowerCase().split(/[^a-zäöüß0-9]+/).filter((w) => w.length >= 5 && !/^(welche[mnrs]?|wann|berufsschule|schule|unterricht|ausbildung|lehrjahr|ausbildungsjahr|azubis?|lernt|haben|meine?[mnrs]?|tagen?|block\w*)$/.test(w)))];
+    const stemOf = (w) => w.replace(/(innen|erin|in|er|en|e|s)$/, '');
+    const lines = all.flatMap((h) => h.chunk.t.split('\n')).filter((l) => /Klasse:/.test(l) && words.some((w) => l.toLowerCase().includes(stemOf(w))));
+    if (all.length && lines.length && lines.length <= 30) {
+      const hit = { ...all[0], chunk: { ...all[0].chunk, t: `Auszug aus der Liste der Berufsschultage (Klasse, Beruf, Ausbildungsjahr, Unterrichtstag oder Block, Raum):\n${lines.join('\n')}` } };
+      hits = [hit, ...hits.filter((h) => !/berufsschultage\.md$/.test(h.doc.path)).slice(0, 5)];
+    }
   }
   // Fragen zur Schulgeschichte („seit wann gibt es die Schule?“) → die Chronik ganz mitgeben
   if (HISTORY_RE.test(qq) && index.docChunks) {

@@ -57,11 +57,15 @@ Bestandsaufnahme (Audit gegen die echte Website) → Lücken → Maßnahmen:
 
 ## ⏳ Voll-Audit der Suche (begonnen 20.12.2026 nachts) – Auslöser: Andre findet im Praxistest immer wieder Fehler
 Grund: Bisherige Tests kamen aus Claudes eigenen Ideen, nicht systematisch von der Website. Die Suche arbeitet mit Wörtern, nicht mit Bedeutung.
-- [ ] 1. Zu JEDER Seite der Wissensbasis Fragen in Alltagssprache erzeugen (`tests/audit/*.json`, mit erwarteter Seite + Kernaussage)
-- [ ] 2. Offline prüfen, ob die richtige Seite im Kontext landet (`scripts/test-audit.mjs`, ohne KI-Kontingent)
-- [ ] 3. Fehlschläge nach Ursache gruppieren, an der Wurzel beheben
-- [ ] 4. Entscheiden: reichen Korrekturen oder braucht es Bedeutungs-Suche (Embeddings) bzw. KI-Umformulierung der Frage?
-- [ ] 5. Stichprobe live, Audit in `npm test` aufnehmen, Bericht an Andre
+- [x] 1. Zu JEDER Seite der Wissensbasis Fragen in Alltagssprache erzeugt: 799 Fragen zu 315 Dateien (`tests/audit/a–e.json`, mit erwarteter Seite + wörtlichem Beleg) + 53 Plauder-/Alltagseingaben ohne Seite
+- [x] 2. Offline-Prüfung `scripts/test-audit.mjs` (Teil von `npm test`, Mindestquote 72 %): Ausgangswert nur Wort-Suche **60 %**
+- [x] 3. Bedeutungs-Suche eingebaut (bge-m3: Vektoren je Abschnitt in `public/data/vectors.bin`, Frage-Vektor über Workers AI, Kombination per Rangfusion) → **78 %**; live geprüft (Eichung 0,99)
+- [x] 4. 69 veraltete/doppelte Dokumente aus dem Index genommen (`index_ausschliessen` in `config/schule.json`); Berufsschultage zeilengenau
+- [x] 5. Geprüft und verworfen: Gewichtung der Bedeutungs-Treffer nach Dokumentart (74 %), Reranker (kein Gewinn)
+- [ ] 6. Rest (22 %) weiter abbauen: Liste in `tests/audit/fehlschlaege.json`. Ursachen: richtige Stelle liegt auf Platz 11 bis 30 (Budget 7.000 Zeichen), zerlegte PDF-Tabellen, dünne/veraltete Seiten der Schule
+- [ ] 7. Inhaltsmängel der Website an Andre/Schule melden (Liste in `tests/audit/INHALTSMAENGEL.md`)
+- [ ] 8. Textreinigung im Crawler: weiche Trennzeichen (`&shy;`), `[ät]` → @, HTML-Reste, Silbentrennung
+- [ ] 9. Die 53 Plauder-/Alltagseingaben (Teil 2 in `e.json`) live durchspielen
 
 ## Schritt 3b – Antwortqualität laufend (🤖)
 - [x] Zahlendreher Tischler: behoben, im Testkatalog (C09–C11, B13)

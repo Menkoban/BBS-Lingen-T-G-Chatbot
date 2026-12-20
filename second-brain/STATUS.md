@@ -1,6 +1,6 @@
 # Status – Tegel
 
-**Stand:** 20.12.2026 nachts · **Phase:** ✅ Online, optimiert und getestet (Katalog 66 Fragen + Vielfalt-Test 41 Fragen, alle GitHub-Läufe grün) · offen: Abstimmung Schule
+**Stand:** 20.12.2026 nachts · **Phase:** ✅ Online · Suche auf Wort- + Bedeutungs-Suche umgebaut (Voll-Audit 60 % → 78 %) · offen: Rest-Fehlschläge abbauen, Inhaltsmängel melden, Abstimmung Schule
 
 ## Fertig
 - Crawler + Wissensbasis (373 Dokumente: Beiträge, Seiten, PDFs, Instagram), wöchentliches + tägliches Update eingerichtet

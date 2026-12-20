@@ -276,15 +276,15 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "mein azubi lernt mechatroniker, wann hat er berufsschule",
+  "r": "datei",
+  "frage": "wo trifft man sich am ersten schultag",
   "pfad": "02_anmeldung_beratung/berufsschultage.md",
-  "beleg": "EMA Mechatroniker",
+  "beleg": "in der Pausenhalle oder im angegebenen Raum",
   "abweichend": true,
   "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/bautechnik/tz-bma.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md"
+   "02_anmeldung_beratung/berufsschultage.md",
+   "07_service/dokumente/bfe-bfem-info-arbeitsmaterial-2026-1.md",
+   "07_service/dokumente/bfr-info-arbeitsmaterial-2026-neu.md"
   ]
  },
  {
@@ -1172,7 +1172,7 @@
   "top": [
    "02_anmeldung_beratung/berufsschultage.md",
    "04_vollzeit/bfs/vz-bfr.md",
-   "02_anmeldung_beratung/berufsschultage.md"
+   "04_vollzeit/uebersicht.md"
   ]
  },
  {
