@@ -29,6 +29,7 @@ Alles Wichtige auf einer Seite: Links, Wissen erweitern, Veröffentlichung, Kont
 Jeden **Montag** liest Tegel alle Seiten, Beiträge und PDFs der Schulwebsite neu ein, **täglich** den Instagram-Feed.
 Neue Infos auf der Website kennt Tegel also spätestens nach einer Woche.
 **Sofort aktualisieren:** Actions → „**Wissensbasis aktualisieren**“ → **Run workflow** (dauert ca. 3–5 Min.).
+Alternative (das kann auch Claude für dich tun): die Datei `.jetzt-aktualisieren` ändern und `[voll-aktualisieren]` in die Commit-Nachricht schreiben.
 
 ### b) Eigene Dokumente hochladen – „Dateien reinschmeißen“
 Für Infos, die **nicht** auf der Website stehen (Infoblätter, Terminübersichten, FAQ-Listen …):
