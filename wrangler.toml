@@ -29,6 +29,8 @@ CONTACT_EMAIL = "buero@bbs-lingen-tg.eu"
 BOT_NAME = "Tegel"
 # Nach dem Livegang auf die Schul-Domain begrenzen: "https://www.bbs-lingen-tg.de,https://bbs-lingen-tg.de"
 ALLOWED_ORIGINS = "*"
+# Vorübergehend (Demo-Phase): zeigt in der API-Antwort, welche Modelle versucht wurden. Vor dem Livegang entfernen.
+DEBUG = "1"
 
 # Schlüssel NIE hier eintragen, sondern als Secret:
 #   npx wrangler secret put OVH_AI_TOKEN
