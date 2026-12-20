@@ -79,6 +79,18 @@ async function toGerman(q, env) {
   } catch { return q; }
 }
 
+
+/** Typische KI-Gedankenstriche entfernen (Wunsch: menschlicher Stil): Spannen → „bis“, sonst Komma. */
+const DAY = '(?:Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag|Mo|Di|Mi|Do|Fr|Sa|So)\\.?';
+export function humanize(text) {
+  return String(text)
+    .replace(/(\d{1,2}[:.]\d{2})(\s*Uhr)?\s*[–—-]\s*(\d{1,2}[:.]\d{2})/g, '$1$2 bis $3')
+    .replace(new RegExp(`(${DAY})\\s*[–—]\\s*(${DAY})`, 'g'), '$1 bis $2')
+    .replace(/(\d)\s*[–—]\s*(\d)/g, '$1 bis $2')
+    .replace(/\s+[–—]\s+/g, ', ')
+    .replace(/,\s*,/g, ',');
+}
+
 /** Quellen je Dokument; `links[n]` führt direkt zur Fundstelle des Abschnitts n, `href` zur ersten davon */
 function uniqueSources(hits, hint = '') {
   const seen = new Map();
@@ -204,7 +216,7 @@ export async function answer({ question, history = [], index, env = {}, contactE
   try {
     const res = await complete(messages, env, { onDelta, onReset, foreign: !looksGerman(q) });
     // Zitate fortlaufend nummerieren; nur zitierte Quellen anzeigen (ohne Zitate: die drei besten)
-    const r = renumber(res.text, hits);
+    const r = renumber(humanize(res.text), hits);
     const shown = r.sources.length ? r.sources
       : uniqueSources(hits.slice(0, 3), q).map((s) => ({ ...s, n: undefined }));
     return { answer: r.text, sources: shown, mode: 'llm', provider: res.provider, model: res.model, attempts: res.attempts };
