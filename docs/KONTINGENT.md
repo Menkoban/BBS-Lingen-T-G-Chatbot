@@ -20,6 +20,15 @@ Groq und OpenRouter (alle 10 Minuten aktualisiert, keine Schlüssel sichtbar).
 → Der Antworttest mit 45 Fragen hat **ca. 40 Anfragen** beim Groq-Hauptmodell verbraucht – also rund 40 % von dessen
 Tagesgrenze, aber nur einen kleinen Teil der ganzen Kette. Kein Problem; Tests am besten nicht mehrmals am selben Tag.
 
+### Nachtrag 20.12.2026 (abends): Was die Grenzen in der Praxis bedeuten
+
+- **Groq Qwen 3.8 (Hauptmodell):** zusätzlich nur **1.000 Ausgabe-Tokens pro Minute** (gemessen) → etwa **eine Antwort pro Minute**.
+  Kommen mehrere Fragen gleichzeitig, übernimmt automatisch das zweite Groq-Modell (gpt-oss-120b), danach Cloudflare.
+- Alle Groq-Modelle: **8.000 Tokens pro Minute** für Frage + Wissens-Abschnitte + Antwort. Eine Frage braucht ca. 5.000 →
+  ebenfalls etwa eine Frage pro Minute und Modell. Tegel schickt deshalb seit heute weniger, dafür zusammenhängende Abschnitte mit.
+- Die Seite `/api/kontingent` zeigt jetzt alle drei Groq-Modelle und unter **„letzteFehler“** die letzten Ablehnungen der
+  Anbieter (nur deren Meldung, keine Chat-Inhalte). Steht dort nichts, läuft alles normal.
+
 ## So arbeitet Tegel
 
 Jede Frage geht nacheinander an die folgenden Stellen, bis eine antwortet:
