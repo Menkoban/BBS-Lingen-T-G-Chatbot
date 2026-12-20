@@ -14,7 +14,7 @@ on:
   workflow_dispatch:        # manuell über "Actions" → "Run workflow"
   push:
     branches: [main, claude/blissful-goldberg-kvphc1]
-    paths: ['knowledge/09_eigene_ergaenzungen/**', 'DOKUMENTE-HIER-HOCHLADEN/**']
+    paths: ['knowledge/09_eigene_ergaenzungen/**', 'DOKUMENTE-HIER-HOCHLADEN/**', '.jetzt-aktualisieren']
 
 permissions:
   contents: write
@@ -36,10 +36,12 @@ jobs:
       - name: PDF-, Word- und Texterkennungs-Werkzeuge installieren
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils pandoc tesseract-ocr tesseract-ocr-deu
       - run: npm ci
-      - name: Crawlen (nur bei Zeitplan/manuell) und Index bauen
+      - name: Crawlen (bei Zeitplan/manuell oder wenn die Datei .jetzt-aktualisieren geändert wurde) und Index bauen
+        env:
+          VOLL: ${{ contains(github.event.head_commit.message, '[voll-aktualisieren]') && '1' || '' }}
         run: |
           if [ "${{ github.event.schedule }}" = "43 5 * * *" ]; then npm run crawl:instagram
-          elif [ "${{ github.event_name }}" != "push" ]; then npm run crawl; fi
+          elif [ "${{ github.event_name }}" != "push" ] || [ -n "$VOLL" ]; then npm run crawl; fi
           npm run index
       - name: Qualitätstest der Suche
         run: npm test
