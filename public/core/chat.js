@@ -193,7 +193,7 @@ export async function answer({ question, history = [], index, env = {}, contactE
   ];
 
   try {
-    const res = await complete(messages, env, { onDelta, onReset });
+    const res = await complete(messages, env, { onDelta, onReset, foreign: !looksGerman(q) });
     // Zitate fortlaufend nummerieren; nur zitierte Quellen anzeigen (ohne Zitate: die drei besten)
     const r = renumber(res.text, hits);
     const shown = r.sources.length ? r.sources

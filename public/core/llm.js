@@ -91,7 +91,10 @@ export const PROVIDERS = {
   'workers-ai': {
     label: 'Cloudflare Workers AI',
     binding: 'AI',
-    models: ['@cf/google/gemma-4-26b-a4b-it', '@cf/zai-org/glm-4.7-flash', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'],
+    // Live-Test 20.12.2026: Gemma 4 / GLM 4.7 sind „Nachdenk-Modelle“ und lieferten mit 1.200 Token leere Antworten →
+    // Llama 3.3 (zuverlässig, mehrsprachig) zuerst, Gemma 4 mit mehr Token-Spielraum als Reserve.
+    models: ['@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/google/gemma-4-26b-a4b-it'],
+    modelMaxTokens: { '@cf/google/gemma-4-26b-a4b-it': 3000 },
   },
   // SambaNova Free – je Modell nur 20 Anfragen/Tag; laut Anbieter nicht für Produktivbetrieb → kleine Reserve.
   sambanova: {
@@ -223,11 +226,12 @@ const EN_WORDS = /\b(the|and|is|are|of|to|for|with|this|that|you|from|not|answer
  * (oft Englisch, mit „Analyze the Request“, Wiederholung der Regeln …) – solche Antworten werden verworfen.
  * @returns {string|null} Grund oder null (= brauchbar)
  */
-export function unusable(text) {
+export function unusable(text, { foreign = false } = {}) {
   const t = String(text || '');
   if (/(analy[sz]e the (request|sources|question)|synthesi[sz]e the answer|\*\*rules:?\*\*|FRAGE is (just|only)|the user (is asking|wants)|let me (check|think)|draft(ing)? the (answer|response))/i.test(t)) return 'Denknotizen statt Antwort';
   if (/(^|\n)\s*(Regeln:|QUELLEN:|=====)/.test(t)) return 'Prompt wiederholt';
-  if (t.length > 120) {
+  // Fremdsprachige Frage (Englisch, Ukrainisch …) → Antwort in dieser Sprache ist richtig, nicht „unbrauchbar“
+  if (t.length > 120 && !foreign) {
     const de = (t.match(DE_WORDS) || []).length;
     const en = (t.match(EN_WORDS) || []).length;
     if (en > de) return 'nicht auf Deutsch';
@@ -390,12 +394,12 @@ export async function complete(messages, env = {}, opts = {}) {
         const t = Math.min(timeoutMs, l);
         const timeout = () => new Promise((_, rej) => setTimeout(() => rej(Object.assign(new Error('Timeout'), { name: 'AbortError' })), t));
         if (onToken) {
-          const stream = await Promise.race([env[p.binding].run(model, { messages, max_tokens: maxTokens, temperature: 0.2, stream: true }), timeout()]);
+          const stream = await Promise.race([env[p.binding].run(model, { messages, max_tokens: p.modelMaxTokens?.[model] || maxTokens, temperature: 0.2, stream: true }), timeout()]);
           let content = '';
           await Promise.race([readSSE(stream, (piece) => { content += piece; onToken(piece); }), shownOr(timeout(), shown)]);
           raw = content;
         } else {
-          raw = (await Promise.race([env[p.binding].run(model, { messages, max_tokens: maxTokens, temperature: 0.2 }), timeout()])).response;
+          raw = (await Promise.race([env[p.binding].run(model, { messages, max_tokens: p.modelMaxTokens?.[model] || maxTokens, temperature: 0.2 }), timeout()])).response;
         }
       } else {
         raw = await callOpenAICompatible(p, model, key, messages, {
@@ -408,7 +412,7 @@ export async function complete(messages, env = {}, opts = {}) {
       if (raw && typeof raw === 'object') { used = raw.model || orModels?.[0] || model; raw = raw.content; }
       const text = sanitize(raw);
       if (!text) throw new Error('leere Antwort');
-      const bad = unusable(text);
+      const bad = unusable(text, { foreign: !!opts.foreign });
       if (bad) {
         // Bei OpenRouter das konkrete Gratis-Modell für 6 h aussortieren, sonst das Modell 10 min pausieren
         if (orModels) orBlock.set(used, Date.now() + 6 * 3600e3);
