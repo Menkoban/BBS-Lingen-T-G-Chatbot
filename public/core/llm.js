@@ -28,8 +28,11 @@ export const PROVIDERS = {
     // Qwen zuerst: Im Faktencheck von 100 Antworten war Qwen 3.8 genauer (5 von 40 fehlerhaft) als gpt-oss-120b
     // (18 von 58 – schmückte v. a. Schlussschritte aus). Das kleine gpt-oss-20b steht als „groq-lite“ weiter hinten.
     models: ['qwen/qwen3.8-27b', 'openai/gpt-oss-120b'],
+    // Groq-Gratis (seit 12/2026): Qwen höchstens 1.000 Ausgabe-Token pro Minute – größere Anforderungen werden abgewiesen
+    modelTokenCap: { 'qwen/qwen3.8-27b': 800 },
     modelExtra: {
-      'openai/gpt-oss-120b': { reasoning_effort: 'medium', include_reasoning: false },
+      // „low“: Mit „medium“ verbrauchte das Nachdenken bei langen Quellen die ganzen Antwort-Token → leere Antwort (20.12.2026)
+      'openai/gpt-oss-120b': { reasoning_effort: 'low', include_reasoning: false },
       // Ohne Denk-Token: Groq-Gratis erlaubt nur 8.000 Token/Minute (Frage + Quellen + max_tokens). Mit „Nachdenken“
       // (20.12.2026 getestet) passte die Anfrage nicht mehr hinein und das Ersatzmodell antwortete. Die Genauigkeit
       // kommt stattdessen aus dem Prompt (Zahlenkontrolle) und zusammenhängenden Quellen-Abschnitten.
@@ -406,7 +409,8 @@ export async function complete(messages, env = {}, opts = {}) {
         }
       } else {
         raw = await callOpenAICompatible(p, model, key, messages, {
-          timeoutMs: Math.min(p.timeoutMs || timeoutMs, l), maxTokens: Math.max(maxTokens, p.maxTokens || 0), doFetch,
+          timeoutMs: Math.min(p.timeoutMs || timeoutMs, l),
+          maxTokens: Math.min(Math.max(maxTokens, p.maxTokens || 0), p.modelTokenCap?.[model] || Infinity), doFetch,
           models: orModels, onToken,
           // Adresse überschreibbar (z. B. OVH_URL für eigene/lokale OpenAI-kompatible Endpunkte oder Tests)
           url: env[`${name.toUpperCase().replace(/-/g, '_')}_URL`] || p.url });
