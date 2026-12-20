@@ -18,13 +18,13 @@
 - [ ] optional SambaNova → Schlüssel als Secret
 - [ ] optional einmalig 10 $ OpenRouter (nur bei Engpässen)
 
-## ⏳ Schritt 3 – Antwortqualität (🤖, 👤 prüft) ← **als Nächstes**
+## ✅ Schritt 3 – Antwortqualität (erledigt 20.12.2026, 45/45)
 - [x] Fremdsprachige Antworten wurden verworfen → behoben (20.12.)
 - [ ] Gemma 4 / GLM bei Workers AI liefern leer (Nachdenk-Modelle) → Parameter prüfen, sonst Llama behalten
-- [ ] vor Livegang: `DEBUG` in wrangler.toml entfernen, `ALLOWED_ORIGINS` auf Schul-Domain begrenzen
+- [x] `DEBUG` aus, `ALLOWED_ORIGINS` begrenzt (Schulseite + Demo-Seiten)
 - [x] FOS-Gestaltung-Frage: wird jetzt korrekt beantwortet (Realschulabschluss, Praktikum, Frist 15.02.)
-- [ ] abgelaufene Fristen deutlich kennzeichnen
-- [ ] 40–60 Testfragen mit echten Schlüsseln (inkl. Englisch/Ukrainisch/Arabisch) → Testbericht
+- [ ] abgelaufene Fristen deutlich kennzeichnen (Regel im Prompt vorhanden, gezielt nachtesten)
+- [x] 45 Testfragen live (inkl. EN/UK/AR/TR, Grenzfälle) → `tests/TESTBERICHT.md`: 45/45
 - [ ] 👤 liest 10–15 Antworten gegen
 
 ## Schritt 4 – Extras (🤖)
@@ -32,18 +32,19 @@
 - [ ] Vorschläge passend zur aktuellen Seite
 - [ ] anonymer Tageszähler (nur Anzahl Fragen, keine Inhalte) für die Kapazitätsplanung
 
-## Schritt 5 – Online schalten (🤖)
-- [ ] Server veröffentlichen, Demo-Link + QR-Code
+## ✅ Schritt 5 – Online schalten
+- [x] Server + Demo-Links online · [ ] QR-Code für Infotag
 
-## Schritt 6 – Wissens-Manager `/admin` (🤖)
+## Schritt 6 – Wissen erweitern / Wissens-Manager (🤖)
+- [x] **Upload-Ordner `DOKUMENTE-HIER-HOCHLADEN/`** (PDF/Word/PPTX/TXT, automatisch übernommen; Anleitung in `docs/BEDIENUNGSANLEITUNG.md`)
 - [ ] Jetzt aktualisieren · Quellen ein/aus · eigene FAQ · Testfrage · Rückmeldungen · Dokumente hochladen
 
-## Schritt 7 – Abstimmung Schule (👤 + 🏫, 🤖 liefert Unterlagen)
+## ⏳ Schritt 7 – Abstimmung Schule (👤 + 🏫) ← **als Nächstes** · Unterlagen fertig: Einbau-PDF, Datenschutz-Baustein, Kontingent
 - [ ] Vorstellung Schulleitung · [ ] Datenschutz (Textbaustein + Datenfluss-Beschreibung) · [ ] Besucherzahlen (Google Analytics) erfragen
 - [ ] Konten an Funktions-Adresse der Schule übergeben (siehe „E-Mail umstellen“ in STATUS/Chat 18.12.)
 
 ## Schritt 8 – Einbau Website (🏫, 5 Min.)
-- [ ] Anleitung mit Server-Adresse an Website-Betreuung · [ ] gemeinsam testen · [ ] erlaubte Domain begrenzen (🤖)
+- [ ] `docs/Tegel-Einbau-Anleitung.pdf` an den Abteilungsleiter/Koordinator schicken · [ ] gemeinsam testen · [ ] erlaubte Domain begrenzen (🤖)
 
 ## Schritt 9 – Nach dem Start
 - [ ] 2 Wochen Rückmeldungen + Tageszähler auswerten, FAQ ergänzen · [ ] Übergabe-Anleitung Wissens-Manager

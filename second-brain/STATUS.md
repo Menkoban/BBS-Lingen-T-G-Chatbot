@@ -1,6 +1,6 @@
 # Status – Tegel
 
-**Stand:** 20.12.2026 · **Phase:** ✅ Demo online (eigener Cloudflare-Server + GitHub Pages)
+**Stand:** 20.12.2026 · **Phase:** ✅ Online, getestet (45/45), bereit zur Abstimmung mit der Schule
 
 ## Fertig
 - Crawler + Wissensbasis (373 Dokumente: Beiträge, Seiten, PDFs, Instagram), wöchentliches + tägliches Update eingerichtet
@@ -11,10 +11,14 @@
 ## Online (seit 20.12.2026)
 - **Server:** https://tegel.bbs-lingen-tg.workers.dev (Cloudflare-Konto menke@bbs-lingen-tg.eu) – KI-Kette: **Groq** (Qwen 3.8, ~1 s) → Workers AI (Llama 3.3) → OpenRouter-Gratis → Suchmodus; alle Schlüssel aktiv (20.12.)
 - **Demo zum Herzeigen:** https://tegel.bbs-lingen-tg.workers.dev/vorschau.html bzw. https://menkoban.github.io/BBS-Lingen-T-G-Chatbot/vorschau.html
-- getestet: Deutsch, Englisch, Ukrainisch ✓ · `DEBUG = "1"` in wrangler.toml noch an (vor Livegang entfernen)
+- **Antworttest 45/45** (`tests/TESTBERICHT.md`), Deutsch/Englisch/Ukrainisch/Arabisch/Türkisch ✓
+- Diagnose aus, erlaubte Domains: Schulseite + eigene Demo-Seiten; Geräte-Ausweichweg aus (Datenschutz)
+- **Eigene Dokumente:** Ordner `DOKUMENTE-HIER-HOCHLADEN/` (Drag & Drop auf GitHub) → automatisch in die Wissensbasis
+- Anleitungen: `docs/BEDIENUNGSANLEITUNG.md` (Andre), `docs/EINBAU-ANLEITUNG.md` + **PDF** (Koordinator), `docs/DATENSCHUTZ-BAUSTEIN.md`, `docs/KONTINGENT.md`
 
 ## Nächster Schritt
-**Schritt 3 – Antwortqualität:** 40–60 Testfragen, dann Bildungsgang-Finder.
+**Schritt 7:** Vorstellung bei der Schulleitung + Datenschutz-Abstimmung → dann PDF an den Koordinator (Einbau, 5 Min.).
+Parallel (🤖): Bildungsgang-Finder, Vorschläge je Seite, Wissens-Manager `/admin`.
 
 ## Kapazität (Schätzung 18.12.2026)
 - **Gratis-Kette schafft ca. 330–430 KI-Antworten/Tag** (Workers AI ~150–250, Groq ~90, OpenRouter 50, SambaNova 40);

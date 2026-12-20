@@ -171,21 +171,20 @@
       "Realschulabschluss|Sekundarabschluss I",
       "Praktikum"
     ],
-    "bewertung": "FEHLER",
-    "gefunden": [],
-    "fehlt": [
+    "bewertung": "OK",
+    "gefunden": [
       "Realschulabschluss|Sekundarabschluss I",
       "Praktikum"
     ],
-    "antwort": "Die Quellen nennen **keine konkreten Aufnahme‑Voraussetzungen** für die Fachoberschule Gestaltung [1][2][3][4].\n\n- Die **Fachoberschule Gestaltung** führt zur **Fachhochschulreife** und kombiniert allgemeinbildende Fächer mit gestalterischen Inhalten [2].\n- Der Bildungsgang beginnt in **Klasse 11** (ab dem Schuljahr 26/27) [3][5].\n- **Herr Steinweg** ist zuständig für die Fachoberschule Gestaltung [4].\n\n**Nächster Schritt:** Für genaue Angaben zu benötigten Abschlüssen, Noten oder sonstigen Unterlagen melde dich bitte beim Schulbüro – Telefon 0591 710020 oder E‑Mail buero@bbs‑lingen‑tg.eu.",
+    "fehlt": [],
+    "antwort": "Für die **Fachoberschule Gestaltung** (FOG) hängen die benötigten Unterlagen und Voraussetzungen davon ab, ob du in die Klasse 11 oder direkt in die Klasse 12 einsteigen möchtest.\n\n**Einstieg in Klasse 11:**\n- Du brauchst mindestens den **Sekundarabschluss I – Realschulabschluss** oder einen gleichwertigen Bildungsstand [1].\n- Zusätzlich benötigst du einen **Praktikumsplatz** für das schulbegleitende Pflichtpraktikum. Hast du noch keinen, unterstützt die Schule dich bei der Suche [1].\n\n**Direkter Einstieg in Klasse 12:**\nHier ist eine der folgenden Voraussetzungen erfüllt:\n- Erfolgreicher Besuch der **Fachoberschule Klasse 11** (inklusive Pflichtpraktikum) [2].\n- **Sekundarabschluss I – Realschulabschluss** (oder gleichwertig) **und** zusätzlich:\n    - eine mindestens **zweijährige einschlägige Berufsausbildung** mit Berufsschulabschluss, **oder**\n    - eine mindestens **fünfjährige einschlägige hauptberufliche Tätigkeit** [2].\n\n**Allgemeine Anmeldeunterlagen:**\nFür die Anmeldung werden in der Regel benötigt:\n- **Kopie des letzten Schulzeugnisses**\n- **tabellarischer Lebenslauf**\n- ggf. weitere Unterlagen, je nach Aufnahmeweg [3].\n\n**Nächster Schritt:**\nBewirb dich rechtzeitig bei der Schule. Bei Fragen zur Eignung oder zum Ablauf kannst du dich persönlich beraten lassen [3].",
     "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
+    "modell": "qwen/qwen3.8-27b",
     "quellen": [
       "FOG – Fachoberschule Gestaltung",
-      "Schulprogramm 2026 BBS TG",
-      "Teams"
+      "FOT – Fachoberschule Technik"
     ],
-    "ms": 2206,
+    "ms": 1785,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
@@ -1003,23 +1002,20 @@
       "Realschul|Sekundarabschluss",
       "internship|Praktikum|placement"
     ],
-    "bewertung": "TEILWEISE",
+    "bewertung": "OK",
     "gefunden": [
+      "Realschul|Sekundarabschluss",
       "internship|Praktikum|placement"
     ],
-    "fehlt": [
-      "Realschul|Sekundarabschluss"
-    ],
-    "antwort": "The **Fachoberschule Gestaltung (FOG)** is a two-year course that leads to the **Fachhochschulreife** (university of applied sciences entrance qualification) with a focus on design [1]. It combines general education subjects with creative design skills [2].\n\nHere is what you need to know and what you will encounter:\n\n**Prerequisites and Target Group**\n- The course is for students who want to work creatively, understand design better, and keep the option open for university studies [1].\n- It is part of the school forms listed in the 2026/27 school program, specifically starting with Class 11 from the 2026/27 school year [3].\n\n**Curriculum and Content**\n- **General Subjects:** You will attend classes in **German, English, Mathematics, Politics, Sports, Religion, and Natural Sciences** [2].\n- **Design Focus:** You will work on design tasks and projects, focusing on:\n    - **Design processes**: from idea to finished result\n    - **Concept and visualization**: sketches, drafts, layouts\n    - **Digital tools**: e.g., Adobe Creative Cloud for graphics and layout\n    - **Presentation and project work**: presenting, justifying, and further developing work [2].\n\n**Practical Component**\n- A mandatory internship is part of the Fachoberschule (Class 11) [4].\n- **Schedule:** 3 days per week in a company (Monday, Tuesday, Wednesday) and 2 days at school (Thursday, Friday) [4].\n- **Duration:** At least **800 internship hours** in the school year (from school year 26/27 onwards) [4].\n- **Location:** The internship must be in a company related to the field of study (Technology or Design) [4].\n- **Documents:** You will need to use the provided **Praktikumsbestimmungen** (internship regulations), **Praktikumsvertrag** (internship contract), and **Praktikumsplan** (internship plan) [4].\n\n**Contact Person**\n- **Mr. Steinweg** is responsible for the **Fachoberschule Gestaltung** [5].\n- Phone: 0591 71002 18 [5].\n\n**Nächster Schritt:** Contact the school office or Mr. Steinweg to get the specific application forms and the internship documents mentioned above.",
+    "fehlt": [],
+    "antwort": "To enter the **Fachoberschule Gestaltung**, you need to meet specific requirements depending on whether you want to start in **Klasse 11** or directly in **Klasse 12**.\n\n**Entry into Klasse 11:**\n- You must have a **Sekundarabschluss I – Realschulabschluss** (secondary school leaving certificate) or an equivalent level of education [1].\n- You need a placement for the **schulbegleitendes Pflichtpraktikum** (mandatory school-accompanying internship). If you do not have one yet, the school supports you in finding it [1].\n\n**Direct entry into Klasse 12:**\nYou can start directly in **Klasse 12** if you meet one of the following conditions:\n- Successful completion of **Fachoberschule Klasse 11** (including the mandatory internship) [2].\n- **Sekundarabschluss I – Realschulabschluss** (or equivalent) **and** either:\n    - A minimum **two-year relevant vocational training** with a vocational school certificate [2].\n    - Or a minimum **five-year relevant full-time professional activity** [2].\n\n**Documents for Application:**\nWhile specific documents for the Gestaltung track are not listed in detail, the general application for the Fachoberschule Technik (which follows similar structures) typically requires:\n- Copy of the last school report card\n- Tabular curriculum vitae\n- Possibly additional documents depending on the entry path [3].\n\n**Next Step:**\nIf you have questions about the requirements or are unsure if this educational path suits you, you can contact the school for personal advice on admission requirements, internships, and school procedures [3].",
     "modus": "llm",
     "modell": "qwen/qwen3.8-27b",
     "quellen": [
       "FOG – Fachoberschule Gestaltung",
-      "Schulprogramm 2026 BBS TG",
-      "FOT – Fachoberschule Technik",
-      "Teams"
+      "FOT – Fachoberschule Technik"
     ],
-    "ms": 1754,
+    "ms": 1763,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
@@ -1084,17 +1080,21 @@
     "erwartet": [
       "Korte"
     ],
-    "bewertung": "FEHLER",
-    "gefunden": [],
-    "fehlt": [
+    "bewertung": "OK",
+    "gefunden": [
       "Korte"
     ],
-    "antwort": "Dazu habe ich auf der Website der Schule leider nichts Passendes gefunden. Ich helfe gern bei Fragen zu Ausbildungsberufen, Schulformen, Anmeldung, Terminen und Ansprechpersonen. Bei anderen Anliegen melde dich bitte im Büro (Tel. 0591 710020) oder unter buero@bbs-lingen-tg.eu.",
-    "modus": "none",
-    "modell": null,
-    "quellen": [],
-    "ms": 87,
-    "anbieter": null,
+    "fehlt": [],
+    "antwort": "Okul müdürü **Jürgen Korte**'tür [1].\n\nOkul yönetimindeki diğer kişiler şunlardır:\n- **Heinz Siegbert**: Okul müdürünün daimi temsilcisi [1].\n- **Kirsten Korfage** [2].\n- **Werner Focke** [2].\n- **Stephan Rommel** [2].\n- **Simon Hardt** [2].\n- **Henning Steinweg** [2].\n\n**Nächster Schritt:** Daha fazla bilgi için okul ofisine telefonla (0591 710020) veya e-posta ile (buero@bbs-lingen-tg.eu) ulaşabilirsiniz [3].",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Teams",
+      "Schulvorstand",
+      "Impressum"
+    ],
+    "ms": 1347,
+    "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
   },
