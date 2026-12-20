@@ -62,10 +62,13 @@ Grund: Bisherige Tests kamen aus Claudes eigenen Ideen, nicht systematisch von d
 - [x] 3. Bedeutungs-Suche eingebaut (bge-m3: Vektoren je Abschnitt in `public/data/vectors.bin`, Frage-Vektor über Workers AI, Kombination per Rangfusion) → **78 %**; live geprüft (Eichung 0,99)
 - [x] 4. 69 veraltete/doppelte Dokumente aus dem Index genommen (`index_ausschliessen` in `config/schule.json`); Berufsschultage zeilengenau
 - [x] 5. Geprüft und verworfen: Gewichtung der Bedeutungs-Treffer nach Dokumentart (74 %), Reranker (kein Gewinn)
-- [ ] 6. Rest (22 %) weiter abbauen: Liste in `tests/audit/fehlschlaege.json`. Ursachen: richtige Stelle liegt auf Platz 11 bis 30 (Budget 7.000 Zeichen), zerlegte PDF-Tabellen, dünne/veraltete Seiten der Schule
-- [ ] 7. Inhaltsmängel der Website an Andre/Schule melden (Liste in `tests/audit/INHALTSMAENGEL.md`)
-- [ ] 8. Textreinigung im Crawler: weiche Trennzeichen (`&shy;`), `[ät]` → @, HTML-Reste, Silbentrennung
-- [ ] 9. Die 53 Plauder-/Alltagseingaben (Teil 2 in `e.json`) live durchspielen
+- [x] 6. Kleinere Abschnitte (600 Zeichen, 20 Kandidaten), umgangssprachliche Berufsnamen, Ansprechpersonen-Abschnitt, Schulkosten, Berufsschultage zeilengenau → Audit **83 %** (Mindestquote in `npm test`: 78 %)
+- [x] 7. Textreinigung beim Index-Bau (weiche Trennzeichen, `[ät]` → @, HTML-Reste)
+- [x] 8. Plaudereien/Identität/Frust/Datenschutz fest beantwortet (`scripts/test-plauderei.mjs`)
+- [x] 9. Notfall-Modell gpt-oss-20b aus der Kette genommen (hat WLAN-Anleitung erfunden)
+- [ ] 10. Rest (17 %): `tests/audit/fehlschlaege.json`. Vor allem PDF-Dokumente (zerlegte Tabellen, kryptische Titel) und Fragen, deren Antwort erst auf Platz 20+ liegt
+- [ ] 11. 👤/🏫 Inhaltsmängel der Website melden (`tests/audit/INHALTSMAENGEL.md`); Entscheidung Andre: fehlende Alltagsthemen (Ferien, WLAN, Schulbescheinigung …) als eigenes Dokument hochladen?
+- [ ] 12. Beobachten: Reserve-Modell (Llama) lässt bei langen Listen manchmal einen Eintrag weg; Groq lässt je Modell nur ca. 1 Anfrage/Minute zu (8.000 Tokens/Min. bei ca. 4.900 je Anfrage)
 
 ## Schritt 3b – Antwortqualität laufend (🤖)
 - [x] Zahlendreher Tischler: behoben, im Testkatalog (C09–C11, B13)

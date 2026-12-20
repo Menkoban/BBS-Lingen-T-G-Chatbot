@@ -31,3 +31,5 @@
 | 20.12.2026 | **Bedeutungs-Suche zusätzlich zur Wort-Suche** (Embeddings bge-m3; Vektoren werden beim Index-Bau lokal bzw. in GitHub Actions berechnet, die Frage bettet Cloudflare Workers AI ein, ca. 0,02 Neuronen je Frage) | Voll-Audit: Wort-Suche 60 %, kombiniert 78 %. Ohne Vektoren (Fehler beim Bau) läuft automatisch die Wort-Suche weiter |
 | 20.12.2026 | Veraltete/doppelte Dokumente bleiben in `knowledge/`, kommen aber nicht in den Suchindex (`index_ausschliessen`) | alte Ministerbriefe, Corona-Pläne, alte Flyer mit früheren Abteilungsleitern verdrängten richtige Treffer |
 | 20.12.2026 | Tests kommen künftig von der Website (Audit je Seite), nicht aus Claudes Ideen | Andre fand im Praxistest laufend Fehler, die im selbst ausgedachten Katalog fehlten |
+| 20.12.2026 | **gpt-oss-20b (`groq-lite`) nicht mehr in der Modell-Kette** | hat im Praxistest eine WLAN-Anleitung mit Netzwerknamen erfunden; lieber Suchmodus als erfundene Antwort |
+| 20.12.2026 | Textabschnitte 600 statt 1.100 Zeichen, 20 Kandidaten je Frage | Audit 79 % → 83 %: mehr verschiedene Stellen passen ins Zeichen-Budget |

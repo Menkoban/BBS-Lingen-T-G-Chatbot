@@ -255,7 +255,7 @@ Ausführlich mit Quellen: [`docs/KI-ANBIETER-RECHERCHE.md`](docs/KI-ANBIETER-REC
 
 **Im Code umgesetzt** (`public/core/llm.js`, Reihenfolge; ohne Schlüssel wird ein Anbieter übersprungen):
 `ovh-eu` (OVHcloud mit Schlüssel, EU, ~6 €/Monat) → `workers-ai` (Gemma 4, gratis) → `groq` → `openrouter` →
-`groq-lite` → `sambanova` → `ovh` (anonym) → `pollinations` → Suchmodus.
+`sambanova` → `ovh` (anonym) → `pollinations` → Suchmodus.
 Der Bot läuft also **auch mit 0 Konten** – getestet am 18.12.2026 lokal über OVHcloud anonym.
 
 **Empfehlung:** Für den Echtbetrieb ~5–8 €/Monat für einen EU-Anbieter (OVHcloud oder Hetzner) – das ist

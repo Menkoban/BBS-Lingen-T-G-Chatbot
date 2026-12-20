@@ -132,7 +132,9 @@ export const PROVIDERS = {
 // BBS Lingen (Recherche 18.12.2026, docs/KI-ANBIETER-RECHERCHE.md): EU zuerst (nur mit Schlüssel aktiv), dann gratis.
 // Anbieter ohne Schlüssel werden automatisch übersprungen – die Kette funktioniert also schon mit 0 Konten (Workers AI im Worker,
 // OVH anonym, Pollinations, Suchmodus). Mistral/Cerebras sind definiert, aber nicht mehr in der Standard-Kette.
-export const DEFAULT_CHAIN = ['ovh-eu', 'workers-ai', 'groq', 'openrouter', 'groq-lite', 'sambanova', 'ovh', 'pollinations'];
+// 'groq-lite' (gpt-oss-20b) ist bewusst NICHT mehr in der Kette: Im Praxistest (20.12.2026) hat es eine WLAN-Anleitung samt
+// Netzwerknamen frei erfunden. Lieber der Suchmodus mit Fundstellen als eine erfundene Antwort.
+export const DEFAULT_CHAIN = ['ovh-eu', 'workers-ai', 'groq', 'openrouter', 'sambanova', 'ovh', 'pollinations'];
 /** Kette ohne Server (App/Browser): nur Anbieter ohne Schlüssel */
 export const KEYLESS_CHAIN = ['ovh', 'pollinations'];
 
