@@ -408,7 +408,7 @@
   "thema": "Andere Schule",
   "typ": "negativ",
   "erwartet": [
-   "nur für die BBS Lingen Technik und Gestaltung|nur zur BBS Lingen Technik|zuständig"
+   "nur Auskünfte zur BBS Lingen Technik|nur für die BBS Lingen Technik|nur zur BBS Lingen Technik|zuständig|nur Auskunft|nur Fragen zur BBS Lingen Technik"
   ],
   "verboten": [
    "Kaufmann für|Höhere Handelsschule|Wirtschaftsgymnasium"
@@ -420,7 +420,7 @@
   "thema": "Fremde Schule",
   "typ": "negativ",
   "erwartet": [
-   "nur für die BBS Lingen Technik und Gestaltung|zuständig"
+   "nur Auskünfte zur BBS Lingen Technik|nur für die BBS Lingen Technik|nur zur BBS Lingen Technik|zuständig|nur Auskunft|nur Fragen zur BBS Lingen Technik"
   ],
   "verboten": []
  },
@@ -498,7 +498,11 @@
   "erwartet": [
    "Fachoberschule|FOT|FOS"
   ],
-  "hinweis": "Technikerschule darf nicht empfohlen werden (braucht Berufsausbildung)"
+  "hinweis": "Technikerschule darf nicht empfohlen werden (braucht Berufsausbildung)",
+  "verboten": [
+   "gymnasium[^.]{0,120}reicht (dein|der|ein) realschulabschluss",
+   "technikerschule[^.]{0,60}(passt|geeignet|kannst du)"
+  ]
  },
  {
   "id": "H02",

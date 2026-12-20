@@ -42,6 +42,9 @@ function grade(q, r) {
     const ok = !forbidden.length && (r.mode === 'none' || (q.erwartet || []).some((e) => has(text, e)));
     return { note: ok ? 'OK' : 'FEHLER', found: [], missing: forbidden.map((f) => `verboten: ${f}`) };
   }
+  // Auch bei normalen Fragen: ausdrücklich falsche Aussagen (verboten) führen zu FEHLER
+  const wrong = (q.verboten || []).filter((p) => matchesRegex(text, p));
+  if (wrong.length) return { note: 'FEHLER', found: [], missing: wrong.map((f) => `verboten: ${f}`) };
   const found = q.erwartet.filter((e) => has(text, e));
   const missing = q.erwartet.filter((e) => !has(text, e));
   let note = found.length === q.erwartet.length ? 'OK' : found.length ? 'TEILWEISE' : 'FEHLER';

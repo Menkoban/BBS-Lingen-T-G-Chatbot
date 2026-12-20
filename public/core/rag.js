@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-21a';
+export const SEARCH_VERSION = 's2026-12-21b';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 export const SYNONYMS = {
@@ -53,8 +53,9 @@ export const SYNONYMS = {
   fachabi: 'fachhochschulreife fachoberschule', fachabitur: 'fachhochschulreife fachoberschule',
   realschulabschluss: 'sekundarabschluss', hauptschulabschluss: 'abschluss berufseinstiegsschule',
   // Organisatorisches
-  anmelden: 'anmeldung online anmeldeportal', melde: 'anmeldung anmelden', meldet: 'anmeldung anmelden', anmeldung: 'anmeldeportal aufnahme bewerbung',
-  bewerben: 'anmeldung bewerbung aufnahme', bewerbung: 'anmeldung aufnahme', frist: 'anmeldeschluss termin',
+  anmelden: 'anmeldung online anmeldeportal anmeldeschluss', melde: 'anmeldung anmelden', meldet: 'anmeldung anmelden',
+  anmeldefrist: 'anmeldeschluss anmeldung', anmeldeschluss: 'anmeldung februar', bewerbungsschluss: 'anmeldeschluss anmeldung', bewerbungsfrist: 'anmeldeschluss anmeldung', anmeldung: 'anmeldeportal aufnahme bewerbung',
+  bewerben: 'anmeldung bewerbung aufnahme anmeldeschluss', bewerbung: 'anmeldung aufnahme', frist: 'anmeldeschluss termin',
   öffnungszeiten: 'büro sekretariat geöffnet uhr', geöffnet: 'öffnungszeiten büro', sekretariat: 'büro öffnungszeiten',
   büro: 'sekretariat öffnungszeiten', adresse: 'beckstraße anschrift', anschrift: 'adresse beckstraße',
   telefon: 'tel kontakt', kontakt: 'telefon email büro', email: 'mail büro',
@@ -290,7 +291,9 @@ export function createIndex(raw) {
     const ranked = [...scores.entries()]
       .map(([i, s]) => {
         const doc = docs[chunks[i].d];
-        return { i, score: s * (TYPE_WEIGHT[doc.type] || 1) * freshness(doc.date, doc.type) };
+        // Datenschutzerklärung/Impressum enthalten viele Alltagswörter („anmelden“, „Kontakt“) → nur vorn, wenn danach gefragt wird
+        const legal = /datenschutz|impressum/.test(doc.path) && !/datenschutz|impressum|daten|cookie|verantwortlich/i.test(query) ? 0.45 : 1;
+        return { i, score: s * (TYPE_WEIGHT[doc.type] || 1) * freshness(doc.date, doc.type) * legal };
       })
       .sort((a, b2) => b2.score - a.score);
 
