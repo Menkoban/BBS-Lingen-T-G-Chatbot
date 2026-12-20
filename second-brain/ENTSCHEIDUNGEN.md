@@ -33,3 +33,4 @@
 | 20.12.2026 | Tests kommen künftig von der Website (Audit je Seite), nicht aus Claudes Ideen | Andre fand im Praxistest laufend Fehler, die im selbst ausgedachten Katalog fehlten |
 | 20.12.2026 | **gpt-oss-20b (`groq-lite`) nicht mehr in der Modell-Kette** | hat im Praxistest eine WLAN-Anleitung mit Netzwerknamen erfunden; lieber Suchmodus als erfundene Antwort |
 | 20.12.2026 | Textabschnitte 600 statt 1.100 Zeichen, 20 Kandidaten je Frage | Audit 79 % → 83 %: mehr verschiedene Stellen passen ins Zeichen-Budget |
+| 20.12.2026 | **Belegprüfung vor dem Anzeigen**: überprüfbare Angaben der Antwort müssen in den Quellen stehen, sonst Neuversuch bzw. „steht nicht auf der Website“ | auch das Hauptmodell erfand bei fehlender Information Details (WLAN-Name, Support-Adresse); Regeln im Prompt allein reichen nicht |

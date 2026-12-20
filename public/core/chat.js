@@ -469,7 +469,8 @@ export async function answer({ question, history = [], index, env = {}, contactE
     // Fallback: Suchmodus ohne KI – bevorzugt Fundstellen, die die Frage gut abdecken. Decken alle sie nur
     // teilweise ab, trotzdem die besten zeigen: „nichts gefunden“ wäre falsch, es gab ja Treffer
     // (Praxistest: Frage zum Nebenjob bekam „nichts Passendes gefunden“, obwohl die Quelle auf Platz 5 lag).
-    const covered = hits.filter((h) => h.coverage >= 0.5);
+    // Treffer der Bedeutungs-Suche haben oft keine Wort-Überdeckung, passen aber trotzdem → nach Ähnlichkeit ebenfalls behalten
+    const covered = hits.filter((h) => h.coverage >= 0.5 || h.sim >= 0.5);
     hits = covered.length ? [hits[0], ...covered.filter((h) => h !== hits[0])] : hits;
     const snippets = hits.slice(0, 3).map((h, i) => {
       const text = h.chunk.t.replace(/\s+/g, ' ').slice(0, 260);

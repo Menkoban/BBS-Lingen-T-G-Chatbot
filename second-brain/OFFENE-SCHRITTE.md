@@ -66,6 +66,8 @@ Grund: Bisherige Tests kamen aus Claudes eigenen Ideen, nicht systematisch von d
 - [x] 7. Textreinigung beim Index-Bau (weiche Trennzeichen, `[ät]` → @, HTML-Reste)
 - [x] 8. Plaudereien/Identität/Frust/Datenschutz fest beantwortet (`scripts/test-plauderei.mjs`)
 - [x] 9. Notfall-Modell gpt-oss-20b aus der Kette genommen (hat WLAN-Anleitung erfunden)
+- [x] 9b. **Belegprüfung** jeder Antwort (E-Mail, Telefon, Links, Zahlen ab 3 Ziffern, Namen nach Herr/Frau, Eigenbezeichnungen): Unbelegtes → einmal neu schreiben lassen, sonst ehrliche Auskunft (`ungrounded()` in `public/core/chat.js`, Test `scripts/test-belegpruefung.mjs`). Auslöser: gpt-oss-120b und gpt-oss-20b erfanden WLAN-Namen und Support-Adresse
+- [ ] 9c. Belegprüfung live nachtesten, sobald die Tageskontingente wieder frei sind (am 20.12. durch die Tests aufgebraucht: Groq 200.000 Tokens/Tag je Modell, Workers AI 10.000 Neuronen)
 - [ ] 10. Rest (17 %): `tests/audit/fehlschlaege.json`. Vor allem PDF-Dokumente (zerlegte Tabellen, kryptische Titel) und Fragen, deren Antwort erst auf Platz 20+ liegt
 - [ ] 11. 👤/🏫 Inhaltsmängel der Website melden (`tests/audit/INHALTSMAENGEL.md`); Entscheidung Andre: fehlende Alltagsthemen (Ferien, WLAN, Schulbescheinigung …) als eigenes Dokument hochladen?
 - [ ] 12. Beobachten: Reserve-Modell (Llama) lässt bei langen Listen manchmal einen Eintrag weg; Groq lässt je Modell nur ca. 1 Anfrage/Minute zu (8.000 Tokens/Min. bei ca. 4.900 je Anfrage)
