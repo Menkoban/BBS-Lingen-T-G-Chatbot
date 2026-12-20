@@ -22,6 +22,10 @@ Montag – Freitag:
 Montag – Donnerstag:
 14:00–15:00 Uhr
 
+**E-Mail (Sekretariat):** buero@bbs-lingen-tg.eu
+
+**Schulträger:** Landkreis Emsland
+
 ## Wichtige Links
 - Online-Anmeldung: https://bbs-lingen-tg.anmeldung.schule/index.php
 - Speiseplan der Mensa: http://s474939800.website-start.de/speiseplan/

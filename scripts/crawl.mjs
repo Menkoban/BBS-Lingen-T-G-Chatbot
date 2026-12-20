@@ -389,6 +389,8 @@ async function crawlStammdaten(stats, homeHtml) {
   const body = [
     htmlToMd(footer),
     '',
+    ...(s.email ? [`**E-Mail (Sekretariat):** ${s.email}`, ''] : []),
+    ...(s.schultraeger ? [`**Schulträger:** ${s.schultraeger}`, ''] : []),
     '## Wichtige Links',
     `- Online-Anmeldung: ${s.anmeldung_url}`,
     `- Speiseplan der Mensa: ${s.mensa_url}`,

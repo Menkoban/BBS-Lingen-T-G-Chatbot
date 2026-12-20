@@ -13,42 +13,6 @@
  },
  {
   "r": "fehl",
-  "frage": "wem gehört die schule, wer ist der träger",
-  "pfad": "00_stammdaten/impressum.md",
-  "beleg": "Landkreis Emsland",
-  "abweichend": true,
-  "top": [
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "06_schulleben/leitstelle.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wo kann ich als betrieb sehen ob mein azubi gefehlt hat",
-  "pfad": "00_stammdaten/kontakt-adresse-oeffnungszeiten.md",
-  "beleg": "WebUntis-Zugang für Ausbildungsbetriebe",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "03_teilzeit_berufsschule/bautechnik/tz-bzi.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wo ist die schule, straße?",
-  "pfad": "00_stammdaten/kontakt.md",
-  "beleg": "Beckstraße 23",
-  "abweichend": true,
-  "top": [
-   "00_stammdaten/geschichte.md",
-   "07_service/praktikum/fog-praktikumspartner.md",
-   "07_service/praktikum/fog-praktikumspartner.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "kann ich nachmittags noch jemanden erreichen",
   "pfad": "00_stammdaten/kontakt.md",
   "beleg": "14:00 Uhr – 15:00 Uhr",
@@ -235,7 +199,7 @@
   "abweichend": true,
   "top": [
    "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md",
+   "03_teilzeit_berufsschule/uebersicht.md",
    "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md"
   ]
  },
@@ -384,7 +348,7 @@
   ]
  },
  {
-  "r": "datei",
+  "r": "fehl",
   "frage": "schlosser lehre ansprechpartner",
   "pfad": "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
   "beleg": "Herr Bussmann",
@@ -426,9 +390,9 @@
   "beleg": "BFS wird als erstes Ausbildungsjahr, bei Erfolg, angerechnet",
   "abweichend": true,
   "top": [
+   "03_teilzeit_berufsschule/uebersicht.md",
    "03_teilzeit_berufsschule/metalltechnik/tz-mm11.md",
-   "03_teilzeit_berufsschule/bautechnik/tz-bma.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-mm11.md"
+   "03_teilzeit_berufsschule/bautechnik/tz-bma.md"
   ]
  },
  {
@@ -1088,7 +1052,7 @@
   "top": [
    "03_teilzeit_berufsschule/metalltechnik/tz-min.md",
    "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md"
+   "03_teilzeit_berufsschule/metalltechnik/tz-min.md"
   ]
  },
  {
@@ -1149,18 +1113,6 @@
    "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
    "04_vollzeit/bfs/vz-bfc.md",
    "03_teilzeit_berufsschule/chemietechnik/produktionsfachkraft-chemie.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wird die bfs chemie auf die chemikanten lehre angerechnet",
-  "pfad": "07_service/flyer/20221010-flyer-bfc.md",
-  "beleg": "als 1. Ausbildungsjahr im Beruf Chemikant/-in",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "04_vollzeit/bfs/vz-bfc.md",
-   "03_teilzeit_berufsschule/chemietechnik/tz-cck.md"
   ]
  },
  {
@@ -1304,7 +1256,7 @@
   "top": [
    "04_vollzeit/wegweiser.md",
    "04_vollzeit/technikerschule/vz-f2m.md",
-   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md"
+   "04_vollzeit/technikerschule/vz-f2m.md"
   ]
  },
  {
@@ -1462,17 +1414,6 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "iserv",
-  "pfad": "00_stammdaten/kontakt-adresse-oeffnungszeiten.md",
-  "beleg": "IServ (Schulserver, E-Mail, Aufgaben)",
-  "top": [
-   "07_service/e-learning.md",
-   "07_service/iserv-nuetzliche-tools.md",
-   "07_service/iserv-passwort-resetten.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "Krankmeldung",
   "pfad": "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
@@ -1514,50 +1455,6 @@
    "02_anmeldung_beratung/berufsschultage.md",
    "02_anmeldung_beratung/berufsschultage.md",
    "02_anmeldung_beratung/berufsschultage.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "unser azubi fehlt ständig in der schule an wen wenden",
-  "pfad": "00_stammdaten/kontakt-adresse-oeffnungszeiten.md",
-  "beleg": "WebUntis-Zugang für Ausbildungsbetriebe",
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "07_service/electude.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wir stellen im sommer einen elektroniker azubi ein wie melden wir den an",
-  "pfad": "00_stammdaten/kontakt-adresse-oeffnungszeiten.md",
-  "beleg": "Online-Anmeldung",
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "07_service/bfe-e-learning.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "How can I register for the vocational school?",
-  "pfad": "00_stammdaten/kontakt-adresse-oeffnungszeiten.md",
-  "beleg": "Online-Anmeldung",
-  "top": [
-   "05_weiterbildung/cisco-kurse-zum-selbstlernen.md",
-   "04_vollzeit/fos/vz-fog.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/fahrzeugtechniker-zu-gast-bei-isp-the-testing-institute.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "كيف أسجل في المدرسة؟",
-  "pfad": "00_stammdaten/kontakt-adresse-oeffnungszeiten.md",
-  "beleg": "Online-Anmeldung",
-  "top": [
-   "04_vollzeit/fos/vz-fot.md",
-   "04_vollzeit/fos/vz-fog.md",
-   "07_service/dokumente/schulfolder-neuelektrotechnikmechatronik.md"
   ]
  }
 ]

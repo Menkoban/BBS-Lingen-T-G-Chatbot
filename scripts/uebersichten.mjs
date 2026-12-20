@@ -54,7 +54,7 @@ async function overview(folder, title, intro) {
       const name = NAMES[sub] || sub;
       // Eigene Überschrift je Bereich → eigener Suchabschnitt („Ausbildungsberufe im Berufsfeld Elektrotechnik“)
       lines.push('', folder.startsWith('03') ? `## Ausbildungsberufe im Berufsfeld ${name}` : `## ${name}`, '',
-        folder.startsWith('03') ? `Im Berufsfeld **${name}** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):` : '',
+        folder.startsWith('03') ? `Im Berufsfeld **${name}** werden an der BBS Lingen Technik und Gestaltung diese ${items.length} Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle ${items.length} nennen):` : '',
         ...items.map((x) => x.replace(/^  - /, '- ')));
     }
   }

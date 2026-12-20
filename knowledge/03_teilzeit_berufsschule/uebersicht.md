@@ -13,20 +13,20 @@ An der BBS Lingen – Technik und Gestaltung werden Auszubildende (duale Ausbild
 
 ## Ausbildungsberufe im Berufsfeld Bautechnik
 
-Im Berufsfeld **Bautechnik** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):
+Im Berufsfeld **Bautechnik** werden an der BBS Lingen Technik und Gestaltung diese 3 Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle 3 nennen):
 - Bauzeichner/-in (https://www.bbs-lingen-tg.de/tz-bbz/)
 - Maurer / Maurerin (https://www.bbs-lingen-tg.de/tz-bma/)
 - Zimmerin / Zimmerer (https://www.bbs-lingen-tg.de/tz-bzi/)
 
 ## Ausbildungsberufe im Berufsfeld Chemietechnik
 
-Im Berufsfeld **Chemietechnik** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):
+Im Berufsfeld **Chemietechnik** werden an der BBS Lingen Technik und Gestaltung diese 2 Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle 2 nennen):
 - Produktionsfachkraft Chemie (https://www.bbs-lingen-tg.de/produktionsfachkraft-chemie/)
 - Chemikant /-in (https://www.bbs-lingen-tg.de/tz-cck/)
 
 ## Ausbildungsberufe im Berufsfeld Elektrotechnik
 
-Im Berufsfeld **Elektrotechnik** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):
+Im Berufsfeld **Elektrotechnik** werden an der BBS Lingen Technik und Gestaltung diese 6 Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle 6 nennen):
 - Elektroniker für Automatisierungstechnik (https://www.bbs-lingen-tg.de/tz-eau/)
 - Elektroniker/-in für Betriebstechnik (https://www.bbs-lingen-tg.de/tz-ebt/)
 - Elektroniker/-in der Fachrichtung Energie- und Gebäudetechnik (https://www.bbs-lingen-tg.de/tz-eeg/)
@@ -36,14 +36,14 @@ Im Berufsfeld **Elektrotechnik** werden an der BBS Lingen Technik und Gestaltung
 
 ## Ausbildungsberufe im Berufsfeld Fahrzeugtechnik
 
-Im Berufsfeld **Fahrzeugtechnik** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):
+Im Berufsfeld **Fahrzeugtechnik** werden an der BBS Lingen Technik und Gestaltung diese 3 Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle 3 nennen):
 - Kraftfahrzeugmechatroniker/-in (https://www.bbs-lingen-tg.de/tz-rkm/)
 - Land- und Baumaschinenmechatroniker/-in (https://www.bbs-lingen-tg.de/tz-rlb/)
 - Zweiradmechatroniker/-in (https://www.bbs-lingen-tg.de/tz-rzw/)
 
 ## Ausbildungsberufe im Berufsfeld Farbtechnik und Raumgestaltung
 
-Im Berufsfeld **Farbtechnik und Raumgestaltung** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):
+Im Berufsfeld **Farbtechnik und Raumgestaltung** werden an der BBS Lingen Technik und Gestaltung diese 4 Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle 4 nennen):
 - Fahrzeuglackierer/in (https://www.bbs-lingen-tg.de/fahrzeuglackierer/)
 - Verfahrensmechaniker/in für Beschichtungstechnik (“Oberflächenbeschichter”) (https://www.bbs-lingen-tg.de/oberflaechenbeschichter/)
 - Fachpraktiker/in für Maler/in und Lackierer/in sowie Bau- und Metallmaler/in (https://www.bbs-lingen-tg.de/tz-fbm/)
@@ -51,13 +51,13 @@ Im Berufsfeld **Farbtechnik und Raumgestaltung** werden an der BBS Lingen Techni
 
 ## Ausbildungsberufe im Berufsfeld Holztechnik
 
-Im Berufsfeld **Holztechnik** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):
+Im Berufsfeld **Holztechnik** werden an der BBS Lingen Technik und Gestaltung diese 2 Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle 2 nennen):
 - Fachpraktiker für Holzbearbeitung (https://www.bbs-lingen-tg.de/tz-hhp/)
 - Tischler / Tischlerin (https://www.bbs-lingen-tg.de/tz-hti/)
 
 ## Ausbildungsberufe im Berufsfeld IT-Berufe
 
-Im Berufsfeld **IT-Berufe** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):
+Im Berufsfeld **IT-Berufe** werden an der BBS Lingen Technik und Gestaltung diese 7 Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle 7 nennen):
 - IT-Systemelektroniker/in (https://www.bbs-lingen-tg.de/it-systemelektroniker-in/)
 - Kaufmann/-frau – Digitalisierungsmanagement (https://www.bbs-lingen-tg.de/kaufmann-frau-digitalisierungsmanagement/)
 - Kaufmann/-frau – IT-System-Management (https://www.bbs-lingen-tg.de/kaufmann-frau-it-system-management/)
@@ -68,12 +68,12 @@ Im Berufsfeld **IT-Berufe** werden an der BBS Lingen Technik und Gestaltung dies
 
 ## Ausbildungsberufe im Berufsfeld Körperpflege (Friseur/in, Kosmetiker/in)
 
-Im Berufsfeld **Körperpflege (Friseur/in, Kosmetiker/in)** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):
+Im Berufsfeld **Körperpflege (Friseur/in, Kosmetiker/in)** werden an der BBS Lingen Technik und Gestaltung diese 1 Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle 1 nennen):
 - Friseur / Friseurin (https://www.bbs-lingen-tg.de/tz-kfr/)
 
 ## Ausbildungsberufe im Berufsfeld Metalltechnik
 
-Im Berufsfeld **Metalltechnik** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):
+Im Berufsfeld **Metalltechnik** werden an der BBS Lingen Technik und Gestaltung diese 7 Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle 7 nennen):
 - Maschinen- und Anlagenführer/-in (https://www.bbs-lingen-tg.de/tz-maf/)
 - Fachkraft für Metalltechnik (verschiedene Schwerpunkte) (https://www.bbs-lingen-tg.de/tz-mfk/)
 - Feinwerkmechaniker/in (verschiedene Schwerpunkte) (https://www.bbs-lingen-tg.de/tz-mfw/)

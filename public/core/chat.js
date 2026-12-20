@@ -188,6 +188,11 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = n
     if (kept.length >= 3 && used + h.chunk.t.length > budget) continue;
     kept.push(h); used += h.chunk.t.length;
   }
+  // Grunddaten (Adresse, Telefon, E-Mail, Öffnungszeiten, wichtige Links) gehören immer dazu, außerhalb des Budgets:
+  // Im Audit fehlten sie bei schlichten Fragen wie „Wo ist die Schule?“; ohne sie neigen Modelle dazu, Kontaktdaten zu erfinden.
+  if (kept.length && index.docChunks) {
+    for (const b of index.docChunks('00_stammdaten/kontakt-adresse-oeffnungszeiten.md')) if (!kept.some((h) => h.chunk === b.chunk)) kept.push(b);
+  }
   return { hits: kept, guidance };
 }
 

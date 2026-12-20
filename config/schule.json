@@ -15,7 +15,8 @@
     "server": "https://tegel.bbs-lingen-tg.workers.dev",
     "webuntis_ausbilder_url": "https://www.bbs-lingen-tg.de/ausbilder/",
     "iserv_url": "https://bbs-lingen-tg.eu",
-    "broschuere_url": "https://www.unserebroschuere.de/BBS_Lingen_Technik_und_Gestaltung/WebView/"
+    "broschuere_url": "https://www.unserebroschuere.de/BBS_Lingen_Technik_und_Gestaltung/WebView/",
+    "schultraeger": "Landkreis Emsland"
   },
   "bot": {
     "name": "Tegel",
