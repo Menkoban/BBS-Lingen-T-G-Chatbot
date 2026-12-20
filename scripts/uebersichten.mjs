@@ -133,3 +133,37 @@ await overview('04_vollzeit', 'Übersicht: Alle Vollzeit-Schulformen an der BBS 
     `---\ntitel: "${title}"\nquelle: "https://www.bbs-lingen-tg.de/"\ntyp: "Übersicht"\nkategorie: "08_aktuelles"\nstand: "${today}"\n---\n\n# ${title}\n\nDiese kommenden Termine, Veranstaltungen und Fristen stehen in den aktuellen Beiträgen der Schule (zusammengestellt am ${fmt(now)}, sortiert nach Datum). Weitere Termine wie Ferien und Zeugnisausgabe stehen im Organisationsplan.\n\n${[...parts, frist].filter(Boolean).join('\n\n') || 'Zurzeit sind in den aktuellen Beiträgen keine kommenden Termine genannt.'}\n`);
   console.log(`✓ 08_aktuelles/termine.md (${list.length} kommende Termine)`);
 }
+
+// Übersicht „Schulleitung und Abteilungsleitungen“ aus der Seite „Unser Team“: Dort stehen Abteilung, Name und Zuständigkeiten
+// in getrennten Überschriften; als ein Satz je Abteilung liest die KI sie zuverlässig (Praxistest: ein Name fehlte).
+{
+  const file = path.join(KB, '01_schule', 'unser-team.md');
+  if (existsSync(file)) {
+    const md = (await readFile(file, 'utf8')).replace(/&shy;|\u00ad/g, '');
+    const m = meta(md);
+    const lines = md.split('\n').map((l) => l.trim()).filter((l) => l && l !== '* * *' && !/^\(Bild:/.test(l));
+    const tel = (l) => (l.match(/^\[([\d ]+)\]\(<tel:/) || [])[1];
+    const rows = [];
+    const lead = md.match(/#### ([^\n]+)\n+Schulleiter\b/); const vice = md.match(/#### ([^\n]+)\n+Ständiger Vertreter/);
+    if (lead) rows.push(`- Schulleiter: ${lead[1]}`);
+    if (vice) rows.push(`- Ständiger Vertreter des Schulleiters (stellvertretender Schulleiter): ${vice[1]}`);
+    for (let i = 0; i < lines.length; i++) {
+      const a = lines[i].match(/^#### (Abteilung \d+)$/);
+      if (!a) continue;
+      const name = (lines[i + 1] || '').replace(/^#### /, '');
+      const jobs = []; let phone = '';
+      for (let j = i + 2; j < lines.length && !/^#{2,4} /.test(lines[j]); j++) {
+        if (tel(lines[j])) phone = tel(lines[j]);
+        else if (/^\\?-/.test(lines[j])) jobs.push(lines[j].replace(/^\\?-\s*/, ''));
+      }
+      rows.push(`- ${a[1]}: Abteilungsleitung ${name}, zuständig für ${jobs.join(', ')}${phone ? `. Telefon: ${phone.replace(/\s+/g, ' ')}` : ''}`);
+    }
+    if (rows.length > 2) {
+      const title = 'Übersicht: Schulleitung, Abteilungsleiterinnen und Abteilungsleiter (Abteilungen 1 bis 5) mit Zuständigkeiten';
+      const today = new Date().toISOString().slice(0, 10);
+      await writeFile(path.join(KB, '01_schule', 'leitung-uebersicht.md'),
+        `---\ntitel: "${title}"\nquelle: "${m.quelle}"\ntyp: "Übersicht"\nkategorie: "01_schule"\nstand: "${today}"\n---\n\n# ${title}\n\nSo ist die Leitung der BBS Lingen Technik und Gestaltung laut der Seite „Unser Team“ aufgeteilt (auf der Website heißen die Abteilungsleitungen „Verantwortliche“):\n\n${rows.join('\n')}\n`);
+      console.log(`✓ 01_schule/leitung-uebersicht.md (${rows.length} Einträge)`);
+    }
+  }
+}

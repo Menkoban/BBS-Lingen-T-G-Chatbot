@@ -124,8 +124,8 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000 } = {}) {
   // Fragen nach Leitung/Abteilungsleitern/Zuständigen → Seite „Unser Team“ (Schulleitung, Abteilungen 1 bis 5, Hausmeister …) ganz mitgeben.
   // Dort heißen die Abteilungsleiter „Verantwortliche“, deshalb fand die Suche sie nicht (Praxistest: nur 2 von 5 genannt).
   if (index.docChunks && (LEAD_RE.test(qq) || (hist.length && LEAD_RE.test(prevUser) && q.split(' ').length < 4))) {
-    const team = index.docChunks('01_schule/unser-team.md');
-    const rest = hits.filter((h) => !/01_schule\/unser-team\.md$/.test(h.doc.path));
+    const team = [...index.docChunks('01_schule/leitung-uebersicht.md'), ...index.docChunks('01_schule/unser-team.md')];
+    const rest = hits.filter((h) => !/01_schule\/(unser-team|leitung-uebersicht)\.md$/.test(h.doc.path));
     if (team.length) hits = LEAD_FIRST_RE.test(qq) || !rest.length ? [...team, ...rest.slice(0, 3)] : [...rest.slice(0, 2), ...team, ...rest.slice(2, 4)];
   }
   // Fragen zur Schulgeschichte („seit wann gibt es die Schule?“) → die Chronik ganz mitgeben
