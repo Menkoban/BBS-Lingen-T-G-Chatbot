@@ -17,7 +17,7 @@ const CASES = [
   ['Was ist die BES?', /\/bes\//],
   ['Bücherliste BITA', /buecherliste.*bita|bita/],
   ['Ich mache eine Ausbildung zum Friseur – welche Berufsschule?', /koerperpflege/],
-  ['Welche IT-Berufe kann man hier lernen?', /it_berufe/],
+  ['Welche IT-Berufe kann man hier lernen?', /it_berufe|uebersicht/],
   ['Wo finde ich den Speiseplan der Mensa?', /kontakt/],
   ['Wie melde ich mich an?', /anmeld|kontakt/],
   ['Was steht in der Schulordnung zum Handy?', /schulordnung|handy/],

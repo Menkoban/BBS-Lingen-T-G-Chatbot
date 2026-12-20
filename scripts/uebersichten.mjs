@@ -38,13 +38,19 @@ async function overview(folder, title, intro) {
       const isEntry = /^(tz|vz)-/.test(f) || (folder.startsWith('03') ? BERUF : SCHULFORM).test(t);
       if (t && !/^PDF:/.test(t) && isEntry && !NEWS.test(t)) items.push(`  - ${t} (${m.quelle})`);
     }
-    if (items.length) lines.push(`- **${NAMES[sub] || sub}**`, ...items);
+    if (items.length) {
+      const name = NAMES[sub] || sub;
+      // Eigene Überschrift je Bereich → eigener Suchabschnitt („Ausbildungsberufe im Berufsfeld Elektrotechnik“)
+      lines.push('', folder.startsWith('03') ? `## Ausbildungsberufe im Berufsfeld ${name}` : `## ${name}`, '',
+        folder.startsWith('03') ? `Im Berufsfeld **${name}** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):` : '',
+        ...items.map((x) => x.replace(/^  - /, '- ')));
+    }
   }
   if (!lines.length) return;
   const today = new Date().toISOString().slice(0, 10);
   const body = `---\ntitel: "${title}"\nquelle: "https://www.bbs-lingen-tg.de/bildungsangebote/"\ntyp: "Übersicht"\nkategorie: "${folder}"\nstand: "${today}"\n---\n\n# ${title}\n\n${intro}\n\n${lines.join('\n')}\n`;
   await writeFile(path.join(dir, 'uebersicht.md'), body);
-  console.log(`✓ ${folder}/uebersicht.md (${lines.filter((l) => l.startsWith('- ')).length} Bereiche)`);
+  console.log(`✓ ${folder}/uebersicht.md (${lines.filter((l) => l.startsWith('## ')).length} Bereiche)`);
 }
 
 await overview('03_teilzeit_berufsschule', 'Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung',

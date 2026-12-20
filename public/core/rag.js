@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-20c';
+export const SEARCH_VERSION = 's2026-12-20d';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 export const SYNONYMS = {
@@ -71,6 +71,8 @@ export const SYNONYMS = {
   ag: 'arbeitsgemeinschaft projekte', ags: 'arbeitsgemeinschaft projekte', robotik: 'robotic vex',
   weiterbildung: 'kurse cisco steinbeis', cisco: 'networking academy', wlan: 'iserv e-learning', iserv: 'e-learning',
   teilzeit: 'berufsschule', vollzeit: 'schulformen',
+  beruf: 'ausbildungsberufe ausbildungsberuf ausbildung', berufe: 'ausbildungsberufe ausbildungsberuf ausbildung',
+  ausbildungen: 'ausbildungsberufe ausbildung',
   // „Was brauche ich für …?“ fragt nach Aufnahmevoraussetzungen (Live-Test 20.12.: Abschnitt wurde sonst nicht gefunden)
   brauche: 'voraussetzungen aufnahmevoraussetzungen', braucht: 'voraussetzungen aufnahmevoraussetzungen',
   benötige: 'voraussetzungen aufnahmevoraussetzungen', benötigt: 'voraussetzungen aufnahmevoraussetzungen',
@@ -82,7 +84,7 @@ const ABBREVIATIONS = new Set(['bes', 'bes1', 'bes2', 'bfs', 'bfsdual', 'bita', 
   'bvj', 'bek', 'tz', 'sv', 'rdl', 'fiae', 'fisi', 'kfz', 'abi', 'fachabi', 'ag', 'ags']);
 /** Alltagswörter, deren Synonym das eigentliche Anliegen ist → Synonyme mit vollem Gewicht */
 const INTENT_WORDS = new Set(['friseur', 'friseurin', 'frisör', 'maler', 'lackierer', 'tischler', 'schreiner', 'elektriker',
-  'maurer', 'zimmerer', 'melde', 'meldet', 'brauche', 'braucht', 'benötige', 'benötigt', 'mitbringen', 'reinkommen', 'mensa', 'essen', 'sorgen', 'probleme', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur', 'technikerschule']);
+  'maurer', 'zimmerer', 'melde', 'meldet', 'brauche', 'braucht', 'benötige', 'benötigt', 'mitbringen', 'reinkommen', 'mensa', 'essen', 'sorgen', 'probleme', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur', 'technikerschule', 'beruf', 'berufe', 'ausbildungen']);
 /** Wörter, mit denen Fragende meist nur sich selbst beschreiben ("ich als Schüler …") → kaum Themengewicht */
 const SELF_WORDS = new Set(['schüler', 'schülerin', 'schülerinnen', 'eltern', 'mutter', 'vater', 'sohn', 'tochter', 'kind']);
 
@@ -205,9 +207,39 @@ export function createIndex(raw) {
     }
   }
 
+  /** Damerau-Levenshtein-Abstand ≤ max (frühzeitiger Abbruch) – für Tippfehler wie „ebrufe“ → „berufe“. */
+  function closeEnough(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return false;
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) {
+      let rowMin = Infinity;
+      for (let j = 1; j <= b.length; j++) {
+        const c = a[i - 1] === b[j - 1] ? 0 : 1;
+        d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+        rowMin = Math.min(rowMin, d[i][j]);
+      }
+      if (rowMin > max) return false;
+    }
+    return d[a.length][b.length] <= max;
+  }
+
   function expand(terms, query) {
     expandedFrom.clear();
     const out = new Map(terms);
+    // Unbekannte Wörter (Tippfehler) auf ähnlich geschriebene, häufige Wörter des Index abbilden
+    for (const [term, w] of terms) {
+      if (term.length < 4 || postings.has(term)) continue;
+      const max = term.length >= 8 ? 2 : 1;
+      const cands = vocabulary.filter((v) => v.length >= 4 && closeEnough(term, v, max))
+        .sort((x, y) => postings.get(y).length - postings.get(x).length).slice(0, 2);
+      for (const c of cands) if (!out.has(c)) out.set(c, w * 0.9);
+      // Synonyme des korrigierten Worts mitnehmen (z. B. berufe → ausbildungsberufe)
+      for (const c of cands) for (const [k, syn] of Object.entries(SYNONYMS)) {
+        if (stem(k) === c) for (const t of tokenize(syn)) if (!out.has(t)) out.set(t, w * 0.8);
+      }
+    }
     decompound(query, out);
     for (const [term, w] of terms) {
       if (term.length < 5) continue;
