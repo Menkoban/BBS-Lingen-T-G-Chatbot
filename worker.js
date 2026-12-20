@@ -73,11 +73,12 @@ async function quota(env) {
     for (const model of ['qwen/qwen3.8-27b', 'openai/gpt-oss-120b', 'openai/gpt-oss-20b']) {
       try {
         // Mit denselben Modell-Einstellungen wie im Betrieb fragen → zeigt auch, ob Groq sie annimmt und ob das
-        // Tageskontingent an Tokens (ca. 200.000 je Modell ≈ 40–50 Antworten) aufgebraucht ist.
+        // Tageskontingent an Tokens (ca. 200.000 je Modell ≈ 40–50 Antworten) aufgebraucht ist. max_tokens in der Größe
+        // einer echten Frage: Groq prüft die Grenze vorab, verbraucht wird nur die kurze Antwort „OK“.
         const extra = PROVIDERS.groq.modelExtra?.[model] || PROVIDERS['groq-lite'].modelExtra?.[model] || {};
         const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
           method: 'POST', headers: { Authorization: `Bearer ${env.GROQ_API_KEY}`, 'Content-Type': 'application/json' },
-          body: JSON.stringify({ model, messages: [{ role: 'user', content: 'Antworte nur mit: OK' }], max_tokens: 64, ...extra }),
+          body: JSON.stringify({ model, messages: [{ role: 'user', content: 'Antworte nur mit: OK' }], max_tokens: 4500, ...extra }),
         });
         const g = (n) => num(r.headers.get(n));
         out.groq[model] = { status: r.status, anfragenProTag: g('x-ratelimit-limit-requests'), anfragenUebrig: g('x-ratelimit-remaining-requests'),
