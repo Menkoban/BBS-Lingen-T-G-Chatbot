@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-20d';
+export const SEARCH_VERSION = 's2026-12-21a';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 export const SYNONYMS = {
@@ -71,6 +71,12 @@ export const SYNONYMS = {
   ag: 'arbeitsgemeinschaft projekte', ags: 'arbeitsgemeinschaft projekte', robotik: 'robotic vex',
   weiterbildung: 'kurse cisco steinbeis', cisco: 'networking academy', wlan: 'iserv e-learning', iserv: 'e-learning',
   teilzeit: 'berufsschule', vollzeit: 'schulformen',
+  // Berufsschultage: „An welchen Tagen habe ich Schule?“ → Seite „Einschulung und Schultage der Teilzeitberufsschule“
+  tag: 'unterrichtstag schultage einschulung teilzeitberufsschule', tage: 'unterrichtstag schultage einschulung teilzeitberufsschule',
+  tagen: 'unterrichtstag schultage einschulung teilzeitberufsschule', schultag: 'unterrichtstag schultage einschulung',
+  schultage: 'unterrichtstag einschulung teilzeitberufsschule', berufsschultag: 'unterrichtstag schultage einschulung',
+  berufsschultage: 'unterrichtstag schultage einschulung', wochentag: 'unterrichtstag schultage', blockunterricht: 'unterrichtstag schultage block',
+  einschulung: 'unterrichtstag schultage erster schultag', schulbeginn: 'einschulung unterrichtstag',
   beruf: 'ausbildungsberufe ausbildungsberuf ausbildung', berufe: 'ausbildungsberufe ausbildungsberuf ausbildung',
   ausbildungen: 'ausbildungsberufe ausbildung',
   // „Was brauche ich für …?“ fragt nach Aufnahmevoraussetzungen (Live-Test 20.12.: Abschnitt wurde sonst nicht gefunden)
@@ -84,7 +90,7 @@ const ABBREVIATIONS = new Set(['bes', 'bes1', 'bes2', 'bfs', 'bfsdual', 'bita', 
   'bvj', 'bek', 'tz', 'sv', 'rdl', 'fiae', 'fisi', 'kfz', 'abi', 'fachabi', 'ag', 'ags']);
 /** Alltagswörter, deren Synonym das eigentliche Anliegen ist → Synonyme mit vollem Gewicht */
 const INTENT_WORDS = new Set(['friseur', 'friseurin', 'frisör', 'maler', 'lackierer', 'tischler', 'schreiner', 'elektriker',
-  'maurer', 'zimmerer', 'melde', 'meldet', 'brauche', 'braucht', 'benötige', 'benötigt', 'mitbringen', 'reinkommen', 'mensa', 'essen', 'sorgen', 'probleme', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur', 'technikerschule', 'beruf', 'berufe', 'ausbildungen']);
+  'maurer', 'zimmerer', 'melde', 'meldet', 'brauche', 'braucht', 'benötige', 'benötigt', 'mitbringen', 'reinkommen', 'mensa', 'essen', 'sorgen', 'probleme', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur', 'technikerschule', 'beruf', 'berufe', 'ausbildungen', 'tagen', 'schultag', 'schultage', 'berufsschultag', 'berufsschultage', 'einschulung']);
 /** Wörter, mit denen Fragende meist nur sich selbst beschreiben ("ich als Schüler …") → kaum Themengewicht */
 const SELF_WORDS = new Set(['schüler', 'schülerin', 'schülerinnen', 'eltern', 'mutter', 'vater', 'sohn', 'tochter', 'kind']);
 
@@ -295,7 +301,7 @@ export function createIndex(raw) {
       const n = perDocCount.get(c.d) || 0;
       if (n >= perDoc) continue;
       perDocCount.set(c.d, n + 1);
-      out.push({ chunk: c, doc: docs[c.d], score: r.score });
+      out.push({ chunk: c, doc: docs[c.d], score: r.score, i: r.i });
       if (out.length >= k) break;
     }
     // Sehr schwache Treffer (< 25 % des besten) verwerfen
@@ -309,5 +315,12 @@ export function createIndex(raw) {
     });
   }
 
-  return { search, size: chunks.length, docs };
+  /** Alle Abschnitte eines Dokuments (z. B. der komplette Wegweiser) in Lesereihenfolge. */
+  function docChunks(pathEnd) {
+    const out = [];
+    chunks.forEach((c, i) => { if (docs[c.d].path.endsWith(pathEnd)) out.push({ chunk: c, doc: docs[c.d], score: 0, i, coverage: 0 }); });
+    return out;
+  }
+
+  return { search, docChunks, size: chunks.length, docs };
 }

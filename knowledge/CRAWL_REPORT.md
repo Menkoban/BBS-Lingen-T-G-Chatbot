@@ -1,94 +1,42 @@
 # Crawl-Bericht
 
-Stand: 2026-12-18T14:15:07.966Z
+Stand: 2026-12-20T18:09:01.618Z
 
 | Quelle | Anzahl |
 |---|---|
-| Webseiten | 14 |
-| Beiträge (aufgenommen) | 173 |
+| Webseiten | 15 |
+| Beiträge (aufgenommen) | 176 |
 | Beiträge vor 2022-01-01 (weggelassen, Neuigkeiten) | 134 |
-| PDF-Dokumente (aufgenommen, neueste Fassung) | 182 |
+| PDF-Dokumente (aufgenommen, neueste Fassung) | 186 |
 | PDFs in der Mediathek gesamt / alt & nicht mehr verlinkt | 575 / 309 |
-| PDFs ohne Text (Scan – ggf. OCR nötig) | 6 |
+| PDFs ohne Text (auch nach Texterkennung) | 2 |
+| Beiträge der versteckten Kategorie (nicht aufgenommen) | 47 |
+| Per Texterkennung (OCR) gelesen: Bild-Beiträge / Scan-PDFs | 4 / 4 |
 | Instagram-Beiträge im Feed / neu | 4 / 0 |
 
-## PDFs ohne Text (6)
+## PDFs ohne Text (2)
 
 - https://www.bbs-lingen-tg.de/wp-content/uploads/2020/04/PERSPEKTIVE-FÜR-KÜNSTLER-1.pdf
-- https://www.bbs-lingen-tg.de/wp-content/uploads/2022/10/221011Lehrkraeftegewinnung_BBSen.pdf
-- https://www.bbs-lingen-tg.de/wp-content/uploads/2023/04/Einladung-Online-Informationsveransaltung-fuer-Eltern-und-Erziehungsberechtigte.pdf
-- https://www.bbs-lingen-tg.de/wp-content/uploads/2024/06/Anlage_Aushang_SuS_begleiten_Abgeordnete.pdf
 - https://www.bbs-lingen-tg.de/wp-content/uploads/2025/09/FLyer-LiMo-Vorderseite.pdf
-- https://www.bbs-lingen-tg.de/wp-content/uploads/2025/12/Flyer_bfs_dual.pdf
 
-## Übersprungen (144)
+## Übersprungen (94)
 
+- Arbeitskopie: vz-f2e-2
 - Beitrag ohne Inhalt: 19-jobmesse-emsland-2026
 - Beitrag ohne Inhalt: dein-leben-in-15-sekunden-was-weiss-das-internet-wirklich-ueber-dein-kind
-- Beitrag ohne Inhalt: elterninformationsabend
 - Beitrag ohne Inhalt: erinnerung-informationsveranstaltung-zur-beruflichen-weiterbildung
 - Beitrag ohne Inhalt: farbkreis
-- Beitrag ohne Inhalt: informationsabend-fuer-alle-schulabgaengerinnen-der-allgemeinbildenden-schulen
-- Beitrag ohne Inhalt: informationsveranstaltung-zum-berufseinstieg
 - Beitrag ohne Inhalt: iserv-aufgaben-modul-nutzen
 - Beitrag ohne Inhalt: iserv-messenger
 - Beitrag ohne Inhalt: iserv-videokonferenz
 - Beitrag ohne Inhalt: jobmesse-25-26-mai-emslandarena
-- Beitrag ohne Inhalt: online-veranstaltung-whatsapp-insta-und-tiktok-was-geht-uns-eltern-das-an
 - Beitrag ohne Inhalt: orange-days-stopp-gewalt-an-frauen
 - Beitrag ohne Inhalt: whatsapp-instagram-und-tiktok-was-geht-uns-eltern-das-an-2
 - Kategorie ausgeschlossen: aktion-fuer-eltern-kinder-kollegien-des-kreiselternrates-des-landkreises-emsland
-- Kategorie ausgeschlossen: auszeichnung_digital
-- Kategorie ausgeschlossen: berufsschultage
-- Kategorie ausgeschlossen: bes-allgemeines
-- Kategorie ausgeschlossen: bfs-dual-ab-2026-27-stand-9-9-25
-- Kategorie ausgeschlossen: brief-des-kultusministers-an-die-schuelerinnen
-- Kategorie ausgeschlossen: bvj-aktivitaeten-ausserhalb-der-schule
 - Kategorie ausgeschlossen: corona-selbsttestkampagne-der-bbs-lingen-technik-und-gestaltung
-- Kategorie ausgeschlossen: digitales-emsland-jugendticket
-- Kategorie ausgeschlossen: distanzunterricht-am-08-01-2026-und-09-01-2026
-- Kategorie ausgeschlossen: dks360
-- Kategorie ausgeschlossen: elternsprechtag-in-praesenz-faellt-aus
-- Kategorie ausgeschlossen: erste-eindruecke-dks-zentrum
 - Kategorie ausgeschlossen: impfen-schuetzt
-- Kategorie ausgeschlossen: impfungen-fuer-schuelerinnen
 - Kategorie ausgeschlossen: informationen-des-kultusministeriums
-- Kategorie ausgeschlossen: informationsabend-berufliches-gymnasium-technik-am-16-01-2023
-- Kategorie ausgeschlossen: informationsabend-konferenzraeume
-- Kategorie ausgeschlossen: instagram-feed
-- Kategorie ausgeschlossen: it-systemelektroniker-in
-- Kategorie ausgeschlossen: kaufmann-frau-digitalisierungsmanagement
-- Kategorie ausgeschlossen: kaufmann-frau-it-system-management
-- Kategorie ausgeschlossen: leidenschaft-ist-das-beste-werkzeug
 - Kategorie ausgeschlossen: leitfaden-des-kultusministeriums-fuer-den-schuljahresbeginn-20-21
-- Kategorie ausgeschlossen: leitstelle-alt
-- Kategorie ausgeschlossen: leitstelle-alt-2
-- Kategorie ausgeschlossen: lossprechung-kfz-gesellen
-- Kategorie ausgeschlossen: nachruf-fuer-hermann-jansen
-- Kategorie ausgeschlossen: poetry-slam-zum-thema-freiheit-wieder-ein-highlight-goldene-feder-fuer-alle-sieger
-- Kategorie ausgeschlossen: pruefungsfaecher-fs-fot-fog
-- Kategorie ausgeschlossen: schilf24
-- Kategorie ausgeschlossen: sprechtag
-- Kategorie ausgeschlossen: tz-it
-- Kategorie ausgeschlossen: tz-it-2-2
-- Kategorie ausgeschlossen: uebersicht-corona-schutzmassnahmen
-- Kategorie ausgeschlossen: unterricht-nach-szenario-b-schichtbetrieb-ab-11-01-2021
-- Kategorie ausgeschlossen: unterricht_ab_20042020
-- Kategorie ausgeschlossen: unterrichtsbeginn-ab-dem-11-januar-2021-stand-5-01-2021
-- Kategorie ausgeschlossen: unterrichtsbeginn-ab-dem-11-januar-2021-stand-5-01-2021-2
-- Kategorie ausgeschlossen: unterrichtsbeginn-ab-dem-11-januar-2021-stand-5-01-2021-3
-- Kategorie ausgeschlossen: unterrichtsbeginn-ab-dem-11-januar-2021-stand-5-01-2021-3-2
-- Kategorie ausgeschlossen: unterrichttools
-- Kategorie ausgeschlossen: vex-robotics-german-masters-qualifikation-an-den-bbs-lingen
-- Kategorie ausgeschlossen: vielfalt
-- Kategorie ausgeschlossen: vz-bfb
-- Kategorie ausgeschlossen: vz-bfc
-- Kategorie ausgeschlossen: vz-bfe
-- Kategorie ausgeschlossen: vz-bfh
-- Kategorie ausgeschlossen: vz-bfm
-- Kategorie ausgeschlossen: vz-bfr
-- Kategorie ausgeschlossen: wege_in_den_beruf24
-- Kategorie ausgeschlossen: wegen-bauarbeiten-vom-6-8-4-21-keine-telefonate-und-mails
 - PDF ausgeschlossen: https://www.bbs-lingen-tg.de/wp-content/uploads/2022/03/2021.11.15_ARAB_Schutzmanahmen_RHP_9.0_Schulen_A3_Ef.pdf
 - PDF ausgeschlossen: https://www.bbs-lingen-tg.de/wp-content/uploads/2022/03/2021.11.15_BULG_Schutzmanahmen_RHP_9.0_Schulen_A3_Ef_BG.pdf
 - PDF ausgeschlossen: https://www.bbs-lingen-tg.de/wp-content/uploads/2022/03/2021.11.15_ENG_Schutzmanahmen_RHP_9.0_Schulen_A3_Ef_BG.pdf

@@ -27,6 +27,25 @@
 - [x] 45 Testfragen live (inkl. EN/UK/AR/TR, Grenzfälle) → `tests/TESTBERICHT.md`: 45/45
 - [ ] 👤 liest 10–15 Antworten gegen
 
+## ⏳ Optimierung 20./21.12.2026 – „fachlich richtig + hilfsbereiter Gesprächspartner“ (Ziel von Andre)
+
+Bestandsaufnahme (Audit gegen die echte Website) → Lücken → Maßnahmen:
+
+**A. Wissensbasis (was Tegel gar nicht wissen konnte)**
+- [ ] A1 Kategorie `_unsichtbar` ist NICHT intern, sondern „nicht im News-Strom“: dort liegen alle Berufsfachschulen (BFS Bau/Chemie/Elektro/Holz/Metall/Fahrzeug),
+      IT-Berufe (IT-Systemelektroniker, Kaufleute), „Einschulung und Berufsschultage“, Jugendticket, DKS 360° → aufnehmen (ohne Corona-Altlasten/Dubletten)
+- [ ] A2 16 Beiträge bestehen nur aus Bildern (Plakate/Einladungen), 6 PDFs sind Scans → Texterkennung (OCR)
+- [ ] A3 Anmeldeportal (Vollzeit bewerben / Berufsschule anmelden / Betriebe) und wichtige Links (WebUntis-Ausbilderzugang, IServ, Schulbroschüre) fehlen
+- [ ] A4 Wegweiser „Welche Schulform passt?“: Übersicht mit Aufnahmevoraussetzungen + Abschluss je Schulform (aus den Seiten erzeugt)
+
+**B. Antworten (richtig, natürlich, hilfreich)**
+- [ ] B1 Zahlendreher (Tischler): zusammenhängende Abschnitte statt Schnipsel an die KI, Modell mit „Nachdenken“, Zahlen-Selbstkontrolle
+- [ ] B2 Folgefragen/Gesprächsfluss: Suche berücksichtigt den Verlauf besser („dafür“, „dort“, Antworten auf Rückfragen)
+- [ ] B3 Prompt verschlanken (Token-Limit 8.000/Min. bei Groq → kürzerer Prompt = mehr Antworten pro Minute)
+
+**C. Nachweis**
+- [ ] C1 Testkatalog erweitern (neue Inhalte, Mehrfach-Dialoge, Zahlen) und live laufen lassen → `tests/TESTBERICHT.md`
+
 ## Schritt 3b – Antwortqualität laufend (🤖)
 - [ ] Zahlendreher beobachten (z. B. Tischler: 1 Jahr BFS + 2 Jahre Betrieb) → beim nächsten Testlauf (49 Fragen) prüfen
 

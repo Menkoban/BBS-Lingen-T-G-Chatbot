@@ -28,9 +28,11 @@ export const PROVIDERS = {
     // Qwen zuerst: Im Faktencheck von 100 Antworten war Qwen 3.8 genauer (5 von 40 fehlerhaft) als gpt-oss-120b
     // (18 von 58 – schmückte v. a. Schlussschritte aus). Das kleine gpt-oss-20b steht als „groq-lite“ weiter hinten.
     models: ['qwen/qwen3.8-27b', 'openai/gpt-oss-120b'],
+    maxTokens: 3000, // Denk-Token zählen mit – genug Platz lassen, damit die Antwort nicht abgeschnitten wird
     modelExtra: {
       'openai/gpt-oss-120b': { reasoning_effort: 'medium', include_reasoning: false },
-      'qwen/qwen3.8-27b': { reasoning_effort: 'none' },
+      // 12/2026: „erst nachdenken“ (Richtigkeit vor Tempo, 5–10 s sind ok) – Denkschritte bleiben verborgen
+      'qwen/qwen3.8-27b': { reasoning_effort: 'default', reasoning_format: 'hidden' },
     },
   },
   'groq-lite': {
@@ -278,7 +280,7 @@ async function readSSE(body, onPiece, idleMs = 20000) {
 }
 
 async function callOpenAICompatible(p, model, key, messages, { timeoutMs, maxTokens, doFetch, models, onToken, url = p.url }) {
-  const extra = { ...(p.extra || {}), ...(p.modelExtra?.[model] || {}) };
+  const extra = { ...(p.extra || {}), ...(p.modelExtra?.[model] || {}), ...(opts.extraOverride?.[model] || {}) };
   const ctrl = new AbortController();
   let timer;
   // Zeitlimit auch für Transporte ohne AbortSignal (z. B. native HTTP-Anfragen in der App)

@@ -12,7 +12,10 @@
     "mensa_url": "http://s474939800.website-start.de/speiseplan/",
     "instagram": "https://www.instagram.com/bbs_lingen_tg/",
     "tiktok": "https://www.tiktok.com/@bbs.lingen.tg",
-    "server": "https://tegel.bbs-lingen-tg.workers.dev"
+    "server": "https://tegel.bbs-lingen-tg.workers.dev",
+    "webuntis_ausbilder_url": "https://www.bbs-lingen-tg.de/ausbilder/",
+    "iserv_url": "https://bbs-lingen-tg.eu",
+    "broschuere_url": "https://www.unserebroschuere.de/BBS_Lingen_Technik_und_Gestaltung/WebView/"
   },
   "bot": {
     "name": "Tegel",
@@ -44,7 +47,6 @@
     "user_agent": "BBS-Lingen-TG-Chatbot-Crawler/1.0 (+Wissensbasis fuer Schul-Chatbot)",
     "beitraege_ab": "2022-01-01",
     "kategorien_ausschliessen": [
-      "_unsichtbar",
       "corona"
     ],
     "zeitlose_kategorien_hinweis": "Beiträge in Bildungsgang-Kategorien (tz-*, vz-*, weiterbildung) sind die Inhalte der Bildungsangebot-Seiten und bleiben unabhängig vom Datum erhalten.",
@@ -171,6 +173,47 @@
       [
         "anmeld|aufnahme",
         "02_anmeldung_beratung"
+      ]
+    ],
+    "versteckte_kategorie": {
+      "_hinweis": "Kategorie „_unsichtbar“: Entscheidung von Andre (18.12.2026): bleibt draußen. Audit 20.12.: dort liegen öffentlich erreichbare, aktuelle Inhalte (Berufsfachschulen, IT-Berufe, Berufsschultage, Jugendticket). Mit \"aufnehmen\": true werden sie übernommen (ohne Corona-Altlasten, „-alt“-Dubletten, leere Beiträge) – erst nach Freigabe durch Andre einschalten.",
+      "name": "_unsichtbar",
+      "ausschliessen_titel": "corona|szenario [abc]|masken|testung|impf|wechselunterricht|schichtbetrieb|unterricht (ab|bis|nach) |kultusminister|keine telefonate|fällt aus|nachruf|instagram-feed",
+      "ausschliessen_slug": "-alt(-\\d+)?$|^unterrichtsbeginn|^unterricht_ab",
+      "aufnehmen": false
+    },
+    "slug_ordner": [
+      [
+        "^vz-bf",
+        "04_vollzeit/bfs"
+      ],
+      [
+        "^bes-allgemeines",
+        "04_vollzeit/bes"
+      ],
+      [
+        "^(tz-it|it-system|kaufmann-frau)",
+        "03_teilzeit_berufsschule/it_berufe"
+      ],
+      [
+        "^berufsschultage",
+        "02_anmeldung_beratung"
+      ],
+      [
+        "jugendticket",
+        "07_service"
+      ],
+      [
+        "^sprechtag",
+        "07_service"
+      ],
+      [
+        "^(dks360|unterrichttools|vielfalt|auszeichnung)",
+        "01_schule"
+      ],
+      [
+        "^pruefungsfaecher",
+        "04_vollzeit"
       ]
     ]
   }

@@ -1,5 +1,5 @@
 ---
-titel: "<b><u>IServ-Passwort</u></b></strong> der Schüler*innen zurück setzen"
+titel: "IServ-Passwort der Schüler*innen zurück setzen"
 quelle: "https://www.bbs-lingen-tg.de/iserv-passwort-resetten/"
 typ: "Webseite"
 kategorie: "07_service"
@@ -7,7 +7,7 @@ stand: "2020-04-16"
 bildungsgang: "e-learning"
 ---
 
-# <b><u>IServ-Passwort</u></b></strong> der Schüler*innen zurück setzen
+# IServ-Passwort der Schüler*innen zurück setzen
 
 Wie setzt man das IServ-Passwort der Schüler\*innen zurück?
 

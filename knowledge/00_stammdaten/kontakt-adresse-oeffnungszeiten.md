@@ -3,7 +3,7 @@ titel: "Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – 
 quelle: "https://www.bbs-lingen-tg.de/"
 typ: "Webseite"
 kategorie: "00_stammdaten"
-stand: "2026-12-18"
+stand: "2026-12-20"
 ---
 
 # Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – Technik und Gestaltung
@@ -28,3 +28,6 @@ Montag – Donnerstag:
 - Instagram: https://www.instagram.com/bbs_lingen_tg/
 - TikTok: https://www.tiktok.com/@bbs.lingen.tg
 - Datenschutz: https://www.bbs-lingen-tg.de/datenschutz/
+- IServ (Schulserver, E-Mail, Aufgaben): https://bbs-lingen-tg.eu
+- WebUntis-Zugang für Ausbildungsbetriebe (Stundenplan/Fehlzeiten der Auszubildenden): https://www.bbs-lingen-tg.de/ausbilder/
+- Schulbroschüre / Schulportfolio (online blättern): https://www.unserebroschuere.de/BBS_Lingen_Technik_und_Gestaltung/WebView/

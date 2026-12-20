@@ -107,6 +107,7 @@ export function tableToMd(tableHtml) {
     }).join('\n');
   }
   return rows.slice(1)
+    .filter((r) => r.some((v) => v && !/^[–—-]$/.test(v))) // Trennzeilen ohne Inhalt weglassen
     .map((r) => first.map((h, j) => `${h}: ${r[j] && r[j] !== '' ? r[j] : '–'}`).join(' · '))
     .map((l) => `- ${l}`).join('\n');
 }
@@ -244,31 +245,117 @@ export function docKey(url) {
 }
 
 // ---------------------------------------------------------------------------
+/** Texterkennung (OCR) für Bilder und gescannte PDFs – nur wenn `tesseract` installiert ist (im GitHub-Ablauf: ja). */
+let hasOcr;
+function ocrAvailable() {
+  if (hasOcr === undefined) { try { execFileSync('tesseract', ['--version'], { stdio: 'ignore' }); hasOcr = true; } catch { hasOcr = false; } }
+  return hasOcr;
+}
+/** Erkannten Text säubern; null, wenn zu wenig sinnvoller Text (Fotos ohne Schrift, Logos). */
+export function cleanOcr(raw) {
+  const lines = String(raw).split('\n').map((l) => l.replace(/[|_~^°»«]+/g, ' ').replace(/\s+/g, ' ').trim())
+    // Zeilen behalten, die überwiegend aus Buchstaben/Ziffern bestehen und mind. ein „echtes“ Wort enthalten
+    .filter((l) => l.length >= 3 && /[a-zäöüß]{3,}/i.test(l) && (l.match(/[a-zäöüß0-9]/gi) || []).length / l.length > 0.6);
+  const text = lines.join('\n');
+  const words = text.match(/[a-zäöüß]{4,}/gi) || [];
+  return words.length >= 25 ? text : null;
+}
+async function ocrFile(file) {
+  try { return execFileSync('tesseract', [file, '-', '-l', 'deu', '--psm', '3'], { maxBuffer: 20e6, stdio: ['ignore', 'pipe', 'ignore'] }).toString(); } catch { return ''; }
+}
+async function ocrImageUrl(url, key) {
+  const dir = path.join(CACHE, 'ocr');
+  await mkdir(dir, { recursive: true });
+  const txt = path.join(dir, `${key}.txt`);
+  if (existsSync(txt)) return readFile(txt, 'utf8');
+  const img = path.join(dir, `${key}${path.extname(url.split('?')[0]) || '.jpg'}`);
+  await writeFile(img, await get(url, 'buffer'));
+  const out = await ocrFile(img);
+  await writeFile(txt, out);
+  return out;
+}
+async function ocrPdf(local, key) {
+  const dir = path.join(CACHE, 'ocr');
+  await mkdir(dir, { recursive: true });
+  const txt = path.join(dir, `pdf-${key}.txt`);
+  if (existsSync(txt)) return readFile(txt, 'utf8');
+  const base = path.join(dir, `pdf-${key}`);
+  try { execFileSync('pdftoppm', ['-r', '170', '-png', '-f', '1', '-l', '6', local, base], { stdio: 'ignore' }); } catch { return ''; }
+  let out = '';
+  for (const f of (await readdir(dir)).filter((x) => x.startsWith(`pdf-${key}-`) && x.endsWith('.png')).sort()) {
+    out += `${await ocrFile(path.join(dir, f))}\n\f`;
+    await rm(path.join(dir, f));
+  }
+  await writeFile(txt, out);
+  return out;
+}
+const OCR_NOTE = '> Hinweis: Dieser Text wurde automatisch aus einem Bild/Scan erkannt. Einzelne Angaben (v. a. Zahlen, Uhrzeiten, Namen) können Lesefehler enthalten – im Zweifel das Original ansehen.';
+
 async function crawlPosts(stats, linkedPdfs) {
   const cats = await get(`${SITE}/wp-json/wp/v2/categories?per_page=100&_fields=id,slug`);
   const slugOf = Object.fromEntries(cats.map((c) => [c.id, c.slug]));
-  const fields = '_fields=id,slug,link,title,content,date,modified,categories';
+  const fields = '_fields=id,slug,link,title,content,date,modified,categories,featured_media';
   const posts = [];
   for (let page = 1; ; page++) {
     const batch = await get(`${SITE}/wp-json/wp/v2/posts?per_page=100&page=${page}&${fields}`).catch(() => []);
     posts.push(...batch);
     if (!batch.length) break; // WordPress liefert manchmal < 100 pro Seite (gefilterte Anhänge) – erst bei leerer Seite aufhören
   }
+  const HID = CC.versteckte_kategorie || {};
+  const hidTitle = HID.ausschliessen_titel ? new RegExp(HID.ausschliessen_titel, 'i') : null;
+  const hidSlug = HID.ausschliessen_slug ? new RegExp(HID.ausschliessen_slug, 'i') : null;
+  const slugFolder = (slug) => (CC.slug_ordner || []).find(([re]) => new RegExp(re, 'i').test(slug))?.[1];
+  const titleOf = (p) => decode(p.title.rendered.replace(/<[^>]+>/g, ' ')).replace(/\u00AD/g, '').replace(/\s+/g, ' ').trim();
+  // Neueste zuerst: bei gleichem Titel in der versteckten Kategorie (z. B. zwei Fassungen „IT-Berufe“) gewinnt die neuere
+  posts.sort((a, b) => b.date.localeCompare(a.date));
+  const hiddenTitles = new Set();
   for (const p of posts) {
     const slugs = p.categories.map((id) => slugOf[id]).filter(Boolean);
     if (slugs.some((s) => CC.kategorien_ausschliessen.includes(s))) { stats.skipped.push(`Kategorie ausgeschlossen: ${p.slug}`); continue; }
-    const timeless = isTimeless(slugs);
+    const title = titleOf(p);
+    // Arbeitskopien der Redaktion („Kopie von – Löschen nach …“) gehören nicht in die Wissensbasis
+    if (/kopie von|löschen nach/i.test(title)) { stats.skipped.push(`Arbeitskopie: ${p.slug}`); continue; }
+    const hidden = slugs.includes(HID.name);
+    const mapped = slugFolder(p.slug);
+    if (hidden && !HID.aufnehmen) { stats.hidden++; continue; } // Entscheidung: versteckte Kategorie bleibt draußen
+    if (hidden) {
+      if ((hidTitle && hidTitle.test(title)) || (hidSlug && hidSlug.test(p.slug))) { stats.skipped.push(`Versteckt + Altlast: ${p.slug}`); continue; }
+      if (hiddenTitles.has(title.toLowerCase())) { stats.skipped.push(`Versteckt, ältere Fassung: ${p.slug}`); continue; }
+      hiddenTitles.add(title.toLowerCase());
+    }
+    const visible = slugs.filter((s) => s !== HID.name);
+    const timeless = isTimeless(visible) || !!mapped;
     if (!timeless && p.date < SINCE) { stats.old++; continue; }
-    const body = htmlToMd(p.content.rendered.replace(/\[\/?[a-z_]+[^\]]*\]/g, ''));
-    if (body.length < 40) { stats.skipped.push(`Beitrag ohne Inhalt: ${p.slug}`); continue; }
+    let body = htmlToMd(p.content.rendered.replace(/\[\/?[a-z_]+[^\]]*\]/g, ''));
     pdfLinks(p.content.rendered).forEach((u) => linkedPdfs.add(u));
-    const folder = folderFor(slugs, p.slug);
+    // Beiträge, die (fast) nur aus Bildern bestehen (Plakate, Einladungen): Text per OCR aus den Bildern lesen
+    if (body.replace(/\(Bild:[^)]*\)/g, '').trim().length < 80) {
+      const imgs = [...p.content.rendered.matchAll(/<img[^>]+src="([^"]+\/wp-content\/uploads\/[^"]+\.(?:jpe?g|png))"/gi)].map((m) => decode(m[1]))
+        // Originalgröße statt Vorschaubild (…-300x200.jpg → ….jpg)
+        .map((u) => u.replace(/-\d{2,4}x\d{2,4}(\.\w+)$/, '$1'));
+      // Viele Ankündigungen bestehen nur aus dem Beitragsbild (Plakat) → dieses lesen
+      if (!imgs.length && p.featured_media && ocrAvailable() && p.date >= SINCE) {
+        try {
+          const media = await get(`${SITE}/wp-json/wp/v2/media/${p.featured_media}?_fields=source_url,mime_type,alt_text`);
+          if (/^image\//.test(media.mime_type || '')) imgs.push(media.source_url);
+        } catch { /* kein Beitragsbild abrufbar */ }
+      }
+      let ocr = '';
+      if (imgs.length && ocrAvailable() && p.date >= SINCE) {
+        for (const [i, u] of [...new Set(imgs)].slice(0, 4).entries()) {
+          try { const t = cleanOcr(await ocrImageUrl(u, `${p.id}-${i}`)); if (t) ocr += `${t}\n\n`; } catch { /* Bild nicht ladbar */ }
+        }
+      }
+      if (ocr) { body = `${body}\n\n${OCR_NOTE}\n\n${ocr}`.trim(); stats.ocrPosts++; }
+      else if (body.length < 40) { stats.skipped.push(`Beitrag ohne Inhalt${imgs.length && !ocrAvailable() ? ' (nur Bilder, OCR nicht installiert)' : ''}: ${p.slug}`); continue; }
+    }
+    const folder = mapped || folderFor(visible, p.slug);
     const name = folder.startsWith('08_') ? `${p.date.slice(0, 10)}_${p.slug}`.slice(0, 90) : p.slug.slice(0, 80);
     await save(folder, name, {
-      titel: decode(p.title.rendered).replace(/\s+/g, ' ').trim(), quelle: p.link,
+      titel: title, quelle: p.link,
       typ: folder.startsWith('08_') ? 'Aktuelles (Beitrag)' : 'Webseite', kategorie: folder,
       // Zeitlose Bildungsgang-Beiträge: letztes Änderungsdatum zählt, Neuigkeiten: Veröffentlichungsdatum
-      stand: (timeless ? p.modified : p.date).slice(0, 10), bildungsgang: slugs.filter((s) => s !== 'aktuelles').join(','),
+      stand: (timeless ? p.modified : p.date).slice(0, 10), bildungsgang: visible.filter((s) => s !== 'aktuelles').join(','),
     }, body);
     stats.posts++;
   }
@@ -307,7 +394,26 @@ async function crawlStammdaten(stats, homeHtml) {
     `- Instagram: ${s.instagram}`,
     `- TikTok: ${s.tiktok}`,
     `- Datenschutz: ${s.datenschutz_url}`,
+    ...(s.iserv_url ? [`- IServ (Schulserver, E-Mail, Aufgaben): ${s.iserv_url}`] : []),
+    ...(s.webuntis_ausbilder_url ? [`- WebUntis-Zugang für Ausbildungsbetriebe (Stundenplan/Fehlzeiten der Auszubildenden): ${s.webuntis_ausbilder_url}`] : []),
+    ...(s.broschuere_url ? [`- Schulbroschüre / Schulportfolio (online blättern): ${s.broschuere_url}`] : []),
   ].join('\n');
+  // Anmeldeportal: Text der Startseite übernehmen (erklärt die drei Wege: Vollzeit, Berufsschule, Betriebe)
+  try {
+    const portal = await get(s.anmeldung_url, 'text');
+    const text = decode(portal.replace(/<(script|style|nav)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, ' ').replace(/<[^>]+>/g, '\n'))
+      .split('\n').map((l) => l.trim()).filter(Boolean);
+    const from = text.findIndex((l) => /Online-Bewerbungssystem/i.test(l));
+    const to = text.findIndex((l) => /Copyright/i.test(l));
+    const lines = text.slice(from >= 0 ? from : 0, to > 0 ? to : undefined).filter((l) => l.length > 3);
+    if (lines.join(' ').length > 200) {
+      await save('02_anmeldung_beratung', 'online-anmeldung-portal', {
+        titel: 'Online-Anmeldung: So funktioniert das Anmeldeportal (Vollzeit bewerben, Berufsschule anmelden, Betriebe)',
+        quelle: s.anmeldung_url, typ: 'Webseite', kategorie: '02_anmeldung_beratung', stand: new Date().toISOString().slice(0, 10),
+      }, `Die Anmeldung an der ${s.name} läuft online über das Anmeldeportal: ${s.anmeldung_url}\n\n${lines.join('\n')}`);
+      stats.pages++;
+    }
+  } catch (err) { stats.skipped.push(`Anmeldeportal nicht lesbar (${err.message})`); }
   await save('00_stammdaten', 'kontakt-adresse-oeffnungszeiten', {
     titel: `Kontakt, Adresse, Öffnungszeiten und wichtige Links – ${s.name}`, quelle: `${SITE}/`,
     typ: 'Webseite', kategorie: '00_stammdaten', stand: new Date().toISOString().slice(0, 10),
@@ -356,8 +462,13 @@ async function crawlPdfs(stats, linkedPdfs) {
     try {
       if (!existsSync(local)) await writeFile(local, await get(url, 'buffer'));
       const raw = execFileSync('pdftotext', ['-enc', 'UTF-8', local, '-'], { maxBuffer: 50e6 }).toString();
-      const text = cleanPdfText(raw);
-      if (text.length < 150) { stats.noText.push(url); return; }
+      let text = cleanPdfText(raw);
+      if (text.length < 150) {
+        // Gescanntes PDF: Texterkennung (nur neuere Dokumente, max. 6 Seiten)
+        const t = ocrAvailable() && m.date >= SINCE ? cleanOcr(await ocrPdf(local, m.id)) : null;
+        if (!t) { stats.noText.push(url); return; }
+        text = `${OCR_NOTE}\n\n${t}`; stats.ocrPdfs++;
+      }
       const hash = createHash('sha1').update(text).digest('hex');
       if (seen.has(hash)) { stats.skipped.push(`PDF-Duplikat: ${url}`); return; }
       seen.add(hash);
@@ -413,7 +524,7 @@ if (process.env.CRAWL_LIB !== '1') await main();
 
 async function main() {
   const onlyInsta = process.argv.includes('--nur-instagram');
-  const stats = { pages: 0, posts: 0, old: 0, pdfs: 0, pdfTotal: 0, pdfOld: 0, insta: 0, instaNew: 0, instaRemoved: 0,
+  const stats = { hidden: 0, ocrPosts: 0, ocrPdfs: 0, pages: 0, posts: 0, old: 0, pdfs: 0, pdfTotal: 0, pdfOld: 0, insta: 0, instaNew: 0, instaRemoved: 0,
     noText: [], skipped: [] };
   const homeHtml = await get(`${SITE}/`, 'text');
 
@@ -471,7 +582,9 @@ async function main() {
     `| Beiträge vor ${SINCE} (weggelassen, Neuigkeiten) | ${stats.old} |`,
     `| PDF-Dokumente (aufgenommen, neueste Fassung) | ${stats.pdfs} |`,
     `| PDFs in der Mediathek gesamt / alt & nicht mehr verlinkt | ${stats.pdfTotal} / ${stats.pdfOld} |`,
-    `| PDFs ohne Text (Scan – ggf. OCR nötig) | ${stats.noText.length} |`,
+    `| PDFs ohne Text (auch nach Texterkennung) | ${stats.noText.length} |`,
+    `| Beiträge der versteckten Kategorie (nicht aufgenommen) | ${stats.hidden} |`,
+    `| Per Texterkennung (OCR) gelesen: Bild-Beiträge / Scan-PDFs | ${stats.ocrPosts} / ${stats.ocrPdfs} |`,
     `| Instagram-Beiträge im Feed / neu | ${stats.insta} / ${stats.instaNew} |`,
     ...(warnings.length ? [``, `## ⚠ Warnungen`, ``, ...warnings.map((w) => `- ${w}`)] : []),
     ``, `## PDFs ohne Text (${stats.noText.length})`, ``, ...stats.noText.sort().map((s) => `- ${s}`),

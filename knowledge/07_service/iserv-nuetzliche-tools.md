@@ -1,5 +1,5 @@
 ---
-titel: "Nützliche <b><u>IServ-Tools</u></b></strong> für Unterricht kurz erklärt im PDF-Doc by K.L.."
+titel: "Nützliche IServ-Tools für Unterricht kurz erklärt im PDF-Doc by K.L.."
 quelle: "https://www.bbs-lingen-tg.de/iserv-nuetzliche-tools/"
 typ: "Webseite"
 kategorie: "07_service"
@@ -7,7 +7,7 @@ stand: "2020-08-26"
 bildungsgang: "e-learning"
 ---
 
-# Nützliche <b><u>IServ-Tools</u></b></strong> für Unterricht kurz erklärt im PDF-Doc by K.L..
+# Nützliche IServ-Tools für Unterricht kurz erklärt im PDF-Doc by K.L..
 
 Die folgenden PDFs erläutern den Umgang mit den aufgelisteten IServ-Werkzeugen insbesondere aus Schülersicht.
 

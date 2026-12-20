@@ -23,10 +23,6 @@ Diese Vollzeit-Schulformen bietet die BBS Lingen – Technik und Gestaltung an (
 
 - BFEM – Berufsfachschule Mechatronik (https://www.bbs-lingen-tg.de/vz-bfem/)
 - BFK – Berufsfachschule Körperpflege (https://www.bbs-lingen-tg.de/vz-bfk/)
-
-## BFS dual – Berufsfachschule dual
-
-
 - Berufsfachschule dual (https://www.bbs-lingen-tg.de/vz-bfsdual-2/)
 
 ## BG – Berufliches Gymnasium Technik

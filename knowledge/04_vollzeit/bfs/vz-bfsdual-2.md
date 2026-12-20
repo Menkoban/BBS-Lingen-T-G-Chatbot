@@ -2,7 +2,7 @@
 titel: "Berufsfachschule dual"
 quelle: "https://www.bbs-lingen-tg.de/vz-bfsdual-2/"
 typ: "Webseite"
-kategorie: "04_vollzeit/bfs_dual"
+kategorie: "04_vollzeit/bfs"
 stand: "2026-03-29"
 bildungsgang: "vz-bfsdual"
 ---

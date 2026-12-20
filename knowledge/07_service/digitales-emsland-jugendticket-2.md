@@ -1,8 +1,8 @@
 ---
 titel: "Digitales Emsland-Jugendticket – Aktuelles"
 quelle: "https://www.bbs-lingen-tg.de/digitales-emsland-jugendticket-2/"
-typ: "Aktuelles (Beitrag)"
-kategorie: "08_aktuelles"
+typ: "Webseite"
+kategorie: "07_service"
 stand: "2025-09-09"
 bildungsgang: ""
 ---
