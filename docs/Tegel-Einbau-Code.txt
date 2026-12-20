@@ -1,0 +1,13 @@
+Tegel – Code zum Einbau in www.bbs-lingen-tg.de
+===============================================
+
+Bequemer mit Kopier-Knopf: https://tegel.bbs-lingen-tg.workers.dev/einbau.html
+
+VARIANTE A – Plugin "WPCode" (HTML-Snippet, Position: Website-weiter Footer):
+
+<script src="https://tegel.bbs-lingen-tg.workers.dev/widget.js" data-api="https://tegel.bbs-lingen-tg.workers.dev/api/chat" defer></script>
+
+
+VARIANTE B – BeTheme, Feld für JavaScript (Theme Options -> Custom CSS & JS):
+
+(function(){var s=document.createElement('script');s.src='https://tegel.bbs-lingen-tg.workers.dev/widget.js';s.defer=true;s.dataset.api='https://tegel.bbs-lingen-tg.workers.dev/api/chat';document.body.appendChild(s);})();

@@ -63,7 +63,7 @@ Gratis ca. **300–400 KI-Antworten pro Tag** (live: …/api/kontingent), danach
 Details, Verbrauch ansehen und Erweiterung (z. B. einmalig 10 $ bei OpenRouter → 1.000/Tag): **[KONTINGENT.md](KONTINGENT.md)**
 
 ## 5. Einbau in die Schul-Website
-Die fertige Anleitung für die Website-Betreuung: **[EINBAU-ANLEITUNG.md](EINBAU-ANLEITUNG.md)** (auch als PDF:
+Die fertige Anleitung für die Website-Betreuung: **https://tegel.bbs-lingen-tg.workers.dev/einbau.html** (mit „Code kopieren“-Knöpfen) bzw. **[EINBAU-ANLEITUNG.md](EINBAU-ANLEITUNG.md)**, Code als Textdatei: `docs/Tegel-Einbau-Code.txt` (auch als PDF:
 `docs/Tegel-Einbau-Anleitung.pdf`) + **[DATENSCHUTZ-BAUSTEIN.md](DATENSCHUTZ-BAUSTEIN.md)**.
 Vor dem Versenden: Datenschutz mit der Schulleitung/dem Datenschutzbeauftragten abstimmen.
 

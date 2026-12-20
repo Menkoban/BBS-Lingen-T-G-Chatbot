@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tegel einbauen – Anleitung für die Website-Betreuung</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='.35' y2='1'%3E%3Cstop offset='0' stop-color='%231874b8'/%3E%3Cstop offset='1' stop-color='%2386bd4b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='24' cy='24' r='24' fill='url(%23g)'/%3E%3Cpath d='M22 10c1 6.5 4.5 10 11 11-6.5 1-10 4.5-11 11-1-6.5-4.5-10-11-11 6.5-1 10-4.5 11-11z' fill='%23fff'/%3E%3C/svg%3E">
+  <style>
+    :root { --b: #1874b8; --d: #0f4c85; --g: #86bd4b; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f2f5f9; color: #222; font: 16px/1.6 "Segoe UI", system-ui, Roboto, Arial, sans-serif; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 60px; }
+    header { display: flex; gap: 14px; align-items: center; margin-bottom: 8px; }
+    header svg { width: 46px; height: 46px; flex: none; }
+    h1 { margin: 0; color: var(--d); font-size: 26px; line-height: 1.2; }
+    .sub { color: #555; margin: 4px 0 24px; }
+    .card { background: #fff; border-radius: 14px; padding: 20px 24px; margin: 16px 0; box-shadow: 0 2px 10px rgba(0,0,0,.05); }
+    h2 { color: var(--b); font-size: 20px; margin: 0 0 10px; }
+    ol, ul { padding-left: 22px; } li { margin: 6px 0; }
+    .code { position: relative; margin: 12px 0; }
+    .code textarea { width: 100%; font: 14px/1.5 Consolas, "Courier New", monospace; background: #0f2338; color: #e8f1fa;
+      border: 0; border-radius: 10px; padding: 14px 16px; resize: none; overflow: hidden; }
+    .copy { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; border: 0; border-radius: 22px; padding: 10px 18px;
+      background: var(--b); color: #fff; font: 600 15px "Segoe UI", system-ui, sans-serif; cursor: pointer; }
+    .copy:hover { background: var(--d); } .copy.ok { background: #3f9a2e; }
+    .hint { font-size: 14px; color: #555; }
+    .tag { display: inline-block; background: #eaf3fb; color: var(--d); border-radius: 12px; padding: 1px 10px; font-size: 13px; font-weight: 600; }
+    a { color: var(--b); }
+    .note { border-left: 4px solid var(--g); background: #f3f9ee; padding: 10px 14px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#1874b8"/><stop offset="1" stop-color="#86bd4b"/></linearGradient></defs><circle cx="24" cy="24" r="24" fill="url(#g)"/><path d="M22 10c1 6.5 4.5 10 11 11-6.5 1-10 4.5-11 11-1-6.5-4.5-10-11-11 6.5-1 10-4.5 11-11z" fill="#fff"/></svg>
+    <div><h1>Chat-Assistent „Tegel“ einbauen</h1></div>
+  </header>
+  <p class="sub">Anleitung für die Website-Betreuung von www.bbs-lingen-tg.de · Dauer ca. 5 Minuten · Ansprechpartner: Andre Menke</p>
+
+  <div class="card">
+    <h2>Worum geht es?</h2>
+    <p>Unten rechts auf der Website erscheint ein rundes Symbol. Ein Klick öffnet ein kleines Chatfenster <b>über der Seite</b>,
+      das Fragen zu Ausbildungsberufen, Schulformen, Anmeldung usw. beantwortet – mit Quellen von unserer Website und in der
+      Sprache der Frage. <a href="vorschau.html" target="_blank">So sieht es aus (Vorschau)</a>.</p>
+    <ul>
+      <li>Eingebaut wird <b>eine Code-Zeile</b> im Footer – keine Änderung an Theme, Inhalten oder Datenbank.</li>
+      <li>Keine Cookies, kein Tracking, Chats werden nicht gespeichert. Das Fenster verändert die Gestaltung der Seite nicht.</li>
+      <li>Danach ist <b>keine Wartung</b> nötig – Updates passieren auf dem Tegel-Server.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Variante A – mit dem Plugin „WPCode“ <span class="tag">empfohlen</span></h2>
+    <ol>
+      <li>WordPress → <b>Plugins → Installieren</b> → „<b>WPCode</b>“ suchen → <b>Installieren</b> → <b>Aktivieren</b>.
+        <span class="hint">(Ist schon ein Plugin für „Code-Snippets / Header &amp; Footer“ vorhanden, kann auch das genutzt werden.)</span></li>
+      <li><b>Code Snippets → + Snippet hinzufügen → Eigenen Code hinzufügen</b> → Code-Typ <b>„HTML-Snippet“</b>.</li>
+      <li>Titel: <code>Chat-Assistent Tegel</code></li>
+      <li>Diesen Code einfügen:
+        <div class="code"><textarea id="c1" rows="2" readonly spellcheck="false">&lt;script src="https://tegel.bbs-lingen-tg.workers.dev/widget.js" data-api="https://tegel.bbs-lingen-tg.workers.dev/api/chat" defer&gt;&lt;/script&gt;</textarea>
+          <button class="copy" data-target="c1">📋 Code kopieren</button></div></li>
+      <li>Bei <b>Einfügen</b>: <b>Automatisch einfügen</b> → Position <b>„Website-weiter Footer“</b>.</li>
+      <li>Schalter oben auf <b>Aktiv</b> → <b>Snippet speichern</b>.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Variante B – ohne Plugin (Theme „BeTheme“)</h2>
+    <ol>
+      <li><b>Betheme → Theme Options → Custom CSS &amp; JS</b> (je nach Version: <i>Global → Custom JS</i>).</li>
+      <li>In das Feld für <b>JavaScript</b> diesen Code einfügen:
+        <div class="code"><textarea id="c2" rows="3" readonly spellcheck="false">(function(){var s=document.createElement('script');s.src='https://tegel.bbs-lingen-tg.workers.dev/widget.js';s.defer=true;s.dataset.api='https://tegel.bbs-lingen-tg.workers.dev/api/chat';document.body.appendChild(s);})();</textarea>
+          <button class="copy" data-target="c2">📋 Code kopieren</button></div>
+        <span class="hint">Gibt es stattdessen ein Feld für <b>HTML im Footer</b>: dort den Code aus Variante A einfügen.</span></li>
+      <li><b>Speichern</b>.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Testen (2 Minuten)</h2>
+    <ol>
+      <li>www.bbs-lingen-tg.de im <b>privaten Browserfenster</b> öffnen → unten rechts erscheint das Tegel-Symbol.</li>
+      <li>Anklicken und fragen: „<b>Wann ist das Büro geöffnet?</b>“ → Antwort mit Quellen erscheint.</li>
+      <li>Auf dem Handy prüfen: Chat öffnet im Vollbild, ✕ schließt ihn.</li>
+      <li>Ist ein Cache-Plugin aktiv (WP Rocket, W3 Total Cache, LiteSpeed …): einmal <b>Cache leeren</b>.</li>
+    </ol>
+    <p class="note"><b>Kein Symbol zu sehen?</b> Snippet aktiv? Cache geleert? Fasst ein Plugin JavaScript zusammen oder verzögert es
+      („Delay/Defer JS“, „Combine JS“): <code>tegel.bbs-lingen-tg.workers.dev</code> dort als Ausnahme eintragen.</p>
+  </div>
+
+  <div class="card">
+    <h2>Entfernen &amp; Datenschutz</h2>
+    <p><b>Entfernen:</b> Snippet deaktivieren/löschen bzw. Code in BeTheme entfernen → speichern. Es bleiben keine Spuren.</p>
+    <p><b>Datenschutzerklärung:</b> Den Textbaustein von Andre Menke (nach Abstimmung mit der Schulleitung bzw. der/dem
+      Datenschutzbeauftragten) in die Datenschutzerklärung übernehmen.</p>
+  </div>
+</div>
+<script>
+  document.querySelectorAll('textarea').forEach((t) => { t.style.height = 'auto'; t.style.height = t.scrollHeight + 'px'; });
+  document.querySelectorAll('.copy').forEach((b) => b.addEventListener('click', async () => {
+    const t = document.getElementById(b.dataset.target);
+    try { await navigator.clipboard.writeText(t.value); } catch (_) { t.select(); document.execCommand('copy'); }
+    const old = b.textContent; b.textContent = '✓ Kopiert – jetzt in WordPress einfügen'; b.classList.add('ok');
+    setTimeout(() => { b.textContent = old; b.classList.remove('ok'); }, 2500);
+  }));
+  // Klick in den Code markiert alles (falls der Knopf nicht geht: dann Strg+C)
+  document.querySelectorAll('textarea').forEach((t) => t.addEventListener('focus', () => t.select()));
+</script>
+</body>
+</html>

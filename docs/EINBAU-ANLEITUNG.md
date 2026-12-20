@@ -2,6 +2,9 @@
 
 *Anleitung für die Betreuung der Schul-Website (WordPress) · Dauer: ca. 5 Minuten · Ansprechpartner: Andre Menke*
 
+> 📋 **Code mit einem Klick kopieren:** https://tegel.bbs-lingen-tg.workers.dev/einbau.html
+> (dieselbe Anleitung als Webseite mit „Code kopieren“-Knöpfen)
+
 ## Worum geht es?
 
 **Tegel** (**T**echnik · **G**estaltung · **L**ingen) ist ein KI-Chat-Assistent für unsere Website. Er beantwortet Fragen
@@ -36,7 +39,7 @@ von unserer eigenen Website und **in der Sprache der Frage** (Deutsch, Englisch,
 
    ```html
    <script src="https://tegel.bbs-lingen-tg.workers.dev/widget.js"
-           data-api="https://tegel.bbs-lingen-tg.workers.dev/api/chat" defer></script>
+     data-api="https://tegel.bbs-lingen-tg.workers.dev/api/chat" defer></script>
    ```
 
 6. Weiter unten bei **Einfügen**: **Automatisch einfügen** → Position **„Website-weiter Footer“**.
@@ -48,8 +51,13 @@ von unserer eigenen Website und **in der Sprache der Frage** (Deutsch, Englisch,
 2. Ins Feld für **JavaScript** (Footer) folgenden Code einfügen:
 
    ```js
-   (function(){var s=document.createElement('script');s.src='https://tegel.bbs-lingen-tg.workers.dev/widget.js';
-   s.defer=true;s.dataset.api='https://tegel.bbs-lingen-tg.workers.dev/api/chat';document.body.appendChild(s);})();
+   (function () {
+     var s = document.createElement('script');
+     s.src = 'https://tegel.bbs-lingen-tg.workers.dev/widget.js';
+     s.defer = true;
+     s.dataset.api = 'https://tegel.bbs-lingen-tg.workers.dev/api/chat';
+     document.body.appendChild(s);
+   })();
    ```
 
    *(Gibt es stattdessen ein Feld für HTML im Footer, dort die zwei Zeilen aus Variante A einfügen.)*

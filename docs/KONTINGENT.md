@@ -67,3 +67,23 @@ aus dem Speicher – das kostet **kein** Kontingent. Bei einer Schule sind viele
 **Empfehlung:** Für den Normalbetrieb reicht gratis. Vor der Anmeldephase **Option A** (einmalig, kein Abo).
 Wenn die Schule es dauerhaft und datenschutzfreundlich will: **Option B** (EU-Anbieter).
 Jede Option ist nur ein neuer Schlüssel bei GitHub (Secrets) + einmal „Server aktualisieren“ – am Code ändert sich nichts.
+
+## Was steckt hinter Option B (OVHcloud) – „praktisch unbegrenzt“?
+
+**OVHcloud** ist ein großer **französischer Cloud-Anbieter** (Rechenzentren in Frankreich/EU). Sein Dienst
+**„AI Endpoints“** stellt dieselben offenen KI-Modelle bereit wie die Gratis-Anbieter (z. B. gpt-oss-120b, Qwen, Llama) –
+aber als **bezahlter Dienst mit Rechnung**:
+
+- **Ohne Schlüssel** (so nutzt Tegel OVH heute als letzte Reserve): nur **2 Anfragen pro Minute** – kaum der Rede wert.
+- **Mit Schlüssel:** bis zu **400 Anfragen pro Minute**. Das erreicht eine Schule nie → deshalb „praktisch unbegrenzt“.
+  Es gibt **kein Tageslimit**; man zahlt **pro Nutzung** (pro verarbeitetem Text, „Token“).
+- **Kosten:** Bei ca. 300 Fragen am Tag etwa **5–8 € im Monat**, bei 50 Fragen am Tag entsprechend nur gut 1 €.
+  Man kann in der OVH-Konsole ein **Ausgabenlimit** setzen, damit es nie teurer wird als gewollt.
+- **Datenschutz:** EU-Anbieter, **kein Training** mit den Eingaben, Auftragsverarbeitungsvertrag (AVV) online abschließbar →
+  die sauberste Lösung für eine Schule mit minderjährigen Nutzer:innen.
+- **Einrichtung (ca. 15 Min.):** Konto bei ovhcloud.com → „Public Cloud“-Projekt anlegen (Zahlungsmittel nötig) →
+  *AI Endpoints* → API-Schlüssel erzeugen → bei GitHub als Secret **`OVH_AI_TOKEN`** speichern → Actions →
+  „Server aktualisieren“. Tegel nutzt OVH dann automatisch **als Erstes** (steht in der Kette schon an Platz 1),
+  Groq/Cloudflare/OpenRouter bleiben als Reserve.
+
+Kurz: **Gratis-Kette = begrenzte Tagesmengen, 0 €. OVH mit Schlüssel = keine Tagesgrenze, ein paar Euro im Monat, EU.**
