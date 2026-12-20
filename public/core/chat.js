@@ -53,6 +53,9 @@ const askedGuidance = (hist) => {
 /** Folgefrage, die ohne den Verlauf nicht verständlich ist („und was brauche ich dafür?“) */
 const FOLLOWUP_RE = /^(und|aber|oder|auch|ok(ay)?|ja|nein|genau|danke,? (und|aber))\b|\b(dafür|dazu|dort|davon|damit|darüber|dabei|dahin|daran|da(nn)? noch|diese[rsmn]?|der gleichen?|die gleichen?|das gleiche|dasselbe|er|sie|es)\b/i;
 
+const ALL_JOBS_RE = /(welche|was für|alle)\s+(\w+\s+)?(ausbildungs)?berufe|ausbildungsberufe (gibt|habt|bietet)|welche ausbildungen|was kann (man|ich) (bei euch|hier|an der bbs)[^?]*(lernen|machen)/i;
+const FIELD_RE = /elektr|metall|holz|bau|chemi|farb|maler|lack|fahrzeug|kfz|auto|it-|\bit\b|informat|friseur|körper|kosmet|mechatron|tischler|maurer|zimmer/i;
+
 /** Benachbarte Abschnitte desselben Dokuments zu einem zusammenhängenden Text verbinden (gegen zerrissene Angaben). */
 export function mergeAdjacent(hits) {
   const out = [];
@@ -90,6 +93,11 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000 } = {}) {
     const overview = index.docChunks('04_vollzeit/uebersicht.md').slice(0, 1);
     const rest = hits.filter((h) => !/04_vollzeit\/(wegweiser|uebersicht)\.md$/.test(h.doc.path)).slice(0, 4);
     if (guide.length) hits = [...guide, ...overview, ...rest];
+  }
+  // Allgemeine Frage nach allen Ausbildungsberufen (ohne bestimmtes Berufsfeld) → die komplette Berufe-Übersicht mitgeben
+  if (ALL_JOBS_RE.test(q) && !FIELD_RE.test(q) && index.docChunks) {
+    const all = index.docChunks('03_teilzeit_berufsschule/uebersicht.md');
+    if (all.length) hits = [...all, ...hits.filter((h) => !/03_teilzeit_berufsschule\/uebersicht\.md$/.test(h.doc.path)).slice(0, 3)];
   }
   hits = mergeAdjacent(hits);
   // Zeichen-Budget: lieber wenige vollständige Abschnitte als viele (Token-Grenze der Gratis-Modelle)

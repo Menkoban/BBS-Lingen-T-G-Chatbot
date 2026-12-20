@@ -571,5 +571,49 @@
   "erwartet": [
    "Jugendticket"
   ]
+ },
+ {
+  "id": "J01",
+  "frage": "welche elektoberufe gibt es",
+  "thema": "Tippfehler + Kompositum: Elektroberufe",
+  "erwartet": [
+   "Elektroniker",
+   "Mechatroniker"
+  ],
+  "verboten": [
+   "^(?!.*elektroniker).*fachinformatiker"
+  ]
+ },
+ {
+  "id": "J02",
+  "frage": "welche eletkro berufe gibt es",
+  "thema": "Tippfehler: Elektro Berufe",
+  "erwartet": [
+   "Elektroniker für Betriebstechnik|Elektroniker/-in für Betriebstechnik|Betriebstechnik",
+   "Mechatroniker"
+  ]
+ },
+ {
+  "id": "J03",
+  "frage": "Welche Ausbildungsberufe gibt es?",
+  "thema": "Alle Berufsfelder",
+  "erwartet": [
+   "Bau",
+   "Chemie",
+   "Elektro",
+   "Fahrzeug",
+   "Holz",
+   "Metall",
+   "Friseur|Körperpflege"
+  ]
+ },
+ {
+  "id": "J04",
+  "frage": "welche metallberufe gibt es",
+  "thema": "Kompositum: Metallberufe",
+  "erwartet": [
+   "Industriemechaniker",
+   "Zerspanungsmechaniker"
+  ]
  }
 ]
