@@ -205,6 +205,8 @@ export async function openRouterFreeModels(env = {}, now = Date.now()) {
 /** Nur für Tests: Modellliste-Cache leeren */
 export function _resetOpenRouterCache() { orCache = { at: 0, list: null }; orBlock.clear(); }
 
+/** Letzte Anbieter-Fehler (nur Status/Meldung des Anbieters) – wird unter /api/kontingent angezeigt */
+export const recentErrors = [];
 const cooldown = new Map(); // "provider/model" -> Zeitstempel bis wann pausiert
 
 /** Entfernt Werbe-/Hinweis-Anhänge mancher Gratis-Endpunkte. */
@@ -433,6 +435,9 @@ export async function complete(messages, env = {}, opts = {}) {
       // Schon angezeigter Text gehört zu einem Versuch, der gescheitert ist → im Chat zurücksetzen
       if (owner === c) { owner = null; opts.onReset?.(); }
       attempts.push({ provider: name, model, error: String(status), detail: String(err.cause?.code || err.message).slice(0, 120), ms: Date.now() - started });
+      // Für die Kontingent-Anzeige: letzte Fehler der Anbieter merken (ohne Inhalte der Fragen)
+      recentErrors.push({ zeit: new Date().toISOString(), anbieter: name, modell: model, status: String(status), meldung: String(err.cause?.code || err.message).replace(/org_\w+|gsk_\w+|sk-\w+/g, '…').slice(0, 200) });
+      if (recentErrors.length > 12) recentErrors.shift();
       // Rate-Limit (429, bei Pollinations 402 "FREE_LIMIT") → 45 s Pause, Auth-Fehler → 10 min,
       // Timeout/5xx → 5 s, sonstige (z. B. 400) → keine
       const pause = status === 429 || status === 402 ? 45e3 : status === 401 || status === 403 || status === 'unbrauchbar-pause' ? 600e3

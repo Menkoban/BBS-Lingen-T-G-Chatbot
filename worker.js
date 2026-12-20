@@ -7,7 +7,7 @@
  */
 import { createIndex } from './public/core/rag.js';
 import { answer } from './public/core/chat.js';
-import { probe, PROVIDERS } from './public/core/llm.js';
+import { probe, PROVIDERS, recentErrors } from './public/core/llm.js';
 import { cacheKey, cacheable, createMemoryCache, toCached } from './public/core/cache.js';
 
 let indexPromise;
@@ -123,7 +123,7 @@ export default {
       return json({ ok: true, chunks: index.size }, 200, h);
     }
 
-    if (url.pathname === '/api/kontingent') return json(await quota(env), 200, { ...h, 'Cache-Control': 'no-store' });
+    if (url.pathname === '/api/kontingent') return json({ ...(await quota(env)), letzteFehler: recentErrors.slice(-12) }, 200, { ...h, 'Cache-Control': 'no-store' });
 
     if (url.pathname === '/api/chat' && req.method === 'POST') {
       const ip = req.headers.get('CF-Connecting-IP') || 'x';
