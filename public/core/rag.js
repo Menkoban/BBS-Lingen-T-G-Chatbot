@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-21d';
+export const SEARCH_VERSION = 's2026-12-21e';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 export const SYNONYMS = {
@@ -64,9 +64,9 @@ export const SYNONYMS = {
   bücher: 'bücherliste buecherliste arbeitsmaterial', buch: 'bücherliste', bücherliste: 'buecherliste',
   material: 'bücherliste arbeitsmaterial', mensa: 'speiseplan essen cafeteria', essen: 'mensa speiseplan cafeteria',
   stundenplan: 'stundenplan webuntis', praktikum: 'praktikumsvertrag praktikumsbestimmungen praktikumspartner',
-  termine: 'orgaplan termin', ferien: 'orgaplan ferien', krank: 'krankmeldung entschuldigung fehlzeiten',
+  termine: 'orgaplan termin veranstaltungen', infoveranstaltung: 'termine veranstaltungen infoveranstaltungen', infoveranstaltungen: 'termine veranstaltungen', infotag: 'termine infoveranstaltungen veranstaltungen', infoabend: 'termine infoveranstaltungen veranstaltungen', veranstaltung: 'termine veranstaltungen', veranstaltungen: 'termine', schnuppertag: 'termine infoveranstaltungen veranstaltungen', ferien: 'orgaplan ferien', krank: 'krankmeldung entschuldigung fehlzeiten',
   entschuldigung: 'fehlzeiten krankmeldung', handy: 'smartphone schulordnung', regeln: 'schulordnung',
-  beratung: 'sozialarbeit beratungslehrkraft', probleme: 'beratung sozialarbeit', sorgen: 'beratung sozialarbeit',
+  beratung: 'sozialarbeit beratungslehrkraft', probleme: 'beratung sozialarbeit', sorgen: 'beratung sozialarbeit', stress: 'beratung sozialarbeit probleme', ärger: 'beratung sozialarbeit probleme', mobbing: 'beratung sozialarbeit probleme', gemobbt: 'beratung sozialarbeit probleme', kummer: 'beratung sozialarbeit', streit: 'beratung sozialarbeit konflikten', reden: 'beratung einzelberatung', sozialarbeiter: 'schulsozialarbeiter sozialarbeit beratung', sozialarbeiterin: 'schulsozialarbeiterin sozialarbeit beratung', vertrauenslehrer: 'beratungslehrer beratung', beratungslehrer: 'beratung sozialarbeit', geschichte: 'schulgeschichte gegründet', gegründet: 'geschichte',
   ticket: 'jugendticket fahrkarte', bus: 'jugendticket schülerbeförderung', fahrkarte: 'jugendticket schülerbeförderung',
   ausland: 'internationales austausch erasmus partnerschulen', austausch: 'internationales partnerschulen erasmus',
   ag: 'arbeitsgemeinschaft projekte', ags: 'arbeitsgemeinschaft projekte', robotik: 'robotic vex',
@@ -95,7 +95,7 @@ const ABBREVIATIONS = new Set(['bes', 'bes1', 'bes2', 'bfs', 'bfsdual', 'bita', 
   'bvj', 'bek', 'tz', 'sv', 'rdl', 'fiae', 'fisi', 'kfz', 'abi', 'fachabi', 'ag', 'ags']);
 /** Alltagswörter, deren Synonym das eigentliche Anliegen ist → Synonyme mit vollem Gewicht */
 const INTENT_WORDS = new Set(['friseur', 'friseurin', 'frisör', 'maler', 'lackierer', 'tischler', 'schreiner', 'elektriker',
-  'maurer', 'zimmerer', 'melde', 'meldet', 'brauche', 'braucht', 'benötige', 'benötigt', 'mitbringen', 'reinkommen', 'mensa', 'essen', 'sorgen', 'probleme', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur', 'technikerschule', 'beruf', 'berufe', 'ausbildungen', 'elektro', 'metall', 'holz', 'bau', 'farbe', 'fahrzeug', 'fahrzeuge', 'tagen', 'schultag', 'schultage', 'berufsschultag', 'berufsschultage', 'einschulung']);
+  'maurer', 'zimmerer', 'melde', 'meldet', 'brauche', 'braucht', 'benötige', 'benötigt', 'mitbringen', 'reinkommen', 'mensa', 'essen', 'sorgen', 'probleme', 'stress', 'ärger', 'mobbing', 'gemobbt', 'kummer', 'streit', 'infoveranstaltung', 'infotag', 'infoabend', 'schnuppertag', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur', 'technikerschule', 'beruf', 'berufe', 'ausbildungen', 'elektro', 'metall', 'holz', 'bau', 'farbe', 'fahrzeug', 'fahrzeuge', 'tagen', 'schultag', 'schultage', 'berufsschultag', 'berufsschultage', 'einschulung']);
 /** Wörter, mit denen Fragende meist nur sich selbst beschreiben ("ich als Schüler …") → kaum Themengewicht */
 const SELF_WORDS = new Set(['schüler', 'schülerin', 'schülerinnen', 'eltern', 'mutter', 'vater', 'sohn', 'tochter', 'kind']);
 

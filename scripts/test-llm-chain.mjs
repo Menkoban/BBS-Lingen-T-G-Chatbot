@@ -153,9 +153,9 @@ await check('App ohne Server (Kette ovh,pollinations), OVH gedrosselt → Pollin
   const bodies = [];
   const fetchSpy = async (url, init) => { bodies.push(JSON.parse(init.body)); return { ok: true, status: 200, json: async () => ({ choices: [{ message: { content: 'ok' } }] }) }; };
   await complete([{ role: 'user', content: 'x' }], { GROQ_API_KEY: 'q', LLM_CHAIN: 'groq', GROQ_MODELS: 'openai/gpt-oss-120b', FETCH: fetchSpy });
-  const ok = bodies[0]?.reasoning_effort === 'medium' && bodies[0]?.include_reasoning === false;
+  const ok = bodies[0]?.reasoning_effort === 'low' && bodies[0]?.include_reasoning === false;
   if (!ok) failed++;
-  console.log(`${ok ? '✓' : '✗'} ${'Groq gpt-oss-120b: Reasoning „medium“, ohne Denktext'.padEnd(58)} → ${JSON.stringify({ reasoning_effort: bodies[0]?.reasoning_effort })}`);
+  console.log(`${ok ? '✓' : '✗'} ${'Groq gpt-oss-120b: Reasoning „low“, ohne Denktext'.padEnd(58)} → ${JSON.stringify({ reasoning_effort: bodies[0]?.reasoning_effort })}`);
 }
 
 // Qualitätskontrolle: Denknotizen/englische Antworten werden verworfen → nächster Anbieter; 【6†L5】-Zitate werden repariert
@@ -278,14 +278,14 @@ await check('App ohne Server (Kette ovh,pollinations), OVH gedrosselt → Pollin
 {
   const index = createIndex(JSON.parse(await readFile(new URL('../public/data/index.json', import.meta.url), 'utf8')));
   const r = await answer({ question: 'Wann ist das Sekretariat geöffnet?', index, env: { ...fresh(), LLM_CHAIN: 'pollinations', FETCH: fakeFetch({ pollinations: 402 }, []) } });
-  const ok = r.mode === 'search' && /8:00/.test(r.answer) && r.sources.length > 0;
+  const ok = r.mode === 'search' && /Öffnungszeiten|Sekretariat/.test(r.answer) && /0591 710020/.test(r.answer) && r.sources.length > 0;
   if (!ok) failed++;
   console.log(`${ok ? '✓' : '✗'} ${'Totalausfall im Chat → Suchmodus mit Fundstellen und Quellen'.padEnd(58)} → Modus ${r.mode}, ${r.sources.length} Quelle(n)`);
 
   // Lange Frage, deren Treffer sie nur teilweise abdecken → trotzdem Fundstellen statt „nichts gefunden“
-  const q2 = 'Ich möchte während des Vorbereitungsdienstes einen Nebenjob annehmen. Wie früh muss ich das anzeigen und ab wie vielen Wochenstunden wird es kritisch?';
+  const q2 = 'Ich möchte nach der Realschule gerne etwas mit Technik machen und später vielleicht studieren. Welche Schulform kommt für mich in Frage und was brauche ich dafür?';
   const r2 = await answer({ question: q2, index, env: { ...fresh(), LLM_CHAIN: 'pollinations', FETCH: fakeFetch({ pollinations: 402 }, []) } });
-  const ok2 = r2.mode === 'search' && /Nebentätigkeit/i.test(r2.answer);
+  const ok2 = r2.mode === 'search' && /Wegweiser|Fachoberschule|Gymnasium/i.test(r2.answer);
   if (!ok2) failed++;
   console.log(`${ok2 ? '✓' : '✗'} ${'KI aus, Treffer nur teilweise passend → trotzdem Fundstellen'.padEnd(58)} → Modus ${r2.mode}`);
 }

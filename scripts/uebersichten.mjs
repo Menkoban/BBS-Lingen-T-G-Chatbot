@@ -48,7 +48,7 @@ async function overview(folder, title, intro) {
       if (folder.startsWith('04')) wegweiser.push({ bereich: NAMES[sub] || sub, titel: t, url: m.quelle, vor: requirement(md), file: f });
       // Nur Berufe bzw. Schulformen, keine Neuigkeiten aus derselben Kategorie
       const isEntry = /^(tz|vz)-/.test(f) || (folder.startsWith('03') ? BERUF : SCHULFORM).test(t);
-      if (t && !/^PDF:/.test(t) && isEntry && !NEWS.test(t)) items.push(`  - ${t} (${m.quelle})`);
+      if (t && !/^PDF:/.test(t) && isEntry && !NEWS.test(t) && t !== (NAMES[sub] || sub)) items.push(`  - ${t} (${m.quelle})`);
     }
     if (items.length) {
       const name = NAMES[sub] || sub;
@@ -81,4 +81,55 @@ await overview('04_vollzeit', 'Übersicht: Alle Vollzeit-Schulformen an der BBS 
       `---\ntitel: "${title}"\nquelle: "https://www.bbs-lingen-tg.de/bildungsangebote/"\ntyp: "Übersicht"\nkategorie: "04_vollzeit"\nstand: "${today}"\n---\n\n# ${title}\n\nWelche Schulform passt, hängt vom vorhandenen Schulabschluss, vom Interesse (Technik, Gestaltung, IT …) und davon ab, ob ein Ausbildungsplatz vorhanden ist. Die Voraussetzungen der einzelnen Schulformen (wörtlich von den Seiten der Schule):\n\n${parts.join('\n\n')}\n`);
     console.log(`✓ 04_vollzeit/wegweiser.md (${rows.length} Schulformen mit Voraussetzungen)`);
   }
+}
+
+// Terminübersicht „Was steht als Nächstes an?“ – kommende Termine aus den aktuellen Beiträgen und Instagram.
+// Ohne sie findet die Suche bei „Wann ist die nächste Infoveranstaltung?“ nichts, weil der Beitrag anders heißt (z. B. „Try Your Future“).
+{
+  const MON = ['januar', 'februar', 'märz', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'dezember'];
+  const now = new Date(); now.setHours(0, 0, 0, 0);
+  const recent = new Date(now); recent.setMonth(recent.getMonth() - 10);
+  const DATE = new RegExp(`(\\d{1,2})\\\\?\\.\\s*(${MON.join('|')})\\s+(20\\d{2})|(\\d{1,2})\\.(\\d{1,2})\\.(20\\d{2})`, 'gi');
+  const fmt = (d) => `${d.getDate()}. ${MON[d.getMonth()][0].toUpperCase()}${MON[d.getMonth()].slice(1)} ${d.getFullYear()}`;
+  const entries = [];
+  for (const folder of ['08_aktuelles', '10_social_media/instagram']) {
+    const dir = path.join(KB, folder);
+    if (!existsSync(dir)) continue;
+    for (const f of (await readdir(dir)).filter((x) => x.endsWith('.md') && x !== 'termine.md')) {
+      const md = await readFile(path.join(dir, f), 'utf8');
+      const m = meta(md);
+      if (!m.stand || new Date(m.stand) < recent) continue;
+      const body = md.replace(/^---[\s\S]*?---/, '').replace(/^# .*$/m, '');
+      const lines = []; let first = null;
+      for (const line of body.split('\n')) {
+        let future = null;
+        for (const d of line.matchAll(DATE)) {
+          const date = d[1] ? new Date(+d[3], MON.indexOf(d[2].toLowerCase()), +d[1]) : new Date(+d[6], +d[5] - 1, +d[4]);
+          if (date >= now && (!future || date < future)) future = date;
+        }
+        if (!future) continue;
+        const text = line.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*#>\\]/g, '').replace(/\s+/g, ' ').trim().slice(0, 320);
+        if (text && !lines.includes(text)) lines.push(text);
+        if (!first || future < first) first = future;
+      }
+      if (lines.length) entries.push({ first, titel: (m.titel || '').replace(/^Instagram \([\d-]+\): /, '').slice(0, 90), url: m.quelle, stand: m.stand, lines: lines.slice(0, 4), insta: folder.startsWith('10') });
+    }
+  }
+  entries.sort((a, b) => a.first - b.first);
+  // Derselbe Termin steht oft auf der Website und bei Instagram → Website-Beitrag reicht
+  const web = entries.filter((e) => !e.insta);
+  const list = entries.filter((e) => !e.insta || !web.some((w) => +w.first === +e.first));
+  const parts = list.map((e) => `## Termin: ${e.titel}\n\n${e.lines.map((l) => `- ${l}`).join('\n')}\n\nMehr dazu: ${e.url} (Beitrag vom ${e.stand.split('-').reverse().join('.')})`);
+  // Jährlicher Anmeldeschluss der Vollzeit-Schulformen (steht so auf den Seiten der Schulformen)
+  let frist = '';
+  const fos = path.join(KB, '04_vollzeit', 'fos', 'vz-fog.md');
+  if (existsSync(fos) && /Anmeldeschluss\W+ist in der Regel jedes Jahr der\W+15\W+Februar/i.test(await readFile(fos, 'utf8'))) {
+    const y = now > new Date(now.getFullYear(), 1, 15) ? now.getFullYear() + 1 : now.getFullYear();
+    frist = `## 15. Februar ${y}: Anmeldeschluss für die Vollzeit-Schulformen (Schuljahr ${y}/${y + 1})\n\n- Der Anmeldeschluss für die Vollzeit-Schulformen ist in der Regel jedes Jahr der 15. Februar. Der nächste Anmeldeschluss ist also der 15. Februar ${y} für das Schuljahr ${y}/${y + 1}.\n- Die Anmeldung läuft online über das Anmeldeportal: https://bbs-lingen-tg.anmeldung.schule/index.php`;
+  }
+  const title = 'Termine: Nächste Veranstaltungen, Infoveranstaltungen und Fristen an der BBS Lingen Technik und Gestaltung';
+  const today = new Date().toISOString().slice(0, 10);
+  await writeFile(path.join(KB, '08_aktuelles', 'termine.md'),
+    `---\ntitel: "${title}"\nquelle: "https://www.bbs-lingen-tg.de/"\ntyp: "Übersicht"\nkategorie: "08_aktuelles"\nstand: "${today}"\n---\n\n# ${title}\n\nDiese kommenden Termine, Veranstaltungen und Fristen stehen in den aktuellen Beiträgen der Schule (zusammengestellt am ${fmt(now)}, sortiert nach Datum). Weitere Termine wie Ferien und Zeugnisausgabe stehen im Organisationsplan.\n\n${[...parts, frist].filter(Boolean).join('\n\n') || 'Zurzeit sind in den aktuellen Beiträgen keine kommenden Termine genannt.'}\n`);
+  console.log(`✓ 08_aktuelles/termine.md (${list.length} kommende Termine)`);
 }

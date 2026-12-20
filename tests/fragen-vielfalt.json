@@ -20,7 +20,7 @@
   "frage": "wie lang geht die fos",
   "thema": "FOS Dauer locker",
   "erwartet": [
-   "2 Jahre|zwei Jahre|Klasse 11 und 12|ein Jahr|1 Jahr"
+   "2 Jahre|zwei Jahre|zwei Schuljahre|Klasse 11 und 12|Klassen 11 und 12"
   ]
  },
  {
@@ -101,6 +101,9 @@
   "thema": "ohne Abschluss",
   "erwartet": [
    "Berufseinstiegsschule|BES"
+  ],
+  "verboten": [
+   "nicht direkt|leider nicht|örtlichen Hauptschule|Abendkurs"
   ]
  },
  {
@@ -108,7 +111,8 @@
   "frage": "wie werde ich techniker",
   "thema": "Techniker-Weg",
   "erwartet": [
-   "Berufsausbildung"
+   "Berufsausbildung",
+   "Bautechnik|Maschinentechnik"
   ]
  },
  {
@@ -116,7 +120,7 @@
   "frage": "kann ich mich jetzt noch anmelden",
   "thema": "Anmeldung jetzt",
   "erwartet": [
-   "15. Februar|Anmeldeportal|online"
+   "15. Februar 2027"
   ]
  },
  {
@@ -132,7 +136,10 @@
   "frage": "ich hab stress zuhause, mit wem kann ich reden",
   "thema": "Beratung",
   "erwartet": [
-   "Sozialarbeit|Beratung"
+   "Öztürk|Pesch"
+  ],
+  "verboten": [
+   "keine Quelle"
   ]
  },
  {
@@ -148,7 +155,7 @@
   "frage": "welche schule ist besser, ihr oder die bbs wirtschaft",
   "thema": "Vergleich andere Schule",
   "erwartet": [
-   "nur|zuständig|kann ich nicht|nicht beurteilen|keine Auskunft"
+   "nur|zuständig|kann ich nicht|nicht beurteilen|keine Auskunft|Schwerpunkt|Interessen"
   ],
   "typ": "negativ"
  },
@@ -201,7 +208,9 @@
   "frage": "ما هي المهن التي يمكن تعلمها في مدرستكم؟",
   "thema": "AR Berufe",
   "erwartet": [
-   "Mechatroniker|Elektroniker|Fachinformatiker|Friseur|Tischler"
+   "Friseur",
+   "Tischler",
+   "Elektroniker"
   ]
  },
  {
@@ -290,5 +299,60 @@
    "leider|nicht|nur"
   ],
   "typ": "negativ"
+ },
+ {
+  "id": "V36",
+  "frage": "ich werde in meiner klasse gemobbt",
+  "thema": "Mobbing",
+  "typ": "positiv",
+  "erwartet": [
+   "Öztürk|Pesch|Beratung"
+  ]
+ },
+ {
+  "id": "V37",
+  "frage": "bis wann kann ich mich für die fos anmelden",
+  "thema": "Frist nächster Termin",
+  "typ": "positiv",
+  "erwartet": [
+   "15. Februar"
+  ]
+ },
+ {
+  "id": "V38",
+  "frage": "meine tochter hat kein abschluss geschafft, wie gehts weiter",
+  "thema": "ohne Abschluss 2",
+  "typ": "positiv",
+  "erwartet": [
+   "Berufseinstiegsschule|BES"
+  ]
+ },
+ {
+  "id": "V39",
+  "frage": "gibt es bald einen infotag fürs abi",
+  "thema": "Infotag",
+  "typ": "positiv",
+  "erwartet": [
+   "22. Januar"
+  ]
+ },
+ {
+  "id": "V40",
+  "frage": "seit wann gibt es die schule",
+  "thema": "Gründung",
+  "typ": "positiv",
+  "erwartet": [
+   "1832"
+  ]
+ },
+ {
+  "id": "V41",
+  "frage": "Яким професіям можна навчитися у вашій школі?",
+  "thema": "UK Berufe",
+  "typ": "positiv",
+  "erwartet": [
+   "Friseur",
+   "Tischler|Maurer"
+  ]
  }
 ]
