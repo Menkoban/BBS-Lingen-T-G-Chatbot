@@ -355,8 +355,8 @@
   "abweichend": true,
   "top": [
    "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md",
-   "01_schule/leitung-uebersicht.md",
-   "01_schule/unser-team.md"
+   "04_vollzeit/bfs/vz-bfk.md",
+   "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md"
   ]
  },
  {
@@ -584,19 +584,7 @@
   "top": [
    "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
    "03_teilzeit_berufsschule/elektrotechnik/tz-ebt.md",
-   "01_schule/leitung-uebersicht.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "ansprechpartner maler",
-  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/ausbildungsberufe-im-bereich-farbtechnik-und-raumgestaltung.md",
-  "beleg": "Herr Etmann",
-  "abweichend": false,
-  "top": [
-   "07_service/praktikum/fog-praktikumspartner.md",
-   "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fbm.md",
-   "01_schule/leitung-uebersicht.md"
+   "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md"
   ]
  },
  {
@@ -644,7 +632,7 @@
   "top": [
    "02_anmeldung_beratung/beratung-sozialarbeit.md",
    "03_teilzeit_berufsschule/it_berufe/it-systemelektroniker-in.md",
-   "01_schule/leitung-uebersicht.md"
+   "03_teilzeit_berufsschule/it_berufe/tz-it-2.md"
   ]
  },
  {
@@ -704,7 +692,7 @@
   "top": [
    "02_anmeldung_beratung/beratung-sozialarbeit.md",
    "04_vollzeit/bfs/vz-bfr.md",
-   "01_schule/leitung-uebersicht.md"
+   "03_teilzeit_berufsschule/it_berufe/it-systemelektroniker-in.md"
   ]
  },
  {
@@ -717,18 +705,6 @@
    "04_vollzeit/bfs/vz-bfem.md",
    "07_service/flyer/infoflyer-zum-ausbildungsberuf-fachkraft-fuer-metalltechnik.md",
    "03_teilzeit_berufsschule/metalltechnik/tz-mze.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "maf ansprechpartner",
-  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-maf.md",
-  "beleg": "Herr Patrick Schulte",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/it_berufe/tz-it-2-3.md",
-   "06_schulleben/leitstelle.md",
-   "01_schule/leitung-uebersicht.md"
   ]
  },
  {
@@ -752,7 +728,7 @@
   "top": [
    "04_vollzeit/bfs/vz-bfr.md",
    "02_anmeldung_beratung/beratung-sozialarbeit.md",
-   "01_schule/leitung-uebersicht.md"
+   "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md"
   ]
  },
  {
@@ -901,18 +877,6 @@
  },
  {
   "r": "fehl",
-  "frage": "ansprechpartnerin körperpflege",
-  "pfad": "04_vollzeit/bfs/vz-bfk.md",
-  "beleg": "Frau Carola Radke",
-  "abweichend": false,
-  "top": [
-   "06_schulleben/fachgruppe-koerperpflege.md",
-   "04_vollzeit/bvj/vz-bvj-koerperpflege.md",
-   "01_schule/leitung-uebersicht.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "autoschrauber lehre erstes jahr komplett schule?",
   "pfad": "04_vollzeit/bfs/vz-bfr.md",
   "beleg": "einjährigen Berufsfachschule dual",
@@ -1040,7 +1004,7 @@
   "top": [
    "04_vollzeit/technikerschule/vz-f2b.md",
    "04_vollzeit/technikerschule/vz-f2b.md",
-   "01_schule/leitung-uebersicht.md"
+   "04_vollzeit/technikerschule/vz-f2b.md"
   ]
  },
  {
@@ -1561,18 +1525,6 @@
  },
  {
   "r": "fehl",
-  "frage": "wer ist ansprechpartnerin für die fachoberschule technik",
-  "pfad": "07_service/dokumente/schulfolder-neu-fot-2024.md",
-  "beleg": "Frau Albers, Bildungsgangleiterin",
-  "abweichend": false,
-  "top": [
-   "04_vollzeit/fos/vz-fot.md",
-   "01_schule/leitung-uebersicht.md",
-   "01_schule/unser-team.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "bis wann muss ich mich für die bfs metall bewerben",
   "pfad": "07_service/dokumente/schulfolder-neu-bfs23.md",
   "beleg": "in der Regel bis zum 15. Februar",
@@ -1644,7 +1596,7 @@
   ]
  },
  {
-  "r": "fehl",
+  "r": "datei",
   "frage": "wer ist zuständig für die berufsfachschule fahrzeugtechnik",
   "pfad": "07_service/flyer/flyer-bfs-fahrzeugtechnik-2022.md",
   "beleg": "Herr Becker, Bildungsgangleiter",
@@ -1927,8 +1879,8 @@
   "abweichend": false,
   "top": [
    "03_teilzeit_berufsschule/metalltechnik/tz-maf.md",
-   "01_schule/leitung-uebersicht.md",
-   "01_schule/unser-team.md"
+   "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
+   "01_schule/leitung-uebersicht.md"
   ]
  },
  {

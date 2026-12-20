@@ -127,7 +127,10 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = n
   if (index.docChunks && (LEAD_RE.test(qq) || (hist.length && LEAD_RE.test(prevUser) && q.split(' ').length < 4))) {
     const team = [...index.docChunks('01_schule/leitung-uebersicht.md'), ...index.docChunks('01_schule/unser-team.md')];
     const rest = hits.filter((h) => !/01_schule\/(unser-team|leitung-uebersicht)\.md$/.test(h.doc.path));
-    if (team.length) hits = LEAD_FIRST_RE.test(qq) || !rest.length ? [...team, ...rest.slice(0, 3)] : [...rest.slice(0, 2), ...team, ...rest.slice(2, 4)];
+    // „Ansprechpartner für Maler?“ meint meist die Person auf der Berufsseite → nur die kurze Leitungs-Übersicht ergänzen,
+    // nicht die ganze Team-Seite (sie verdrängte im Audit die Berufsseiten)
+    const brief = index.docChunks('01_schule/leitung-uebersicht.md');
+    if (team.length) hits = LEAD_FIRST_RE.test(qq) || !rest.length ? [...team, ...rest.slice(0, 3)] : [...rest.slice(0, 4), ...(brief.length ? brief : team), ...rest.slice(4, 7)];
   }
   // Fragen nach Berufsschultagen/Block → die passenden Zeilen der Liste „Berufsschultage“ zuerst (dort stehen Tag, Block und Raum je Klasse).
   // Die Berufsseiten selbst nennen die Tage oft nicht (Praxistest: „mein Azubi lernt Mechatroniker, wann hat er Berufsschule?“).
@@ -277,9 +280,26 @@ const SMALLTALK = [
     'Mir geht es gut, danke der Nachfrage! 😊 Womit kann ich dir helfen? Frag mich zum Beispiel nach Ausbildungsberufen, Schulformen oder der Anmeldung.'],
   [/^(wer|was) bist du[\s!.,?]*$|^was kannst du( alles)?[\s!.,?]*$/i,
     'Ich bin Tegel, der Chat-Assistent der BBS Lingen Technik und Gestaltung. Ich beantworte Fragen zu Ausbildungsberufen, Schulformen, Anmeldung, Ansprechpersonen und zum Schulalltag, so wie es auf der Website der Schule steht.'],
-  [/^(danke|vielen dank|dankeschön|super,? danke|ok,? danke)\b.*$/i,
+  [/^(bist du|sind sie|ist das) (ein |eine |'?n )?(mensch|echt\w*|ki|k\.i\.|roboter|bot|chatbot|chatgpt|gpt|gemini|maschine|computer|programm)\b.*$|^(wer|was) (hat|haben) dich (gebaut|gemacht|programmiert|entwickelt|erstellt)[\s!.,?]*$/i,
+    'Ich bin Tegel, ein KI-Chatbot, kein Mensch. Ich wurde für die BBS Lingen Technik und Gestaltung eingerichtet und antworte mit dem, was auf der Website der Schule steht. Womit kann ich dir helfen?'],
+  [/^(wie hei(ß|ss)t du|wie ist dein name|warum hei(ß|ss)t du (so|tegel)|was (bedeutet|hei(ß|ss)t) tegel|woher kommt (der|dein) name( tegel)?)[\s!.,?]*$/i,
+    'Ich heiße Tegel. Der Name steht für **Te**chnik, **Ge**staltung und **L**ingen, also für die BBS Lingen Technik und Gestaltung.'],
+  [/^(ok(ay)?|oki|alles klar|gut|super|cool|top|passt|perfekt|verstanden|aha|ach so|achso|lol|haha+|hihi|👍|😀|😊)[\s!.,]*$/i,
+    'Alles klar! 😊 Wenn du noch etwas wissen möchtest, frag einfach.'],
+  [/^(hä+|häh|was|wie bitte|versteh(e)? ich nicht|\?+)[\s!.,?]*$/i,
+    'Entschuldige, das war wohl nicht klar genug. Schreib mir gern noch einmal, was du genau wissen möchtest, zum Beispiel zu einem Ausbildungsberuf, einer Schulform oder der Anmeldung.'],
+  [/^(und )?(was geht|sonst so|was machst du( so)?|na)[\s!.,?]*$/i,
+    'Ich warte auf Fragen rund um die BBS Lingen Technik und Gestaltung. 😊 Was möchtest du wissen?'],
+  [/\b(du bist|bist du|ihr seid) (so )?(dumm|doof|blöd|bescheuert|nutzlos|schlecht|scheiße|mies)\b|^(dumm|doof|blöd|scheiß)\w* (bot|ki|chatbot)\b/i,
+    'Das tut mir leid, da habe ich dir wohl nicht gut geholfen. Formulier deine Frage gern noch einmal anders. Oder melde dich direkt im Sekretariat (Tel. 0591 710020), dort hilft man dir persönlich weiter.'],
+  [/(speicher\w* (du|ihr|sie)|wird (das|der chat|alles) gespeichert|was passiert mit meinen (daten|nachrichten|fragen)|ist das (hier )?anonym|liest (das )?(hier )?jemand mit)/i,
+    'Ich frage nicht nach deinem Namen, und dein Chatverlauf liegt nur in deinem Browser, bis du das Fenster schließt. Damit ich antworten kann, wird deine Frage an einen KI-Dienst übermittelt. Schreib deshalb bitte keine persönlichen Daten (Namen, Adressen, Noten) in den Chat. Genaueres steht in der Datenschutzerklärung der Schule.'],
+  [/^(danke+|vielen dank|dankeschön|dank dir|super,? danke|ok,? danke|thx|thanks)\b[^?]{0,25}$/i,
     'Gern geschehen! Wenn du noch Fragen hast, bin ich da.'],
-  [/^(tschüss|tschüs|bye|ciao|auf wiedersehen)\b.*$/i, 'Tschüss und viel Erfolg!'],
+  [/^(tschüss+|tschüs|tschau|bye|ciao|bis dann|bis bald|auf wiedersehen)\b.*$/i, 'Tschüss und viel Erfolg!'],
+  // Nur Zeichen/Emojis oder Tastatur-Unsinn ohne Vokale (andere Schriften wie Kyrillisch/Arabisch sind KEIN Unsinn)
+  [/^[^\p{L}\p{N}]*$|^(?=[a-zäöüß]{7,}$)(?!.*[aeiouäöüy].*[aeiouäöüy])[a-zäöüß]+$/iu,
+    'Das habe ich nicht verstanden. Was möchtest du über die BBS Lingen Technik und Gestaltung wissen?'],
 ];
 
 /** Zitate [n] fortlaufend ab 1 nummerieren und die Quellenliste passend dazu bauen (mit Sprunglinks zur Fundstelle). */

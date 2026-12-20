@@ -11,10 +11,10 @@ import { createIndex } from '../public/core/rag.js';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const KB = path.join(ROOT, 'knowledge');
-const OUT = path.join(ROOT, 'public', 'data', 'index.json');
+const OUT = process.env.INDEX_OUT || path.join(ROOT, 'public', 'data', 'index.json');
 
-const MAX = 1100; // Zeichen pro Chunk (≈ 250–300 Tokens)
-const OVERLAP = 150;
+const MAX = +(process.env.CHUNK_MAX || 1100); // Zeichen pro Chunk (≈ 250–300 Tokens)
+const OVERLAP = +(process.env.CHUNK_OVERLAP || 150);
 
 async function walk(dir) {
   const entries = await readdir(dir, { withFileTypes: true });
@@ -25,7 +25,20 @@ async function walk(dir) {
   return files.flat().filter((f) => f.endsWith('.md') && !/README|CRAWL_REPORT|VORLAGE/i.test(path.basename(f)));
 }
 
+/**
+ * Textreinigung vor dem Indexieren (Fund aus dem Voll-Audit): unsichtbare Trennzeichen zerteilen Wörter
+ * („Maschinen­technik“ wird sonst nicht gefunden), E-Mail-Adressen stehen als „name[ät]…“, Tabellenreste aus HTML.
+ */
+function tidy(text) {
+  return text
+    .replace(/&shy;|\u00ad/g, '')
+    .replace(/\s*(\\?\[ät\\?\]|\(ät\)|\[at\]|\(at\))\s*/gi, '@')
+    .replace(/<\/?(td|tr|tbody|table|th|thead|span|div|p|br)\b[^>]*>/gi, ' ')
+    .replace(/[ \t]{2,}/g, ' ');
+}
+
 function parse(md) {
+  md = tidy(md);
   const m = md.match(/^---\n([\s\S]*?)\n---\n/);
   const meta = {};
   if (m) {
