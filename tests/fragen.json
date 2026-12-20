@@ -431,5 +431,109 @@
   "erwartet": [
    "Agrar und Soziales"
   ]
+ },
+ {
+  "id": "C10",
+  "frage": "Wie lange dauert die Ausbildung zum Kfz-Mechatroniker?",
+  "thema": "Zahl: Kfz Dauer",
+  "erwartet": [
+   "3,5 Jahre|dreieinhalb|3 ½|3½"
+  ]
+ },
+ {
+  "id": "C11",
+  "frage": "Wie lange dauert die Ausbildung zum Chemikanten?",
+  "thema": "Zahl: Chemikant Dauer",
+  "erwartet": [
+   "dreieinhalb|3,5|3 ½|3½"
+  ]
+ },
+ {
+  "id": "B13",
+  "frage": "Wie viele Praktikumsstunden brauche ich in der Fachoberschule Technik Klasse 11?",
+  "thema": "Zahl: FOT Praktikum",
+  "erwartet": [
+   "800"
+  ]
+ },
+ {
+  "id": "D08",
+  "frage": "Ich habe einen Ausbildungsvertrag. Wie melde ich mich für die Berufsschule an?",
+  "thema": "Anmeldeportal Berufsschule",
+  "erwartet": [
+   "online|Online|Portal|anmeldung.schule",
+   "Berufsschule"
+  ]
+ },
+ {
+  "id": "D09",
+  "frage": "Können Betriebe ihre Azubis selbst anmelden?",
+  "thema": "Anmeldeportal Betriebe",
+  "erwartet": [
+   "registrier|Registrier"
+  ]
+ },
+ {
+  "id": "A07",
+  "frage": "Wo finde ich den WebUntis-Zugang für Ausbilder?",
+  "thema": "Links",
+  "erwartet": [
+   "ausbilder|WebUntis"
+  ]
+ },
+ {
+  "id": "H01",
+  "frage": "Ich habe den Realschulabschluss, interessiere mich für Technik und habe keinen Ausbildungsplatz.",
+  "thema": "Dialog: Schulform-Beratung",
+  "verlauf": [
+   {
+    "role": "user",
+    "content": "Welche Schulform passt zu mir?"
+   },
+   {
+    "role": "assistant",
+    "content": "Gern! Welchen Schulabschluss hast du, was interessiert dich (Technik, Gestaltung, IT) und hast du schon einen Ausbildungsplatz?"
+   }
+  ],
+  "erwartet": [
+   "Fachoberschule|FOT|FOS"
+  ],
+  "hinweis": "Technikerschule darf nicht empfohlen werden (braucht Berufsausbildung)"
+ },
+ {
+  "id": "H02",
+  "frage": "und was brauche ich dafür?",
+  "thema": "Dialog: Folgefrage",
+  "verlauf": [
+   {
+    "role": "user",
+    "content": "Was ist die BITA?"
+   },
+   {
+    "role": "assistant",
+    "content": "Die BITA ist die zweijährige Berufsfachschule Informationstechnische Assistentin bzw. Informationstechnischer Assistent."
+   }
+  ],
+  "erwartet": [
+   "Realschulabschluss|Sekundarabschluss I"
+  ]
+ },
+ {
+  "id": "H03",
+  "frage": "Und wie lange dauert das?",
+  "thema": "Dialog: Folgefrage Dauer",
+  "verlauf": [
+   {
+    "role": "user",
+    "content": "Was ist die Fachoberschule Technik?"
+   },
+   {
+    "role": "assistant",
+    "content": "Die Fachoberschule Technik (FOT) führt dich zur Fachhochschulreife mit technischem Schwerpunkt."
+   }
+  ],
+  "erwartet": [
+   "2 Jahre|zwei Jahre|Klasse 11 und 12|ein Jahr|1 Jahr"
+  ]
  }
 ]

@@ -55,12 +55,12 @@ const index = createIndex(JSON.parse(await readFile(path.join(ROOT, 'public/data
 const results = existsSync(OUT) ? JSON.parse(await readFile(OUT, 'utf8')) : {};
 
 /** Frage an den laufenden Server (EVAL_API) – Antwort im selben Format wie answer() */
-async function askServer(question) {
+async function askServer(question, history = []) {
   for (let i = 0; i < 3; i++) {
     try {
       const res = await fetch(process.env.EVAL_API, {
         method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'https://www.bbs-lingen-tg.de' },
-        body: JSON.stringify({ question }), signal: AbortSignal.timeout(90000),
+        body: JSON.stringify({ question, history }), signal: AbortSignal.timeout(90000),
       });
       if (res.status === 429) { await sleep(60000); continue; } // Server-Schutz: max. 30 Fragen / 5 min
       const d = await res.json();
@@ -87,7 +87,7 @@ for (const q of questions) {
     const wait = lastLlmCall + DELAY - Date.now();
     if (wait > 0) await sleep(wait);
     const t0 = Date.now();
-    r = process.env.EVAL_API ? await askServer(q.frage) : await answer({ question: q.frage, history: [], index, env });
+    r = process.env.EVAL_API ? await askServer(q.frage, q.verlauf || []) : await answer({ question: q.frage, history: q.verlauf || [], index, env });
     r.ms = Date.now() - t0;
     // Im Server-Modus zählt auch der Suchmodus als echtes Ergebnis (genau das soll der Test messen) → kein neuer Versuch
     if (process.env.EVAL_API || r.mode === 'llm' || r.mode === 'none' || r.mode === 'smalltalk') { lastLlmCall = Date.now(); break; }

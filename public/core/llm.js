@@ -28,7 +28,8 @@ export const PROVIDERS = {
     // Qwen zuerst: Im Faktencheck von 100 Antworten war Qwen 3.8 genauer (5 von 40 fehlerhaft) als gpt-oss-120b
     // (18 von 58 – schmückte v. a. Schlussschritte aus). Das kleine gpt-oss-20b steht als „groq-lite“ weiter hinten.
     models: ['qwen/qwen3.8-27b', 'openai/gpt-oss-120b'],
-    maxTokens: 3000, // Denk-Token zählen mit – genug Platz lassen, damit die Antwort nicht abgeschnitten wird
+    // Achtung Gratis-Grenze 8.000 Token/Minute: Frage + Quellen (~4.500) + max_tokens müssen darunter bleiben
+    maxTokens: 1800,
     modelExtra: {
       'openai/gpt-oss-120b': { reasoning_effort: 'medium', include_reasoning: false },
       // 12/2026: „erst nachdenken“ (Richtigkeit vor Tempo, 5–10 s sind ok) – Denkschritte bleiben verborgen
