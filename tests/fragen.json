@@ -539,5 +539,37 @@
   "erwartet": [
    "2 Jahre|zwei Jahre|Klasse 11 und 12|ein Jahr|1 Jahr"
   ]
+ },
+ {
+  "id": "I01",
+  "frage": "An welchem Tag haben Maurer im 3. Ausbildungsjahr Berufsschule?",
+  "thema": "Berufsschultage (Tabelle)",
+  "erwartet": [
+   "donnerstag"
+  ]
+ },
+ {
+  "id": "I02",
+  "frage": "Gibt es eine Berufsfachschule Elektrotechnik?",
+  "thema": "BFS Elektrotechnik",
+  "erwartet": [
+   "Berufsfachschule Elektrotechnik|BFE"
+  ]
+ },
+ {
+  "id": "I03",
+  "frage": "Kann ich bei euch die Berufsschule als IT-Systemelektroniker besuchen?",
+  "thema": "IT-Systemelektroniker",
+  "erwartet": [
+   "IT-Systemelektroniker"
+  ]
+ },
+ {
+  "id": "I04",
+  "frage": "Gibt es ein Jugendticket für den Bus?",
+  "thema": "Jugendticket",
+  "erwartet": [
+   "Jugendticket"
+  ]
  }
 ]

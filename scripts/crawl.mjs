@@ -317,7 +317,8 @@ async function crawlPosts(stats, linkedPdfs) {
     if (/kopie von|löschen nach/i.test(title)) { stats.skipped.push(`Arbeitskopie: ${p.slug}`); continue; }
     const hidden = slugs.includes(HID.name);
     const mapped = slugFolder(p.slug);
-    if (hidden && !HID.aufnehmen) { stats.hidden++; continue; } // Entscheidung: versteckte Kategorie bleibt draußen
+    // Versteckte Kategorie: false = nichts, 'zugeordnet' = nur Seiten mit Ordner-Zuordnung (Bildungsangebote/Service), true = alle
+    if (hidden && (!HID.aufnehmen || (HID.aufnehmen === 'zugeordnet' && !mapped))) { stats.hidden++; continue; }
     if (hidden) {
       if ((hidTitle && hidTitle.test(title)) || (hidSlug && hidSlug.test(p.slug))) { stats.skipped.push(`Versteckt + Altlast: ${p.slug}`); continue; }
       if (hiddenTitles.has(title.toLowerCase())) { stats.skipped.push(`Versteckt, ältere Fassung: ${p.slug}`); continue; }

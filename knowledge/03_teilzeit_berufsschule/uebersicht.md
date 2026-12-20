@@ -58,6 +58,10 @@ Im Berufsfeld **Holztechnik** werden an der BBS Lingen Technik und Gestaltung di
 ## Ausbildungsberufe im Berufsfeld IT-Berufe
 
 Im Berufsfeld **IT-Berufe** werden an der BBS Lingen Technik und Gestaltung diese Ausbildungsberufe unterrichtet (Berufsschule):
+- IT-Systemelektroniker/in (https://www.bbs-lingen-tg.de/it-systemelektroniker-in/)
+- Kaufmann/-frau – Digitalisierungsmanagement (https://www.bbs-lingen-tg.de/kaufmann-frau-digitalisierungsmanagement/)
+- Kaufmann/-frau – IT-System-Management (https://www.bbs-lingen-tg.de/kaufmann-frau-it-system-management/)
+- IT-Berufe (https://www.bbs-lingen-tg.de/tz-it-2-2/)
 - Fachinformatiker/in – Daten- und Prozessanalyse (https://www.bbs-lingen-tg.de/tz-it-2-3/)
 - Fachinformatiker/in – Digitale Vernetzung (https://www.bbs-lingen-tg.de/tz-it-2-4/)
 - Fachinformatiker/in – Anwendungsentwicklung (https://www.bbs-lingen-tg.de/tz-it-2-5/)

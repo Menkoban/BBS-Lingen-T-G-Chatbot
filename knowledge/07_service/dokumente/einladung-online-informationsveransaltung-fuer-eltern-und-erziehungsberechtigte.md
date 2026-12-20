@@ -68,7 +68,7 @@ Diese Online-Veranstaltung findet am Donnerstag, den 11.05.2023 von 20:00 Uhr bi
 21:30 Uhr statt.
 Die Anzahl der Teilnehmenden ist auf 350 Personen begrenzt. Die Veranstaltung findet online
 statt und ist für Sie kostenfrei.
-‚Anmeldungen sind bis zum 10.05.2023 per E-Mail an kerstin.vogt@emsland.de möglich.
+Anmeldungen sind bis zum 10.05.2023 per E-Mail an kerstin.vogt@emsland.de möglich.
 Ich würde mich freuen, wenn dieses Angebot auf Ihr Interesse stößt.
 Mit freundlichen Grüßen
 In Vertretung

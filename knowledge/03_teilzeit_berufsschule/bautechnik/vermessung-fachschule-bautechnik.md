@@ -19,6 +19,6 @@ Im Anschluss konnten sich die Schüler in einem Praxisteil von der Genauigkeit d
 
 Hier zeigte sich, dass der Umgang mit den Geräten keine große Herausforderung darstellt. Die Geräte sind sehr benutzerfreundlich.  „Die eigentliche Arbeit beginnt im Büro. Der Laserscan eines Objektes kann schon mal Rohdaten von 15 GB enthalten“, so Suding. Diese Daten werden nach Kundenwunsch aufgearbeitet, sodass ein vollständiges 3D Modell des Objektes entsteht. Spätestens hier waren sich alle einig: Die Vermessung fordert mehr als nur Maßband und Zollstock.
 
-Robotikstation
-
 Trivago HQ Düsseldorf
+
+Robotikstation

@@ -1,16 +1,16 @@
 # Crawl-Bericht
 
-Stand: 2026-12-20T19:19:58.695Z
+Stand: 2026-12-20T19:49:27.136Z
 
 | Quelle | Anzahl |
 |---|---|
 | Webseiten | 15 |
-| Beiträge (aufgenommen) | 176 |
+| Beiträge (aufgenommen) | 194 |
 | Beiträge vor 2022-01-01 (weggelassen, Neuigkeiten) | 134 |
-| PDF-Dokumente (aufgenommen, neueste Fassung) | 186 |
-| PDFs in der Mediathek gesamt / alt & nicht mehr verlinkt | 575 / 309 |
+| PDF-Dokumente (aufgenommen, neueste Fassung) | 187 |
+| PDFs in der Mediathek gesamt / alt & nicht mehr verlinkt | 575 / 308 |
 | PDFs ohne Text (auch nach Texterkennung) | 2 |
-| Beiträge der versteckten Kategorie (nicht aufgenommen) | 47 |
+| Beiträge der versteckten Kategorie (nicht aufgenommen) | 27 |
 | Per Texterkennung (OCR) gelesen: Bild-Beiträge / Scan-PDFs | 4 / 4 |
 | Instagram-Beiträge im Feed / neu | 4 / 0 |
 
@@ -19,11 +19,12 @@ Stand: 2026-12-20T19:19:58.695Z
 - https://www.bbs-lingen-tg.de/wp-content/uploads/2020/04/PERSPEKTIVE-FÜR-KÜNSTLER-1.pdf
 - https://www.bbs-lingen-tg.de/wp-content/uploads/2025/09/FLyer-LiMo-Vorderseite.pdf
 
-## Übersprungen (94)
+## Übersprungen (96)
 
 - Arbeitskopie: vz-f2e-2
 - Beitrag ohne Inhalt: 19-jobmesse-emsland-2026
 - Beitrag ohne Inhalt: dein-leben-in-15-sekunden-was-weiss-das-internet-wirklich-ueber-dein-kind
+- Beitrag ohne Inhalt: dks360
 - Beitrag ohne Inhalt: erinnerung-informationsveranstaltung-zur-beruflichen-weiterbildung
 - Beitrag ohne Inhalt: farbkreis
 - Beitrag ohne Inhalt: iserv-aufgaben-modul-nutzen
@@ -46,6 +47,7 @@ Stand: 2026-12-20T19:19:58.695Z
 - PDF ausgeschlossen: https://www.bbs-lingen-tg.de/wp-content/uploads/2022/04/Hygieneplan_BBS-Lingen_April22.pdf
 - PDF ausgeschlossen: https://www.bbs-lingen-tg.de/wp-content/uploads/2022/08/220817Hygieneplan_BBS-Lingen-BesucherInnen.pdf
 - PDF-Duplikat: https://www.bbs-lingen-tg.de/wp-content/uploads/2023/04/Antrag_Schulbedarf.pdf
+- Versteckt, ältere Fassung: tz-it
 - Ältere Fassung: https://www.bbs-lingen-tg.de/wp-content/uploads/2018/01/BFE-BFEM-Info-Arbeitsmaterial-2022.pdf
 - Ältere Fassung: https://www.bbs-lingen-tg.de/wp-content/uploads/2018/01/BFE-BFEM-Info-Arbeitsmaterial-2023.pdf
 - Ältere Fassung: https://www.bbs-lingen-tg.de/wp-content/uploads/2018/01/BFE-BFEM-Info-Arbeitsmaterial-2024.pdf

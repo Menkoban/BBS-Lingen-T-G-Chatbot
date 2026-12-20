@@ -21,7 +21,7 @@ In unserem Hauptsitz in Spelle, den 2 Niederlassungen und 11 Stützpunkten arbe
 Auch die Ziele und Strategien unserer Kunden sind ein wichtiger Ausgangspunkt unserer Arbeit. Von Anfang an stehen wir im engen Dialog mit dem Kunden, um effiziente Lösungen zu entwickeln. Aus dieser Zusammenarbeit wachsen langjährige und vertrauensvolle
 Geschäftsbeziehungen.
 
-FEINWERKMECHANIKER IN FACHRICHTUNG
+F EINWERKMECHANIKER IN FACHRICHTUNG
 MASCHINENBAU (HWK, m/w/d)
 Voraussetzung: Guter Hauptschulabschluss, ideal BFS/Berufskolleg Metalltechnik
 ZERSPANUNGSMECHANIKER FACHRICHTUNG

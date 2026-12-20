@@ -176,11 +176,11 @@
       ]
     ],
     "versteckte_kategorie": {
-      "_hinweis": "Kategorie „_unsichtbar“: Entscheidung von Andre (18.12.2026): bleibt draußen. Audit 20.12.: dort liegen öffentlich erreichbare, aktuelle Inhalte (Berufsfachschulen, IT-Berufe, Berufsschultage, Jugendticket). Mit \"aufnehmen\": true werden sie übernommen (ohne Corona-Altlasten, „-alt“-Dubletten, leere Beiträge) – erst nach Freigabe durch Andre einschalten.",
+      "_hinweis": "Kategorie „_unsichtbar“ = auf der Website nicht im News-Strom, aber öffentlich abrufbar. Werte für \"aufnehmen\": false = nichts (Entscheidung 18.12.2026) · \"zugeordnet\" = nur Bildungsangebots- und Service-Seiten, die unter slug_ordner einem Ordner zugeordnet sind (BFS-Seiten, IT-Berufe, Berufsschultage, Jugendticket …) – seit 20.12.2026, weil die Wissensbasis laut Auftrag die komplette Seite abbilden soll · true = alle außer Corona-Altlasten/Dubletten. Zurückschalten: false eintragen und neu einlesen.",
       "name": "_unsichtbar",
       "ausschliessen_titel": "corona|szenario [abc]|masken|testung|impf|wechselunterricht|schichtbetrieb|unterricht (ab|bis|nach) |kultusminister|keine telefonate|fällt aus|nachruf|instagram-feed",
       "ausschliessen_slug": "-alt(-\\d+)?$|^unterrichtsbeginn|^unterricht_ab",
-      "aufnehmen": false
+      "aufnehmen": "zugeordnet"
     },
     "slug_ordner": [
       [
