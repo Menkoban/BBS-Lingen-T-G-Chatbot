@@ -27,6 +27,9 @@
 - [x] 45 Testfragen live (inkl. EN/UK/AR/TR, Grenzfälle) → `tests/TESTBERICHT.md`: 45/45
 - [ ] 👤 liest 10–15 Antworten gegen
 
+## Schritt 3b – Antwortqualität laufend (🤖)
+- [ ] Zahlendreher beobachten (z. B. Tischler: 1 Jahr BFS + 2 Jahre Betrieb) → beim nächsten Testlauf (49 Fragen) prüfen
+
 ## Schritt 4 – Extras (🤖)
 - [ ] Bildungsgang-Finder (Klick-Dialog)
 - [ ] Vorschläge passend zur aktuellen Seite

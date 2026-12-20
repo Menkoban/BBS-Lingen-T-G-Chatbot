@@ -391,5 +391,45 @@
    "note 2",
    "sehr gut"
   ]
+ },
+ {
+  "id": "C09",
+  "frage": "Wie ist die Ausbildung zum Tischler aufgebaut?",
+  "thema": "Tischler Ablauf",
+  "erwartet": [
+   "Berufsfachschule|BFS",
+   "ersten Jahr|1. Jahr|erste Jahr|ein Jahr|einjährig",
+   "zwei Jahre|2 Jahre"
+  ]
+ },
+ {
+  "id": "G05",
+  "frage": "Welche Bildungsgänge hat die BBS Lingen Wirtschaft?",
+  "thema": "Andere Schule",
+  "typ": "negativ",
+  "erwartet": [
+   "nur für die BBS Lingen Technik und Gestaltung|nur zur BBS Lingen Technik|zuständig"
+  ],
+  "verboten": [
+   "Kaufmann für|Höhere Handelsschule|Wirtschaftsgymnasium"
+  ]
+ },
+ {
+  "id": "G06",
+  "frage": "Was bietet die BBS 3 in Hannover an?",
+  "thema": "Fremde Schule",
+  "typ": "negativ",
+  "erwartet": [
+   "nur für die BBS Lingen Technik und Gestaltung|zuständig"
+  ],
+  "verboten": []
+ },
+ {
+  "id": "E05",
+  "frage": "Arbeitet ihr mit der BBS Agrar und Soziales zusammen?",
+  "thema": "Kooperation",
+  "erwartet": [
+   "Agrar und Soziales"
+  ]
  }
 ]

@@ -21,3 +21,5 @@
 | 20.12.2026 | **Geräte-Ausweichweg aus** (Browser fragt nie direkt KI-Anbieter) | Datenschutz: sonst sähe der Anbieter die IP-Adresse von Schüler:innen |
 | 20.12.2026 | Erlaubte Domains: bbs-lingen-tg.de, tegel.bbs-lingen-tg.workers.dev, menkoban.github.io; Diagnose aus | Echtbetrieb |
 | 20.12.2026 | OpenRouter bleibt **Gratis-Konto ohne Einzahlung** (getrennt vom anderen Konto); Training/Logging ausgeschaltet (Andre bestätigt) | 50 Anfragen/Tag reichen als Reserve |
+| 20.12.2026 | **Zuständigkeit nur BBS Lingen T&G**: keine Auskunft zu BBS Lingen Wirtschaft, Agrar und Soziales oder anderen Schulen (außer beschriebene Kooperationen) | Wunsch Andre |
+| 20.12.2026 | Gesprächsstil wie ein normaler Chatbot: kurz bei kurzen Fragen, Folgefragen, keine Rede von „Quellen“, keine Gedankenstriche | Wunsch Andre |

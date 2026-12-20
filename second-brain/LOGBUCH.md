@@ -14,3 +14,4 @@
 - **20.12.2026** – Abschnitt „Betrieb & Kontingent“ (Modelle, Tagesgrenzen, Erweiterung: OpenRouter einmalig 10 $ vs. OVHcloud laufend nach Verbrauch) in Einbau-Anleitung, PDF, einbau.html und Bedienungsanleitung.
 - **20.12.2026** – Optik überarbeitet (nur Name im Kopf, menschlichere Begrüßung, 3 Vorschlagsfragen, „Deine Frage“), Antworten ohne Gedankenstriche, automatische Übersichten aller Ausbildungsberufe/Schulformen.
 - **20.12.2026** – Natürlichere Antworten: Tippfehler-Toleranz in der Suche, „Berufe“ = Ausbildungsberufe, Übersicht je Berufsfeld, keine Rede von „Quellen“ (Regel + automatische Korrektur).
+- **20.12.2026** – Zuständigkeit: Tegel antwortet nur zur BBS Lingen T&G (andere Schulen → freundlicher Hinweis, Kooperationen ja); natürlicher Gesprächsstil (kurz, Folgefragen, Rückfragen). Live getestet. Beobachtet: Zahlendreher bei Tischler-Ablauf (C09 in Testkatalog).
