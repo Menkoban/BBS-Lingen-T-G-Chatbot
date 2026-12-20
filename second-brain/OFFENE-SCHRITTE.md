@@ -14,7 +14,7 @@
 - [x] Cloudflare-Konto (menke@bbs-lingen-tg.eu), Subdomain `bbs-lingen-tg`, API-Token + Account-ID als Secrets (20.12.2026) → Server online
 - [x] Groq-Konto → `GROQ_API_KEY` (getestet: Qwen 3.8 in 0,9 s)
 - [x] OpenRouter: neues Konto, Schlüssel „Tegel“ mit Credit limit 0 → `OPENROUTER_API_KEY` (Schlüssel gültig; Gratis-Modelle zeitweise überlastet)
-- [ ] OpenRouter: Datenschutz-Einstellung (Training/Logging aus) noch nicht gefunden → gemeinsam nachholen
+- [x] OpenRouter: Datenschutz-Einstellung (Training/Logging) ausgeschaltet – von Andre bestätigt (20.12.2026)
 - [ ] optional SambaNova → Schlüssel als Secret
 - [ ] optional einmalig 10 $ OpenRouter (nur bei Engpässen)
 

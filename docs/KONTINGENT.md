@@ -2,22 +2,40 @@
 
 Stand: 20.12.2026 · Alle Konten laufen auf Andre (menke@bbs-lingen-tg.eu), **alles gratis**.
 
+## Aktuelles Kontingent jederzeit live ansehen
+
+👉 **https://tegel.bbs-lingen-tg.workers.dev/api/kontingent** – zeigt die echten Tagesgrenzen und Restmengen direkt von
+Groq und OpenRouter (alle 10 Minuten aktualisiert, keine Schlüssel sichtbar).
+
+**Gemessen am 20.12.2026, 14:16 Uhr** (nach dem großen Antworttest):
+
+| Anbieter / Modell | Grenze | übrig | Zurücksetzen |
+|---|---|---|---|
+| Groq – Qwen 3.8 (Hauptmodell) | **100 Anfragen/Tag**, 8.000 Tokens/Minute | 59 | in ~10 Std. (gleitend über 24 Std.) |
+| Groq – gpt-oss-20b (Reserve) | 100 Anfragen/Tag, 8.000 Tokens/Minute | 99 | – |
+| Groq – gpt-oss-120b (zweites Modell) | 100 Anfragen/Tag | – | – |
+| OpenRouter | **Gratis-Konto ohne Einzahlung → 50 Anfragen/Tag**, 20/Minute; Guthaben-Limit 0 $, verbraucht 0 $ | – | täglich |
+| Cloudflare Workers AI | 10.000 Neurons/Tag (≈ 70–100 Antworten) | im Cloudflare-Dashboard | täglich 01:00 Uhr |
+
+→ Der Antworttest mit 45 Fragen hat **ca. 40 Anfragen** beim Groq-Hauptmodell verbraucht – also rund 40 % von dessen
+Tagesgrenze, aber nur einen kleinen Teil der ganzen Kette. Kein Problem; Tests am besten nicht mehrmals am selben Tag.
+
 ## So arbeitet Tegel
 
 Jede Frage geht nacheinander an die folgenden Stellen, bis eine antwortet:
 
 | Reihenfolge | Anbieter | Gratis pro Tag (ca.) | Tempo | Bemerkung |
 |---|---|---|---|---|
-| 1 | **Groq** – Qwen 3.8 / gpt-oss | ca. **100–150 Antworten** (je Modell ~100 Anfragen bzw. 200.000 Tokens; 8.000 Tokens/Minute) | ~1 s | beste Antworten |
+| 1 | **Groq** – Qwen 3.8 / gpt-oss-120b | **100 Anfragen je Modell** (gemessen), 8.000 Tokens/Minute → bei Andrang max. ~1–2 Fragen/Minute je Modell | ~1 s | beste Antworten |
 | 2 | **Cloudflare Workers AI** – Llama 3.3 | ca. **70–100 Antworten** (10.000 „Neurons“/Tag) | ~4 s | läuft im selben Konto wie der Server |
 | 3 | **OpenRouter** – Gratis-Modelle | **50 Anfragen** (ohne Einzahlung) | 5–20 s | oft überlastet, nur Reserve |
-| 4 | Groq – kleines Modell | weitere ~100 Anfragen | <1 s | einfachere Antworten |
+| 4 | Groq – gpt-oss-20b | weitere **100 Anfragen** (gemessen) | <1 s | einfachere Antworten |
 | 5 | **Suchmodus** | **unbegrenzt** | sofort | zeigt die passenden Fundstellen ohne KI |
 
 Dazu kommt der **Antwortspeicher**: Wird dieselbe Frage innerhalb von 24 Stunden noch einmal gestellt, kommt die Antwort
 aus dem Speicher – das kostet **kein** Kontingent. Bei einer Schule sind viele Fragen gleich („Wann ist das Büro offen?“).
 
-**Zusammen: ca. 200–300 KI-Antworten pro Tag, danach Suchmodus.** Die Tageskontingente werden nachts (UTC) zurückgesetzt.
+**Zusammen: ca. 300–400 KI-Antworten pro Tag** (Groq 3 × 100, Workers AI ~70–100, OpenRouter 50), **danach Suchmodus.** Die Tageskontingente werden nachts (UTC) zurückgesetzt.
 
 ## Wie viel wird gebraucht?
 
@@ -30,6 +48,7 @@ aus dem Speicher – das kostet **kein** Kontingent. Bei einer Schule sind viele
 
 | Wo | Was |
 |---|---|
+| **Live-Anzeige:** https://tegel.bbs-lingen-tg.workers.dev/api/kontingent | Grenzen + Restmengen Groq/OpenRouter |
 | **Groq:** console.groq.com → *Usage* bzw. *Settings → Limits* | Anfragen/Tokens pro Tag, eigene Limits |
 | **Cloudflare:** dash.cloudflare.com → *Workers & Pages* → **tegel** → *Metrics* | Anzahl der Aufrufe (= ungefähr Anzahl Fragen) |
 | **Cloudflare:** → *AI* → *Workers AI* | verbrauchte Neurons pro Tag |

@@ -20,3 +20,4 @@
 | 20.12.2026 | **Eigene Dokumente über GitHub-Upload-Ordner** `DOKUMENTE-HIER-HOCHLADEN/` statt eigener Upload-Seite | sofort nutzbar, kostenlos, Drag & Drop im Browser; Wissens-Manager bleibt als späterer Komfort-Schritt |
 | 20.12.2026 | **Geräte-Ausweichweg aus** (Browser fragt nie direkt KI-Anbieter) | Datenschutz: sonst sähe der Anbieter die IP-Adresse von Schüler:innen |
 | 20.12.2026 | Erlaubte Domains: bbs-lingen-tg.de, tegel.bbs-lingen-tg.workers.dev, menkoban.github.io; Diagnose aus | Echtbetrieb |
+| 20.12.2026 | OpenRouter bleibt **Gratis-Konto ohne Einzahlung** (getrennt vom anderen Konto); Training/Logging ausgeschaltet (Andre bestätigt) | 50 Anfragen/Tag reichen als Reserve |

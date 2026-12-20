@@ -8,3 +8,4 @@
 - **20.12.2026** – Cloudflare-Konto + Secrets eingerichtet, **Tegel online** (tegel.bbs-lingen-tg.workers.dev); Fehler behoben: fremdsprachige Antworten verworfen, Gemma/GLM leer → Llama 3.3 zuerst; Pages-Demo nutzt den Server.
 - **20.12.2026** – Groq + OpenRouter eingerichtet und einzeln getestet (Testhilfe `chain` nur mit DEBUG); Groq nach vorn.
 - **20.12.2026** – Ziel-Sitzung: Upload-Ordner für Dokumente, Antworttest 45/45 (3 Fehler behoben), Kontingent-Übersicht, Bedienungsanleitung, Einbau-Anleitung + PDF, Datenschutz-Baustein, Server abgesichert (Domains, Diagnose aus, Geräte-Ausweichweg aus).
+- **20.12.2026** – Live-Kontingentanzeige `/api/kontingent` gebaut; gemessen: Groq 100/Tag je Modell, OpenRouter Gratis 50/Tag.

@@ -12,6 +12,7 @@ Alles Wichtige auf einer Seite: Links, Wissen erweitern, Veröffentlichung, Kont
 | **Dokumente hochladen** (Drag & Drop) | https://github.com/Menkoban/BBS-Lingen-T-G-Chatbot/upload/claude/blissful-goldberg-kvphc1/DOKUMENTE-HIER-HOCHLADEN |
 | Automatische Abläufe (Updates, Server) | https://github.com/Menkoban/BBS-Lingen-T-G-Chatbot/actions |
 | Schlüssel (Secrets) | GitHub → Settings → Secrets and variables → Actions |
+| **Kontingent live** (Restmengen Groq/OpenRouter) | https://tegel.bbs-lingen-tg.workers.dev/api/kontingent |
 | Server-Statistik | dash.cloudflare.com → Workers & Pages → **tegel** → Metrics |
 
 ## 2. Wo läuft was? (Cloudflare oder GitHub Pages?)
@@ -58,7 +59,7 @@ Geplant ist eine eigene, passwortgeschützte Seite `…/admin` mit Upload-Knopf,
 Bis dahin ist der GitHub-Upload der einfachste Weg (funktioniert auch am Handy im Browser).
 
 ## 4. Kontingent (wie viele Fragen pro Tag?)
-Gratis ca. **200–300 KI-Antworten pro Tag**, danach zeigt Tegel die Fundstellen ohne KI.
+Gratis ca. **300–400 KI-Antworten pro Tag** (live: …/api/kontingent), danach zeigt Tegel die Fundstellen ohne KI.
 Details, Verbrauch ansehen und Erweiterung (z. B. einmalig 10 $ bei OpenRouter → 1.000/Tag): **[KONTINGENT.md](KONTINGENT.md)**
 
 ## 5. Einbau in die Schul-Website
