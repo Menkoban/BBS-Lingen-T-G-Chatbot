@@ -85,6 +85,11 @@ export default {
       if (list.length > Number(env.RATE_LIMIT || 30)) return json({ error: 'Zu viele Anfragen – bitte kurz warten.' }, 429, h);
 
       const body = await req.json().catch(() => ({}));
+      // Nur in der Testphase (DEBUG = "1"): einzelne Anbieter gezielt prüfen, z. B. {"question": "…", "chain": "groq"}.
+      // Antwortspeicher dabei aus, damit wirklich der gewählte Anbieter antwortet.
+      if (env.DEBUG === '1' && typeof body.chain === 'string' && /^[a-z,-]{2,80}$/.test(body.chain)) {
+        env = { ...env, LLM_CHAIN: body.chain, ANSWER_CACHE: 'off' };
+      }
       const index = await getIndex(env, req);
       const history = Array.isArray(body.history) ? body.history : [];
       // Schlüssel enthält die Server-Version: Jede Veröffentlichung (neue Regeln, neue Suche) verwirft alte Antworten
