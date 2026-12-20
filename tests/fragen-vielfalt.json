@@ -208,9 +208,9 @@
   "frage": "ما هي المهن التي يمكن تعلمها في مدرستكم؟",
   "thema": "AR Berufe",
   "erwartet": [
-   "Friseur",
-   "Tischler",
-   "Elektroniker"
+   "Elektro",
+   "Holz|Tischler",
+   "Metall"
   ]
  },
  {

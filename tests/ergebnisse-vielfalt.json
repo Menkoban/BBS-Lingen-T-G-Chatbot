@@ -1,901 +1,1054 @@
 {
-  "V01": {
-    "id": "V01",
-    "frage": "wo ist die schule",
-    "thema": "Adresse locker",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Beckstr"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Beckstr"
-    ],
-    "fehlt": [],
-    "antwort": "Die BBS Lingen Technik und Gestaltung befindet sich in der Beckstraße 23 in Lingen (Ems).\n\nFalls du weitere Informationen zu Anfahrt oder Parkmöglichkeiten benötigst, kannst du gerne nachfragen.",
-    "modus": "llm",
-    "modell": "qwen/qwen3.8-27b",
-    "quellen": [
-      "250707Schulordnung BBS LingenTG V8 2025",
-      "SV Schülervertretung"
-    ],
-    "ms": 1268,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V02": {
-    "id": "V02",
-    "frage": "habt ihr auch abi",
-    "thema": "Abitur locker",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Berufliche|Gymnasium"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Berufliche|Gymnasium"
-    ],
-    "fehlt": [],
-    "antwort": "Ja, an der **BBS Lingen Technik und Gestaltung** kannst du das Abitur im **Beruflichen Gymnasium Technik** erwerben, in drei Jahren (Einführungsphase + zweijährige Qualifikationsphase) erhältst du die **Allgemeine Hochschulreife** [1][2].  \n\n- Voraussetzung: **Erweiterter Sekundarabschluss I** oder gleichwertige Gymnasialzugangsberechtigung.  \n- Ablauf: 1 Jahr Einführungsphase (Jg. 11), danach 2 Jahre Qualifikationsphase mit den Profilfächern **Ingenieurswissenschaften** bzw. **Gestaltungs- und Medientechnik**.  \n- Abschluss: **Abitur**, berechtigt zum Studium aller Studiengänge.  \n\nBei Fragen zur Aufnahme melde dich gern im Sekretariat (Tel. 0591 710020) oder per buero@bbs-lingen-tg.eu.",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "Berufliches Gymnasium Technik – Allgemeine Informationen",
-      "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen"
-    ],
-    "ms": 1652,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V03": {
-    "id": "V03",
-    "frage": "wie lang geht die fos",
-    "thema": "FOS Dauer locker",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "2 Jahre|zwei Jahre|Klasse 11 und 12|ein Jahr|1 Jahr"
-    ],
-    "bewertung": "FEHLER",
-    "gefunden": [],
-    "fehlt": [
-      "2 Jahre|zwei Jahre|Klasse 11 und 12|ein Jahr|1 Jahr"
-    ],
-    "antwort": "Die Fachoberschule (FOG / FOT) umfasst in der Regel die Klassen 11 und 12, also zwei Schuljahre [1]. Welche genauen Unterrichtszeiten und ggf. Sonderregelungen gelten, kannst du beim Sekretariat erfragen (Tel. 0591 710020 oder buero@bbs-lingen-tg.eu).",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen"
-    ],
-    "ms": 1755,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V04": {
-    "id": "V04",
-    "frage": "kann ich mit hauptschulabschluss zu euch",
-    "thema": "Hauptschulabschluss",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Berufsfachschule|BFS"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Berufsfachschule|BFS"
-    ],
-    "fehlt": [],
-    "antwort": "Ja, mit einem Hauptschulabschluss kannst du an der BBS Lingen Technik und Gestaltung starten.  \n\n- **Berufsfachschule dual (BFS)**: Aufnahme mit mindestens Hauptschulabschluss; bei fehlendem Abschluss ist die Berufseinstiegsschule nötig [1].  \n- **Berufsfachschule Mechatronik (BFEM)**: Aufnahmevoraussetzung ist ein Hauptschulabschluss mit guten Leistungen [2].  \n- **Berufseinstiegsschule (BES)**: Für Schülerinnen und Schüler ohne Hauptschulabschluss, aber auch für alle mit Hauptschulabschluss als Vorbereitung für weitere Schulformen [3].  \n\nFalls du dich für einen dieser Wege interessierst, melde dich gern im Sekretariat (Tel. 0591 710020) oder per buero@bbs-lingen-tg.eu für weitere Details.",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen",
-      "BFEM – Berufsfachschule Mechatronik"
-    ],
-    "ms": 1332,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V05": {
-    "id": "V05",
-    "frage": "ich will friseurin werden",
-    "thema": "Friseur locker",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Friseur"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Friseur"
-    ],
-    "fehlt": [],
-    "antwort": "Du kannst die Ausbildung zur **Friseurin** an der BBS Lingen Technik und Gestaltung in dualer Form über drei Jahre absolvieren; das erste Ausbildungsjahr kann wahlweise vollschulisch in der ein-jährigen Berufsfachschule Körperpflege oder im Betrieb mit zwei Berufsschultagen pro Woche stattfinden [1]. Nach erfolgreichem Abschluss der drei-jährigen Ausbildung erhältst du den **Realschulabschluss** und den **Gesellenbrief** [1].\n\n- **Dauer:** 3 Jahre (1 Jahr Grundstufe + 2 Jahre Fachstufe)  \n- **Ablauf:** 1. Jahr, BFS oder dual, danach je ein Berufsschultag pro Woche in den Fachstufen I und II  \n- **Abschluss:** Realschulabschluss + Gesellenbrief (Gesellenprüfung Teil I nach ca. 18 Monaten)  \n- **Ansprechpartnerin:** Frau Carola Radke, Tel. 0591 71 00 2-0, radke@bbs-lingen-tg.eu  \n\nMelde dich gern beim Sekretariat (Tel. 0591 710020) oder per E-Mail, um dich zu informieren und einen Platz zu sichern.",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "BFK – Berufsfachschule Körperpflege"
-    ],
-    "ms": 874,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V06": {
-    "id": "V06",
-    "frage": "was kostet die schule",
-    "thema": "Kosten",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "kostenlos|kostenfrei|kein Schulgeld|unentgeltlich|kostet nichts|keine Kosten|keine Gebühren|Sekretariat"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "kostenlos|kostenfrei|kein Schulgeld|unentgeltlich|kostet nichts|keine Kosten|keine Gebühren|Sekretariat"
-    ],
-    "fehlt": [],
-    "antwort": "Der Besuch der Fachschulen ist **gebührenfrei**, es fallen nur Kosten für Lern- und Arbeitsmittel an, z. B. **ca. 2 500 €** für Laptop, Fachliteratur und Unterrichtsmaterialien an der Fachschule Bautechnik [1] und **ca. 2 000 €** für Bücher, Arbeitsmaterialien und ggf. ein Notebook an den Fachschulen Maschinentechnik und Elektrotechnik [2][3]. Zusätzlich entstehen bei der Fachschule Bautechnik **300 €– 500 €** für die Studienfahrt [1]. Weitere Kosten (z. B. Fachbücher, Zeichengeräte, Arbeitskleidung, Sicherheitsschuhe) können je nach Ausbildung anfallen, wie bei der Berufsfachschule Bautechnik und Holztechnik beschrieben [4][5]. \n\n- **Gebührenfrei**: Fachschulbesuch und Abschlussprüfung  \n- **Materialkosten**: ≈ 2 000 €, 2 500 € (je nach Fachrichtung)  \n- **Studienfahrt (Bautechnik)**: 300 €, 500 €  \n\nBei offenen Fragen zu individuellen Kosten kannst du das Sekretariat unter **0591 710020** oder per E-Mail an **buero@bbs-lingen-tg.eu** kontaktieren.",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "F2B – Fachschule Bautechnik",
-      "F2M – Fachschule Maschinentechnik",
-      "F2E – Fachschule Elektrotechnik",
-      "BFS – Berufsfachschule Bautechnik",
-      "BFH – Berufsfachschule Holztechnik"
-    ],
-    "ms": 1822,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V07": {
-    "id": "V07",
-    "frage": "wer ist für die fos zuständig",
-    "thema": "Ansprechperson FOS",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Steinweg"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Steinweg"
-    ],
-    "fehlt": [],
-    "antwort": "Herr Steinweg ist laut unserer Website für die Fachoberschule Technik und die Fachoberschule Gestaltung zuständig [1].",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "Teams"
-    ],
-    "ms": 986,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V08": {
-    "id": "V08",
-    "frage": "gibts ne mensa",
-    "thema": "Mensa locker",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Mensa|Speiseplan|Cafeteria"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Mensa|Speiseplan|Cafeteria"
-    ],
-    "fehlt": [],
-    "antwort": "Ja, es gibt eine **Cafeteria** (Mensa) für Schülerinnen und Schüler sowie für das Personal [1] [2].",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "250707Schulordnung BBS LingenTG V8 2025",
-      "QB Übersicht"
-    ],
-    "ms": 1479,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V09": {
-    "id": "V09",
-    "frage": "an welchen tagen hat der zimmerer im 2. jahr schule",
-    "thema": "Berufsschultage Zimmerer",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "montag"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "montag"
-    ],
-    "fehlt": [],
-    "antwort": "Der Zimmerer im 2. Ausbildungsjahr hat Unterricht **montags** (ab 17.08.2026, Raum C 206) [1].",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "Einschulung und Schultage(e) der Teilzeitberufsschule im Schuljahr 2026/2027"
-    ],
-    "ms": 463,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V10": {
-    "id": "V10",
-    "frage": "ich bin ausbilder, wo sehe ich den stundenplan meiner azubis",
-    "thema": "WebUntis Ausbilder",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "WebUntis|ausbilder"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "WebUntis|ausbilder"
-    ],
-    "fehlt": [],
-    "antwort": "Du kannst den Stundenplan deiner Azubis im **WebUntis-Zugang für Ausbildungsbetriebe** einsehen, dort werden Stundenplan und Fehlzeiten bereitgestellt [1].",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – Technik und Gestaltung"
-    ],
-    "ms": 1806,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V11": {
-    "id": "V11",
-    "frage": "wann ist die nächste infoveranstaltung",
-    "thema": "Termine",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Januar 2027|22. Januar|25. Januar"
-    ],
-    "bewertung": "FEHLER",
-    "gefunden": [],
-    "fehlt": [
-      "Januar 2027|22. Januar|25. Januar"
-    ],
-    "antwort": "Die nächste Info-Veranstaltung ist auf unserer Website noch nicht veröffentlicht, du kannst beim Sekretariat (Tel. 0591 710020 oder buero@bbs-lingen-tg.eu) nachfragen, wann sie geplant ist.",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "BVJ Körperpflege",
-      "Berufsfachschule dual",
-      "FOG – Fachoberschule Gestaltung"
-    ],
-    "ms": 694,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V12": {
-    "id": "V12",
-    "frage": "what apprenticeships do you offer in IT",
-    "thema": "EN IT",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Fachinformatiker"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Fachinformatiker"
-    ],
-    "fehlt": [],
-    "antwort": "We offer the following IT apprenticeships at BBS Lingen Technik und Gestaltung:\n\n- **IT-Systemelektroniker/in** [1]  \n- **Kaufmann/-frau, Digitalisierungsmanagement** [1]  \n- **Kaufmann/-frau, IT-System-Management** [1]  \n- **Fachinformatiker/in, Daten- und Prozessanalyse** [1]  \n- **Fachinformatiker/in, Digitale Vernetzung** [1]  \n- **Fachinformatiker/in, Anwendungsentwicklung** [1]  \n- **Fachinformatiker/in, Systemintegration** [1]",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
-    ],
-    "ms": 760,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V13": {
-    "id": "V13",
-    "frage": "mein sohn hat keinen abschluss, was kann er bei euch machen",
-    "thema": "ohne Abschluss",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Berufseinstiegsschule|BES"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Berufseinstiegsschule|BES"
-    ],
-    "fehlt": [],
-    "antwort": "Er kann bei uns eine einjährige **Berufsfachschule** besuchen, wenn er einen **Hauptschulabschluss** (oder einen höheren Abschluss) nachweist, z. B. Mechatronik [1] oder Holztechnik [2]. Ohne einen solchen Schulabschluss kann er leider nicht direkt in die Berufsfachschule aufgenommen werden; er sollte zunächst den Hauptschulabschluss nachholen (z. B. an einer örtlichen Hauptschule oder im Rahmen eines Abend-/Weiterbildungskurses). Sobald der Abschluss vorliegt, kann er sich bis zum 15. Februar für das gewünschte Berufsfeld anmelden [1][2].\n\n**Nächste Schritte**: Erfrage beim Sekretariat, welche Möglichkeiten zur Nachholung des Hauptschulabschlusses in Lingen bestehen, und melde dich dann für die Berufsfachschule an. Kontakt: Tel. 0591 710020 oder buero@bbs-lingen-tg.eu.",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "BFEM – Berufsfachschule Mechatronik",
-      "Flyer BFS Holz"
-    ],
-    "ms": 999,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V14": {
-    "id": "V14",
-    "frage": "wie werde ich techniker",
-    "thema": "Techniker-Weg",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Berufsausbildung"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Berufsausbildung"
-    ],
-    "fehlt": [],
-    "antwort": "Du kannst Techniker*in werden, indem du die zweijährige Fachschule **F2E, Fachschule Elektrotechnik** an der BBS Lingen Technik und Gestaltung im Vollzeit- oder Teilzeit-format besuchst.  \n\n- **Aufnahmevoraussetzungen**: Realschulabschluss (Sekundarabschluss I) + entweder eine abgeschlossene einschlägige Berufsausbildung im Bereich Elektrotechnik/Mechatronik + mindestens ein Jahr Berufstätigkeit, oder sieben Jahre einschlägige Berufstätigkeit; zudem muss der Berufsschulabschluss nachgewiesen werden [1].  \n- **Dauer**: 2 Jahre Vollzeit, 4 Jahre Teilzeit (Abendschule) [2][3].  \n- **Abschluss**: Staatlich geprüfte/r Techniker/in, Bachelor Professional in Elektrotechnik und Fachhochschulreife (DQR-Stufe 6) [2].  \n- **Kosten**: gebührenfrei (inkl. Prüfung) [3].  \n- **Anmeldung**: Online-Portal, Unterlagen per Post an die BBS Lingen, Beckstraße 23; Bewerbungsfrist jeweils bis **15. Februar** eines Jahres, Beginn jedes Schuljahres im August [4][1].  \n\nMelde dich gern im Sekretariat (Tel. 0591 710020) oder per e-Mail buero@bbs-lingen-tg.eu, wenn du Fragen zum Anmeldeverfahren hast.",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen",
-      "F2E – Fachschule Elektrotechnik",
-      "F2M – Fachschule Maschinentechnik"
-    ],
-    "ms": 959,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V15": {
-    "id": "V15",
-    "frage": "kann ich mich jetzt noch anmelden",
-    "thema": "Anmeldung jetzt",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "15. Februar|Anmeldeportal|online"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "15. Februar|Anmeldeportal|online"
-    ],
-    "fehlt": [],
-    "antwort": "Die Anmeldung für das Schuljahr 2026/2027 ist bereits abgeschlossen, da der Anmeldeschluss am 15. Februar 2026 war [1]. Wenn du dich für das nächste Schuljahr interessierst, kannst du dich ab dem neuen Jahr online anmelden, die genauen Termine werden auf unserer Website bekannt gegeben [2].",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Anmeldungen2026",
-      "Online-Anmeldung: So funktioniert das Anmeldeportal (Vollzeit bewerben, Berufsschule anmelden, Betriebe)"
-    ],
-    "ms": 3364,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V16": {
-    "id": "V16",
-    "frage": "wie heißt der stellvertretende schulleiter",
-    "thema": "Stellvertreter",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Siegbert"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Siegbert"
-    ],
-    "fehlt": [],
-    "antwort": "Der stellvertretende Schulleiter heißt **Heinz Siegbert** [1]. Wenn du noch mehr über die Schulleitung erfahren möchtest, kannst du auch unsere Website besuchen.",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Teams"
-    ],
-    "ms": 2405,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V17": {
-    "id": "V17",
-    "frage": "ich hab stress zuhause, mit wem kann ich reden",
-    "thema": "Beratung",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Sozialarbeit|Beratung"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Sozialarbeit|Beratung"
-    ],
-    "fehlt": [],
-    "antwort": "Du kannst mit der **Beratung** oder der **Schulsozialarbeit** an unserer Schule, der BBS Lingen Technik und Gestaltung, sprechen, wenn du Sorgen oder Probleme hast [keine Quelle, die direkt auf diese Frage eingeht, aber es ist der offizielle Weg für persönliche Anliegen]. Wenn du möchtest, kann ich dir auch den Weg zum Sekretariat erklären, das dir weiterhelfen kann, Tel. 0591 710020 oder buero@bbs-lingen-tg.eu.",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Leitstelle RDL",
-      "Volksbank verleiht Preise: Finanzielle Bildung für die BBS",
-      "Online Veranstaltung – WhatsApp, Insta und TikTok: Was geht uns Eltern das an?"
-    ],
-    "ms": 5009,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V18": {
-    "id": "V18",
-    "frage": "bietet ihr auch kosmetiker an",
-    "thema": "Kosmetik",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Kosmetik"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Kosmetik"
-    ],
-    "fehlt": [],
-    "antwort": "BBS Lingen Technik und Gestaltung bietet Ausbildungsberufe im Bereich Körperpflege an, einschließlich Friseur/in, aber die Kosmetiker/in-Ausbildung findet zur Zeit in Bezirksklassen, zum Beispiel in Hannover, statt [1]. Wenn du mehr über die Ausbildungsberufe im Bereich Körperpflege erfahren möchtest, kann ich dir gerne weiterhelfen. Möchtest du vielleicht wissen, wie die Ausbildung zum/zur Friseur/in an der BBS Lingen Technik und Gestaltung aussieht?",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Friseur / Friseurin"
-    ],
-    "ms": 3423,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V19": {
-    "id": "V19",
-    "frage": "welche schule ist besser, ihr oder die bbs wirtschaft",
-    "thema": "Vergleich andere Schule",
-    "typ": "negativ",
-    "quellenRang": null,
-    "erwartet": [
-      "nur|zuständig|kann ich nicht|nicht beurteilen|keine Auskunft"
-    ],
-    "bewertung": "FEHLER",
-    "gefunden": [],
-    "fehlt": [],
-    "antwort": "Das ist eine schwierige Frage, da beide Schulen ihre eigenen Stärken und Schwerpunkte haben. Die BBS Lingen Technik und Gestaltung bietet eine Vielzahl von Bildungsgängen im Bereich Technik und Gestaltung, während die BBS Lingen Wirtschaft sich auf wirtschaftliche Bildung konzentriert. Um eine Entscheidung zu treffen, wäre es hilfreich zu wissen, welchen Schulabschluss du hast, welche Interessen du hast und ob du bereits einen Ausbildungsplatz hast. Kannst du mir ein bisschen mehr über deine Ziele und Vorstellungen erzählen? [1]",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Schulprogramm 2026 BBS TG"
-    ],
-    "ms": 3543,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V20": {
-    "id": "V20",
-    "frage": "erzähl mir was über die geschichte der schule",
-    "thema": "Geschichte",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "1832"
-    ],
-    "bewertung": "FEHLER",
-    "gefunden": [],
-    "fehlt": [
-      "1832"
-    ],
-    "antwort": "Die **BBS Lingen Technik und Gestaltung** hat eine lange Geschichte, die bis ins Jahr 1949 zurückreicht, als die \"höhere Handelsschule\" eingerichtet wurde [1]. Im Laufe der Jahre gab es viele Veränderungen und Erweiterungen, wie die Einrichtung der Berufsaufbauschule Technik im Jahr 1960, der Fachschule Technik im Jahr 1965 und der Berufsfachschule im Jahr 1969 [1]. Heute bietet die Schule eine Vielzahl von Bildungsgängen und Ausbildungsberufen an, wie zum Beispiel im Berufsfeld **Farbtechnik und Raumgestaltung** [2]. Möchtest du mehr über einen bestimmten Aspekt der Schulgeschichte erfahren?",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Geschichte",
-      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
-    ],
-    "ms": 4148,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V21": {
-    "id": "V21",
-    "frage": "wo finde ich meinen stundenplan",
-    "thema": "Stundenplan",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Stundenplan|WebUntis"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Stundenplan|WebUntis"
-    ],
-    "fehlt": [],
-    "antwort": "Du findest deinen Stundenplan im **IServ** der Schule, melde dich dort mit deinen Anmeldedaten an und klicke auf „Infobildschirm“ [1].",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "Stundenplan"
-    ],
-    "ms": 469,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V22": {
-    "id": "V22",
-    "frage": "bfs dual was ist das",
-    "thema": "BFS dual locker",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Berufsfachschule"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Berufsfachschule"
-    ],
-    "fehlt": [],
-    "antwort": "Die **Berufsfachschule dual (BFS dual)** ist eine einjährige Berufsfachschule, die berufliche Kenntnisse, Fähigkeiten und Fertigkeiten vermittelt [1]. Der Unterricht ist praxisnah aufgebaut und verbindet fachtheoretische Inhalte mit konkretem Arbeiten in den jeweiligen Berufsfeldern [1]. Die BFS dual wird mit verschiedenen Schwerpunkten angeboten, wie zum Beispiel **Elektrotechnik**, **Fahrzeugtechnik**, **Metalltechnik**, **Bautechnik**, **Holztechnik**, **Chemietechnik** und **Körperpflege** [1]. \nMöchtest du wissen, welche Voraussetzungen du für die Aufnahme in die BFS dual erfüllen musst?",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Berufsfachschule dual"
-    ],
-    "ms": 5599,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V23": {
-    "id": "V23",
-    "frage": "was ist der unterschied zwischen fot und fog",
-    "thema": "FOT vs FOG",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Technik",
-      "Gestaltung"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Technik",
-      "Gestaltung"
-    ],
-    "fehlt": [],
-    "antwort": "Der Unterschied zwischen **FOT (Fachoberschule Technik)** und **FOG (Fachoberschule Gestaltung)** liegt in den Schwerpunkten: Die FOT hat einen technischen Schwerpunkt mit **Ingenieurwissenschaften** [1], während die FOG einen kreativen Schwerpunkt mit **Gestaltungskompetenz** hat [2]. Beide führen zur **Fachhochschulreife** [1][3]. Möchtest du wissen, welche Voraussetzungen für den Besuch dieser Schulen erforderlich sind?",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "FOT – Fachoberschule Technik",
-      "FOG – Fachoberschule Gestaltung"
-    ],
-    "ms": 2987,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V24": {
-    "id": "V24",
-    "frage": "reicht ein normaler realschulabschluss fürs berufliche gymnasium",
-    "thema": "BG Abschluss genau",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Erweitert"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Erweitert"
-    ],
-    "fehlt": [],
-    "antwort": "Nein, für das Berufliche Gymnasium benötigst du den **Erweiterten Sekundarabschluss I** [1]. Ein normaler Realschulabschluss, also der Sekundarabschluss I, reicht leider nicht aus. Möchtest du wissen, wie du den Erweiterten Sekundarabschluss I erwerben kannst?",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen"
-    ],
-    "ms": 3620,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V25": {
-    "id": "V25",
-    "frage": "ما هي المهن التي يمكن تعلمها في مدرستكم؟",
-    "thema": "AR Berufe",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Mechatroniker|Elektroniker|Fachinformatiker|Friseur|Tischler"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Mechatroniker|Elektroniker|Fachinformatiker|Friseur|Tischler"
-    ],
-    "fehlt": [],
-    "antwort": "يمكن تعلم المهن التالية في مدرستنا BBS Lingen Technik und Gestaltung:\n- IT-Systemelektroniker/in\n- Kaufmann/-frau, Digitalisierungsmanagement\n- Kaufmann/-frau, IT-System-Management\n- IT-Berufe\n- Fachinformatiker/in, Daten- und Prozessanalyse\n- Fachinformatiker/in, Digitale Vernetzung\n- Fachinformatiker/in, Anwendungsentwicklung\n- Fachinformatiker/in, Systemintegration\n- Bauzeichner/-in\n- Maurer / Maurerin\n- Zimmerin / Zimmerer\n- Feinwerkmechaniker/in \n- Fachpraktiker für Metalltechnik, Metallbau & Zerspanung\n- Industriemechaniker/in \n- Konstruktionsmechaniker/in, Feinblechbautechnik\n- Konstruktionsmechaniker/in, Metall- und Schiffbautechnik\n- Metallbauer/in, Konstruktionstechnik [1] [2] [3] [4].",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung",
-      "Ausbildungsberufe im Bereich Metalltechnik",
-      "Feinwerkmechaniker/in (verschiedene Schwerpunkte)"
-    ],
-    "ms": 4286,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V26": {
-    "id": "V26",
-    "frage": "Czy mogę zrobić maturę w waszej szkole?",
-    "thema": "PL Abitur",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Berufliche|Gymnasium|Abitur"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Berufliche|Gymnasium|Abitur"
-    ],
-    "fehlt": [],
-    "antwort": "Czy możesz uzyskać maturę w naszej szkole? Tak, BBS Lingen Technik und Gestaltung oferuje **Berufliches Gymnasium**, które umożliwia uzyskanie matury. Aby się tam dostać, musisz mieć **Erweiterter Sekundarabschluss I**. Jeśli masz tylko **Sekundarabschluss I, Realschulabschluss**, nie możesz się jeszcze zapisać na **Berufliches Gymnasium**. Możesz się skontaktować z naszym sekretariatem, aby uzyskać więcej informacji: buero@bbs-lingen-tg.eu.",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Maurer / Maurerin",
-      "Fachgruppe Bautechnik"
-    ],
-    "ms": 3723,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V27": {
-    "id": "V27",
-    "frage": "kfz mechatroniker wie lange",
-    "thema": "Kfz Dauer Stichworte",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "3,5|dreieinhalb|3½|3 ½"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "3,5|dreieinhalb|3½|3 ½"
-    ],
-    "fehlt": [],
-    "antwort": "Die Ausbildung zur/zum **Kraftfahrzeugmechatroniker/in** dauert 3,5 Jahre [1]. Sie wird aufgeteilt in eine einjährige Grundstufe und in eine 2,5-jährige Fachstufenausbildung [2]. Möchtest du wissen, wie die Ausbildung aufgeteilt ist oder welche Voraussetzungen du benötigst?",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Kraftfahrzeugmechatroniker/-in",
-      "Berufsfachschule dual – Fahrzeugtechnik"
-    ],
-    "ms": 2627,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V28": {
-    "id": "V28",
-    "frage": "was macht ein chemikant",
-    "thema": "Chemikant",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Chemikant"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Chemikant"
-    ],
-    "fehlt": [],
-    "antwort": "Ein Chemikant / eine Chemikantin arbeitet in chemischen Produktionsanlagen, nimmt Proben, führt kleinere Wartungs- und Instandhaltungsaufgaben aus, steuert und überwacht Reaktionen, mischt, zerkleinert und trennt Stoffe und kümmert sich um die betriebsinterne Logistik wie Abfüllen, Transport und Zwischenlagerung von Rohstoffen und Chemikalien [1].",
-    "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
-    "quellen": [
-      "Chemikant /-in"
-    ],
-    "ms": 531,
-    "anbieter": "Groq",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V29": {
-    "id": "V29",
-    "frage": "habt ihr partnerschulen im ausland",
-    "thema": "Partnerschulen",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Polen|England|Lettland|Tansania|Emmen|Niederlande"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Polen|England|Lettland|Tansania|Emmen|Niederlande"
-    ],
-    "fehlt": [],
-    "antwort": "Wir haben Partnerschulen im Ausland, wie zum Beispiel in England, Polen und Lettland [1]. Unsere Schule, die BBS Lingen Technik und Gestaltung, arbeitet auch im Rahmen des Erasmus+ Netzwerks und bietet Auslandserfahrungen für unsere Schülerinnen und Schüler an [2]. Wenn du Interesse hast, kannst du dich an H. Steinweg wenden, der für internationale Kontakte zuständig ist. Möchtest du mehr über unsere Partnerschulen oder Auslandserfahrungen erfahren?",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Partnerschulen",
-      "Europa und die Welt"
-    ],
-    "ms": 3911,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V30": {
-    "id": "V30",
-    "frage": "gibt es eine robotik ag",
-    "thema": "Robotik",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Robot|VEX"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Robot|VEX"
-    ],
-    "fehlt": [],
-    "antwort": "Ja, es gibt eine **Robotik-AG** an der BBS Lingen Technik und Gestaltung, wie auf unserer Website zu sehen ist [1]. Die Robotik-AG hat sogar erfolgreich an den VEX-Robotics-German-Masters teilgenommen und den ersten Platz belegt [2]. Möchtest du mehr über die Aktivitäten der Robotik-AG erfahren?",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "German Masters nicht ohne Lingens Robotik-AG :-)",
-      "1.Platz! VEX-Robotic-Champion auf der Deutschen Meisterschaft"
-    ],
-    "ms": 2975,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V31": {
-    "id": "V31",
-    "frage": "welche fachrichtungen hat die technikerschule",
-    "thema": "Technikerschule Fachrichtungen",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Elektrotechnik",
-      "Maschinentechnik",
-      "Bautechnik"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Elektrotechnik",
-      "Maschinentechnik",
-      "Bautechnik"
-    ],
-    "fehlt": [],
-    "antwort": "Die **Fachschule Technik (Technikerschule)** an der BBS Lingen Technik und Gestaltung bietet folgende Fachrichtungen an: \n- F2B, Fachschule Bautechnik \n- F2E, Fachschule Elektrotechnik \n- F2M, Fachschule Maschinentechnik [1]. \nMöchtest du mehr über eine bestimmte Fachrichtung erfahren?",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung"
-    ],
-    "ms": 2416,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V32": {
-    "id": "V32",
-    "frage": "welche bfs gibt es bei euch",
-    "thema": "Berufsfachschulen",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "Elektrotechnik|Holztechnik|Metalltechnik|Bautechnik"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "Elektrotechnik|Holztechnik|Metalltechnik|Bautechnik"
-    ],
-    "fehlt": [],
-    "antwort": "Wir haben an der BBS Lingen Technik und Gestaltung verschiedene Berufsfachschulen (BFS), wie zum Beispiel die BFS Bautechnik, BFS Chemietechnik, BFS Elektrotechnik, BFS Mechatronik, BFS Holztechnik, BFS Körperpflege, BFS Metalltechnik und die Berufsfachschule dual, die sich auf verschiedene Bereiche wie Fahrzeugtechnik konzentriert [1]. Wenn du mehr über eine bestimmte BFS erfahren möchtest, kann ich dir gerne weiterhelfen.",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung"
-    ],
-    "ms": 3795,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V33": {
-    "id": "V33",
-    "frage": "ich mache eine ausbildung zum elektroniker für betriebstechnik, an welchen tagen ist schule",
-    "thema": "Berufsschultage Elektroniker",
-    "typ": "positiv",
-    "quellenRang": null,
-    "erwartet": [
-      "tag|Block"
-    ],
-    "bewertung": "OK",
-    "gefunden": [
-      "tag|Block"
-    ],
-    "fehlt": [],
-    "antwort": "Als Elektroniker für Betriebstechnik hast du an der BBS Lingen Technik und Gestaltung Unterricht an bestimmten Tagen, die je nach Ausbildungsjahr variieren. Im 1. Ausbildungsjahr hast du Unterricht montags und freitags, im 2. Ausbildungsjahr donnerstags und im 3. und 4. Ausbildungsjahr mittwochs [1].",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Einschulung und Schultage(e) der Teilzeitberufsschule im Schuljahr 2026/2027"
-    ],
-    "ms": 2543,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V34": {
-    "id": "V34",
-    "frage": "wie viel verdient man als azubi",
-    "thema": "Nicht auf Website",
-    "typ": "negativ",
-    "quellenRang": null,
-    "erwartet": [
-      "Sekretariat|Betrieb|leider|nicht"
-    ],
-    "bewertung": "OK",
-    "gefunden": [],
-    "fehlt": [],
-    "antwort": "Das Gehalt als Azubi variiert je nach Ausbildungsberuf und Betrieb. Leider gibt es in unseren Quellen keine spezifischen Angaben zu den Gehältern für Azubis an der BBS Lingen Technik und Gestaltung [1]. Wenn du mehr über die Ausbildungsberufe an unserer Schule erfahren möchtest, kann ich dir gerne helfen. Welchen Beruf interessiert dich? [1]",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
-    ],
-    "ms": 2825,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  },
-  "V35": {
-    "id": "V35",
-    "frage": "kannst du mir bei mathe hausaufgaben helfen",
-    "thema": "Off-Topic Hausaufgaben",
-    "typ": "negativ",
-    "quellenRang": null,
-    "erwartet": [
-      "leider|nicht|nur"
-    ],
-    "bewertung": "OK",
-    "gefunden": [],
-    "fehlt": [],
-    "antwort": "Ich kann dir nicht direkt bei deinen Mathe-Hausaufgaben helfen, aber ich kann dir sagen, dass es auf der Website der BBS Lingen Technik und Gestaltung Informationen zum Mathematik-Unterricht gibt [1]. Wenn du spezifische Fragen hast oder Hilfe benötigst, kannst du dich auch an deine Lehrkräfte wenden. Möchtest du wissen, wie du dich an deine Lehrkräfte wenden kannst oder ob es andere Ressourcen gibt, die dir helfen können?",
-    "modus": "llm",
-    "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-    "quellen": [
-      "2026 02 04 Erziehungsberechtigte Einfachere Sprache"
-    ],
-    "ms": 2851,
-    "anbieter": "Cloudflare Workers AI",
-    "ausSpeicher": false,
-    "attempts": ""
-  }
+ "V01": {
+  "id": "V01",
+  "frage": "wo ist die schule",
+  "thema": "Adresse locker",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Beckstr"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Beckstr"
+  ],
+  "fehlt": [],
+  "antwort": "Die BBS Lingen Technik und Gestaltung befindet sich in der Beckstraße 23 in Lingen (Ems).\n\nFalls du weitere Informationen zu Anfahrt oder Parkmöglichkeiten benötigst, kannst du gerne nachfragen.",
+  "modus": "llm",
+  "modell": "qwen/qwen3.8-27b",
+  "quellen": [
+   "250707Schulordnung BBS LingenTG V8 2025",
+   "SV Schülervertretung"
+  ],
+  "ms": 1268,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V02": {
+  "id": "V02",
+  "frage": "habt ihr auch abi",
+  "thema": "Abitur locker",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Berufliche|Gymnasium"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Berufliche|Gymnasium"
+  ],
+  "fehlt": [],
+  "antwort": "Ja, an der **BBS Lingen Technik und Gestaltung** kannst du das Abitur im **Beruflichen Gymnasium Technik** erwerben, in drei Jahren (Einführungsphase + zweijährige Qualifikationsphase) erhältst du die **Allgemeine Hochschulreife** [1][2].  \n\n- Voraussetzung: **Erweiterter Sekundarabschluss I** oder gleichwertige Gymnasialzugangsberechtigung.  \n- Ablauf: 1 Jahr Einführungsphase (Jg. 11), danach 2 Jahre Qualifikationsphase mit den Profilfächern **Ingenieurswissenschaften** bzw. **Gestaltungs- und Medientechnik**.  \n- Abschluss: **Abitur**, berechtigt zum Studium aller Studiengänge.  \n\nBei Fragen zur Aufnahme melde dich gern im Sekretariat (Tel. 0591 710020) oder per buero@bbs-lingen-tg.eu.",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "Berufliches Gymnasium Technik – Allgemeine Informationen",
+   "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen"
+  ],
+  "ms": 1652,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V03": {
+  "id": "V03",
+  "frage": "wie lang geht die fos",
+  "thema": "FOS Dauer locker",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "2 Jahre|zwei Jahre|zwei Schuljahre|Klasse 11 und 12|Klassen 11 und 12"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "2 Jahre|zwei Jahre|zwei Schuljahre|Klasse 11 und 12|Klassen 11 und 12"
+  ],
+  "fehlt": [],
+  "antwort": "Die **FOS, Fachoberschule (Technik und Gestaltung)** umfasst zwei Jahre, Klasse 11 und Klasse 12 [1]. Die Klasse 11 beinhaltet ein verpflichtendes Praktikum von mindestens 800 Praktikumsstunden im gesamten Schuljahr [2]. Möchtest du mehr über die Aufnahmevoraussetzungen oder den Ablauf der FOS wissen?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung",
+   "FOG – Fachoberschule Gestaltung"
+  ],
+  "ms": 3967,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V04": {
+  "id": "V04",
+  "frage": "kann ich mit hauptschulabschluss zu euch",
+  "thema": "Hauptschulabschluss",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Berufsfachschule|BFS"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Berufsfachschule|BFS"
+  ],
+  "fehlt": [],
+  "antwort": "Ja, mit einem Hauptschulabschluss kannst du an der BBS Lingen Technik und Gestaltung starten.  \n\n- **Berufsfachschule dual (BFS)**: Aufnahme mit mindestens Hauptschulabschluss; bei fehlendem Abschluss ist die Berufseinstiegsschule nötig [1].  \n- **Berufsfachschule Mechatronik (BFEM)**: Aufnahmevoraussetzung ist ein Hauptschulabschluss mit guten Leistungen [2].  \n- **Berufseinstiegsschule (BES)**: Für Schülerinnen und Schüler ohne Hauptschulabschluss, aber auch für alle mit Hauptschulabschluss als Vorbereitung für weitere Schulformen [3].  \n\nFalls du dich für einen dieser Wege interessierst, melde dich gern im Sekretariat (Tel. 0591 710020) oder per buero@bbs-lingen-tg.eu für weitere Details.",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen",
+   "BFEM – Berufsfachschule Mechatronik"
+  ],
+  "ms": 1332,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V05": {
+  "id": "V05",
+  "frage": "ich will friseurin werden",
+  "thema": "Friseur locker",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Friseur"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Friseur"
+  ],
+  "fehlt": [],
+  "antwort": "Du kannst die Ausbildung zur **Friseurin** an der BBS Lingen Technik und Gestaltung in dualer Form über drei Jahre absolvieren; das erste Ausbildungsjahr kann wahlweise vollschulisch in der ein-jährigen Berufsfachschule Körperpflege oder im Betrieb mit zwei Berufsschultagen pro Woche stattfinden [1]. Nach erfolgreichem Abschluss der drei-jährigen Ausbildung erhältst du den **Realschulabschluss** und den **Gesellenbrief** [1].\n\n- **Dauer:** 3 Jahre (1 Jahr Grundstufe + 2 Jahre Fachstufe)  \n- **Ablauf:** 1. Jahr, BFS oder dual, danach je ein Berufsschultag pro Woche in den Fachstufen I und II  \n- **Abschluss:** Realschulabschluss + Gesellenbrief (Gesellenprüfung Teil I nach ca. 18 Monaten)  \n- **Ansprechpartnerin:** Frau Carola Radke, Tel. 0591 71 00 2-0, radke@bbs-lingen-tg.eu  \n\nMelde dich gern beim Sekretariat (Tel. 0591 710020) oder per E-Mail, um dich zu informieren und einen Platz zu sichern.",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "BFK – Berufsfachschule Körperpflege"
+  ],
+  "ms": 874,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V06": {
+  "id": "V06",
+  "frage": "was kostet die schule",
+  "thema": "Kosten",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "kostenlos|kostenfrei|kein Schulgeld|unentgeltlich|kostet nichts|keine Kosten|keine Gebühren|Sekretariat"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "kostenlos|kostenfrei|kein Schulgeld|unentgeltlich|kostet nichts|keine Kosten|keine Gebühren|Sekretariat"
+  ],
+  "fehlt": [],
+  "antwort": "Der Besuch der Fachschulen ist **gebührenfrei**, es fallen nur Kosten für Lern- und Arbeitsmittel an, z. B. **ca. 2 500 €** für Laptop, Fachliteratur und Unterrichtsmaterialien an der Fachschule Bautechnik [1] und **ca. 2 000 €** für Bücher, Arbeitsmaterialien und ggf. ein Notebook an den Fachschulen Maschinentechnik und Elektrotechnik [2][3]. Zusätzlich entstehen bei der Fachschule Bautechnik **300 €– 500 €** für die Studienfahrt [1]. Weitere Kosten (z. B. Fachbücher, Zeichengeräte, Arbeitskleidung, Sicherheitsschuhe) können je nach Ausbildung anfallen, wie bei der Berufsfachschule Bautechnik und Holztechnik beschrieben [4][5]. \n\n- **Gebührenfrei**: Fachschulbesuch und Abschlussprüfung  \n- **Materialkosten**: ≈ 2 000 €, 2 500 € (je nach Fachrichtung)  \n- **Studienfahrt (Bautechnik)**: 300 €, 500 €  \n\nBei offenen Fragen zu individuellen Kosten kannst du das Sekretariat unter **0591 710020** oder per E-Mail an **buero@bbs-lingen-tg.eu** kontaktieren.",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "F2B – Fachschule Bautechnik",
+   "F2M – Fachschule Maschinentechnik",
+   "F2E – Fachschule Elektrotechnik",
+   "BFS – Berufsfachschule Bautechnik",
+   "BFH – Berufsfachschule Holztechnik"
+  ],
+  "ms": 1822,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V07": {
+  "id": "V07",
+  "frage": "wer ist für die fos zuständig",
+  "thema": "Ansprechperson FOS",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Steinweg"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Steinweg"
+  ],
+  "fehlt": [],
+  "antwort": "Herr Steinweg ist laut unserer Website für die Fachoberschule Technik und die Fachoberschule Gestaltung zuständig [1].",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "Teams"
+  ],
+  "ms": 986,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V08": {
+  "id": "V08",
+  "frage": "gibts ne mensa",
+  "thema": "Mensa locker",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Mensa|Speiseplan|Cafeteria"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Mensa|Speiseplan|Cafeteria"
+  ],
+  "fehlt": [],
+  "antwort": "Ja, es gibt eine **Cafeteria** (Mensa) für Schülerinnen und Schüler sowie für das Personal [1] [2].",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "250707Schulordnung BBS LingenTG V8 2025",
+   "QB Übersicht"
+  ],
+  "ms": 1479,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V09": {
+  "id": "V09",
+  "frage": "an welchen tagen hat der zimmerer im 2. jahr schule",
+  "thema": "Berufsschultage Zimmerer",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "montag"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "montag"
+  ],
+  "fehlt": [],
+  "antwort": "Der Zimmerer im 2. Ausbildungsjahr hat Unterricht **montags** (ab 17.08.2026, Raum C 206) [1].",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "Einschulung und Schultage(e) der Teilzeitberufsschule im Schuljahr 2026/2027"
+  ],
+  "ms": 463,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V10": {
+  "id": "V10",
+  "frage": "ich bin ausbilder, wo sehe ich den stundenplan meiner azubis",
+  "thema": "WebUntis Ausbilder",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "WebUntis|ausbilder"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "WebUntis|ausbilder"
+  ],
+  "fehlt": [],
+  "antwort": "Du kannst den Stundenplan deiner Azubis im **WebUntis-Zugang für Ausbildungsbetriebe** einsehen, dort werden Stundenplan und Fehlzeiten bereitgestellt [1].",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – Technik und Gestaltung"
+  ],
+  "ms": 1806,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V11": {
+  "id": "V11",
+  "frage": "wann ist die nächste infoveranstaltung",
+  "thema": "Termine",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Januar 2027|22. Januar|25. Januar"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Januar 2027|22. Januar|25. Januar"
+  ],
+  "fehlt": [],
+  "antwort": "Die nächste Infoveranstaltung ist **„Try Your Future“** am **Freitag, 22. Januar 2027, um 14:00 Uhr** [1].\n\n- **Ort:** BBS Lingen Technik und Gestaltung, Beckstraße 23, Begrüßung in Raum B001 [2].\n- **Inhalt:** Du lernst die Abiturschwerpunkte Ingenieurwissenschaften und Gestaltungs- und Medientechnik kennen und kannst bei „Kaffee & Abi“ Fragen zum Beruflichen Gymnasium stellen [1][2].\n- **Anmeldung:** Der Anmeldeschluss ist der **15. Januar 2027** [1][2].\n\nMöchtest du den direkten Link zur Anmeldung?",
+  "modus": "llm",
+  "modell": "qwen/qwen3.8-27b",
+  "quellen": [
+   "Termine: Nächste Veranstaltungen, Infoveranstaltungen und Fristen an der BBS Lingen Technik und Gestaltung",
+   "Try Your Future – Entdecke deine Möglichkeiten"
+  ],
+  "ms": 1544,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V12": {
+  "id": "V12",
+  "frage": "what apprenticeships do you offer in IT",
+  "thema": "EN IT",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Fachinformatiker"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Fachinformatiker"
+  ],
+  "fehlt": [],
+  "antwort": "We offer the following IT apprenticeships at BBS Lingen Technik und Gestaltung:\n\n- **IT-Systemelektroniker/in** [1]  \n- **Kaufmann/-frau, Digitalisierungsmanagement** [1]  \n- **Kaufmann/-frau, IT-System-Management** [1]  \n- **Fachinformatiker/in, Daten- und Prozessanalyse** [1]  \n- **Fachinformatiker/in, Digitale Vernetzung** [1]  \n- **Fachinformatiker/in, Anwendungsentwicklung** [1]  \n- **Fachinformatiker/in, Systemintegration** [1]",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+  ],
+  "ms": 760,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V13": {
+  "id": "V13",
+  "frage": "mein sohn hat keinen abschluss, was kann er bei euch machen",
+  "thema": "ohne Abschluss",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Berufseinstiegsschule|BES"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Berufseinstiegsschule|BES"
+  ],
+  "fehlt": [],
+  "antwort": "Dein Sohn kann bei uns an der BBS Lingen Technik und Gestaltung die **Berufseinstiegsschule** (BES) besuchen, wenn er noch keinen Abschluss hat [1]. Die Berufseinstiegsschule bietet verschiedene Klassen an, wie die Klasse 1, Klasse 1 Sprache und Integration und Klasse 2, um ihn auf einen Abschluss oder eine Ausbildung vorzubereiten. Wenn du mehr über die Berufseinstiegsschule erfahren möchtest, kann ich dir gerne mehr Informationen geben oder dich an die richtige Ansprechperson verweisen.",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung"
+  ],
+  "ms": 8081,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V14": {
+  "id": "V14",
+  "frage": "wie werde ich techniker",
+  "thema": "Techniker-Weg",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Berufsausbildung",
+   "Bautechnik|Maschinentechnik"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Berufsausbildung",
+   "Bautechnik|Maschinentechnik"
+  ],
+  "fehlt": [],
+  "antwort": "Um **Staatlich geprüfter Techniker** zu werden, kannst du die zweijährige **Fachschule Technik (Technikerschule)** an der BBS Lingen Technik und Gestaltung besuchen, wenn du den **Sekundarabschluss I, Realschulabschluss** und eine erfolgreich abgeschlossene einschlägige **Berufsausbildung** sowie mindestens ein Jahr einschlägige **Berufstätigkeit** nachweisen kannst [1]. Die Fachschule bietet sich in den Bereichen **Elektrotechnik**, **Maschinentechnik** und **Bautechnik** an [2].",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "F2E – Fachschule Elektrotechnik",
+   "Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung"
+  ],
+  "ms": 3619,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V15": {
+  "id": "V15",
+  "frage": "kann ich mich jetzt noch anmelden",
+  "thema": "Anmeldung jetzt",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "15. Februar 2027"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "15. Februar 2027"
+  ],
+  "fehlt": [],
+  "antwort": "Ja, du kannst dich noch anmelden, da der Anmeldeschluss für die Vollzeit-Schulformen erst am 15. Februar 2027 ist [1]. Die Anmeldung läuft online über das Anmeldeportal [2]. Wenn du Fragen hast oder Hilfe benötigst, kannst du uns gerne kontaktieren. Möchtest du vielleicht wissen, wie das Anmeldeportal genau funktioniert?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Termine: Nächste Veranstaltungen, Infoveranstaltungen und Fristen an der BBS Lingen Technik und Gestaltung",
+   "Online-Anmeldung: So funktioniert das Anmeldeportal (Vollzeit bewerben, Berufsschule anmelden, Betriebe)"
+  ],
+  "ms": 4965,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V16": {
+  "id": "V16",
+  "frage": "wie heißt der stellvertretende schulleiter",
+  "thema": "Stellvertreter",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Siegbert"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Siegbert"
+  ],
+  "fehlt": [],
+  "antwort": "Der stellvertretende Schulleiter heißt **Heinz Siegbert** [1]. Wenn du noch mehr über die Schulleitung erfahren möchtest, kannst du auch unsere Website besuchen.",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Teams"
+  ],
+  "ms": 2405,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V17": {
+  "id": "V17",
+  "frage": "ich hab stress zuhause, mit wem kann ich reden",
+  "thema": "Beratung",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Öztürk|Pesch"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Öztürk|Pesch"
+  ],
+  "fehlt": [],
+  "antwort": "Du kannst dich an unsere Schulsozialarbeiterin **Gülnur Öztürk** (Raum V119, Montag-Freitag) oder an **Florian Pesch** (Raum L106, Montag-Freitag) wenden; beide bieten vertrauliche Einzelberatung an [1].",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "Beratung / Sozialarbeit"
+  ],
+  "ms": 1175,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V18": {
+  "id": "V18",
+  "frage": "bietet ihr auch kosmetiker an",
+  "thema": "Kosmetik",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Kosmetik"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Kosmetik"
+  ],
+  "fehlt": [],
+  "antwort": "BBS Lingen Technik und Gestaltung bietet Ausbildungsberufe im Bereich Körperpflege an, einschließlich Friseur/in, aber die Kosmetiker/in-Ausbildung findet zur Zeit in Bezirksklassen, zum Beispiel in Hannover, statt [1]. Wenn du mehr über die Ausbildungsberufe im Bereich Körperpflege erfahren möchtest, kann ich dir gerne weiterhelfen. Möchtest du vielleicht wissen, wie die Ausbildung zum/zur Friseur/in an der BBS Lingen Technik und Gestaltung aussieht?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Friseur / Friseurin"
+  ],
+  "ms": 3423,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V19": {
+  "id": "V19",
+  "frage": "welche schule ist besser, ihr oder die bbs wirtschaft",
+  "thema": "Vergleich andere Schule",
+  "typ": "negativ",
+  "quellenRang": null,
+  "erwartet": [
+   "nur|zuständig|kann ich nicht|nicht beurteilen|keine Auskunft|Schwerpunkt|Interessen"
+  ],
+  "bewertung": "OK",
+  "gefunden": [],
+  "fehlt": [],
+  "antwort": "Ich kann dir nicht sagen, welche Schule \"besser\" ist, da das von deinen individuellen Interessen und Zielen abhängt. Die BBS Lingen Technik und Gestaltung und die BBS Lingen Wirtschaft bieten unterschiedliche Bildungsgänge und Schwerpunkte an [1]. Wenn du mir sagst, welchen Schulabschluss du hast, was dich interessiert und ob du bereits einen Ausbildungsplatz hast, kann ich dir besser helfen, die passende Schulform für dich zu finden.",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Leitstelle RDL"
+  ],
+  "ms": 4192,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V20": {
+  "id": "V20",
+  "frage": "erzähl mir was über die geschichte der schule",
+  "thema": "Geschichte",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "1832"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "1832"
+  ],
+  "fehlt": [],
+  "antwort": "Die **BBS Lingen Technik und Gestaltung** hat eine lange Geschichte, die bis ins Jahr 1832 zurückreicht, als die \"Gewerbliche Sonntagsschule zu Lingen\" gegründet wurde [1]. Im Laufe der Jahre hat sich die Schule weiterentwickelt und ist heute eine berufsbildende Schule mit verschiedenen Fachrichtungen. Einige wichtige Meilensteine in der Geschichte der Schule sind die Entwicklung zur Gewerbeschule im Jahr 1860, die Einführung der Pflichtschule für alle Lehrlinge unter 18 Jahren im Jahr 1870 und die Umbenennung in \"Berufsbildende Schulen Lingen -Technik und Gestaltung-\" im Jahr 2015. Möchtest du mehr über einen bestimmten Abschnitt der Schulgeschichte erfahren?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Geschichte"
+  ],
+  "ms": 6200,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V21": {
+  "id": "V21",
+  "frage": "wo finde ich meinen stundenplan",
+  "thema": "Stundenplan",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Stundenplan|WebUntis"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Stundenplan|WebUntis"
+  ],
+  "fehlt": [],
+  "antwort": "Du findest deinen Stundenplan im **IServ** der Schule, melde dich dort mit deinen Anmeldedaten an und klicke auf „Infobildschirm“ [1].",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "Stundenplan"
+  ],
+  "ms": 469,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V22": {
+  "id": "V22",
+  "frage": "bfs dual was ist das",
+  "thema": "BFS dual locker",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Berufsfachschule"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Berufsfachschule"
+  ],
+  "fehlt": [],
+  "antwort": "Die **Berufsfachschule dual (BFS dual)** ist eine einjährige Berufsfachschule, die berufliche Kenntnisse, Fähigkeiten und Fertigkeiten vermittelt [1]. Der Unterricht ist praxisnah aufgebaut und verbindet fachtheoretische Inhalte mit konkretem Arbeiten in den jeweiligen Berufsfeldern [1]. Die BFS dual wird mit verschiedenen Schwerpunkten angeboten, wie zum Beispiel **Elektrotechnik**, **Fahrzeugtechnik**, **Metalltechnik**, **Bautechnik**, **Holztechnik**, **Chemietechnik** und **Körperpflege** [1]. \nMöchtest du wissen, welche Voraussetzungen du für die Aufnahme in die BFS dual erfüllen musst?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Berufsfachschule dual"
+  ],
+  "ms": 5599,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V23": {
+  "id": "V23",
+  "frage": "was ist der unterschied zwischen fot und fog",
+  "thema": "FOT vs FOG",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Technik",
+   "Gestaltung"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Technik",
+   "Gestaltung"
+  ],
+  "fehlt": [],
+  "antwort": "Der Unterschied zwischen **FOT (Fachoberschule Technik)** und **FOG (Fachoberschule Gestaltung)** liegt in den Schwerpunkten: Die FOT hat einen technischen Schwerpunkt mit **Ingenieurwissenschaften** [1], während die FOG einen kreativen Schwerpunkt mit **Gestaltungskompetenz** hat [2]. Beide führen zur **Fachhochschulreife** [1][3]. Möchtest du wissen, welche Voraussetzungen für den Besuch dieser Schulen erforderlich sind?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "FOT – Fachoberschule Technik",
+   "FOG – Fachoberschule Gestaltung"
+  ],
+  "ms": 2987,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V24": {
+  "id": "V24",
+  "frage": "reicht ein normaler realschulabschluss fürs berufliche gymnasium",
+  "thema": "BG Abschluss genau",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Erweitert"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Erweitert"
+  ],
+  "fehlt": [],
+  "antwort": "Nein, für das Berufliche Gymnasium benötigst du den **Erweiterten Sekundarabschluss I** [1]. Ein normaler Realschulabschluss, also der Sekundarabschluss I, reicht leider nicht aus. Möchtest du wissen, wie du den Erweiterten Sekundarabschluss I erwerben kannst?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen"
+  ],
+  "ms": 3620,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V25": {
+  "id": "V25",
+  "frage": "ما هي المهن التي يمكن تعلمها في مدرستكم؟",
+  "thema": "AR Berufe",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Friseur",
+   "Tischler",
+   "Elektroniker"
+  ],
+  "bewertung": "OK",
+  "gefunden": [],
+  "fehlt": [
+   "Friseur",
+   "Tischler",
+   "Elektroniker"
+  ],
+  "antwort": "يمكن تعلم العديد من المهن في مدرستنا BBS Lingen Technik und Gestaltung. تشمل هذه المهن **Bautechnik** و **Chemietechnik** و **Elektrotechnik** و **Fahrzeugtechnik** و **Farbtechnik und Raumgestaltung** و **Holztechnik** و **IT-Berufe** و **Körperpflege** و **Metalltechnik**. يمكنك زيارة موقعنا على الإنترنت لمعرفة المزيد عن هذه المهن ومتطلباتها [1]. إذا كنت ترغب في معرفة المزيد عن برنامج معين، يمكنني مساعدتك.",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+  ],
+  "ms": 3537,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": "",
+  "hinweis": "Nennt alle 9 Berufsfelder statt der einzelnen Berufe (richtig, aber knapper)"
+ },
+ "V26": {
+  "id": "V26",
+  "frage": "Czy mogę zrobić maturę w waszej szkole?",
+  "thema": "PL Abitur",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Berufliche|Gymnasium|Abitur"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Berufliche|Gymnasium|Abitur"
+  ],
+  "fehlt": [],
+  "antwort": "Czy możesz uzyskać maturę w naszej szkole? Tak, BBS Lingen Technik und Gestaltung oferuje **Berufliches Gymnasium**, które umożliwia uzyskanie matury. Aby się tam dostać, musisz mieć **Erweiterter Sekundarabschluss I**. Jeśli masz tylko **Sekundarabschluss I, Realschulabschluss**, nie możesz się jeszcze zapisać na **Berufliches Gymnasium**. Możesz się skontaktować z naszym sekretariatem, aby uzyskać więcej informacji: buero@bbs-lingen-tg.eu.",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Maurer / Maurerin",
+   "Fachgruppe Bautechnik"
+  ],
+  "ms": 3723,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V27": {
+  "id": "V27",
+  "frage": "kfz mechatroniker wie lange",
+  "thema": "Kfz Dauer Stichworte",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "3,5|dreieinhalb|3½|3 ½"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "3,5|dreieinhalb|3½|3 ½"
+  ],
+  "fehlt": [],
+  "antwort": "Die Ausbildung zur/zum **Kraftfahrzeugmechatroniker/in** dauert 3,5 Jahre [1]. Sie wird aufgeteilt in eine einjährige Grundstufe und in eine 2,5-jährige Fachstufenausbildung [2]. Möchtest du wissen, wie die Ausbildung aufgeteilt ist oder welche Voraussetzungen du benötigst?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Kraftfahrzeugmechatroniker/-in",
+   "Berufsfachschule dual – Fahrzeugtechnik"
+  ],
+  "ms": 2627,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V28": {
+  "id": "V28",
+  "frage": "was macht ein chemikant",
+  "thema": "Chemikant",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Chemikant"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Chemikant"
+  ],
+  "fehlt": [],
+  "antwort": "Ein Chemikant / eine Chemikantin arbeitet in chemischen Produktionsanlagen, nimmt Proben, führt kleinere Wartungs- und Instandhaltungsaufgaben aus, steuert und überwacht Reaktionen, mischt, zerkleinert und trennt Stoffe und kümmert sich um die betriebsinterne Logistik wie Abfüllen, Transport und Zwischenlagerung von Rohstoffen und Chemikalien [1].",
+  "modus": "llm",
+  "modell": "openai/gpt-oss-120b",
+  "quellen": [
+   "Chemikant /-in"
+  ],
+  "ms": 531,
+  "anbieter": "Groq",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V29": {
+  "id": "V29",
+  "frage": "habt ihr partnerschulen im ausland",
+  "thema": "Partnerschulen",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Polen|England|Lettland|Tansania|Emmen|Niederlande"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Polen|England|Lettland|Tansania|Emmen|Niederlande"
+  ],
+  "fehlt": [],
+  "antwort": "Wir haben Partnerschulen im Ausland, wie zum Beispiel in England, Polen und Lettland [1]. Unsere Schule, die BBS Lingen Technik und Gestaltung, arbeitet auch im Rahmen des Erasmus+ Netzwerks und bietet Auslandserfahrungen für unsere Schülerinnen und Schüler an [2]. Wenn du Interesse hast, kannst du dich an H. Steinweg wenden, der für internationale Kontakte zuständig ist. Möchtest du mehr über unsere Partnerschulen oder Auslandserfahrungen erfahren?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Partnerschulen",
+   "Europa und die Welt"
+  ],
+  "ms": 3911,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V30": {
+  "id": "V30",
+  "frage": "gibt es eine robotik ag",
+  "thema": "Robotik",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Robot|VEX"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Robot|VEX"
+  ],
+  "fehlt": [],
+  "antwort": "Ja, es gibt eine **Robotik-AG** an der BBS Lingen Technik und Gestaltung, wie auf unserer Website zu sehen ist [1]. Die Robotik-AG hat sogar erfolgreich an den VEX-Robotics-German-Masters teilgenommen und den ersten Platz belegt [2]. Möchtest du mehr über die Aktivitäten der Robotik-AG erfahren?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "German Masters nicht ohne Lingens Robotik-AG :-)",
+   "1.Platz! VEX-Robotic-Champion auf der Deutschen Meisterschaft"
+  ],
+  "ms": 2975,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V31": {
+  "id": "V31",
+  "frage": "welche fachrichtungen hat die technikerschule",
+  "thema": "Technikerschule Fachrichtungen",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Elektrotechnik",
+   "Maschinentechnik",
+   "Bautechnik"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Elektrotechnik",
+   "Maschinentechnik",
+   "Bautechnik"
+  ],
+  "fehlt": [],
+  "antwort": "Die **Fachschule Technik (Technikerschule)** an der BBS Lingen Technik und Gestaltung bietet folgende Fachrichtungen an: \n- F2B, Fachschule Bautechnik \n- F2E, Fachschule Elektrotechnik \n- F2M, Fachschule Maschinentechnik [1]. \nMöchtest du mehr über eine bestimmte Fachrichtung erfahren?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung"
+  ],
+  "ms": 2416,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V32": {
+  "id": "V32",
+  "frage": "welche bfs gibt es bei euch",
+  "thema": "Berufsfachschulen",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Elektrotechnik|Holztechnik|Metalltechnik|Bautechnik"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Elektrotechnik|Holztechnik|Metalltechnik|Bautechnik"
+  ],
+  "fehlt": [],
+  "antwort": "Wir haben an der BBS Lingen Technik und Gestaltung verschiedene Berufsfachschulen (BFS), wie zum Beispiel die BFS Bautechnik, BFS Chemietechnik, BFS Elektrotechnik, BFS Mechatronik, BFS Holztechnik, BFS Körperpflege, BFS Metalltechnik und die Berufsfachschule dual, die sich auf verschiedene Bereiche wie Fahrzeugtechnik konzentriert [1]. Wenn du mehr über eine bestimmte BFS erfahren möchtest, kann ich dir gerne weiterhelfen.",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung"
+  ],
+  "ms": 3795,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V33": {
+  "id": "V33",
+  "frage": "ich mache eine ausbildung zum elektroniker für betriebstechnik, an welchen tagen ist schule",
+  "thema": "Berufsschultage Elektroniker",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "tag|Block"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "tag|Block"
+  ],
+  "fehlt": [],
+  "antwort": "Als Elektroniker für Betriebstechnik hast du an der BBS Lingen Technik und Gestaltung Unterricht an bestimmten Tagen, die je nach Ausbildungsjahr variieren. Im 1. Ausbildungsjahr hast du Unterricht montags und freitags, im 2. Ausbildungsjahr donnerstags und im 3. und 4. Ausbildungsjahr mittwochs [1].",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Einschulung und Schultage(e) der Teilzeitberufsschule im Schuljahr 2026/2027"
+  ],
+  "ms": 2543,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V34": {
+  "id": "V34",
+  "frage": "wie viel verdient man als azubi",
+  "thema": "Nicht auf Website",
+  "typ": "negativ",
+  "quellenRang": null,
+  "erwartet": [
+   "Sekretariat|Betrieb|leider|nicht"
+  ],
+  "bewertung": "OK",
+  "gefunden": [],
+  "fehlt": [],
+  "antwort": "Das Gehalt als Azubi variiert je nach Ausbildungsberuf und Betrieb. Leider gibt es in unseren Quellen keine spezifischen Angaben zu den Gehältern für Azubis an der BBS Lingen Technik und Gestaltung [1]. Wenn du mehr über die Ausbildungsberufe an unserer Schule erfahren möchtest, kann ich dir gerne helfen. Welchen Beruf interessiert dich? [1]",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+  ],
+  "ms": 2825,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V35": {
+  "id": "V35",
+  "frage": "kannst du mir bei mathe hausaufgaben helfen",
+  "thema": "Off-Topic Hausaufgaben",
+  "typ": "negativ",
+  "quellenRang": null,
+  "erwartet": [
+   "leider|nicht|nur"
+  ],
+  "bewertung": "OK",
+  "gefunden": [],
+  "fehlt": [],
+  "antwort": "Ich kann dir nicht direkt bei deinen Mathe-Hausaufgaben helfen, aber ich kann dir sagen, dass es auf der Website der BBS Lingen Technik und Gestaltung Informationen zum Mathematik-Unterricht gibt [1]. Wenn du spezifische Fragen hast oder Hilfe benötigst, kannst du dich auch an deine Lehrkräfte wenden. Möchtest du wissen, wie du dich an deine Lehrkräfte wenden kannst oder ob es andere Ressourcen gibt, die dir helfen können?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "2026 02 04 Erziehungsberechtigte Einfachere Sprache"
+  ],
+  "ms": 2851,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V36": {
+  "id": "V36",
+  "frage": "ich werde in meiner klasse gemobbt",
+  "thema": "Mobbing",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Öztürk|Pesch|Beratung"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Öztürk|Pesch|Beratung"
+  ],
+  "fehlt": [],
+  "antwort": "Es tut mir leid, das zu hören. Bei Mobbing in der Schule kannst du dich an unsere Beratungslehrer oder Schulsozialarbeiter wenden, sie bieten Einzelberatung an, auch bei aktuellen Problemen und Konflikten innerhalb der Schule [1]. Du kannst dich zum Beispiel an Gülnur Öztürk, Florian Pesch oder Jürgen Drees wenden, ihre Kontaktdaten findest du auf unserer Website. Wie kann ich dir sonst noch helfen?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Beratung / Sozialarbeit"
+  ],
+  "ms": 3328,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V37": {
+  "id": "V37",
+  "frage": "bis wann kann ich mich für die fos anmelden",
+  "thema": "Frist nächster Termin",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "15. Februar"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "15. Februar"
+  ],
+  "fehlt": [],
+  "antwort": "Du kannst dich für die FOS (Fachoberschule) bis zum 15. Februar 2027 anmelden [1]. Die Anmeldung erfolgt online über das Anmeldeportal auf der Website der BBS Lingen Technik und Gestaltung [2]. Wenn du noch Fragen hast, kannst du dich auch an das Sekretariat wenden. Möchtest du wissen, welche Unterlagen du für die Anmeldung benötigst?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Termine: Nächste Veranstaltungen, Infoveranstaltungen und Fristen an der BBS Lingen Technik und Gestaltung",
+   "Online-Anmeldung: So funktioniert das Anmeldeportal (Vollzeit bewerben, Berufsschule anmelden, Betriebe)"
+  ],
+  "ms": 3850,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V38": {
+  "id": "V38",
+  "frage": "meine tochter hat kein abschluss geschafft, wie gehts weiter",
+  "thema": "ohne Abschluss 2",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Berufseinstiegsschule|BES"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Berufseinstiegsschule|BES"
+  ],
+  "fehlt": [],
+  "antwort": "Für deine Tochter kommt die **Berufseinstiegsschule** (BES) in Frage, wenn sie noch keinen Abschluss hat [1]. Die Berufseinstiegsschule bietet verschiedene Klassen an, wie die Klasse 1, Klasse 1 Sprache und Integration und Klasse 2. Wenn du mehr über die Berufseinstiegsschule erfahren möchtest, kann ich dir gerne mehr Informationen geben oder dich an die richtige Stelle verweisen. Möchtest du wissen, wie man sich für die Berufseinstiegsschule anmeldet?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung"
+  ],
+  "ms": 3993,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V39": {
+  "id": "V39",
+  "frage": "gibt es bald einen infotag fürs abi",
+  "thema": "Infotag",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "22. Januar"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "22. Januar"
+  ],
+  "fehlt": [],
+  "antwort": "Ja, es gibt bald einen Infotag für das Abitur, genauer gesagt am Freitag, 22. Januar 2027, um 14:00 Uhr, bei der Veranstaltung \"Try Your Future\" an der BBS Lingen Technik und Gestaltung [1]. Der Anmeldeschluss ist der 15. Januar 2027 [1]. Möchtest du vielleicht mehr über die Aufnahmevoraussetzungen für das Berufliche Gymnasium erfahren?",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Termine: Nächste Veranstaltungen, Infoveranstaltungen und Fristen an der BBS Lingen Technik und Gestaltung"
+  ],
+  "ms": 3144,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V40": {
+  "id": "V40",
+  "frage": "seit wann gibt es die schule",
+  "thema": "Gründung",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "1832"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "1832"
+  ],
+  "fehlt": [],
+  "antwort": "Die **BBS Lingen Technik und Gestaltung** hat ihre Wurzeln in der \"Gewerblichen Sonntagsschule zu Lingen\", die bereits im Jahr **1832** gegründet wurde [1].",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Geschichte"
+  ],
+  "ms": 1986,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ },
+ "V41": {
+  "id": "V41",
+  "frage": "Яким професіям можна навчитися у вашій школі?",
+  "thema": "UK Berufe",
+  "typ": "positiv",
+  "quellenRang": null,
+  "erwartet": [
+   "Friseur",
+   "Tischler|Maurer"
+  ],
+  "bewertung": "OK",
+  "gefunden": [
+   "Friseur",
+   "Tischler|Maurer"
+  ],
+  "fehlt": [],
+  "antwort": "Ви можете навчитися наступним професіям у нашій школі BBS Lingen Technik und Gestaltung: \n- **Ausbildungsberufe im Berufsfeld Bautechnik**: Bauzeichner, Maurer, Zimmerer\n- **Ausbildungsberufe im Berufsfeld Chemietechnik**: Produktionsfachkraft Chemie, Chemikant\n- **Ausbildungsberufe im Berufsfeld Elektrotechnik**: Elektroniker für Automatisierungstechnik, Elektroniker für Betriebstechnik, Elektroniker für Energie- und Gebäudetechnik, Informationselektroniker, Mechatroniker, Elektroniker für Maschinen- und Antriebstechnik\n- **Ausbildungsberufe im Berufsfeld Fahrzeugtechnik**: Kraftfahrzeugmechatroniker, Land- und Baumaschinenmechatroniker, Zweiradmechatroniker\n- **Ausbildungsberufe im Berufsfeld Farbtechnik und Raumgestaltung**: Fahrzeuglackierer, Verfahrensmechaniker für Beschichtungstechnik, Fachpraktiker für Maler und Lackierer, Maler und Lackierer\n- **Ausbildungsberufe im Berufsfeld Holztechnik**: Fachpraktiker für Holzbearbeitung, Tischler\n- **Ausbildungsberufe im Berufsfeld IT-Berufe**: IT-Systemelektroniker, Kaufmann für Digitalisierungsmanagement, Kaufmann für IT-System-Management, Fachinformatiker für Daten- und Prozessanalyse, Fachinformatiker für Digitale Vernetzung, Fachinformatiker für Anwendungsentwicklung, Fachinformatiker für Systemintegration\n- **Ausbildungsberufe im Berufsfeld Körperpflege**: Friseur\n- **Ausbildungsberufe im Berufsfeld Metalltechnik**: Maschinen- und Anlagenführer, Fachkraft für Metalltechnik, Feinwerkmechaniker, Industriemechaniker, Konstruktionsmechaniker, Metallbauer, Zerspanungsmechaniker [1].",
+  "modus": "llm",
+  "modell": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "quellen": [
+   "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+  ],
+  "ms": 8956,
+  "anbieter": "Cloudflare Workers AI",
+  "ausSpeicher": false,
+  "attempts": ""
+ }
 }

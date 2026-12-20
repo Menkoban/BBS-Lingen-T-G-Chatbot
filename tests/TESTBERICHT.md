@@ -85,3 +85,18 @@ geprüft, behoben bzw. als Testfehler erkannt und erneut live getestet.
 | I04 | Jugendticket | OK | openai/gpt-oss-120b | 2321 |
 
 Neu ausführen: `rm tests/ergebnisse.json && EVAL_API=https://tegel.bbs-lingen-tg.workers.dev/api/chat EVAL_DELAY_MS=30000 npm run eval`
+
+## Nachtrag 20.12.2026 nachts: Vielfalt-Test (41 umgangssprachliche Fragen, live)
+
+Fragen so, wie Schülerinnen, Schüler und Eltern wirklich tippen (klein, knapp, mit Umgangssprache, auch Englisch, Arabisch, Polnisch, Ukrainisch). Katalog: `tests/fragen-vielfalt.json`, Antworten: `tests/ergebnisse-vielfalt.json`. Alle Antworten wurden einzeln gelesen, nicht nur automatisch bewertet.
+
+| Muster (was schieflief) | Beispiel | Behebung |
+|---|---|---|
+| „Kein Abschluss“ wurde nicht als Beratungsfrage erkannt | „mein sohn hat keinen abschluss“ → Rat, den Abschluss woanders nachzuholen | Wegweiser greift jetzt auch bei „kein Abschluss“, „was kann er/sie machen“ → Berufseinstiegsschule |
+| Kommende Termine nicht auffindbar | „wann ist die nächste infoveranstaltung“ → „nicht veröffentlicht“ | automatische Terminübersicht, Synonyme (Infotag, Infoabend …) |
+| Abgelaufene Frist statt der nächsten | „kann ich mich jetzt noch anmelden“ → „bereits abgeschlossen“ | Terminübersicht nennt den nächsten Anmeldeschluss, Regel im Prompt |
+| Sorgen ohne Ansprechperson | „stress zuhause, mit wem kann ich reden“ → ohne Namen, mit Modell-Anmerkung in Klammern | Seite Beratung/Sozialarbeit wird vollständig mitgegeben, Anmerkungen werden entfernt |
+| Muster griffen nur bei deutschen Fragen | arabische Frage nach Berufen → unvollständige Liste | Muster werden auch an der übersetzten Suchfrage geprüft |
+| Anfang eines Dokuments fehlte | Schulgeschichte begann 1949 statt 1832 | kurze Dokumente, die die Treffer beherrschen, werden ganz mitgegeben |
+
+Ergebnis: erster Lauf 31/35 automatisch OK (beim Lesen 6 inhaltlich schwache Antworten), Nachtest der 15 betroffenen und neuen Fragen: alle inhaltlich richtig. Bekannte Schwäche: Das Reserve-Modell nennt auf die arabische Frage nur die neun Berufsfelder statt der einzelnen Berufe.

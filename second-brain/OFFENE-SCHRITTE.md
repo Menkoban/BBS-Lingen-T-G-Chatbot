@@ -49,6 +49,12 @@ Bestandsaufnahme (Audit gegen die echte Website) → Lücken → Maßnahmen:
 **C. Nachweis**
 - [x] C1 Testkatalog auf 58 Fragen erweitert (Zahlen, Dialoge, Zuständigkeit) und live gelaufen: **62/62** → `tests/TESTBERICHT.md`
 
+## ✅ Vielfalt-Test 20.12.2026 nachts (abgeschlossen)
+- [x] Mustertest Suche (`npm run test:muster`, 432 Fragen, 99 %)
+- [x] 41 umgangssprachliche Live-Fragen, alle Antworten gelesen, Muster behoben, Nachtest bestanden
+- [x] GitHub-Lauf „tests“ repariert (veraltete Seminar-Testfälle in `scripts/test-llm-chain.mjs`)
+- [ ] Beobachten: Reserve-Modell (Llama) hängt fast immer eine Anschlussfrage an; bei arabischer Frage nennt es nur die Berufsfelder
+
 ## Schritt 3b – Antwortqualität laufend (🤖)
 - [x] Zahlendreher Tischler: behoben, im Testkatalog (C09–C11, B13)
 

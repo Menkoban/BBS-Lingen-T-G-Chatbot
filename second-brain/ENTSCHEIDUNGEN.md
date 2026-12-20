@@ -27,3 +27,4 @@
 | 20.12.2026 | Texterkennung (OCR) für Bild-Beiträge und Scan-PDFs, mit Warnhinweis im Text | Plakate/Einladungen waren sonst unsichtbar |
 | 20.12.2026 | Kein „Nachdenk-Modus“ beim Hauptmodell | passt nicht in Groq-Gratis (1.000 Ausgabe-Tokens/Min., 8.000 Tokens/Min.) |
 | 20.12.2026 | **`_unsichtbar`: Bildungsangebots- und Service-Seiten aufnehmen** (Variante „zugeordnet“), von Andre freigegeben | ersetzt die Entscheidung vom 18.12.; sonstige versteckte Meldungen (27) bleiben draußen; zurück mit `aufnehmen: false` |
+| 20.12.2026 | Automatische **Terminübersicht** (`knowledge/08_aktuelles/termine.md`): kommende Termine aus Beiträgen/Instagram + nächster Anmeldeschluss (15. Februar), wird bei jedem Update neu erzeugt | „Wann ist die nächste Infoveranstaltung?“ fand sonst nichts; „Kann ich mich noch anmelden?“ nannte nur die abgelaufene Frist |
