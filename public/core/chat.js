@@ -51,7 +51,10 @@ function formatContext(hits) {
 const DE_WORDS = /\b(der|die|das|und|ist|ich|wie|was|wann|wo|wer|kann|gibt|für|mit|nicht|ein|eine|zu|auf|welche|bei|mich|mein|meine|habe|muss)\b/i;
 export function looksGerman(q) {
   if (/[^\u0000-\u024F\u1E00-\u1EFF\s\d\p{P}\p{S}]/u.test(q)) return false; // nicht-lateinische Schrift (Arabisch, Kyrillisch …)
-  if (DE_WORDS.test(q) || /[äöüß]/i.test(q)) return true;
+  if (DE_WORDS.test(q)) return true;
+  // Türkisch/Polnisch haben eigene Buchstaben bzw. Wörter – „ü“ allein heißt nicht Deutsch (Test: „Okul müdürü kim?“)
+  if (/[ıışğİŞĞąęłńśźżćő]/.test(q) || /\b(kim|nedir|nasıl|nerede|okul|ne zaman|hangi|gdzie|jak|kiedy|szkoła|czy)\b/i.test(q)) return false;
+  if (/[äöüß]/i.test(q)) return true;
   const words = q.toLowerCase().match(/[a-z]+/g) || [];
   return words.length <= 3; // Stichworte wie „Bücherliste BITA“ oder „FOS“ → wie Deutsch behandeln
 }
@@ -175,6 +178,11 @@ export async function answer({ question, history = [], index, env = {}, contactE
     hits = [...hits, ...merged.filter((h) => !seen.has(h.chunk))].slice(0, 11);
   }
 
+  // Keine Treffer, obwohl die Frage für Deutsch gehalten wurde (z. B. unbekannte Sprache) → übersetzen und neu suchen
+  if (!hits.length && searchQ === q && !DE_WORDS.test(q)) {
+    const de = await toGerman(q, env);
+    if (de && de !== q) hits = index.search(`${de} ${q}`, { k: 10, perDoc: 3 });
+  }
   const sources = uniqueSources(hits);
   const noHit = `Dazu habe ich auf der Website der Schule leider nichts Passendes gefunden. Ich helfe gern bei Fragen zu Ausbildungsberufen, Schulformen, Anmeldung, Terminen und Ansprechpersonen. Bei anderen Anliegen melde dich bitte im Büro (Tel. 0591 710020) oder unter ${contactEmail}.`;
   // Gar keine Treffer → ohne KI antworten. Ob eine Frage zum Seminar passt, entscheidet sonst die KI (Regel 7):

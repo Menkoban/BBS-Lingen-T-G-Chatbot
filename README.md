@@ -7,7 +7,10 @@ Schul-Website und kommen **in der Sprache der Frage**.
 
 ![Chatfenster](docs/screenshots/02-chat-offen.png)
 
-> Status: Prototyp. Plan und Stand: [PLAN.md](PLAN.md) · Einbau für die Website-Betreuung:
+> **Online:** https://tegel.bbs-lingen-tg.workers.dev · **Vorschau auf der Schulseite:** https://tegel.bbs-lingen-tg.workers.dev/vorschau.html
+>
+> **Für Andre:** [Bedienungsanleitung](docs/BEDIENUNGSANLEITUNG.md) · [Kontingent](docs/KONTINGENT.md) · Stand & Plan: [second-brain/](second-brain/STATUS.md)
+> · Einbau für die Website-Betreuung:
 > [docs/EINBAU-ANLEITUNG.md](docs/EINBAU-ANLEITUNG.md) · Namensideen: [docs/NAMENSVORSCHLAEGE.md](docs/NAMENSVORSCHLAEGE.md)
 > · KI-Anbieter: [docs/KI-ANBIETER-RECHERCHE.md](docs/KI-ANBIETER-RECHERCHE.md)
 
@@ -37,11 +40,16 @@ bzw. im Suchmodus. Schlüssel kommen in eine `.env` (Vorlage: `.env.example`).
 |---|---|
 | `npm run crawl` | Website neu einlesen (dauert ca. 1–2 Min., PDFs werden zwischengespeichert) |
 | `npm run crawl:instagram` | nur den Instagram-Feed einsammeln |
-| `npm run index` | Suchindex bauen |
+| `npm run dokumente` | eigene Dokumente aus `DOKUMENTE-HIER-HOCHLADEN/` übernehmen |
+| `npm run index` | eigene Dokumente übernehmen + Suchindex bauen |
+| `EVAL_API=https://tegel.bbs-lingen-tg.workers.dev/api/chat EVAL_DELAY_MS=20000 npm run eval` | Antworttest (45 Fragen) gegen den Live-Server |
 | `npm test` | Suchtest mit typischen Fragen |
 | `npm run check` | eigene Ergänzungen gegen die Quellen prüfen |
 
 ## Wissensbasis pflegen
+
+- **Eigene Dokumente:** Dateien (PDF, Word, PowerPoint, Text) in den Ordner [`DOKUMENTE-HIER-HOCHLADEN/`](DOKUMENTE-HIER-HOCHLADEN/)
+  hochladen (auf GitHub: *Add file → Upload files*) – nach 3–5 Minuten kennt Tegel den Inhalt.
 
 - **Eigene FAQ:** Datei in `knowledge/09_eigene_ergaenzungen/` anlegen (Vorlage `VORLAGE.md`). Sie wird nie
   überschrieben und bevorzugt gefunden.

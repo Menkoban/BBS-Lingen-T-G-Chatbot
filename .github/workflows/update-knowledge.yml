@@ -1,5 +1,6 @@
 # Aktualisiert die Wissensbasis jede Woche automatisch (kostenlos über GitHub Actions):
 #   Website + Beiträge + PDFs neu einlesen → Index bauen → Qualitätstest → speichern (montags).
+#   Eigene Dokumente (Ordner DOKUMENTE-HIER-HOCHLADEN/) werden bei jedem Lauf übernommen – auch sofort nach dem Hochladen.
 #   Täglich zusätzlich nur den Instagram-Feed der Startseite einsammeln (der Feed zeigt nur die 4 neuesten Beiträge).
 # Danach startet automatisch „Server aktualisieren“.
 # Fällt eine Quelle aus oder passt eine eigene FAQ-Angabe nicht mehr zu den Quellen, wird ein Issue
@@ -13,7 +14,7 @@ on:
   workflow_dispatch:        # manuell über "Actions" → "Run workflow"
   push:
     branches: [main, claude/blissful-goldberg-kvphc1]
-    paths: ['knowledge/09_eigene_ergaenzungen/**']
+    paths: ['knowledge/09_eigene_ergaenzungen/**', 'DOKUMENTE-HIER-HOCHLADEN/**']
 
 permissions:
   contents: write
@@ -32,8 +33,8 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: PDF-Werkzeug installieren
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: PDF- und Word-Werkzeuge installieren
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils pandoc
       - run: npm ci
       - name: Crawlen (nur bei Zeitplan/manuell) und Index bauen
         run: |
@@ -48,7 +49,7 @@ jobs:
         run: |
           git config user.name "wissensbasis-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add knowledge public/data/index.json
+          git add knowledge public/data/index.json public/dokumente
           if git diff --cached --quiet; then echo "Keine Änderungen." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
           git diff --cached --stat | tail -1 >> "$GITHUB_STEP_SUMMARY"
           git commit -m "Wissensbasis automatisch aktualisiert ($(date -u +%Y-%m-%d))"
@@ -58,7 +59,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          W=$(cat .cache/crawl-warnungen.txt .cache/beleg-warnungen.txt 2>/dev/null | sed '/^$/d')
+          W=$(cat .cache/crawl-warnungen.txt .cache/beleg-warnungen.txt .cache/dokumente-bericht.txt 2>/dev/null | sed '/^$/d')
           if [ "${{ job.status }}" != "success" ]; then W="${W}
           Der automatische Lauf ist fehlgeschlagen: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; fi
           [ -z "$(echo "$W" | sed '/^\s*$/d')" ] && { echo "Keine Auffälligkeiten."; exit 0; }

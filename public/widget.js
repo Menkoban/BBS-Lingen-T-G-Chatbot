@@ -33,6 +33,9 @@
     privacyUrl: ds.privacyUrl || 'https://www.bbs-lingen-tg.de/datenschutz/',
     greeting: ds.greeting || 'Hallo! 👋 Ich bin Tegel, der digitale Assistent der BBS Lingen – Technik und Gestaltung. Frag mich alles zu Ausbildungsberufen, Schulformen, Anmeldung, Ansprechpartnern oder zum Schulleben – mit Quellen von unserer Website. Du kannst mir auch in deiner Sprache schreiben. 🌍',
     open: ds.open === 'true',
+    // Datenschutz (Schule, Minderjährige): Fragt das GERÄT bei Server-Ausfall/-Überlastung selbst KI-Anbieter an, sieht der
+    // Anbieter die IP-Adresse des Besuchers. Deshalb standardmäßig AUS – nur mit data-device-fallback="true" erlaubt.
+    deviceFallback: ds.deviceFallback === 'true',
     // App-Modus: Vollbild ohne Pop-up-Button, Einstellungen (Server-Adresse) im Kopfbereich
     fullscreen: ds.fullscreen === 'true',
     settings: ds.settings === 'true',
@@ -538,10 +541,11 @@
       }
     } catch (err) {
       ui?.reset();
-      // Ausweichweg 1: Server nicht erreichbar oder überlastet → das Gerät fragt selbst an
+      // Ausweichweg 1 (nur wenn erlaubt): Server nicht erreichbar → das Gerät fragt selbst an
+      if (!CFG.deviceFallback) throw err;
       try { return { ...(await direct(question, history)), viaDevice: true }; } catch (_) { throw err; }
     }
-    if (data.mode === 'search') {
+    if (data.mode === 'search' && CFG.deviceFallback) {
       // Ausweichweg 2: Server-KI gerade ausgelastet → Gerät versucht es über die eigene Internetverbindung
       // (eigenes Gratis-Limit pro Internetadresse). Klappt das nicht, bleibt die Server-Antwort (Fundstellen).
       try {

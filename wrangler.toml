@@ -27,10 +27,10 @@ LLM_CHAIN = "ovh-eu,groq,workers-ai,openrouter,groq-lite,sambanova,ovh,pollinati
 LLM_DEADLINE_MS = "30000"
 CONTACT_EMAIL = "buero@bbs-lingen-tg.eu"
 BOT_NAME = "Tegel"
-# Nach dem Livegang auf die Schul-Domain begrenzen: "https://www.bbs-lingen-tg.de,https://bbs-lingen-tg.de"
-ALLOWED_ORIGINS = "*"
-# Vorübergehend (Demo-Phase): zeigt in der API-Antwort, welche Modelle versucht wurden. Vor dem Livegang entfernen.
-DEBUG = "1"
+# Nur diese Websites dürfen Tegel im Browser einbinden: Schulseite, eigene Demo-Seiten (Cloudflare + GitHub Pages)
+ALLOWED_ORIGINS = "https://www.bbs-lingen-tg.de,https://bbs-lingen-tg.de,https://tegel.bbs-lingen-tg.workers.dev,https://menkoban.github.io"
+# Fehlersuche: DEBUG = "1" zeigt in der API-Antwort die versuchten Modelle und erlaubt {"chain": "groq"} zum gezielten Test.
+# Im Normalbetrieb aus.
 
 # Schlüssel NIE hier eintragen, sondern als Secret:
 #   npx wrangler secret put OVH_AI_TOKEN

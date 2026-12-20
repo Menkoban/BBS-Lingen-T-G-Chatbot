@@ -59,7 +59,7 @@ async function askServer(question) {
   for (let i = 0; i < 3; i++) {
     try {
       const res = await fetch(process.env.EVAL_API, {
-        method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'https://www.studienseminar-os.de' },
+        method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'https://www.bbs-lingen-tg.de' },
         body: JSON.stringify({ question }), signal: AbortSignal.timeout(90000),
       });
       if (res.status === 429) { await sleep(60000); continue; } // Server-Schutz: max. 30 Fragen / 5 min

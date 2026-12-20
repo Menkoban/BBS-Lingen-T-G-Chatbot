@@ -7,15 +7,18 @@
   "scripts": {
     "crawl": "node scripts/crawl.mjs",
     "crawl:instagram": "node scripts/crawl.mjs --nur-instagram",
-    "index": "node scripts/build-index.mjs",
+    "index": "node scripts/import-dokumente.mjs && node scripts/build-index.mjs",
     "build": "npm run crawl && npm run index",
     "dev": "node server.mjs",
     "test": "node scripts/test-retrieval.mjs",
     "eval": "node scripts/eval-chatbot.mjs",
     "check": "node scripts/check-belege.mjs",
-    "test:kette": "node scripts/test-llm-chain.mjs"
+    "test:kette": "node scripts/test-llm-chain.mjs",
+    "dokumente": "node scripts/import-dokumente.mjs"
   },
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "devDependencies": {
     "turndown": "^7.2.0",
     "turndown-plugin-gfm": "^1.0.2"

@@ -1,62 +1,83 @@
-# Einbau des Chat-Assistenten in www.bbs-lingen-tg.de
+# Einbau des Chat-Assistenten „Tegel“ in www.bbs-lingen-tg.de
 
-*Anleitung für die Betreuung der Schul-Website (WordPress). Dauer: ca. 5 Minuten.*
+*Anleitung für die Betreuung der Schul-Website (WordPress) · Dauer: ca. 5 Minuten · Ansprechpartner: Andre Menke*
 
-> Der Assistent heißt **Tegel** und läuft unter `https://tegel.bbs-lingen-tg.workers.dev`.
+## Worum geht es?
 
-## Was wird eingebaut?
+**Tegel** (**T**echnik · **G**estaltung · **L**ingen) ist ein KI-Chat-Assistent für unsere Website. Er beantwortet Fragen
+zu Ausbildungsberufen, Schulformen, Anmeldung, Bücherlisten, Ansprechpersonen und Schulleben – **mit Quellenangaben**
+von unserer eigenen Website und **in der Sprache der Frage** (Deutsch, Englisch, Ukrainisch, Arabisch, Türkisch …).
 
-Ein kleines rundes Chat-Symbol unten rechts. Ein Klick darauf öffnet ein Chatfenster, das über
-der Seite liegt. Es öffnet sich kein neuer Tab und keine neue Seite. Ein zweiter Klick schließt das Fenster.
+- **Vorschau** (so sieht es auf unserer Seite aus): https://tegel.bbs-lingen-tg.workers.dev/vorschau.html
+- **Aussehen:** Unten rechts erscheint ein rundes Symbol (KI-Funke im Blau-Grün unseres Logos). Ein Klick öffnet ein
+  kleines Chatfenster **über der Seite** – kein neuer Tab, keine neue Seite. Auf dem Handy öffnet es sich im Vollbild.
+- **Wissen:** Tegel liest jede Woche automatisch die öffentlichen Inhalte unserer Website (Seiten, Beiträge, PDFs)
+  und täglich den Instagram-Feed der Startseite. **An WordPress muss dafür nie etwas geändert werden.**
 
-- Eingebaut wird **eine einzige Zeile**. Es kommt kein Plugin des Anbieters dazu, und weder Theme
-  noch Datenbank werden verändert.
-- Das Fenster ist gekapselt (Shadow DOM). Es verändert keine Schriften oder Farben der Website.
-- Es werden **keine Cookies** gesetzt, und der Server speichert keine Chats.
+## Was wird eingebaut – und was nicht?
+
+- Eingebaut wird **eine einzige Code-Zeile** im Footer. **Kein** zusätzliches Plugin des Anbieters, **keine**
+  Änderung an Theme, Inhalten oder Datenbank.
+- Das Chatfenster ist technisch gekapselt (Shadow DOM) – es verändert **keine** Schriften, Farben oder Abstände der Website.
+- **Keine Cookies**, kein Tracking. Chats werden **nicht gespeichert** (nur im geöffneten Browser-Tab).
+- Der Assistent läuft auf einem **eigenen Server** (Cloudflare). Die Website wird dadurch nicht langsamer:
+  Das Skript lädt erst nach der Seite (`defer`).
+
+---
 
 ## Variante A – mit dem Plugin „WPCode“ (empfohlen)
 
-1. WordPress-Backend → **Plugins → Installieren** → „WPCode“ suchen → installieren → aktivieren.
-2. **Code Snippets → + Snippet hinzufügen → Eigenen Code hinzufügen** → Typ **HTML-Snippet**.
-3. Titel: `Chat-Assistent`. Code einfügen:
+1. WordPress-Backend → **Plugins → Installieren** → „**WPCode**“ suchen → **Jetzt installieren** → **Aktivieren**.
+   *(Ist WPCode oder ein anderes Plugin für „Code-Snippets / Header & Footer“ schon vorhanden: das verwenden.)*
+2. Links im Menü: **Code Snippets → + Snippet hinzufügen → Eigenen Code hinzufügen (Neues Snippet)**.
+3. **Code-Typ:** „**HTML-Snippet**“ wählen.
+4. **Titel:** `Chat-Assistent Tegel`
+5. **Code** einfügen (genau so, zwei Zeilen):
 
    ```html
    <script src="https://tegel.bbs-lingen-tg.workers.dev/widget.js"
            data-api="https://tegel.bbs-lingen-tg.workers.dev/api/chat" defer></script>
    ```
 
-4. Unten bei **Einfügen**: *Automatisch einfügen* → Position **Website-weiter Footer**.
-5. Schalter auf **Aktiv** → **Speichern**.
+6. Weiter unten bei **Einfügen**: **Automatisch einfügen** → Position **„Website-weiter Footer“**.
+7. Oben rechts den Schalter auf **Aktiv** stellen → **Snippet speichern**.
 
-## Variante B – ohne zusätzliches Plugin (BeTheme)
+## Variante B – ohne zusätzliches Plugin (Theme „BeTheme“)
 
-1. **Betheme → Theme Options → Custom CSS & JS** (je nach Version auch *Global → Custom JS*).
-2. Den Code von oben in das Feld für **JS/Code im Footer** einfügen. Steht dort „nur JavaScript“,
-   bitte statt der `<script>`-Zeile Folgendes verwenden:
+1. **Betheme → Theme Options** → Bereich **„Custom CSS & JS“** (je nach Version: *Global → Custom JS*).
+2. Ins Feld für **JavaScript** (Footer) folgenden Code einfügen:
 
    ```js
    (function(){var s=document.createElement('script');s.src='https://tegel.bbs-lingen-tg.workers.dev/widget.js';
    s.defer=true;s.dataset.api='https://tegel.bbs-lingen-tg.workers.dev/api/chat';document.body.appendChild(s);})();
    ```
 
-3. Speichern.
+   *(Gibt es stattdessen ein Feld für HTML im Footer, dort die zwei Zeilen aus Variante A einfügen.)*
+3. **Speichern**.
 
-## Testen
+---
 
-1. www.bbs-lingen-tg.de in einem **privaten Fenster** öffnen. Unten rechts erscheint das Chat-Symbol.
-2. Anklicken und z. B. „Wo ist das Sekretariat?“ fragen. Es kommt eine Antwort mit Quellen-Links.
-3. Am Handy prüfen: Das Chatfenster füllt den Bildschirm, und das ✕ schließt es.
-4. Falls ein **Cache-Plugin** aktiv ist (z. B. WP Rocket, W3 Total Cache), den Cache leeren.
+## Testen (2 Minuten)
+
+1. www.bbs-lingen-tg.de in einem **privaten Browserfenster** öffnen (damit kein Zwischenspeicher stört).
+2. Unten rechts erscheint das runde Tegel-Symbol. Anklicken.
+3. Fragen, z. B. „**Wann ist das Büro geöffnet?**“ → Antwort mit Quellen-Links erscheint.
+4. Am **Handy** prüfen: Chat öffnet im Vollbild, das ✕ oben rechts schließt ihn.
+5. Ist ein **Cache-Plugin** aktiv (z. B. WP Rocket, W3 Total Cache, LiteSpeed Cache): einmal **Cache leeren**.
+
+**Erscheint kein Symbol?** Snippet aktiv? Cache geleert? Läuft ein Plugin, das JavaScript zusammenfasst/verzögert
+(„Defer/Delay JS“, „Combine JS“): `tegel.bbs-lingen-tg.workers.dev` dort als Ausnahme eintragen.
 
 ## Datenschutzerklärung
 
-Bitte den mitgelieferten Textbaustein `docs/DATENSCHUTZ-BAUSTEIN.md` in die Datenschutzerklärung
-übernehmen. Er folgt, sobald der Datenschutz mit der Schulleitung abgestimmt ist.
+Bitte den Textbaustein aus **`DATENSCHUTZ-BAUSTEIN.md`** (liegt dieser Anleitung bei) in die Datenschutzerklärung
+der Website übernehmen – nach Abstimmung mit der/dem Datenschutzbeauftragten.
 
 ## Wieder entfernen
 
-Snippet in WPCode deaktivieren bzw. die Zeile in BeTheme löschen. Weitere Spuren bleiben nicht zurück.
+Snippet in WPCode **deaktivieren/löschen** bzw. den Code in BeTheme entfernen → speichern. Es bleiben keine Spuren zurück.
 
-## Rückfragen
+## Wartung
 
-Inhaltlich (Wissen, Antworten, Name): <Kontakt Projektverantwortliche/r>
+Keine. Updates an Tegel (Wissen, Aussehen, KI) passieren auf dem Tegel-Server; die Website lädt automatisch
+immer die aktuelle Version. Rückfragen und Wünsche: **Andre Menke** (menke@bbs-lingen-tg.eu).

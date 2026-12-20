@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-18a';
+export const SEARCH_VERSION = 's2026-12-20b';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 export const SYNONYMS = {
@@ -71,13 +71,18 @@ export const SYNONYMS = {
   ag: 'arbeitsgemeinschaft projekte', ags: 'arbeitsgemeinschaft projekte', robotik: 'robotic vex',
   weiterbildung: 'kurse cisco steinbeis', cisco: 'networking academy', wlan: 'iserv e-learning', iserv: 'e-learning',
   teilzeit: 'berufsschule', vollzeit: 'schulformen',
+  // „Was brauche ich für …?“ fragt nach Aufnahmevoraussetzungen (Live-Test 20.12.: Abschnitt wurde sonst nicht gefunden)
+  brauche: 'voraussetzungen aufnahmevoraussetzungen', braucht: 'voraussetzungen aufnahmevoraussetzungen',
+  benötige: 'voraussetzungen aufnahmevoraussetzungen', benötigt: 'voraussetzungen aufnahmevoraussetzungen',
+  mitbringen: 'voraussetzungen aufnahmevoraussetzungen', aufgenommen: 'aufnahmevoraussetzungen voraussetzungen',
+  aufnahme: 'aufnahmevoraussetzungen voraussetzungen', reinkommen: 'aufnahmevoraussetzungen voraussetzungen',
 };
 
 const ABBREVIATIONS = new Set(['bes', 'bes1', 'bes2', 'bfs', 'bfsdual', 'bita', 'ita', 'fos', 'fot', 'fog', 'bg', 'f2t', 'fs',
   'bvj', 'bek', 'tz', 'sv', 'rdl', 'fiae', 'fisi', 'kfz', 'abi', 'fachabi', 'ag', 'ags']);
 /** Alltagswörter, deren Synonym das eigentliche Anliegen ist → Synonyme mit vollem Gewicht */
 const INTENT_WORDS = new Set(['friseur', 'friseurin', 'frisör', 'maler', 'lackierer', 'tischler', 'schreiner', 'elektriker',
-  'maurer', 'zimmerer', 'melde', 'meldet', 'mensa', 'essen', 'sorgen', 'probleme', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur']);
+  'maurer', 'zimmerer', 'melde', 'meldet', 'brauche', 'braucht', 'benötige', 'benötigt', 'mitbringen', 'reinkommen', 'mensa', 'essen', 'sorgen', 'probleme', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur']);
 /** Wörter, mit denen Fragende meist nur sich selbst beschreiben ("ich als Schüler …") → kaum Themengewicht */
 const SELF_WORDS = new Set(['schüler', 'schülerin', 'schülerinnen', 'eltern', 'mutter', 'vater', 'sohn', 'tochter', 'kind']);
 
@@ -130,11 +135,12 @@ const TYPE_WEIGHT = {
   'PDF-Dokument': 0.85,
   'Instagram-Beitrag': 0.75,
   'Eigene Ergänzung': 1.3,
+  'Eigenes Dokument': 1.15, // hochgeladen über DOKUMENTE-HIER-HOCHLADEN/
 };
 
 /** Aktualität: Neues leicht bevorzugen, Altes (Jahre zurück) abwerten. Eigene Ergänzungen/Webseiten-Stammdaten sind zeitlos. */
 export function freshness(date, type, now = Date.now()) {
-  if (!date || type === 'Eigene Ergänzung') return 1;
+  if (!date || type === 'Eigene Ergänzung' || type === 'Eigenes Dokument') return 1;
   const ageYears = (now - Date.parse(date)) / (365.25 * 864e5);
   if (!(ageYears >= 0)) return 1;
   if (type === 'Webseite') return ageYears > 4 ? 0.9 : 1; // Bildungsgang-Seiten ändern sich selten – kaum abwerten

@@ -11,7 +11,8 @@
     "anmeldung_url": "https://bbs-lingen-tg.anmeldung.schule/index.php",
     "mensa_url": "http://s474939800.website-start.de/speiseplan/",
     "instagram": "https://www.instagram.com/bbs_lingen_tg/",
-    "tiktok": "https://www.tiktok.com/@bbs.lingen.tg"
+    "tiktok": "https://www.tiktok.com/@bbs.lingen.tg",
+    "server": "https://tegel.bbs-lingen-tg.workers.dev"
   },
   "bot": {
     "name": "Tegel",
