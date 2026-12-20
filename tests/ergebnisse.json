@@ -29,5 +29,238 @@
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
+  },
+  "A02": {
+    "id": "A02",
+    "frage": "Wie ist die Adresse der Schule?",
+    "thema": "Adresse",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Beckstr",
+      "49809"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Beckstr",
+      "49809"
+    ],
+    "fehlt": [],
+    "antwort": "Die Adresse der BBS Lingen Technik und Gestaltung lautet Beckstraße 23, 49809 Lingen [1].",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – Technik und Gestaltung"
+    ],
+    "ms": 1397,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "A03": {
+    "id": "A03",
+    "frage": "Unter welcher Telefonnummer erreiche ich die BBS?",
+    "thema": "Telefon",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "710020|71002"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "710020|71002"
+    ],
+    "fehlt": [],
+    "antwort": "Die BBS Lingen Technik und Gestaltung erreichen Sie unter der Telefonnummer **0591 710020** [1].",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – Technik und Gestaltung"
+    ],
+    "ms": 1091,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "A04": {
+    "id": "A04",
+    "frage": "Wer ist der Schulleiter?",
+    "thema": "Schulleitung",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Korte"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Korte"
+    ],
+    "fehlt": [],
+    "antwort": "Der aktuelle Schulleiter der BBS Lingen Technik und Gestaltung ist **Jürgen Korte** [1]. Er ist seit 2013 im Amt [2].",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Teams",
+      "Geschichte"
+    ],
+    "ms": 1353,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "A05": {
+    "id": "A05",
+    "frage": "Wer vertritt den Schulleiter?",
+    "thema": "Stellvertretung",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Siegbert"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Siegbert"
+    ],
+    "fehlt": [],
+    "antwort": "Den Schulleiter Jürgen Korte vertritt Heinz Siegbert als ständiger Vertreter [1].",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Teams"
+    ],
+    "ms": 1519,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "A06": {
+    "id": "A06",
+    "frage": "Welche E-Mail-Adresse hat das Büro?",
+    "thema": "E-Mail",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "buero@bbs-lingen-tg.eu"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "buero@bbs-lingen-tg.eu"
+    ],
+    "fehlt": [],
+    "antwort": "Die E-Mail-Adresse des Büros ist buero@bbs-lingen-tg.eu [1].",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Datenschutz"
+    ],
+    "ms": 1165,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B01": {
+    "id": "B01",
+    "frage": "Was brauche ich für die Fachoberschule Gestaltung?",
+    "thema": "FOG Voraussetzungen",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Realschulabschluss|Sekundarabschluss I",
+      "Praktikum"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Realschulabschluss|Sekundarabschluss I",
+      "Praktikum"
+    ],
+    "fehlt": [],
+    "antwort": "Für die **Fachoberschule Gestaltung (FOG)** in Klasse 11 brauchst du mindestens den **Sekundarabschluss I, Realschulabschluss** oder einen gleichwertigen Bildungsstand [1]. Zusätzlich ist ein **Praktikumsplatz** für das schulbegleitende Pflichtpraktikum erforderlich [2].\n\nFalls du noch keinen Platz hast, unterstützen wir dich gerne bei der Suche [2].\n\nMöchtest du auch wissen, welche Fächer unterrichtet werden?",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen",
+      "FOG – Fachoberschule Gestaltung"
+    ],
+    "ms": 695,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B02": {
+    "id": "B02",
+    "frage": "Welchen Abschluss bekomme ich an der Fachoberschule?",
+    "thema": "FOS Abschluss",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Fachhochschulreife"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Fachhochschulreife"
+    ],
+    "fehlt": [],
+    "antwort": "Nach erfolgreichem Abschluss der Klasse 12 der Fachoberschule erreichst du die **Allgemeine Fachhochschulreife** [1].\n\nDamit kannst du ein Studium an einer **Fachhochschule** oder **Hochschule für angewandte Wissenschaften** aufnehmen [1].",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "FOT – Fachoberschule Technik"
+    ],
+    "ms": 874,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B03": {
+    "id": "B03",
+    "frage": "Welche Voraussetzungen brauche ich für das Berufliche Gymnasium?",
+    "thema": "BG Voraussetzungen",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Erweiterte|erweiterten Sekundarabschluss|gymnasialen Oberstufe"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Erweiterte|erweiterten Sekundarabschluss|gymnasialen Oberstufe"
+    ],
+    "fehlt": [],
+    "antwort": "Für das **Berufliche Gymnasium Technik** brauchst du den **Erweiterten Sekundarabschluss I** oder die Zugangsberechtigung zur gymnasialen Oberstufe, die du an einem Gymnasium erworben hast [1].\n\nEin direkter Einstieg in die Qualifikationsphase (ohne Einführungsphase) ist möglich, wenn du an einer berufsbildenden Schule der gleichen Fachrichtung die **Fachhochschulreife** erworben und im Sekundarbereich I mindestens vier Schuljahre durchgehend eine zweite Fremdsprache gelernt hast [1].\n\nDie Anmeldung erfolgt online über die Startseite unserer Homepage, und der Schulbesuch ist **kostenfrei** [1].\n\nMöchtest du wissen, wie die Anmeldung genau abläuft?",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Berufliches Gymnasium Technik – Allgemeine Informationen"
+    ],
+    "ms": 1427,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B04": {
+    "id": "B04",
+    "frage": "Welche Schwerpunkte gibt es am Beruflichen Gymnasium Technik?",
+    "thema": "BG Schwerpunkte",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Ingenieur",
+      "Gestaltungs- und Medientechnik|Gestaltung und Medientechnik|Medientechnik"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Ingenieur",
+      "Gestaltungs- und Medientechnik|Gestaltung und Medientechnik|Medientechnik"
+    ],
+    "fehlt": [],
+    "antwort": "Am Beruflichen Gymnasium Technik gibt es zwei Schwerpunkte: **Ingenieurwissenschaften** und **Gestaltungs- und Medientechnik** [1].\n\n- **Ingenieurwissenschaften**: Dieser Schwerpunkt vereint interdisziplinär die Bereiche Metall-, Elektro-, Bau- und Informationstechnik.\n- **Gestaltungs- und Medientechnik**: Dieser Schwerpunkt liegt im Bereich der Gestaltung und Medien [1].\n\nMöchtest du mehr über die Inhalte eines der Schwerpunkte erfahren?",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Berufliches Gymnasium Technik – Allgemeine Informationen"
+    ],
+    "ms": 2145,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
   }
 }

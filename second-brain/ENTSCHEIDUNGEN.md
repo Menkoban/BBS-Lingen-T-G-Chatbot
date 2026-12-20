@@ -23,3 +23,6 @@
 | 20.12.2026 | OpenRouter bleibt **Gratis-Konto ohne Einzahlung** (getrennt vom anderen Konto); Training/Logging ausgeschaltet (Andre bestätigt) | 50 Anfragen/Tag reichen als Reserve |
 | 20.12.2026 | **Zuständigkeit nur BBS Lingen T&G**: keine Auskunft zu BBS Lingen Wirtschaft, Agrar und Soziales oder anderen Schulen (außer beschriebene Kooperationen) | Wunsch Andre |
 | 20.12.2026 | Gesprächsstil wie ein normaler Chatbot: kurz bei kurzen Fragen, Folgefragen, keine Rede von „Quellen“, keine Gedankenstriche | Wunsch Andre |
+| 20.12.2026 | **OFFEN – Andre entscheidet:** Kategorie `_unsichtbar` doch aufnehmen? | Audit: Die Kategorie ist nicht „intern“, sondern blendet Beiträge nur aus dem News-Strom aus. Dort liegen u. a. alle Berufsfachschulen (BFS Bau, Chemie, Elektro, Holz, Metall, Fahrzeug), IT-Systemelektroniker/Kaufleute, „Einschulung und Berufsschultage 2026/27“, Jugendticket. Ohne sie kann Tegel dazu nichts sagen. Schalter: `config/schule.json` → `versteckte_kategorie.aufnehmen` |
+| 20.12.2026 | Texterkennung (OCR) für Bild-Beiträge und Scan-PDFs, mit Warnhinweis im Text | Plakate/Einladungen waren sonst unsichtbar |
+| 20.12.2026 | Kein „Nachdenk-Modus“ beim Hauptmodell | passt nicht in Groq-Gratis (1.000 Ausgabe-Tokens/Min., 8.000 Tokens/Min.) |

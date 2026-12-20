@@ -32,16 +32,19 @@
 Bestandsaufnahme (Audit gegen die echte Website) → Lücken → Maßnahmen:
 
 **A. Wissensbasis (was Tegel gar nicht wissen konnte)**
-- [ ] A1 Kategorie `_unsichtbar` ist NICHT intern, sondern „nicht im News-Strom“: dort liegen alle Berufsfachschulen (BFS Bau/Chemie/Elektro/Holz/Metall/Fahrzeug),
-      IT-Berufe (IT-Systemelektroniker, Kaufleute), „Einschulung und Berufsschultage“, Jugendticket, DKS 360° → aufnehmen (ohne Corona-Altlasten/Dubletten)
-- [ ] A2 16 Beiträge bestehen nur aus Bildern (Plakate/Einladungen), 6 PDFs sind Scans → Texterkennung (OCR)
-- [ ] A3 Anmeldeportal (Vollzeit bewerben / Berufsschule anmelden / Betriebe) und wichtige Links (WebUntis-Ausbilderzugang, IServ, Schulbroschüre) fehlen
-- [ ] A4 Wegweiser „Welche Schulform passt?“: Übersicht mit Aufnahmevoraussetzungen + Abschluss je Schulform (aus den Seiten erzeugt)
+- [ ] **A1 – WARTET AUF FREIGABE VON ANDRE:** Kategorie `_unsichtbar` ist NICHT intern, sondern „nicht im News-Strom“: dort liegen alle Berufsfachschulen (BFS Bau/Chemie/Elektro/Holz/Metall/Fahrzeug),
+      IT-Berufe (IT-Systemelektroniker, Kaufleute), „Einschulung und Berufsschultage“, Jugendticket, DKS 360° → technisch vorbereitet (`config/schule.json` → `versteckte_kategorie.aufnehmen: true`), aber wegen Andres Entscheidung vom 18.12. noch AUS
+- [x] A2 16 Beiträge bestehen nur aus Bildern (Plakate/Einladungen), 6 PDFs sind Scans → Texterkennung (OCR) eingebaut (4 Bild-Beiträge + 4 Scan-PDFs gelesen, mit Hinweis „aus Bild erkannt“)
+- [x] A3 Anmeldeportal (Vollzeit bewerben / Berufsschule anmelden / Betriebe) und wichtige Links (WebUntis-Ausbilderzugang, IServ, Schulbroschüre) fehlen
+- [x] A4 Wegweiser „Welche Schulform passt?“: Übersicht mit Aufnahmevoraussetzungen + Abschluss je Schulform (aus den Seiten erzeugt)
 
 **B. Antworten (richtig, natürlich, hilfreich)**
-- [ ] B1 Zahlendreher (Tischler): zusammenhängende Abschnitte statt Schnipsel an die KI, Modell mit „Nachdenken“, Zahlen-Selbstkontrolle
-- [ ] B2 Folgefragen/Gesprächsfluss: Suche berücksichtigt den Verlauf besser („dafür“, „dort“, Antworten auf Rückfragen)
-- [ ] B3 Prompt verschlanken (Token-Limit 8.000/Min. bei Groq → kürzerer Prompt = mehr Antworten pro Minute)
+- [x] B1 Zahlendreher (Tischler): zusammenhängende Abschnitte statt Schnipsel, Zahlen-Selbstkontrolle im Prompt (Modell mit „Nachdenken“ getestet: passt nicht in Groqs Gratis-Grenzen → verworfen)
+- [x] B2 Folgefragen/Gesprächsfluss: Suche berücksichtigt den Verlauf besser („dafür“, „dort“, Antworten auf Rückfragen)
+- [x] B3 Prompt verschlanken (Token-Limit 8.000/Min. bei Groq → kürzerer Prompt = mehr Antworten pro Minute)
+
+- [x] B4 Groq-Grenzen: Qwen max. 1.000 Ausgabe-Tokens/Minute (Anforderung auf 800 begrenzt), gpt-oss-120b mit kurzem Nachdenken
+- [x] B5 Eigener Fehler am 20.12. abends behoben (Groq ~40 Min. ohne Antwort, Ersatzmodell sprang ein) + Test der Aufrufstrecke in `npm test`
 
 **C. Nachweis**
 - [ ] C1 Testkatalog erweitern (neue Inhalte, Mehrfach-Dialoge, Zahlen) und live laufen lassen → `tests/TESTBERICHT.md`
