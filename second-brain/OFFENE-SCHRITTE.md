@@ -5,21 +5,23 @@
 ## ✅ Schritt 1 – Entscheidungen (erledigt 18.12.2026)
 - [x] Betrieb **gratis** · [x] Server **Cloudflare** · [ ] Konten-Inhaber: vorerst eigene Funktions-E-Mail, später an Schule übergeben
 
-## ⏳ Schritt 1b – Demo online über GitHub Pages ← **als Nächstes**
+## ✅ Schritt 1b – Demo online (erledigt 20.12.2026)
 - [x] 🤖 Workflows auf den Standard-Branch umgestellt, `vorschau.html` (Schulseite + Tegel) gebaut
-- [ ] 👤 einmalig: GitHub → Settings → Pages → Source: **GitHub Actions**, dann Actions → „Demo auf GitHub Pages“ → Run workflow
-- [ ] 🤖 prüfen: https://menkoban.github.io/BBS-Lingen-T-G-Chatbot/vorschau.html
+- [x] 👤 GitHub Pages eingeschaltet · [x] 🤖 geprüft: Pages + Server antworten mit KI
 
-## Schritt 2 – Konten anlegen (👤 mit 🤖) – **neue Konten auf Andres Namen**
+## ⏳ Schritt 2 – Konten anlegen (👤 mit 🤖) – **neue Konten auf Andres Namen** ← **als Nächstes**
 - [ ] Funktions-E-Mail anlegen
-- [ ] Cloudflare-Konto → API-Token + Account-ID als GitHub-Secrets
+- [x] Cloudflare-Konto (menke@bbs-lingen-tg.eu), Subdomain `bbs-lingen-tg`, API-Token + Account-ID als Secrets (20.12.2026) → Server online
 - [ ] Groq-Konto → Schlüssel als Secret
 - [ ] OpenRouter: **neues Konto** – Schlüssel „Tegel BBS Lingen“ mit Credit limit 0, Training aus, Secret `OPENROUTER_API_KEY` (50/Tag; optional 10 $ → 1.000/Tag)
 - [ ] optional SambaNova → Schlüssel als Secret
 - [ ] optional einmalig 10 $ OpenRouter (nur bei Engpässen)
 
 ## Schritt 3 – Antwortqualität (🤖, 👤 prüft)
-- [ ] FOS-Gestaltung-Frage: Aufnahmevoraussetzungen sicher finden
+- [x] Fremdsprachige Antworten wurden verworfen → behoben (20.12.)
+- [ ] Gemma 4 / GLM bei Workers AI liefern leer (Nachdenk-Modelle) → Parameter prüfen, sonst Llama behalten
+- [ ] vor Livegang: `DEBUG` in wrangler.toml entfernen, `ALLOWED_ORIGINS` auf Schul-Domain begrenzen
+- [x] FOS-Gestaltung-Frage: wird jetzt korrekt beantwortet (Realschulabschluss, Praktikum, Frist 15.02.)
 - [ ] abgelaufene Fristen deutlich kennzeichnen
 - [ ] 40–60 Testfragen mit echten Schlüsseln (inkl. Englisch/Ukrainisch/Arabisch) → Testbericht
 - [ ] 👤 liest 10–15 Antworten gegen

@@ -5,3 +5,4 @@
   Entscheidung gratis + Cloudflare, Second Brain angelegt.
 - **18.12.2026** – Entscheidung: OpenRouter über Andres bestehendes Konto (1.000 Gratis-Anfragen/Tag).
 - **20.12.2026** – Entscheidung neue Konten auf Andres Namen; GitHub-Pages-Demo vorbereitet (`vorschau.html`: Schulseite eingebettet + Tegel), Workflows auf Standard-Branch umgestellt.
+- **20.12.2026** – Cloudflare-Konto + Secrets eingerichtet, **Tegel online** (tegel.bbs-lingen-tg.workers.dev); Fehler behoben: fremdsprachige Antworten verworfen, Gemma/GLM leer → Llama 3.3 zuerst; Pages-Demo nutzt den Server.

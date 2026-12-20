@@ -1,6 +1,6 @@
 # Status – Tegel
 
-**Stand:** 20.12.2026 · **Phase:** Demo-Version wird online gestellt (GitHub Pages), danach Cloudflare
+**Stand:** 20.12.2026 · **Phase:** ✅ Demo online (eigener Cloudflare-Server + GitHub Pages)
 
 ## Fertig
 - Crawler + Wissensbasis (373 Dokumente: Beiträge, Seiten, PDFs, Instagram), wöchentliches + tägliches Update eingerichtet
@@ -8,12 +8,13 @@
 - Widget „Tegel“ (T·g·l hervorgehoben, KI-Funke im Blau-Grün der BBS), Größen nach Branchenstandard (380 × 620, mobil Vollbild)
 - Vorschau auf Smartphone/Tablet/Laptop/PC (`docs/geraete/`), Einbau-Anleitung (`docs/EINBAU-ANLEITUNG.md`)
 
-## Läuft noch nicht
-- nicht online (kein Cloudflare-Konto / keine Schlüssel) – lokal getestet
+## Online (seit 20.12.2026)
+- **Server:** https://tegel.bbs-lingen-tg.workers.dev (Cloudflare-Konto menke@bbs-lingen-tg.eu) – KI über Workers AI (Llama 3.3), noch ohne Groq/OpenRouter
+- **Demo zum Herzeigen:** https://tegel.bbs-lingen-tg.workers.dev/vorschau.html bzw. https://menkoban.github.io/BBS-Lingen-T-G-Chatbot/vorschau.html
+- getestet: Deutsch, Englisch, Ukrainisch ✓ · `DEBUG = "1"` in wrangler.toml noch an (vor Livegang entfernen)
 
 ## Nächster Schritt
-**Schritt 1b:** Andre schaltet GitHub Pages ein (1 Klick) → Demo unter https://menkoban.github.io/BBS-Lingen-T-G-Chatbot/vorschau.html.
-Danach **Schritt 2:** neue Konten auf Andres Namen (Cloudflare → Groq → OpenRouter), Claude führt Klick für Klick.
+**Schritt 2 (Rest):** Groq + OpenRouter (neue Konten) für mehr Kapazität; danach Schritt 3 Antwortqualität.
 
 ## Kapazität (Schätzung 18.12.2026)
 - **Gratis-Kette schafft ca. 330–430 KI-Antworten/Tag** (Workers AI ~150–250, Groq ~90, OpenRouter 50, SambaNova 40);
