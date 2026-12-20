@@ -7,7 +7,7 @@
   "scripts": {
     "crawl": "node scripts/crawl.mjs",
     "crawl:instagram": "node scripts/crawl.mjs --nur-instagram",
-    "index": "node scripts/import-dokumente.mjs && node scripts/build-index.mjs",
+    "index": "node scripts/import-dokumente.mjs && node scripts/uebersichten.mjs && node scripts/build-index.mjs",
     "build": "npm run crawl && npm run index",
     "dev": "node server.mjs",
     "test": "node scripts/test-retrieval.mjs",

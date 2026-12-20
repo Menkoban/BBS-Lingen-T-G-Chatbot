@@ -26,12 +26,12 @@
     title: ds.title || 'Tegel',
     // Hervorgehobene Buchstaben im Namen: T(echnik) · g(estaltung) · L(ingen) → Positionen 0, 2, 4 in „Tegel“
     highlight: (ds.highlight || '0,2,4').split(',').map(Number).filter((n) => n >= 0),
-    subtitle: ds.subtitle || 'Assistent der BBS Lingen T&G',
+    subtitle: ds.subtitle || '', // leer = nur der Name im Kopf
     contact: ds.contact || 'buero@bbs-lingen-tg.eu',
     color: ds.color || '#1e73be',
     color2: ds.color2 || '#0095eb',
     privacyUrl: ds.privacyUrl || 'https://www.bbs-lingen-tg.de/datenschutz/',
-    greeting: ds.greeting || 'Hallo! 👋 Ich bin Tegel, der digitale Assistent der BBS Lingen – Technik und Gestaltung. Frag mich alles zu Ausbildungsberufen, Schulformen, Anmeldung, Ansprechpartnern oder zum Schulleben – mit Quellen von unserer Website. Du kannst mir auch in deiner Sprache schreiben. 🌍',
+    greeting: ds.greeting || 'Hallo, ich bin Tegel! 👋 Ich kenne mich an der BBS Lingen Technik und Gestaltung gut aus und helfe dir gern weiter, egal ob es um Ausbildung, Schulformen, die Anmeldung oder den Schulalltag geht. Was möchtest du wissen? Du kannst mir übrigens auch in deiner Sprache schreiben.',
     open: ds.open === 'true',
     // Datenschutz (Schule, Minderjährige): Fragt das GERÄT bei Server-Ausfall/-Überlastung selbst KI-Anbieter an, sieht der
     // Anbieter die IP-Adresse des Besuchers. Deshalb standardmäßig AUS – nur mit data-device-fallback="true" erlaubt.
@@ -50,11 +50,9 @@
     try { return localStorage.getItem(API_KEY_STORE) || CFG.api; } catch (_) { return CFG.api; }
   }
   const SUGGESTIONS = [
-    'Welche Schulform passt zu mir?',
-    'Wie melde ich mich an?',
-    'Wann ist das Büro geöffnet?',
     'Welche Ausbildungsberufe gibt es?',
-    'Wo finde ich die Bücherlisten?',
+    'Wann ist das Sekretariat geöffnet?',
+    'Welche Schulform passt zu mir?',
   ];
   const STORE = 'tegel-assistent-chat-v1';
 
@@ -301,7 +299,7 @@
     <section class="panel" role="dialog" aria-modal="false" aria-label="${esc(CFG.title)} – Chat">
       <header>
         <div class="logo">${SIGNET}</div>
-        <div class="t"><h2 class="brand" aria-label="${esc(CFG.title)}">${brandName(CFG.title)}</h2><p><span class="dot"></span>${esc(CFG.subtitle)}</p></div>
+        <div class="t"><h2 class="brand" aria-label="${esc(CFG.title)}">${brandName(CFG.title)}</h2>${CFG.subtitle ? `<p><span class="dot"></span>${esc(CFG.subtitle)}</p>` : ''}</div>
         <button class="icon-btn reset" title="Neues Gespräch" aria-label="Neues Gespräch beginnen">${I.reset}</button>
         ${CFG.settings ? `<button class="icon-btn gear" title="Einstellungen" aria-label="Einstellungen">${I.gear}</button>` : ''}
         <button class="icon-btn close" title="Schließen" aria-label="Chat schließen">${I.close}</button>
@@ -310,7 +308,7 @@
       <div class="log" aria-live="polite" aria-relevant="additions"></div>
       <footer>
         <form class="inputrow">
-          <textarea rows="1" maxlength="800" placeholder="Deine Frage – gern in jeder Sprache …" aria-label="Deine Frage"></textarea>
+          <textarea rows="1" maxlength="800" placeholder="Deine Frage" aria-label="Deine Frage"></textarea>
           <button class="send" type="submit" aria-label="Senden" disabled>${I.send}</button>
         </form>
         <p class="note">KI-generierte Antworten – bitte Quellen prüfen. Keine persönlichen Daten eingeben. · <a href="${esc(CFG.privacyUrl)}" target="_blank" rel="noopener">Datenschutz</a></p>
@@ -331,7 +329,7 @@
         </form>
       </div>
     </section>
-    <div class="teaser" role="status" hidden><button class="x" aria-label="Hinweis schließen">${I.close}</button><b>Fragen zur BBS?</b><br>Ich bin Tegel – frag mich einfach!</div>
+    <div class="teaser" role="status" hidden><button class="x" aria-label="Hinweis schließen">${I.close}</button><b>Fragen zur BBS?</b><br>Frag einfach Tegel!</div>
     <button class="launcher" aria-label="Chat mit dem ${esc(CFG.title)} öffnen" aria-expanded="false">
       <span class="ic ic-chat">${I.chat}</span><span class="ic ic-close">${I.close}</span><span class="badge"></span>
     </button>

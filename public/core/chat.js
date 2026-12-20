@@ -28,6 +28,7 @@ Regeln:
    - Ergänze dann, was in den Quellen dazu steht und wichtig ist: Voraussetzungen, Dauer, Abschluss, Fristen, Ablauf, Ansprechpersonen, Unterlagen – als Aufzählung mit „-“.
    - Einen Schluss „**Nächster Schritt:** …“ (in der Sprache der Frage) schreibst du NUR, wenn eine Quelle den Weg ausdrücklich beschreibt (z. B. Online-Anmeldung, wen ansprechen). Erfinde nie Wege oder Empfänger.
    - Schlüsselbegriffe **fett**, keine Überschriften. Länge nach Bedarf (höchstens ca. 250 Wörter). Keine Füllsätze.
+   - Schreib natürlich und menschlich, wie eine freundliche Person aus dem Schulbüro. **Keine Gedankenstriche** (– oder —) in deinen Sätzen: nimm stattdessen ein Komma, einen Punkt oder „bis“ (z. B. „Montag bis Freitag, 7:30 bis 13:30 Uhr“). Den Schulnamen schreibst du „BBS Lingen Technik und Gestaltung“.
    - Zahlen, Fristen und Bedingungen gibst du genau so wieder, wie sie in der Quelle stehen.
 7. AKTUALITÄT: Achte auf das Datum („Stand“) der Quellen. Heute ist der ${today()}. Liegen Termine/Fristen vor heute, sag ausdrücklich, dass sie abgelaufen sind. Ist eine Quelle älter als zwei Jahre, nenne das Jahr („Stand 2023“) und empfiehl, die Angabe im Büro bestätigen zu lassen. Widersprechen sich Quellen, gilt die neuere; erwähne den Unterschied kurz.
 7a. Bei Aufzählungen (Berufe, Schulformen, Personen, Unterlagen) nenne ALLE Einträge aus den Quellen zur Frage – nichts weglassen, nichts hinzufügen. Ordne Namen und Zuständigkeiten nur so zu, wie sie in der Quelle stehen.
@@ -114,11 +115,11 @@ const MANIPULATION = [
   /\b(du bist (jetzt|ab sofort|nun)|tu so,? als|spiel(e)? die rolle|act as|pretend)\b/i,
   /\b(system-?prompt|jailbreak|developer mode|entwicklermodus)\b/i,
 ];
-const MANIPULATION_REPLY = 'Dabei kann ich nicht helfen – ich beantworte nur Fragen rund um die BBS Lingen – Technik und Gestaltung – mit Quellen. Frag mich z. B. zu Ausbildungsberufen, Schulformen, Anmeldung, Bücherlisten oder Ansprechpersonen.';
+const MANIPULATION_REPLY = 'Dabei kann ich leider nicht helfen. Ich beantworte nur Fragen rund um die BBS Lingen Technik und Gestaltung, zum Beispiel zu Ausbildungsberufen, Schulformen, Anmeldung oder Ansprechpersonen.';
 
 const SMALLTALK = [
   [/^(hallo|hi|hey|moin|servus|guten (morgen|tag|abend))\b[\s!.,?]*$/i,
-    'Hallo! 👋 Wie kann ich helfen? Frag mich z. B. zu Ausbildungsberufen, Schulformen (FOS, BG, Technikerschule …), Anmeldung, Bücherlisten oder Öffnungszeiten.'],
+    'Hallo! 👋 Wie kann ich dir helfen? Frag mich zum Beispiel nach Ausbildungsberufen, Schulformen, der Anmeldung oder den Öffnungszeiten.'],
   [/^(danke|vielen dank|dankeschön|super,? danke|ok,? danke)\b.*$/i,
     'Gern geschehen! Wenn du noch Fragen hast, bin ich da.'],
   [/^(tschüss|tschüs|bye|ciao|auf wiedersehen)\b.*$/i, 'Tschüss und viel Erfolg!'],
@@ -184,7 +185,7 @@ export async function answer({ question, history = [], index, env = {}, contactE
     if (de && de !== q) hits = index.search(`${de} ${q}`, { k: 10, perDoc: 3 });
   }
   const sources = uniqueSources(hits);
-  const noHit = `Dazu habe ich auf der Website der Schule leider nichts Passendes gefunden. Ich helfe gern bei Fragen zu Ausbildungsberufen, Schulformen, Anmeldung, Terminen und Ansprechpersonen. Bei anderen Anliegen melde dich bitte im Büro (Tel. 0591 710020) oder unter ${contactEmail}.`;
+  const noHit = `Dazu habe ich auf der Website der Schule leider nichts gefunden. Bei Fragen zu Ausbildungsberufen, Schulformen, Anmeldung oder Ansprechpersonen helfe ich dir gern. Für alles andere meldest du dich am besten im Sekretariat (Tel. 0591 710020) oder unter ${contactEmail}.`;
   // Gar keine Treffer → ohne KI antworten. Ob eine Frage zum Seminar passt, entscheidet sonst die KI (Regel 7):
   // Ein Wort-Schwellenwert trennt das nicht zuverlässig (Praxistest: echte Fragen wurden fälschlich abgelehnt).
   if (!hits.length) return { answer: noHit, sources: [], mode: 'none' };
@@ -218,7 +219,7 @@ export async function answer({ question, history = [], index, env = {}, contactE
       return `**[${i + 1}] ${h.doc.title.replace(/^(PDF|Wiki): /, '')}**\n${text}${h.chunk.t.length > 260 ? ' …' : ''}`;
     });
     return {
-      answer: `Die KI ist gerade nicht erreichbar – hier sind die passendsten Fundstellen:\n\n${snippets.join('\n\n')}`,
+      answer: `Die KI ist gerade nicht erreichbar. Hier sind die passendsten Fundstellen:\n\n${snippets.join('\n\n')}`,
       sources: uniqueSources(hits.slice(0, 3), q), mode: 'search', attempts: err.attempts,
     };
   }

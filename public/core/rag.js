@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-20b';
+export const SEARCH_VERSION = 's2026-12-20c';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 export const SYNONYMS = {
@@ -38,7 +38,7 @@ export const SYNONYMS = {
   ita: 'informationstechnische assistent', fos: 'fachoberschule', fot: 'fachoberschule technik',
   fog: 'fachoberschule gestaltung', bg: 'berufliches gymnasium', gymnasium: 'berufliches gymnasium abitur',
   f2t: 'technikerschule fachschule', fs: 'fachschule technikerschule', techniker: 'technikerschule fachschule',
-  technikerin: 'technikerschule fachschule', bvj: 'berufsvorbereitungsjahr', bek: 'berufseinstiegsklasse',
+  technikerin: 'technikerschule fachschule', technikerschule: 'fachschule techniker staatlich geprüfte', technikerschul: 'fachschule techniker', bvj: 'berufsvorbereitungsjahr', bek: 'berufseinstiegsklasse',
   tz: 'teilzeit berufsschule', berufsschule: 'teilzeit ausbildungsberufe', azubi: 'auszubildende ausbildung berufsschule',
   azubis: 'auszubildende ausbildung berufsschule', lehre: 'ausbildung', lehrling: 'auszubildende ausbildung',
   sv: 'schülervertretung', rdl: 'leitstelle', it: 'informationstechnik fachinformatiker',
@@ -82,7 +82,7 @@ const ABBREVIATIONS = new Set(['bes', 'bes1', 'bes2', 'bfs', 'bfsdual', 'bita', 
   'bvj', 'bek', 'tz', 'sv', 'rdl', 'fiae', 'fisi', 'kfz', 'abi', 'fachabi', 'ag', 'ags']);
 /** Alltagswörter, deren Synonym das eigentliche Anliegen ist → Synonyme mit vollem Gewicht */
 const INTENT_WORDS = new Set(['friseur', 'friseurin', 'frisör', 'maler', 'lackierer', 'tischler', 'schreiner', 'elektriker',
-  'maurer', 'zimmerer', 'melde', 'meldet', 'brauche', 'braucht', 'benötige', 'benötigt', 'mitbringen', 'reinkommen', 'mensa', 'essen', 'sorgen', 'probleme', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur']);
+  'maurer', 'zimmerer', 'melde', 'meldet', 'brauche', 'braucht', 'benötige', 'benötigt', 'mitbringen', 'reinkommen', 'mensa', 'essen', 'sorgen', 'probleme', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur', 'technikerschule']);
 /** Wörter, mit denen Fragende meist nur sich selbst beschreiben ("ich als Schüler …") → kaum Themengewicht */
 const SELF_WORDS = new Set(['schüler', 'schülerin', 'schülerinnen', 'eltern', 'mutter', 'vater', 'sohn', 'tochter', 'kind']);
 
@@ -136,11 +136,12 @@ const TYPE_WEIGHT = {
   'Instagram-Beitrag': 0.75,
   'Eigene Ergänzung': 1.3,
   'Eigenes Dokument': 1.15, // hochgeladen über DOKUMENTE-HIER-HOCHLADEN/
+  'Übersicht': 1.5, // automatisch erzeugte Gesamtlisten (alle Ausbildungsberufe / Schulformen)
 };
 
 /** Aktualität: Neues leicht bevorzugen, Altes (Jahre zurück) abwerten. Eigene Ergänzungen/Webseiten-Stammdaten sind zeitlos. */
 export function freshness(date, type, now = Date.now()) {
-  if (!date || type === 'Eigene Ergänzung' || type === 'Eigenes Dokument') return 1;
+  if (!date || type === 'Eigene Ergänzung' || type === 'Eigenes Dokument' || type === 'Übersicht') return 1;
   const ageYears = (now - Date.parse(date)) / (365.25 * 864e5);
   if (!(ageYears >= 0)) return 1;
   if (type === 'Webseite') return ageYears > 4 ? 0.9 : 1; // Bildungsgang-Seiten ändern sich selten – kaum abwerten
