@@ -58,8 +58,8 @@ aus dem Speicher – das kostet **kein** Kontingent. Bei einer Schule sind viele
 
 | Option | Kosten | Wirkung | Aufwand |
 |---|---|---|---|
-| **A. OpenRouter: einmalig 10 $ Guthaben** (auf dem Tegel-Konto) | **einmalig ca. 9 €** – das Guthaben wird **nicht** verbraucht, Tegel nutzt nur Gratis-Modelle | 50 → **1.000 Gratis-Anfragen/Tag** | 5 Min. – openrouter.ai → *Credits* → *Add credits* |
-| **B. OVHcloud AI Endpoints** (EU, Frankreich) | ca. **5–8 €/Monat** bei 300 Fragen/Tag | praktisch unbegrenzt, EU-Datenschutz, kein Training | 15 Min. – Konto + Schlüssel als Secret `OVH_AI_TOKEN` (steht in der Kette schon an 1. Stelle) |
+| **A. OpenRouter: einmalig 10 $ Guthaben** (auf dem Tegel-Konto) | **einmalig ca. 9 €** (danach dauerhaft) – das Guthaben wird **nicht** verbraucht, Tegel nutzt nur Gratis-Modelle | 50 → **1.000 Gratis-Anfragen/Tag** | 5 Min. – openrouter.ai → *Credits* → *Add credits* |
+| **B. OVHcloud AI Endpoints** (EU, Frankreich) | **laufend nach Verbrauch** (monatliche Rechnung, kein Einmalbetrag): ca. 1 €/Monat bei wenig Betrieb bis **5–8 €/Monat** bei 300 Fragen/Tag | praktisch unbegrenzt, EU-Datenschutz, kein Training | 15 Min. – Konto + Schlüssel als Secret `OVH_AI_TOKEN` (steht in der Kette schon an 1. Stelle) |
 | **C. Groq „Developer“-Tarif** (Kreditkarte, nutzungsabhängig) | Cent-Beträge pro 100 Fragen | höhere Limits bei Groq | 5 Min. im Groq-Konto |
 | **D. Cloudflare Workers Paid** | 5 $/Monat | mehr Workers-AI-Kontingent | 2 Min. im Cloudflare-Konto |
 | **E. SambaNova** (gratis) | 0 € | +40 Anfragen/Tag | 5 Min. – Secret `SAMBANOVA_API_KEY` |

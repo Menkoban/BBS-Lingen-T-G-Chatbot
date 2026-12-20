@@ -59,8 +59,33 @@ Geplant ist eine eigene, passwortgeschützte Seite `…/admin` mit Upload-Knopf,
 Bis dahin ist der GitHub-Upload der einfachste Weg (funktioniert auch am Handy im Browser).
 
 ## 4. Kontingent (wie viele Fragen pro Tag?)
-Gratis ca. **300–400 KI-Antworten pro Tag** (live: …/api/kontingent), danach zeigt Tegel die Fundstellen ohne KI.
-Details, Verbrauch ansehen und Erweiterung (z. B. einmalig 10 $ bei OpenRouter → 1.000/Tag): **[KONTINGENT.md](KONTINGENT.md)**
+
+
+Tegel läuft **kostenlos**. Jede Frage geht der Reihe nach an diese Dienste, bis einer antwortet:
+
+| Reihenfolge | Dienst / Modell | Gratis pro Tag (gemessen 20.12.2026) |
+|---|---|---|
+| 1 | **Groq** – Qwen 3.8 (Hauptmodell, ~1 Sek.) | 100 Anfragen |
+| 2 | **Cloudflare Workers AI** – Llama 3.3 | ca. 70–100 Anfragen |
+| 3 | **OpenRouter** – wechselnde Gratis-Modelle (Reserve) | 50 Anfragen (ohne Einzahlung) |
+| 4 | **Groq** – gpt-oss-20b (Reserve) | 100 Anfragen |
+| 5 | **Suchmodus** – zeigt die passenden Fundstellen ohne KI | unbegrenzt |
+
+**Zusammen ca. 300–400 KI-Antworten pro Tag.** Gleiche Fragen innerhalb von 24 Stunden kommen aus dem Speicher und
+zählen nicht. Ist alles aufgebraucht, zeigt Tegel die Fundstellen – der Chat fällt nie aus.
+Aktueller Stand live: https://tegel.bbs-lingen-tg.workers.dev/api/kontingent
+
+**Erweitern, falls es nicht reicht** (z. B. Anmeldephase):
+
+| Option | Bezahlart | Kosten | Wirkung |
+|---|---|---|---|
+| **OpenRouter-Guthaben** | **einmalig** | 10 $ (ca. 9 €), Guthaben wird **nicht** verbraucht | 50 → **1.000** Gratis-Anfragen/Tag – dauerhaft |
+| **OVHcloud-Schlüssel** (EU, Frankreich) | **laufend nach Verbrauch**, monatliche Rechnung – **kein** Einmalbetrag | ca. 1 €/Monat (wenig Betrieb) bis 5–8 €/Monat (300 Fragen/Tag); Ausgabenlimit einstellbar | **kein Tageslimit**, EU-Datenschutz, kein Training |
+
+Beides ist in wenigen Minuten erledigt (Schlüssel/Guthaben beim Anbieter → bei GitHub eintragen → „Server aktualisieren“);
+am Einbau auf der Website ändert sich dadurch **nichts**. Ansprechpartner: Andre Menke.
+
+Ausführlich (Verbrauch ansehen, weitere Optionen): **[KONTINGENT.md](KONTINGENT.md)**
 
 ## 5. Einbau in die Schul-Website
 Die fertige Anleitung für die Website-Betreuung: **https://tegel.bbs-lingen-tg.workers.dev/einbau.html** (mit „Code kopieren“-Knöpfen) bzw. **[EINBAU-ANLEITUNG.md](EINBAU-ANLEITUNG.md)**, Code als Textdatei: `docs/Tegel-Einbau-Code.txt` (auch als PDF:
