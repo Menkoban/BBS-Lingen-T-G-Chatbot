@@ -72,7 +72,7 @@ export function mergeAdjacent(hits) {
 }
 
 /** Abschnitte für die KI auswählen: Suche (mit Verlauf), bei Beratungsfragen der komplette Wegweiser, Zeichen-Budget. */
-export function selectContext(index, searchQ, q, hist, { budget = 8000 } = {}) {
+export function selectContext(index, searchQ, q, hist, { budget = 7000 } = {}) {
   const prevUser = [...hist].reverse().find((m) => m.role === 'user')?.content || '';
   const guidance = WEGWEISER_RE.test(q) || askedGuidance(hist) || (WEGWEISER_RE.test(prevUser) && q.split(' ').length < 14);
   let hits = index.search(searchQ, { k: 10, perDoc: 3 });
