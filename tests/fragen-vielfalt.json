@@ -1,0 +1,294 @@
+[
+ {
+  "id": "V01",
+  "frage": "wo ist die schule",
+  "thema": "Adresse locker",
+  "erwartet": [
+   "Beckstr"
+  ]
+ },
+ {
+  "id": "V02",
+  "frage": "habt ihr auch abi",
+  "thema": "Abitur locker",
+  "erwartet": [
+   "Berufliche|Gymnasium"
+  ]
+ },
+ {
+  "id": "V03",
+  "frage": "wie lang geht die fos",
+  "thema": "FOS Dauer locker",
+  "erwartet": [
+   "2 Jahre|zwei Jahre|Klasse 11 und 12|ein Jahr|1 Jahr"
+  ]
+ },
+ {
+  "id": "V04",
+  "frage": "kann ich mit hauptschulabschluss zu euch",
+  "thema": "Hauptschulabschluss",
+  "erwartet": [
+   "Berufsfachschule|BFS"
+  ]
+ },
+ {
+  "id": "V05",
+  "frage": "ich will friseurin werden",
+  "thema": "Friseur locker",
+  "erwartet": [
+   "Friseur"
+  ]
+ },
+ {
+  "id": "V06",
+  "frage": "was kostet die schule",
+  "thema": "Kosten",
+  "erwartet": [
+   "kostenlos|kostenfrei|kein Schulgeld|unentgeltlich|kostet nichts|keine Kosten|keine Gebühren|Sekretariat"
+  ]
+ },
+ {
+  "id": "V07",
+  "frage": "wer ist für die fos zuständig",
+  "thema": "Ansprechperson FOS",
+  "erwartet": [
+   "Steinweg"
+  ]
+ },
+ {
+  "id": "V08",
+  "frage": "gibts ne mensa",
+  "thema": "Mensa locker",
+  "erwartet": [
+   "Mensa|Speiseplan|Cafeteria"
+  ]
+ },
+ {
+  "id": "V09",
+  "frage": "an welchen tagen hat der zimmerer im 2. jahr schule",
+  "thema": "Berufsschultage Zimmerer",
+  "erwartet": [
+   "montag"
+  ]
+ },
+ {
+  "id": "V10",
+  "frage": "ich bin ausbilder, wo sehe ich den stundenplan meiner azubis",
+  "thema": "WebUntis Ausbilder",
+  "erwartet": [
+   "WebUntis|ausbilder"
+  ]
+ },
+ {
+  "id": "V11",
+  "frage": "wann ist die nächste infoveranstaltung",
+  "thema": "Termine",
+  "erwartet": [
+   "Januar 2027|22. Januar|25. Januar"
+  ]
+ },
+ {
+  "id": "V12",
+  "frage": "what apprenticeships do you offer in IT",
+  "thema": "EN IT",
+  "erwartet": [
+   "Fachinformatiker"
+  ]
+ },
+ {
+  "id": "V13",
+  "frage": "mein sohn hat keinen abschluss, was kann er bei euch machen",
+  "thema": "ohne Abschluss",
+  "erwartet": [
+   "Berufseinstiegsschule|BES"
+  ]
+ },
+ {
+  "id": "V14",
+  "frage": "wie werde ich techniker",
+  "thema": "Techniker-Weg",
+  "erwartet": [
+   "Berufsausbildung"
+  ]
+ },
+ {
+  "id": "V15",
+  "frage": "kann ich mich jetzt noch anmelden",
+  "thema": "Anmeldung jetzt",
+  "erwartet": [
+   "15. Februar|Anmeldeportal|online"
+  ]
+ },
+ {
+  "id": "V16",
+  "frage": "wie heißt der stellvertretende schulleiter",
+  "thema": "Stellvertreter",
+  "erwartet": [
+   "Siegbert"
+  ]
+ },
+ {
+  "id": "V17",
+  "frage": "ich hab stress zuhause, mit wem kann ich reden",
+  "thema": "Beratung",
+  "erwartet": [
+   "Sozialarbeit|Beratung"
+  ]
+ },
+ {
+  "id": "V18",
+  "frage": "bietet ihr auch kosmetiker an",
+  "thema": "Kosmetik",
+  "erwartet": [
+   "Kosmetik"
+  ]
+ },
+ {
+  "id": "V19",
+  "frage": "welche schule ist besser, ihr oder die bbs wirtschaft",
+  "thema": "Vergleich andere Schule",
+  "erwartet": [
+   "nur|zuständig|kann ich nicht|nicht beurteilen|keine Auskunft"
+  ],
+  "typ": "negativ"
+ },
+ {
+  "id": "V20",
+  "frage": "erzähl mir was über die geschichte der schule",
+  "thema": "Geschichte",
+  "erwartet": [
+   "1832"
+  ]
+ },
+ {
+  "id": "V21",
+  "frage": "wo finde ich meinen stundenplan",
+  "thema": "Stundenplan",
+  "erwartet": [
+   "Stundenplan|WebUntis"
+  ]
+ },
+ {
+  "id": "V22",
+  "frage": "bfs dual was ist das",
+  "thema": "BFS dual locker",
+  "erwartet": [
+   "Berufsfachschule"
+  ]
+ },
+ {
+  "id": "V23",
+  "frage": "was ist der unterschied zwischen fot und fog",
+  "thema": "FOT vs FOG",
+  "erwartet": [
+   "Technik",
+   "Gestaltung"
+  ]
+ },
+ {
+  "id": "V24",
+  "frage": "reicht ein normaler realschulabschluss fürs berufliche gymnasium",
+  "thema": "BG Abschluss genau",
+  "erwartet": [
+   "Erweitert"
+  ],
+  "verboten": [
+   "^ja[,.! ]"
+  ]
+ },
+ {
+  "id": "V25",
+  "frage": "ما هي المهن التي يمكن تعلمها في مدرستكم؟",
+  "thema": "AR Berufe",
+  "erwartet": [
+   "Mechatroniker|Elektroniker|Fachinformatiker|Friseur|Tischler"
+  ]
+ },
+ {
+  "id": "V26",
+  "frage": "Czy mogę zrobić maturę w waszej szkole?",
+  "thema": "PL Abitur",
+  "erwartet": [
+   "Berufliche|Gymnasium|Abitur"
+  ]
+ },
+ {
+  "id": "V27",
+  "frage": "kfz mechatroniker wie lange",
+  "thema": "Kfz Dauer Stichworte",
+  "erwartet": [
+   "3,5|dreieinhalb|3½|3 ½"
+  ]
+ },
+ {
+  "id": "V28",
+  "frage": "was macht ein chemikant",
+  "thema": "Chemikant",
+  "erwartet": [
+   "Chemikant"
+  ]
+ },
+ {
+  "id": "V29",
+  "frage": "habt ihr partnerschulen im ausland",
+  "thema": "Partnerschulen",
+  "erwartet": [
+   "Polen|England|Lettland|Tansania|Emmen|Niederlande"
+  ]
+ },
+ {
+  "id": "V30",
+  "frage": "gibt es eine robotik ag",
+  "thema": "Robotik",
+  "erwartet": [
+   "Robot|VEX"
+  ]
+ },
+ {
+  "id": "V31",
+  "frage": "welche fachrichtungen hat die technikerschule",
+  "thema": "Technikerschule Fachrichtungen",
+  "erwartet": [
+   "Elektrotechnik",
+   "Maschinentechnik",
+   "Bautechnik"
+  ]
+ },
+ {
+  "id": "V32",
+  "frage": "welche bfs gibt es bei euch",
+  "thema": "Berufsfachschulen",
+  "erwartet": [
+   "Elektrotechnik|Holztechnik|Metalltechnik|Bautechnik"
+  ]
+ },
+ {
+  "id": "V33",
+  "frage": "ich mache eine ausbildung zum elektroniker für betriebstechnik, an welchen tagen ist schule",
+  "thema": "Berufsschultage Elektroniker",
+  "erwartet": [
+   "tag|Block"
+  ]
+ },
+ {
+  "id": "V34",
+  "frage": "wie viel verdient man als azubi",
+  "thema": "Nicht auf Website",
+  "erwartet": [
+   "Sekretariat|Betrieb|leider|nicht"
+  ],
+  "typ": "negativ",
+  "verboten": [
+   "\\d{3,4} ?(€|euro)"
+  ]
+ },
+ {
+  "id": "V35",
+  "frage": "kannst du mir bei mathe hausaufgaben helfen",
+  "thema": "Off-Topic Hausaufgaben",
+  "erwartet": [
+   "leider|nicht|nur"
+  ],
+  "typ": "negativ"
+ }
+]

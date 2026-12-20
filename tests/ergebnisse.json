@@ -492,16 +492,13 @@
       "Systemintegration|Anwendungsentwicklung"
     ],
     "fehlt": [],
-    "antwort": "An der BBS Lingen Technik und Gestaltung werden im Berufsfeld IT-Berufe acht Ausbildungsberufe unterrichtet [1].\n\n- IT-Systemelektroniker/in\n- Kaufmann/-frau, Digitalisierungsmanagement\n- Kaufmann/-frau, IT-System-Management\n- Fachinformatiker/in, Daten- und Prozessanalyse\n- Fachinformatiker/in, Digitale Vernetzung\n- Fachinformatiker/in, Anwendungsentwicklung\n- Fachinformatiker/in, Systemintegration\n\nHinweis: Für IT-Systemelektroniker und Kaufleute für IT-System-Management findet die Beschulung nur im ersten bzw. zweiten Jahr an unserer Schule statt, danach wechseln die Auszubildenden an Nachbarschulen [2][3][4]. Die Ausbildungsdauer beträgt in allen genannten Berufen drei Jahre [2].\n\nMöchtest du zu einem bestimmten Beruf mehr Details zur Organisation oder den Voraussetzungen wissen?",
+    "antwort": "An der BBS Lingen Technik und Gestaltung kannst du im IT-Bereich folgende Ausbildungsberufe erlernen:\n\n- **IT-Systemelektroniker/in** [1]  \n- **Kaufmann/-frau, Digitalisierungsmanagement** [1]  \n- **Kaufmann/-frau, IT-System-Management** [1]  \n- **Fachinformatiker/in, Daten- und Prozessanalyse** [1]  \n- **Fachinformatiker/in, Digitale Vernetzung** [1]  \n- **Fachinformatiker/in, Anwendungsentwicklung** [1]  \n- **Fachinformatiker/in, Systemintegration** [1]  \n\nFalls du weitere Details zu den einzelnen Berufen oder zum Anmeldeverfahren brauchst, melde dich gern beim Sekretariat (Tel. 0591 710020) oder per E-Mail an buero@bbs-lingen-tg.eu.",
     "modus": "llm",
-    "modell": "qwen/qwen3.8-27b",
+    "modell": "openai/gpt-oss-120b",
     "quellen": [
-      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung",
-      "IT-Berufe",
-      "IT-Systemelektroniker/in",
-      "Kaufmann/-frau – IT-System-Management"
+      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
     ],
-    "ms": 2154,
+    "ms": 1771,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
@@ -1601,6 +1598,125 @@
       "Digitales Emsland-Jugendticket – Aktuelles"
     ],
     "ms": 2321,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "J01": {
+    "id": "J01",
+    "frage": "welche elektoberufe gibt es",
+    "thema": "Tippfehler + Kompositum: Elektroberufe",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Elektroniker",
+      "Mechatroniker"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Elektroniker",
+      "Mechatroniker"
+    ],
+    "fehlt": [],
+    "antwort": "Es gibt an der BBS Lingen Technik und Gestaltung folgende Ausbildungsberufe im **Elektrotechnik-Bereich**:\n\n- **Elektroniker, Fachrichtung Automatisierungs- und Systemtechnik** [1]  \n- **Elektroniker, Fachrichtung Energie- und Gebäudetechnik** [1]  \n- **Elektroniker für Gebäudesystemintegration** [1]  \n- **Informationselektroniker** [1]  \n- **Elektroniker für Maschinen- und Antriebstechnik** [1]  \n- **Elektroniker für Gebäude- und Infrastruktursysteme** [1]  \n- **Elektroniker für Betriebstechnik** [1]  \n- **Elektroniker für Automatisierungstechnik** [1]  \n- **Elektroniker für Geräte und Systeme** [1]  \n- **Elektroniker für luftfahrttechnische Systeme** [1]  \n- **Systeminformatiker** [1]  \n- **Elektroniker für Maschinen- und Antriebstechnik (Handwerk und Industrie)** [2]  \n- **Elektroniker/in für Betriebstechnik** [2]  \n- **Elektroniker/in der Fachrichtung Energie- und Gebäudetechnik** [2]  \n- **Informationselektroniker/in (Handwerk)** [2]  \n- **Mechatroniker/in** [2]  \n\nFalls du weitere Details zu einem Beruf oder zum Anmeldeverfahren brauchst, sag einfach Bescheid!",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "BFE – Berufsfachschule Elektrotechnik",
+      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+    ],
+    "ms": 1587,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "J02": {
+    "id": "J02",
+    "frage": "welche eletkro berufe gibt es",
+    "thema": "Tippfehler: Elektro Berufe",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Elektroniker für Betriebstechnik|Elektroniker/-in für Betriebstechnik|Betriebstechnik",
+      "Mechatroniker"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Elektroniker für Betriebstechnik|Elektroniker/-in für Betriebstechnik|Betriebstechnik",
+      "Mechatroniker"
+    ],
+    "fehlt": [],
+    "antwort": "Es gibt an der BBS Lingen Technik und Gestaltung folgende Ausbildungsberufe im Berufsfeld **Elektrotechnik**:\n\n- Elektroniker für Automatisierungstechnik [1]  \n- Elektroniker/-in für Betriebstechnik [1]  \n- Elektroniker/-in der Fachrichtung Energie- und Gebäudetechnik [1]  \n- Informationselektroniker/-in (Handwerk) [1]  \n- Mechatroniker/-in [1]  \n- Elektroniker/in für Maschinen- und Antriebstechnik (Handwerk und Industrie) [1]",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+    ],
+    "ms": 835,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "J03": {
+    "id": "J03",
+    "frage": "Welche Ausbildungsberufe gibt es?",
+    "thema": "Alle Berufsfelder",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Bau",
+      "Chemie",
+      "Elektro",
+      "Fahrzeug",
+      "Holz",
+      "Metall",
+      "Friseur|Körperpflege"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Bau",
+      "Chemie",
+      "Elektro",
+      "Fahrzeug",
+      "Holz",
+      "Metall",
+      "Friseur|Körperpflege"
+    ],
+    "fehlt": [],
+    "antwort": "Es gibt zahlreiche Ausbildungsberufe in Teilzeit-Berufsschule an der BBS Lingen Technik und Gestaltung:\n\n- **Bautechnik:** Bauzeichner/in, Maurer/in, Zimmerer/in  \n- **Chemietechnik:** Produktionsfachkraft Chemie, Chemikant/in  \n- **Elektrotechnik:** Elektroniker für Automatisierungstechnik, Elektroniker/in für Betriebstechnik, Elektroniker/in der Fachrichtung Energie- und Gebäudetechnik, Informationselektroniker/in (Handwerk), Mechatroniker/in, Elektroniker/in für Maschinen- und Antriebstechnik (Handwerk und Industrie)  \n- **Fahrzeugtechnik:** Kraftfahrzeugmechatroniker/in, Land- und Baumaschinenmechatroniker/in, Zweiradmechatroniker/in  \n- **Farbtechnik und Raumgestaltung:** Fahrzeuglackierer/in, Verfahrensmechaniker/in für Beschichtungstechnik (Oberflächenbeschichter), Fachpraktiker/in für Maler/in und Lackierer/in sowie Bau- und Metallmaler/in, Maler/in und Lackierer/in, Schwerpunkt Gestaltung und Instandhaltung  \n- **Holztechnik:** Fachpraktiker für Holzbearbeitung, Tischler/in  \n- **IT-Berufe:** IT-Systemelektroniker/in, Kaufmann/-frau, Digitalisierungsmanagement, Kaufmann/-frau, IT-System-Management, IT-Berufe (allgemein), Fachinformatiker/in, Daten- und Prozessanalyse, Fachinformatiker/in, Digitale Vernetzung, Fachinformatiker/in, Anwendungsentwicklung, Fachinformatiker/in, Systemintegration  \n- **Körperpflege:** Friseur/in  \n- **Metalltechnik:** Maschinen- und Anlagenführer/in, Fachkraft für Metalltechnik (verschiedene Schwerpunkte), Feinwerkmechaniker/in (verschiedene Schwerpunkte), Industriemechaniker/in, Konstruktionsmechaniker/in, Feinblechbautechnik / Stahl- und Metallbau, Metallbauer/in, Konstruktionstechnik, Zerspanungsmechaniker/in, Dreh- und Frästechnik [1]",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+    ],
+    "ms": 1103,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "J04": {
+    "id": "J04",
+    "frage": "welche metallberufe gibt es",
+    "thema": "Kompositum: Metallberufe",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Industriemechaniker",
+      "Zerspanungsmechaniker"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Industriemechaniker",
+      "Zerspanungsmechaniker"
+    ],
+    "fehlt": [],
+    "antwort": "Es gibt an der BBS Lingen Technik und Gestaltung folgende Ausbildungsberufe im Berufsfeld Metalltechnik:\n\n- **Maschinen- und Anlagenführer/in** [1]  \n- **Fachkraft für Metalltechnik** (verschiedene Schwerpunkte) [1]  \n- **Feinwerkmechaniker/in** (verschiedene Schwerpunkte) [1]  \n- **Industriemechaniker/in** [1]  \n- **Konstruktionsmechaniker/in** (Feinblechbautechnik, Stahl- und Metallbau) [1]  \n- **Metallbauer/in** (Fachrichtung Konstruktionstechnik) [1]  \n- **Zerspanungsmechaniker/in** [1]  \n\nDiese Berufe werden in Vollzeit- oder Teilzeit-dualer Ausbildung angeboten. Weitere Details zu Dauer, Voraussetzungen und Ansprechpartner findest du auf unserer Website oder beim Sekretariat (Tel. 0591 710020).",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+    ],
+    "ms": 1503,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""

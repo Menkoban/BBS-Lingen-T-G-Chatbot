@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-21c';
+export const SEARCH_VERSION = 's2026-12-21d';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 export const SYNONYMS = {
@@ -154,7 +154,7 @@ const TYPE_WEIGHT = {
   'Instagram-Beitrag': 0.75,
   'Eigene Ergänzung': 1.3,
   'Eigenes Dokument': 1.15, // hochgeladen über DOKUMENTE-HIER-HOCHLADEN/
-  'Übersicht': 1.5, // automatisch erzeugte Gesamtlisten (alle Ausbildungsberufe / Schulformen)
+  'Übersicht': 1.35, // automatisch erzeugte Gesamtlisten (alle Ausbildungsberufe / Schulformen)
 };
 
 /** Aktualität: Neues leicht bevorzugen, Altes (Jahre zurück) abwerten. Eigene Ergänzungen/Webseiten-Stammdaten sind zeitlos. */
@@ -194,6 +194,17 @@ export function createIndex(raw) {
     }
   });
   const avgLen = total / Math.max(1, chunks.length);
+  // Aussagekräftige Wörter je Seitentitel (ohne Schulname, Kürzel wie „FOT“, Füllwörter) für den Titel-Treffer
+  const TITLE_SKIP = new Set(['bbs', 'lingen', 'allgemein', 'allgemeine', 'information', 'informationen', 'in', 'fur', 'und', 'der', 'die', 'das'].map((w) => stem(w)));
+  const titleTokens = docs.map((d) => {
+    const title = String(d.title || '').replace(/&shy;/g, '').toLowerCase().replace(/bbs lingen[ –-]*technik und gestaltung/g, ' ');
+    const words = (title.match(WORD_RE) || []).filter((w) => w.length >= 3 && !STOPWORDS.has(w));
+    let toks = [...new Set(words.map((w) => stem(w)))].filter((t) => !TITLE_SKIP.has(t));
+    // Kürzel am Titelanfang („FOT – Fachoberschule Technik“) nicht verlangen, wenn der Titel sonst genug aussagt
+    const long = toks.filter((t) => t.length >= 5);
+    if (long.length >= 2) toks = long;
+    return toks.length <= 6 ? toks : [];
+  });
   const vocabulary = [...postings.keys()];
 
   /**
@@ -301,12 +312,23 @@ export function createIndex(raw) {
         scores.set(i, (scores.get(i) || 0) + s * qWeight);
       }
     }
+    // Titel-Treffer: Nennt die Frage (fast) den ganzen Titel einer Seite („Fachoberschule Technik“, „Mechatroniker“,
+    // „Berufseinstiegsschule Klasse 2“), gehört genau diese Seite nach vorn – nicht eine Übersicht, die das Wort nur erwähnt.
+    const qSet = new Set(terms.keys());
+    const titleBoost = (d) => {
+      const tt = titleTokens[d];
+      if (!tt.length) return 1;
+      const hit = tt.filter((t) => qSet.has(t)).length;
+      if (hit === tt.length) return tt.length >= 2 ? 2.0 : 1.8;
+      return hit >= 2 && hit / tt.length >= 0.6 ? 1.4 : 1;
+    };
     const ranked = [...scores.entries()]
       .map(([i, s]) => {
         const doc = docs[chunks[i].d];
         // Datenschutzerklärung/Impressum enthalten viele Alltagswörter („anmelden“, „Kontakt“) → nur vorn, wenn danach gefragt wird
         const legal = /datenschutz|impressum/.test(doc.path) && !/datenschutz|impressum|daten|cookie|verantwortlich/i.test(query) ? 0.45 : 1;
-        return { i, score: s * (TYPE_WEIGHT[doc.type] || 1) * freshness(doc.date, doc.type) * legal };
+        const title = doc.type === 'Webseite' ? titleBoost(chunks[i].d) : 1;
+        return { i, score: s * (TYPE_WEIGHT[doc.type] || 1) * freshness(doc.date, doc.type) * legal * title };
       })
       .sort((a, b2) => b2.score - a.score);
 

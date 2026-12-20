@@ -10,11 +10,12 @@
     "index": "node scripts/import-dokumente.mjs && node scripts/uebersichten.mjs && node scripts/build-index.mjs",
     "build": "npm run crawl && npm run index",
     "dev": "node server.mjs",
-    "test": "node scripts/test-retrieval.mjs && node scripts/test-llm-aufruf.mjs",
+    "test": "node scripts/test-retrieval.mjs && node scripts/test-llm-aufruf.mjs && node scripts/test-muster.mjs",
     "eval": "node scripts/eval-chatbot.mjs",
     "check": "node scripts/check-belege.mjs",
     "test:kette": "node scripts/test-llm-chain.mjs",
-    "dokumente": "node scripts/import-dokumente.mjs"
+    "dokumente": "node scripts/import-dokumente.mjs",
+    "test:muster": "node scripts/test-muster.mjs"
   },
   "engines": {
     "node": ">=18"

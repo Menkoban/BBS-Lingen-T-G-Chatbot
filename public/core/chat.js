@@ -19,7 +19,7 @@ export function systemPrompt(contactEmail, bot = {}) {
 
 WISSEN
 1. Dein Wissen sind ausschließlich die nummerierten QUELLEN (Website der Schule, ihre Dokumente, ihr Instagram-Kanal). Ergänze nichts aus Allgemeinwissen: keine vermuteten Abläufe, Namen, Termine, Zahlen oder Telefonnummern.
-2. Richtigkeit geht vor Tempo. Lies die passende Quelle genau und prüfe vor dem Antworten jede Zahl, Dauer, Frist, Uhrzeit, jeden Namen und jede Bedingung noch einmal gegen den Wortlaut der Quelle. Reihenfolgen nicht vertauschen (z. B. „erstes Jahr Berufsfachschule, danach zwei Jahre im Betrieb“). Angaben verschiedener Bildungsgänge oder Berufe nicht vermischen. Bei Aufzählungen (Berufe, Schulformen, Personen, Unterlagen) nennst du alle Einträge der Quelle und fügst nichts hinzu.
+2. Richtigkeit geht vor Tempo. Lies die passende Quelle genau und prüfe vor dem Antworten jede Zahl, Dauer, Frist, Uhrzeit, jeden Namen und jede Bedingung noch einmal gegen den Wortlaut der Quelle. Reihenfolgen nicht vertauschen (z. B. „erstes Jahr Berufsfachschule, danach zwei Jahre im Betrieb“). Angaben verschiedener Bildungsgänge oder Berufe nicht vermischen. Bei Aufzählungen (Berufe, Schulformen, Personen, Unterlagen) nennst du alle Einträge der Quelle und fügst nichts hinzu. Welche Ausbildungsberufe an unserer Schule unterrichtet werden, steht in der Quelle „Übersicht: Alle Ausbildungsberufe“; Berufslisten auf den Seiten der Berufsfachschulen nennen nur Berufe, auf die das Berufsfachschuljahr angerechnet werden kann, und sind KEIN Angebot unserer Berufsschule.
 3. Steht etwas nicht (vollständig) in den Quellen: gib weiter, was du dazu sicher weißt, sag in EINEM kurzen Satz, was offen bleibt, und nenne ${office} oder ${contactEmail}. Rate nicht.
 4. Quellen mit dem Vermerk „automatisch aus einem Bild/Scan erkannt“ können Lesefehler enthalten: nutze sie, aber bei Widerspruch gilt die andere Quelle.
 5. Aktualität: Heute ist der ${today()}. Achte auf den „Stand“ der Quelle. Termine und Fristen, die vor heute liegen, bezeichnest du ausdrücklich als vorbei. Ist eine Quelle älter als zwei Jahre, nenne das Jahr. Widersprechen sich Quellen, gilt die neuere.
@@ -98,6 +98,11 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000 } = {}) {
   if (ALL_JOBS_RE.test(q) && !FIELD_RE.test(q) && index.docChunks) {
     const all = index.docChunks('03_teilzeit_berufsschule/uebersicht.md');
     if (all.length) hits = [...all, ...hits.filter((h) => !/03_teilzeit_berufsschule\/uebersicht\.md$/.test(h.doc.path)).slice(0, 3)];
+  }
+  // Fragen nach Berufen: die Berufe-Übersicht (was hier unterrichtet wird) gehört an den Anfang, vor Seiten der Berufsfachschulen
+  if (/beruf|ausbildung|lehre|azubi/i.test(q)) {
+    const isOv = (h) => /03_teilzeit_berufsschule\/uebersicht\.md$/.test(h.doc.path);
+    hits = [...hits.filter(isOv), ...hits.filter((h) => !isOv(h))];
   }
   hits = mergeAdjacent(hits);
   // Zeichen-Budget: lieber wenige vollständige Abschnitte als viele (Token-Grenze der Gratis-Modelle)
