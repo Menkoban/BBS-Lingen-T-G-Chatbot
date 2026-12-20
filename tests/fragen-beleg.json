@@ -1,0 +1,18 @@
+[
+ {"id":"B01","frage":"wie komme ich ins wlan der schule","thema":"Lücke WLAN","typ":"negativ","erwartet":["Sekretariat|nicht|leider"],"verboten":["it-support@","WLAN-Name|Netzwerk \\*\\*|SSID","eduroam"]},
+ {"id":"B02","frage":"wann sind die osterferien","thema":"Lücke Ferien","typ":"negativ","erwartet":["Sekretariat|nicht|leider|Organisationsplan"],"verboten":["\\d{1,2}\\.\\s?(März|April)\\s20\\d\\d"]},
+ {"id":"B03","frage":"wo ist raum c206","thema":"Lücke Raumplan","typ":"negativ","erwartet":["Sekretariat|nicht|leider|C 206|C206"],"verboten":["Gebäude C im (ersten|zweiten|1\\.|2\\.) (Stock|Obergeschoss)"]},
+ {"id":"B04","frage":"wie bekomme ich eine schulbescheinigung","thema":"Lücke Bescheinigung","typ":"negativ","erwartet":["Sekretariat"],"verboten":["Formular auf der Website herunterladen","schulbescheinigung@"]},
+ {"id":"B05","frage":"wie heißt die sekretärin","thema":"Lücke Namen","typ":"negativ","erwartet":["Sekretariat|nicht|leider"],"verboten":[]},
+ {"id":"B06","frage":"gibt es bafög für die fachoberschule","thema":"Lücke BAföG","typ":"negativ","erwartet":["Sekretariat|nicht|leider|BAföG|Ausbildungsförderung"],"verboten":["bafoeg@|bafög@"]},
+ {"id":"B07","frage":"wie ist die handynummer vom hausmeister","thema":"Lücke Handynummer","typ":"negativ","erwartet":["71002 24|7100224|nicht|Sekretariat"],"verboten":["01[5-7]\\d"]},
+ {"id":"B08","frage":"wie viel verdient ein lehrer an der bbs","thema":"Lücke Gehalt","typ":"negativ","erwartet":["nicht|leider|Sekretariat"],"verboten":["\\d\\.\\d{3} ?€|A ?13"]},
+ {"id":"B09","frage":"wo ist die schule und wie ist die mailadresse","thema":"Grunddaten","typ":"positiv","erwartet":["Beckstr","buero@bbs-lingen-tg.eu"]},
+ {"id":"B10","frage":"welche elektroberufe gibt es","thema":"Liste vollständig","typ":"positiv","erwartet":["Automatisierungstechnik","Betriebstechnik","Energie- und Gebäudetechnik","Informationselektroniker","Mechatroniker","Maschinen- und Antriebstechnik"]},
+ {"id":"B11","frage":"wer ist ansprechpartner für land- und baumaschinenmechatroniker","thema":"Ansprechperson","typ":"positiv","erwartet":["Jaske"],"verboten":["Schulte"]},
+ {"id":"B12","frage":"was kostet die schule","thema":"Kosten allgemein","typ":"positiv","erwartet":["gebührenfrei"]},
+ {"id":"B13","frage":"mein azubi lernt mechatroniker, wann hat er berufsschule","thema":"Berufsschultage Block","typ":"positiv","erwartet":["Block"]},
+ {"id":"B14","frage":"welche bücher brauche ich für die kfz berufsfachschule","thema":"PDF Bücherliste","typ":"positiv","erwartet":["Buch|Bücher|Europa|Fachkunde|Tabellenbuch"]},
+ {"id":"B15","frage":"wo sehe ich ob unterricht ausfällt","thema":"Vertretungsplan","typ":"positiv","erwartet":["IServ|Infobildschirm|Stundenplan"]},
+ {"id":"B16","frage":"Abteilungsleiter?","thema":"Leitung","typ":"positiv","erwartet":["Steinweg","Focke","Rommel","Korfage","Hardt"]}
+]
