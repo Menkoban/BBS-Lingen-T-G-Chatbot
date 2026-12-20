@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-21g';
+export const SEARCH_VERSION = 's2026-12-21h';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 /** Mindest-Ähnlichkeit, ab der ein reiner Bedeutungs-Treffer zählt (darunter: Plauderei/Unsinn → keine Quelle) */
@@ -47,6 +47,9 @@ export const SYNONYMS = {
   systemadministrator: 'fachinformatiker systemintegration', fidp: 'fachinformatiker daten prozessanalyse', fidv: 'fachinformatiker digitale vernetzung',
   haare: 'friseur körperpflege', frisörin: 'friseur körperpflege', betriebselektriker: 'elektroniker betriebstechnik', elektroinstallateur: 'elektroniker energie gebäudetechnik',
   // Alltagsfragen
+  vertretungsplan: 'stundenplan iserv infobildschirm vertretung', vertretung: 'stundenplan vertretungsplan', ausfällt: 'stundenplan vertretungsplan unterrichtsausfall', ausfall: 'stundenplan vertretungsplan unterrichtsausfall',
+  schließfach: 'spind schloss schlösser', schliessfach: 'spind schloss schlösser', spind: 'schließfach schloss', fehlstunden: 'fehlzeiten webuntis', berichtsheft: 'tätigkeitsnachweis ausbildungsnachweis', wochenbericht: 'tätigkeitsnachweis',
+  laptop: 'notebook tablet endgerät', schulbücher: 'bücherliste lernmittelleihe', mieten: 'lernmittelleihe ausleihe', leihen: 'lernmittelleihe ausleihe', nachhilfe: 'lernförderung bildung teilhabe',
   kostet: 'kosten gebührenfrei schulgeld', kosten: 'gebührenfrei schulgeld', schulgeld: 'gebührenfrei kosten', gebühren: 'gebührenfrei kosten', umsonst: 'gebührenfrei kostenlos', gratis: 'gebührenfrei kostenlos',
   tiktok: 'tiktok instagram kontakt', insta: 'instagram', instagram: 'instagram kontakt', facebook: 'facebook kontakt', youtube: 'youtube kontakt',
   elternsprechtag: 'sprechtag buchungssystem', sprechtag: 'sprechtag buchungssystem', mail: 'e-mail email', email: 'e-mail', mailadresse: 'e-mail email buero',

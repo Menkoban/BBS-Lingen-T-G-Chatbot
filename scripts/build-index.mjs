@@ -37,6 +37,37 @@ function tidy(text) {
     .replace(/[ \t]{2,}/g, ' ');
 }
 
+/**
+ * PDF-Dokumente haben oft kryptische Titel („BFR Info Arbeitsmaterial 2026 NEU“, „Einschulung 2526 Holztechnik“).
+ * Für die Suche wird der Titel um den ausgeschriebenen Bildungsgang und die Art des Dokuments ergänzt, damit
+ * „Was brauche ich für die Kfz-Berufsfachschule?“ das Dokument findet (Fund aus dem Voll-Audit: 07_service am schwächsten).
+ */
+const KUERZEL = [
+  [/\bbfr\b|kfz|fahrzeugtechnik/i, 'Berufsfachschule Fahrzeugtechnik (Kfz)'], [/\bbfh\b|holz/i, 'Berufsfachschule Holztechnik (Tischler)'],
+  [/\bbff\b|farbtechnik|broeker/i, 'Berufsfachschule Farbtechnik und Raumgestaltung (Maler, Lackierer)'], [/\bbfb\b/i, 'Berufsfachschule Bautechnik'],
+  [/\bbfem\b|mechatronik/i, 'Berufsfachschule Mechatronik'], [/\bbfe\b/i, 'Berufsfachschule Elektrotechnik'], [/\bbfc\b|chemie/i, 'Berufsfachschule Chemietechnik'],
+  [/\bbfm\b/i, 'Berufsfachschule Metalltechnik'], [/\bbfk\b/i, 'Berufsfachschule Körperpflege (Friseur)'], [/labau|land-?bfs/i, 'Berufsfachschule Land- und Baumaschinentechnik'],
+  [/\bfog\b/i, 'Fachoberschule Gestaltung'], [/\bfot\b/i, 'Fachoberschule Technik'], [/\bfos\b/i, 'Fachoberschule Technik und Gestaltung'],
+  [/fsbt/i, 'Fachschule Bautechnik (Technikerschule)'], [/fset/i, 'Fachschule Elektrotechnik (Technikerschule)'], [/fsmt/i, 'Fachschule Maschinentechnik (Technikerschule)'],
+  [/\bbita\b/i, 'BITA Informationstechnische Assistenten'], [/\bbes\b|\bbek\b/i, 'Berufseinstiegsschule'], [/bfs-?dual|bfsdual/i, 'Berufsfachschule dual'],
+  [/\bmin\d/i, 'Industriemechaniker'], [/\bmze\d/i, 'Zerspanungsmechaniker'], [/\bmfw\d/i, 'Feinwerkmechaniker'], [/\bmmk?\d/i, 'Metallbauer / Konstruktionsmechaniker'],
+];
+const ARTEN = [
+  [/buecherliste|bücherliste|literaturliste/i, 'Bücherliste, benötigte Schulbücher'], [/arbeitsmaterial|material/i, 'Arbeitsmaterial, was mitzubringen ist'],
+  [/einschulung/i, 'Einschulung, erster Schultag, Material'], [/stundentafel/i, 'Stundentafel, Fächer und Stunden'], [/praktikumsvertrag/i, 'Praktikumsvertrag (Formular)'],
+  [/praktikumsbestimmungen/i, 'Regeln für das Praktikum'], [/praktikumspartner|praktikumsbetriebe/i, 'Liste der Praktikumsbetriebe'], [/taetigkeitsnachweis/i, 'Tätigkeitsnachweis, Wochenbericht im Praktikum (Vorlage)'],
+  [/beurteilung|rueckmeldung/i, 'Beurteilung durch den Betrieb (Formular)'], [/betriebliche-ausbildung|betriebsbestaetigung/i, 'Schreiben an Betriebe zum Betriebspraktikum'],
+  [/lernmittelleihe|ausleihe/i, 'Schulbücher ausleihen (Lernmittelleihe)'], [/blockplan/i, 'Blockplan, Zeiten des Blockunterrichts'], [/stoffverteilung|makro/i, 'Stoffverteilung, Unterrichtsthemen je Lernfeld'],
+  [/modulhandbuch/i, 'Modulhandbuch, Inhalte der Module'], [/flyer|schulfolder/i, 'Flyer, Kurzinfo zum Bildungsgang'], [/infos-eltern|elternbrief/i, 'Informationen für Eltern (Fehlzeiten, Krankmeldung, Regeln)'],
+];
+function describe(title, rel) {
+  if (!/^07_service\/(dokumente|flyer|buecherlisten|praktikum|stundentafeln)\//.test(rel)) return title;
+  const key = `${title} ${path.basename(rel, '.md')}`;
+  const add = [...KUERZEL.filter(([re]) => re.test(key)).slice(0, 2).map(([, t]) => t), ...ARTEN.filter(([re]) => re.test(key)).slice(0, 1).map(([, t]) => t)]
+    .filter((t) => !title.toLowerCase().includes(t.toLowerCase()));
+  return add.length ? `${title} – ${add.join(' – ')}` : title;
+}
+
 function parse(md) {
   md = tidy(md);
   const m = md.match(/^---\n([\s\S]*?)\n---\n/);
@@ -122,7 +153,7 @@ for (const file of files) {
   const { meta, body } = parse(await readFile(file, 'utf8'));
   const d = docs.length;
   docs.push({
-    title: meta.titel || path.basename(file, '.md'),
+    title: describe(meta.titel || path.basename(file, '.md'), path.relative(KB, file)),
     url: meta.quelle || '',
     type: meta.typ || 'Webseite',
     date: meta.stand || '',

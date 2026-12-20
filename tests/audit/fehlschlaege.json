@@ -30,9 +30,9 @@
   "beleg": "per E-Mail der Klassenlehrkraft",
   "abweichend": true,
   "top": [
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
    "07_service/dokumente/infos-eltern-2025.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
+   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
+   "02_anmeldung_beratung/online-anmeldung-portal.md"
   ]
  },
  {
@@ -115,8 +115,8 @@
   "abweichend": true,
   "top": [
    "04_vollzeit/fos/vz-fog.md",
-   "07_service/dokumente/brief-der-ministerin-schuljahrsende-eltern-und-erziehungsberechtigte.md",
-   "07_service/dokumente/bfr-info-arbeitsmaterial-2026-neu.md"
+   "07_service/dokumente/bfe-bfem-info-arbeitsmaterial-2026-1.md",
+   "07_service/dokumente/brief-der-ministerin-schuljahrsende-eltern-und-erziehungsberechtigte.md"
   ]
  },
  {
@@ -128,7 +128,7 @@
   "top": [
    "04_vollzeit/technikerschule/vz-f2m.md",
    "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
-   "04_vollzeit/uebersicht.md"
+   "04_vollzeit/technikerschule/vz-f2e.md"
   ]
  },
  {
@@ -139,8 +139,8 @@
   "abweichend": true,
   "top": [
    "02_anmeldung_beratung/berufsschultage.md",
-   "07_service/dokumente/bfr-info-arbeitsmaterial-2026-neu.md",
-   "07_service/dokumente/bfe-bfem-info-arbeitsmaterial-2026-1.md"
+   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
+   "04_vollzeit/bes/vz-bes1.md"
   ]
  },
  {
@@ -348,7 +348,7 @@
   ]
  },
  {
-  "r": "fehl",
+  "r": "datei",
   "frage": "schlosser lehre ansprechpartner",
   "pfad": "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
   "beleg": "Herr Bussmann",
@@ -432,7 +432,7 @@
   ]
  },
  {
-  "r": "fehl",
+  "r": "datei",
   "frage": "hauptschulabschluss nachholen",
   "pfad": "04_vollzeit/bes/vz-bes2.md",
   "beleg": "erwirbt diesen mit dem erfolgreichen Besuch",
@@ -476,19 +476,7 @@
   "top": [
    "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
    "04_vollzeit/fos/vz-fog.md",
-   "04_vollzeit/bfs/vz-bfk.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "abi mit realschule?",
-  "pfad": "04_vollzeit/bg/vz-bg.md",
-  "beleg": "mit erweitertem Sekundarabschluss I",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/wegweiser.md",
-   "04_vollzeit/uebersicht.md",
-   "02_anmeldung_beratung/anmeldungen2026.md"
+   "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md"
   ]
  },
  {
@@ -498,8 +486,8 @@
   "beleg": "wird ausdrücklich nicht vorausgesetzt",
   "abweichend": true,
   "top": [
-   "01_schule/wocken-it-partner.md",
    "04_vollzeit/bita/vz-bita-2.md",
+   "01_schule/wocken-it-partner.md",
    "04_vollzeit/bita/vz-bita-2.md"
   ]
  },
@@ -510,9 +498,9 @@
   "beleg": "Prüfungsfächer Fachschulen Fachoberschulen Sommer 2022",
   "abweichend": true,
   "top": [
+   "07_service/flyer/flyer-fog-2023.md",
    "04_vollzeit/fos/vz-fot.md",
-   "04_vollzeit/fos/vz-fog.md",
-   "07_service/dokumente/230424portfolio-bbstg.md"
+   "04_vollzeit/bg/vz-bg.md"
   ]
  },
  {
@@ -548,7 +536,7 @@
   "top": [
    "04_vollzeit/technikerschule/vz-f2e.md",
    "04_vollzeit/technikerschule/vz-f2e.md",
-   "04_vollzeit/bg/vz-bg.md"
+   "07_service/dokumente/schulfolder-neu-fot-2024.md"
   ]
  },
  {
@@ -612,19 +600,7 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "vertretungsplan online anschauen",
-  "pfad": "07_service/stundenplan.md",
-  "beleg": "mit Ihren Anmeldedaten an",
-  "abweichend": true,
-  "top": [
-   "01_schule/schulprogramm-2026-bbs-tg.md",
-   "05_weiterbildung/steinbeis-transferzentrum.md",
-   "08_aktuelles/2025-01-17_online-elternveranstaltung-des-landkreises.md"
-  ]
- },
- {
-  "r": "fehl",
+  "r": "datei",
   "frage": "brauch ich einen laptop als it assistent",
   "pfad": "07_service/buecherlisten/buecherliste-bita-2026-2.md",
   "beleg": "die Verwendung eines Notebooks",
@@ -637,18 +613,6 @@
  },
  {
   "r": "fehl",
-  "frage": "muss ich ein messgerät für die kfz klasse selber kaufen",
-  "pfad": "07_service/buecherlisten/buecherliste-kfz-bfs-2026.md",
-  "beleg": "ca. 25 € für ein Multimeter",
-  "abweichend": true,
-  "top": [
-   "07_service/electude.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "brauch ich arbeitsschuhe für die malerklasse",
   "pfad": "07_service/dokumente/2-brief-arbeitsmaterialien24-25.md",
   "beleg": "1 Paar Sicherheitsschuhe",
@@ -656,19 +620,7 @@
   "top": [
    "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fbm.md",
    "02_anmeldung_beratung/berufsschultage.md",
-   "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fbm.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wie viele schlösser für den spind bfs mechatronik",
-  "pfad": "07_service/dokumente/bfe-bfem-info-arbeitsmaterial-2026-1.md",
-  "beleg": "2 Vorhängeschlösser (nur Mechatronik sonst eins)",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfem.md",
-   "04_vollzeit/bfs/vz-bfem.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md"
+   "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fml.md"
   ]
  },
  {
@@ -703,8 +655,8 @@
   "abweichend": true,
   "top": [
    "04_vollzeit/bfs/vz-bfh.md",
-   "04_vollzeit/bfs/vz-bfr.md",
-   "04_vollzeit/bfs/vz-bfc.md"
+   "04_vollzeit/bfs/vz-bfb.md",
+   "07_service/flyer/flyer-bfs-holz.md"
   ]
  },
  {
@@ -715,20 +667,8 @@
   "abweichend": true,
   "top": [
    "07_service/buecherlisten/buecherliste-kfz-bfs-2026.md",
-   "07_service/buecherlisten/buecherliste-labau-bfs-2026.md",
-   "04_vollzeit/bfs/vz-bfh.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "was brauche ich für die fachoberschule gestaltung an stiften und material",
-  "pfad": "07_service/dokumente/fog-arbeitsmaterialien-1.md",
-  "beleg": "Grundausstattung für das Fach Gestaltung",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/fos/vz-fog.md",
-   "04_vollzeit/fos/vz-fog.md",
-   "04_vollzeit/fos/vz-fog.md"
+   "07_service/flyer/flyer-bfs-holz.md",
+   "07_service/buecherlisten/buecherliste-labau-bfs-2026.md"
   ]
  },
  {
@@ -745,18 +685,6 @@
  },
  {
   "r": "fehl",
-  "frage": "wo seh ich meine fehlstunden",
-  "pfad": "07_service/dokumente/infos-eltern-2025.md",
-  "beleg": "jederzeit in WebUntis eingesehen werden",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "03_teilzeit_berufsschule/bautechnik/tz-bma.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "wie lange praktikum in der bfs chemie",
   "pfad": "07_service/dokumente/infos-eltern-2025.md",
   "beleg": "ein insgesamt vierwöchiges betriebliches Praktikum",
@@ -769,62 +697,14 @@
  },
  {
   "r": "fehl",
-  "frage": "bücher mieten berufsfachschule farbtechnik",
-  "pfad": "07_service/dokumente/ausleihe-anschreiben-bff-2024-broeker.md",
-  "beleg": "gegen Zahlung eines Entgelts ausgeliehen werden",
-  "abweichend": true,
-  "top": [
-   "07_service/buecherlisten/buecherliste-kfz-bfs-2026.md",
-   "07_service/buecherlisten/buecherliste-labau-bfs-2026.md",
-   "07_service/dokumente/2-brief-arbeitsmaterialien24-25.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "formular bescheinigung vom betrieb nach dem fos praktikum",
   "pfad": "07_service/dokumente/fog-rueckmeldung-beurteilung-beidseitiger-druck.md",
   "beleg": "Praktikumsbescheinigung und Beurteilung",
   "abweichend": true,
   "top": [
+   "07_service/praktikum/fos-praktikumsvertrag.md",
    "04_vollzeit/fos/vz-fog.md",
-   "04_vollzeit/fos/vz-fos_praktikum.md",
-   "07_service/praktikum/fos-praktikumsvertrag.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "vorlage wochenbericht praktikum fos gestaltung",
-  "pfad": "07_service/dokumente/fog-taetigkeitsnachweis.md",
-  "beleg": "Tätigkeitsnachweis Nr.",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/fos/vz-fog.md",
-   "04_vollzeit/fos/vz-fos_praktikum.md",
-   "04_vollzeit/fos/vz-fot.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "berichtsheft vorlage praktikum fachoberschule technik",
-  "pfad": "07_service/dokumente/fos-taetigkeitsnachweis.md",
-  "beleg": "Unterweisungen, Tätigkeiten usw.",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/fos/vz-fot.md",
-   "04_vollzeit/fos/vz-fog.md",
-   "07_service/praktikum/praktikumspartner-fot.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "bekommt man nachhilfe bezahlt wenn man bürgergeld bekommt",
-  "pfad": "07_service/dokumente/info-bildung-und-teilhabe.md",
-  "beleg": "Lernförderung für Schüler/-innen",
-  "abweichend": true,
-  "top": [
-   "07_service/dokumente/antrag-ausfluege-klassenfahrten.md",
-   "07_service/dokumente/fog-lernmittelleihe.md",
-   "02_anmeldung_beratung/beratung-sozialarbeit.md"
+   "04_vollzeit/fos/vz-fos_praktikum.md"
   ]
  },
  {
@@ -846,9 +726,9 @@
   "beleg": "Zahlung eines Entgeltes besteht grundsätzlich nicht",
   "abweichend": true,
   "top": [
-   "04_vollzeit/bfs/vz-bfr.md",
    "04_vollzeit/bfs/vz-bfh.md",
-   "03_teilzeit_berufsschule/holztechnik/tz-hti.md"
+   "04_vollzeit/bfs/vz-bfr.md",
+   "07_service/flyer/flyer-bfs-holz.md"
   ]
  },
  {
@@ -860,43 +740,7 @@
   "top": [
    "04_vollzeit/bfs/vz-bfh.md",
    "07_service/flyer/flyer-bfs-holz.md",
-   "04_vollzeit/bfs/vz-bfh.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "wir sind ein betrieb, wie bewerten wir den bfs praktikanten",
-  "pfad": "07_service/dokumente/beurteilungsbogen-praktische-ausbildung-bfs.md",
-  "beleg": "Bewertungsbogen – Praktische Ausbildung",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfr.md",
-   "04_vollzeit/bfs/vz-bfc.md",
-   "07_service/praktikum/fos-praktikumsvertrag.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "zählt die einschätzung vom betrieb für die note",
-  "pfad": "07_service/dokumente/beurteilungsbogen-praktische-ausbildung-bfs.md",
-  "beleg": "fließt in die schulische Praxisnote ein",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bes/vz-bes2.md",
-   "04_vollzeit/wegweiser.md",
-   "07_service/dokumente/vorgaben-projektarbeit-fachschulen-01-2026.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "schreiben für betriebe praktikum bfs farbtechnik",
-  "pfad": "07_service/dokumente/4-brief-betriebsbestaetigung-broeker-24-25.md",
-  "beleg": "An die Betriebe für die Betriebliche Ausbildung",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfr.md",
-   "04_vollzeit/bfs/vz-bfc.md",
-   "04_vollzeit/bfs/vz-bfb.md"
+   "07_service/flyer/flyer-bfs-holz.md"
   ]
  },
  {
@@ -918,9 +762,9 @@
   "beleg": "Start: Schuljahr 2026/27",
   "abweichend": true,
   "top": [
-   "04_vollzeit/bfs/vz-bfsdual-2.md",
    "08_aktuelles/2026-02-25_bfsdual_aenderungen.md",
-   "08_aktuelles/2026-02-25_bfsdual_aenderungen.md"
+   "04_vollzeit/bfs/vz-bfsdual-2.md",
+   "04_vollzeit/bfs/vz-bfsdual-2.md"
   ]
  },
  {
@@ -942,8 +786,8 @@
   "beleg": "Deine Abschlussmöglichkeiten",
   "abweichend": true,
   "top": [
-   "08_aktuelles/2026-02-25_bfsdual_aenderungen.md",
    "07_service/flyer/flyer-bfs-dual.md",
+   "08_aktuelles/2026-02-25_bfsdual_aenderungen.md",
    "08_aktuelles/2026-02-25_bfsdual_aenderungen.md"
   ]
  },
@@ -954,9 +798,9 @@
   "beleg": "Modulhandbuch für die zweijährige Fachschule",
   "abweichend": true,
   "top": [
-   "04_vollzeit/uebersicht.md",
-   "07_service/dokumente/2024-modulhandbuch-fachschule-maschinentechnik-online.md",
-   "04_vollzeit/technikerschule/vz-f2e.md"
+   "07_service/stundentafeln/stundentafel-fsmt.md",
+   "04_vollzeit/technikerschule/vz-f2e.md",
+   "07_service/dokumente/2024-modulhandbuch-fachschule-maschinentechnik-online.md"
   ]
  },
  {
@@ -1004,7 +848,7 @@
   "top": [
    "08_aktuelles/2026-02-04_tipps-zum-feiern-nicht-nur-an-karneval.md",
    "07_service/dokumente/2026-elternbrief-karneval.md",
-   "07_service/dokumente/2026-schuelerinfo-karneval.md"
+   "07_service/dokumente/2026-elternbrief-karneval.md"
   ]
  },
  {
@@ -1105,18 +949,6 @@
  },
  {
   "r": "fehl",
-  "frage": "was brauch ich für die berufsfachschule chemie für einen abschluss",
-  "pfad": "07_service/flyer/20221010-flyer-bfc.md",
-  "beleg": "Hauptschulabschluss oder einen höherwertigen Abschluss",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
-   "04_vollzeit/bfs/vz-bfc.md",
-   "03_teilzeit_berufsschule/chemietechnik/produktionsfachkraft-chemie.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "kann man an der bbs lingen technik abitur machen",
   "pfad": "07_service/flyer/flyer-berufliches-gymnasium-2025.md",
   "beleg": "erwirbst du die Allgemeine Hochschulreife",
@@ -1128,13 +960,13 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "wie lange praktikum im betrieb bei den it assistenten",
+  "r": "datei",
+  "frage": "welche noten brauch ich für die bita",
   "pfad": "07_service/flyer/flyer-bita-2023.md",
-  "beleg": "über 4 ganze Unterrichtswochen",
+  "beleg": "mindestens befriedigende Leistungen",
   "abweichend": true,
   "top": [
-   "01_schule/wocken-it-partner.md",
+   "04_vollzeit/bita/vz-bita-2.md",
    "04_vollzeit/bita/vz-bita-2.md",
    "04_vollzeit/bita/vz-bita-2.md"
   ]
@@ -1159,8 +991,8 @@
   "abweichend": true,
   "top": [
    "04_vollzeit/fos/vz-fos_praktikum.md",
-   "07_service/praktikum/fos-praktikumsbestimmungen.md",
-   "04_vollzeit/fos/vz-fos_praktikum.md"
+   "04_vollzeit/fos/vz-fot.md",
+   "07_service/praktikum/fos-praktikumsbestimmungen.md"
   ]
  },
  {
@@ -1189,18 +1021,6 @@
  },
  {
   "r": "fehl",
-  "frage": "für welche klassen ist der robotik kurs",
-  "pfad": "07_service/flyer/flyer-industrierobotik-herbst-2026.md",
-  "beleg": "Jahrgangsstufen 9-12",
-  "abweichend": true,
-  "top": [
-   "08_aktuelles/2026-06-30_workshopbbs.md",
-   "10_social_media/instagram/2026-12-01_DgZO3McoiQp.md",
-   "06_schulleben/robotic-ag-zu-german-massters-2022.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "lingener modell wie wähle ich meine projekte aus",
   "pfad": "07_service/flyer/flyer-limo-rueckseite.md",
   "beleg": "sechs Berufsfelder aus der Übersicht",
@@ -1208,7 +1028,7 @@
   "top": [
    "06_schulleben/leitstelle.md",
    "06_schulleben/leitstelle.md",
-   "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md"
+   "06_schulleben/leitstelle.md"
   ]
  },
  {
@@ -1224,7 +1044,7 @@
   ]
  },
  {
-  "r": "fehl",
+  "r": "datei",
   "frage": "wo kann ich praktikum für fos gestaltung machen firmenliste",
   "pfad": "07_service/praktikum/fog-praktikumspartner.md",
   "beleg": "Mögliche Praktikumsbetriebe",
@@ -1244,7 +1064,7 @@
   "top": [
    "04_vollzeit/technikerschule/vz-f2b.md",
    "04_vollzeit/bfs/vz-bfb.md",
-   "04_vollzeit/technikerschule/vz-f2b.md"
+   "03_teilzeit_berufsschule/bautechnik/fachgruppe-bautechnik.md"
   ]
  },
  {
@@ -1256,7 +1076,7 @@
   "top": [
    "04_vollzeit/wegweiser.md",
    "04_vollzeit/technikerschule/vz-f2m.md",
-   "04_vollzeit/technikerschule/vz-f2m.md"
+   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md"
   ]
  },
  {
@@ -1351,8 +1171,8 @@
   "abweichend": true,
   "top": [
    "07_service/digitales-emsland-jugendticket.md",
-   "07_service/digitales-emsland-jugendticket-2.md",
-   "08_aktuelles/2026-05-21_der-kreiselternrat-emsland-stellt-seine-aktuelle-arbeit-themen-und-projekte-vor.md"
+   "08_aktuelles/2026-05-21_der-kreiselternrat-emsland-stellt-seine-aktuelle-arbeit-themen-und-projekte-vor.md",
+   "07_service/digitales-emsland-jugendticket-2.md"
   ]
  },
  {
@@ -1392,28 +1212,6 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "Schließfach",
-  "pfad": "07_service/dokumente/infos-eltern-2025.md",
-  "beleg": "ein Sicherheitsschloss für einen Spind",
-  "top": [
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "04_vollzeit/bg/vz-bg.md",
-   "07_service/flyer/flyer-berufliches-gymnasium-2025.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "Vertretungsplan",
-  "pfad": "07_service/stundenplan.md",
-  "beleg": "klicken Sie dort auf",
-  "top": [
-   "07_service/dokumente/230315organisationsrahmen-bbslingen.md",
-   "01_schule/schulprogramm-2026-bbs-tg.md",
-   "01_schule/261123orgaplan2026.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "Krankmeldung",
   "pfad": "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
@@ -1421,7 +1219,7 @@
   "top": [
    "07_service/dokumente/infos-eltern-2025.md",
    "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
+   "07_service/dokumente/2026-elternbrief-karneval.md"
   ]
  },
  {
@@ -1432,18 +1230,7 @@
   "top": [
    "07_service/dokumente/infos-eltern-2025.md",
    "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wo seh ich ob unterricht ausfällt",
-  "pfad": "07_service/stundenplan.md",
-  "beleg": "klicken Sie dort auf",
-  "top": [
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
+   "02_anmeldung_beratung/online-anmeldung-portal.md"
   ]
  },
  {
