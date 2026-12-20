@@ -42,7 +42,9 @@ Regeln:
 function formatContext(hits) {
   return hits.map((h, i) => {
     const heading = h.chunk.h ? ` › ${h.chunk.h}` : '';
-    return `[${i + 1}] ${h.doc.title}${heading} (${h.doc.type}, Stand: ${h.doc.date || 'unbekannt'})\n${h.chunk.t}`;
+    // Übersichten werden bei jedem Update neu erzeugt → ihr Datum ist bedeutungslos und würde als „Stand …“ zitiert
+    const stand = h.doc.type === 'Übersicht' ? '' : `, Stand: ${h.doc.date || 'unbekannt'}`;
+    return `[${i + 1}] ${h.doc.title}${heading} (${h.doc.type}${stand})\n${h.chunk.t}`;
   }).join('\n\n---\n\n');
 }
 
@@ -89,7 +91,11 @@ export function humanize(text) {
     .replace(new RegExp(`(${DAY})\\s*[–—]\\s*(${DAY})`, 'g'), '$1 bis $2')
     .replace(/(\d)\s*[–—]\s*(\d)/g, '$1 bis $2')
     .replace(/\s+[–—]\s+/g, ', ')
-    .replace(/,\s*,/g, ',');
+    .replace(/,\s*,/g, ',')
+    // Technik-Sprache vermeiden: „in den vorliegenden Quellen/Informationen“ → „auf unserer Website“
+    .replace(/\b(in|laut|nach|aus) den (vorliegenden |verfügbaren |bereitgestellten |aktuellen )?(Quellen|Informationen|Texten|Unterlagen|Dokumenten)\b/gi,
+      (m) => (m[0] === m[0].toUpperCase() ? 'Auf unserer Website' : 'auf unserer Website'))
+    .replace(/\s*\(?Stand:? \d{1,2}\. \w+ \d{4}\)?(?=[ .]*(\[\d+\])?\s*\.?\s*$)/gm, '');
 }
 
 /** Quellen je Dokument; `links[n]` führt direkt zur Fundstelle des Abschnitts n, `href` zur ersten davon */
