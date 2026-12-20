@@ -7,7 +7,7 @@
  */
 import { createIndex } from './public/core/rag.js';
 import { answer } from './public/core/chat.js';
-import { probe } from './public/core/llm.js';
+import { probe, PROVIDERS } from './public/core/llm.js';
 import { cacheKey, cacheable, createMemoryCache, toCached } from './public/core/cache.js';
 
 let indexPromise;
@@ -70,15 +70,23 @@ async function quota(env) {
   const num = (v) => (v == null || v === '' ? null : Number.isFinite(Number(v)) ? Number(v) : v);
   if (env.GROQ_API_KEY) {
     out.groq = {};
-    for (const model of ['qwen/qwen3.8-27b', 'openai/gpt-oss-20b']) {
+    for (const model of ['qwen/qwen3.8-27b', 'openai/gpt-oss-120b', 'openai/gpt-oss-20b']) {
       try {
+        // Mit denselben Modell-Einstellungen wie im Betrieb fragen → zeigt auch, ob Groq sie annimmt und ob das
+        // Tageskontingent an Tokens (ca. 200.000 je Modell ≈ 40–50 Antworten) aufgebraucht ist.
+        const extra = PROVIDERS.groq.modelExtra?.[model] || PROVIDERS['groq-lite'].modelExtra?.[model] || {};
         const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
           method: 'POST', headers: { Authorization: `Bearer ${env.GROQ_API_KEY}`, 'Content-Type': 'application/json' },
-          body: JSON.stringify({ model, messages: [{ role: 'user', content: 'OK' }], max_tokens: 1 }),
+          body: JSON.stringify({ model, messages: [{ role: 'user', content: 'Antworte nur mit: OK' }], max_tokens: 64, ...extra }),
         });
         const g = (n) => num(r.headers.get(n));
         out.groq[model] = { status: r.status, anfragenProTag: g('x-ratelimit-limit-requests'), anfragenUebrig: g('x-ratelimit-remaining-requests'),
           tokensProMinute: g('x-ratelimit-limit-tokens'), tokensUebrig: g('x-ratelimit-remaining-tokens'), zuruecksetzenIn: r.headers.get('x-ratelimit-reset-requests') };
+        if (!r.ok) {
+          const msg = String((await r.json().catch(() => ({})))?.error?.message || '').replace(/org_\w+|gsk_\w+/g, '…').slice(0, 220);
+          out.groq[model].meldung = msg;
+          out.groq[model].erneutIn = r.headers.get('retry-after');
+        }
       } catch (e) { out.groq[model] = { fehler: String(e.message).slice(0, 80) }; }
     }
   } else out.groq = 'kein Schlüssel';
