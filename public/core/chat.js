@@ -56,6 +56,8 @@ const FOLLOWUP_RE = /^(und|aber|oder|auch|ok(ay)?|ja|nein|genau|danke,? (und|abe
 const ALL_JOBS_RE = /(welche|was für|alle)\s+(\w+\s+)?(ausbildungs)?berufe|ausbildungsberufe (gibt|habt|bietet)|welche ausbildungen|was kann (man|ich) (bei euch|hier|an der bbs)[^?]*(lernen|machen)/i;
 const EVENT_RE = /infoveranstaltung|infotag|infoabend|informationsabend|informationsveranstaltung|schnuppertag|tag der offenen|veranstaltung|was steht an|\btermine?\b|wann (ist|sind|findet|finden|gibt)[^?]*(nächste|wieder)|(jetzt|aktuell|immer|gerade) noch anmelden|noch anmelden|anmelde(schluss|frist)|bis wann[^?]*(anmeld|bewerb)|wann[^?]*(anmelden|bewerben)/i;
 const WORRY_RE = /stress|sorgen|kummer|mobbing|gemobbt|ärger (zu ?hause|daheim|mit)|probleme? (zu ?hause|daheim|mit|in der|bei)|mit wem[^?]*(reden|sprechen)|jemand\w* zum reden|geht(’|'| e)?s mir nicht gut|geht mir (nicht gut|schlecht)|weiß nicht (mehr )?weiter|sozialarbeit|beratungslehr|vertrauenslehr/i;
+const CONTACT_RE = /ansprechp|zuständig|verantwortlich|wen (kann|muss|soll|darf) (ich|man|wir)[^?]*(anrufen|fragen|ansprechen|kontaktieren|wenden)|an wen[^?]*(wenden|richten|schreiben)|wer (leitet|betreut|unterrichtet|kümmert)|kontakt(person|daten)?\b/i;
+const COST_RE = /\bkoste(t|n)\b|schulgeld|gebühr|umsonst|gratis|kostenlos|kostenfrei|was muss (ich|man) (be)?zahlen|teuer/i;
 const SCHOOLDAY_RE = /berufsschultag|schultag|unterrichtstag|an welche[nm] tag|welche[rn]? (wochen)?tag|wann (hat|habe|hab|haben|ist|muss|müssen)[^?]*(berufsschule|schule|unterricht)|wie oft[^?]*(schule|berufsschule)|block(unterricht|plan|wochen)?\b|in welchem raum/i;
 const HISTORY_RE = /seit wann (gibt|besteht|existiert)[^?]*(schule|bbs|euch)|wie alt ist die (schule|bbs)|wann wurde die (schule|bbs)[^?]*(gegründet|gebaut|eröffnet)|gründung|schulgeschichte|geschichte (der|eurer|unserer|von der) (schule|bbs)/i;
 const LEAD_FIRST_RE = /abteilungsleit|schulleit|\bleitung\b|wer leitet|hausmeister|personalrat|personalvertretung|gleichstellung|schulassisten|\bteam\b|\bchef(in)?\b|direktor|rektor/i;
@@ -133,6 +135,19 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = n
     // nicht die ganze Team-Seite (sie verdrängte im Audit die Berufsseiten)
     const brief = index.docChunks('01_schule/leitung-uebersicht.md');
     if (team.length) hits = LEAD_FIRST_RE.test(qq) || !rest.length ? [...team, ...rest.slice(0, 6)] : [...rest.slice(0, 8), ...(brief.length ? brief : team), ...rest.slice(8, 14)];
+  }
+  // „Wer ist Ansprechpartner für …?“ → aus den bestgefundenen Seiten gezielt den Abschnitt mit der Ansprechperson dazuholen.
+  // Er steht meist ganz unten auf der Seite und fehlte sonst (Praxistest: falscher Name bei Land- und Baumaschinenmechatroniker).
+  if (CONTACT_RE.test(qq) && index.docChunks) {
+    const pages = [...new Set(hits.filter((h) => h.doc.type === 'Webseite' && !/unser-team|leitung-uebersicht/.test(h.doc.path)).map((h) => h.doc.path))].slice(0, 3);
+    const contacts = pages.flatMap((p) => index.docChunks(p).filter((h) => /ansprechpartner|ansprechperson|bildungsgangleit|fachgruppenleit|kontakt\b/i.test(h.chunk.t)).slice(0, 2));
+    if (contacts.length) hits = [...contacts, ...hits.filter((h) => !contacts.some((c) => c.chunk === h.chunk))];
+  }
+  // „Was kostet die Schule?“ ohne bestimmte Schulform → die allgemeine Aussage aus den Anmelde-Informationen zuerst
+  if (COST_RE.test(qq) && !/techniker|fachschule|studienfahrt|bücher|material/i.test(qq)) {
+    const fee = index.search('gebührenfrei schulgeld kosten schulformen', { k: 40, perDoc: 3 })
+      .filter((h) => /02_anmeldung_beratung|08_aktuelles/.test(h.doc.path) && /gebührenfrei|schulgeld|kostenfrei/i.test(h.chunk.t)).slice(0, 2);
+    if (fee.length) hits = [...fee, ...hits.filter((h) => !fee.some((c) => c.chunk === h.chunk))];
   }
   // Fragen nach Berufsschultagen/Block → die passenden Zeilen der Liste „Berufsschultage“ zuerst (dort stehen Tag, Block und Raum je Klasse).
   // Die Berufsseiten selbst nennen die Tage oft nicht (Praxistest: „mein Azubi lernt Mechatroniker, wann hat er Berufsschule?“).
