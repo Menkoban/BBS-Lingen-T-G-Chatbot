@@ -26,7 +26,15 @@
         const ctrl = new AbortController(); setTimeout(() => ctrl.abort(), 2500);
         const r = await fetch('api/health', { signal: ctrl.signal });
         if (r.ok && (await r.json()).ok) api = new URL('api/chat', location.href).href;
-      } catch (_) { /* statisch */ }
+      } catch (_) { /* kein eigener Server unter dieser Adresse */ }
+      // Auf GitHub Pages o. Ä.: den Tegel-Server bei Cloudflare nutzen (falls erreichbar), sonst statischer Modus
+      if (!api) {
+        try {
+          const ctrl = new AbortController(); setTimeout(() => ctrl.abort(), 3000);
+          const r = await fetch('https://tegel.bbs-lingen-tg.workers.dev/api/health', { signal: ctrl.signal });
+          if (r.ok && (await r.json()).ok) api = 'https://tegel.bbs-lingen-tg.workers.dev/api/chat';
+        } catch (_) { /* statisch */ }
+      }
       const s = document.createElement('script');
       s.src = 'widget.js';
       if (api) s.dataset.api = api;
