@@ -286,7 +286,7 @@ async function readSSE(body, onPiece, idleMs = 20000) {
 }
 
 async function callOpenAICompatible(p, model, key, messages, { timeoutMs, maxTokens, doFetch, models, onToken, url = p.url }) {
-  const extra = { ...(p.extra || {}), ...(p.modelExtra?.[model] || {}), ...(opts.extraOverride?.[model] || {}) };
+  const extra = { ...(p.extra || {}), ...(p.modelExtra?.[model] || {}) };
   const ctrl = new AbortController();
   let timer;
   // Zeitlimit auch für Transporte ohne AbortSignal (z. B. native HTTP-Anfragen in der App)
