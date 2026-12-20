@@ -4,6 +4,7 @@
  * direkt aus ("Suchmodus") – der Chat funktioniert also immer.
  */
 import { complete } from './llm.js';
+import { stem, SYNONYMS } from './rag.js';
 import { deepLink, citedSentences } from './deeplink.js';
 
 export const LIMITS = { question: 800, historyTurns: 6, historyChars: 600 };
@@ -303,6 +304,30 @@ export function ungrounded(answerText, contextText) {
   return [...bad];
 }
 
+/** Für den Suchmodus: die zusammenhängenden Sätze eines Abschnitts, die die meisten Wörter der Frage (oder deren Synonyme) enthalten. */
+export function bestPassage(text, question, max = 320, withScore = false) {
+  const clean = String(text).replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/^>.*automatisch aus einem Bild\/Scan erkannt.*$/gim, '').replace(/[*#>\\]/g, '').replace(/[ \t]+/g, ' ').trim();
+  const sentences = clean.split(/(?<=[.!?])\s+(?=[A-ZÄÖÜ„"(\d-])|\n+/).map((x) => x.trim()).filter(Boolean);
+  if (!sentences.length) return '';
+  const words = (String(question).toLowerCase().match(/[a-zäöüß0-9]{3,}/g) || []).filter((w) => !/^(der|die|das|den|dem|ein|eine|einen|und|oder|ist|sind|hat|habt|haben|ihr|wir|ich|man|wie|was|wer|wo|wann|kann|gibt|für|mit|von|bei|auf|zum|zur|lange|viel|viele|mein|meine|euch|uns)$/.test(w));
+  const terms = new Set(words.flatMap((w) => [w, ...String(SYNONYMS[w] || '').split(' ')]).filter((w) => w.length >= 3).map((w) => stem(w)));
+  const wantsNumber = /\b(wann|wie lange|wie viel|wie viele|wie oft|uhr|kostet|kosten|dauer|bis wann|telefon|nummer)\b/i.test(question);
+  const score = (x) => {
+    const st = new Set((x.toLowerCase().match(/[a-zäöüß0-9]{3,}/g) || []).map((w) => stem(w)));
+    let n = 0;
+    for (const t of terms) if (st.has(t)) n++;
+    return n + (wantsNumber && /\d/.test(x) ? 0.6 : 0);
+  };
+  let best = 0;
+  let bestScore = -1;
+  sentences.forEach((x, i) => { const sc = score(x) + (i + 1 < sentences.length ? score(sentences[i + 1]) * 0.4 : 0); if (sc > bestScore) { bestScore = sc; best = i; } });
+  let out = '';
+  for (let i = best; i < sentences.length && out.length < max; i++) out += `${out ? ' ' : ''}${sentences[i]}`;
+  const cut = out.length > max + 40 ? `${out.slice(0, max).replace(/\s+\S*$/, '')} …` : out;
+  const passage = `${best > 0 ? '… ' : ''}${cut}`;
+  return withScore ? { passage, score: bestScore } : passage;
+}
+
 /** Quellen je Dokument; `links[n]` führt direkt zur Fundstelle des Abschnitts n, `href` zur ersten davon */
 function uniqueSources(hits, hint = '') {
   const seen = new Map();
@@ -475,14 +500,14 @@ export async function answer({ question, history = [], index, env = {}, contactE
     // teilweise ab, trotzdem die besten zeigen: „nichts gefunden“ wäre falsch, es gab ja Treffer
     // (Praxistest: Frage zum Nebenjob bekam „nichts Passendes gefunden“, obwohl die Quelle auf Platz 5 lag).
     // Treffer der Bedeutungs-Suche haben oft keine Wort-Überdeckung, passen aber trotzdem → nach Ähnlichkeit ebenfalls behalten
-    const covered = hits.filter((h) => h.coverage >= 0.5 || h.sim >= 0.5);
-    hits = covered.length ? [hits[0], ...covered.filter((h) => h !== hits[0])] : hits;
-    const snippets = hits.slice(0, 3).map((h, i) => {
-      const text = h.chunk.t.replace(/\s+/g, ' ').slice(0, 260);
-      return `**[${i + 1}] ${h.doc.title.replace(/^(PDF|Wiki): /, '')}**\n${text}${h.chunk.t.length > 260 ? ' …' : ''}`;
-    });
+    // Reihenfolge der Suche behalten (ein Umsortieren nach Wort-Überdeckung hat im Test geschadet); je Fundstelle die
+    // Sätze zeigen, die am besten zur Frage passen, und doppelte Passagen auslassen
+    const shown = [];
+    for (const h of hits) { const passage = bestPassage(h.chunk.t, q); if (shown.length < 3 && passage && !shown.some((y) => y.passage === passage)) shown.push({ h, passage }); }
+    hits = shown.map((x) => x.h);
+    const snippets = shown.map((x, i) => `**[${i + 1}] ${x.h.doc.title.replace(/^(PDF|Wiki): /, '').replace(/ \(Kürzel [A-Z0-9]+\)/, '')}**\n${x.passage}`);
     return {
-      answer: `Die KI ist gerade nicht erreichbar. Hier sind die passendsten Fundstellen:\n\n${snippets.join('\n\n')}`,
+      answer: `Im Moment kann ich dir keine ausformulierte Antwort geben (das Tageskontingent der KI ist aufgebraucht oder sie ist kurz nicht erreichbar). Das sind die passendsten Stellen von unserer Website:\n\n${snippets.join('\n\n')}\n\nReicht das nicht, hilft dir das Sekretariat weiter (Tel. 0591 710020).`,
       sources: uniqueSources(hits.slice(0, 3), q), mode: 'search', attempts: err.attempts,
     };
   }
