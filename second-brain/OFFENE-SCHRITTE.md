@@ -27,7 +27,7 @@
 - [x] 45 Testfragen live (inkl. EN/UK/AR/TR, Grenzfälle) → `tests/TESTBERICHT.md`: 45/45
 - [ ] 👤 liest 10–15 Antworten gegen
 
-## ⏳ Optimierung 20./21.12.2026 – „fachlich richtig + hilfsbereiter Gesprächspartner“ (Ziel von Andre)
+## ✅ Optimierung 20.12.2026 (bis auf A1: wartet auf Andre) – „fachlich richtig + hilfsbereiter Gesprächspartner“ (Ziel von Andre)
 
 Bestandsaufnahme (Audit gegen die echte Website) → Lücken → Maßnahmen:
 
@@ -47,10 +47,10 @@ Bestandsaufnahme (Audit gegen die echte Website) → Lücken → Maßnahmen:
 - [x] B5 Eigener Fehler am 20.12. abends behoben (Groq ~40 Min. ohne Antwort, Ersatzmodell sprang ein) + Test der Aufrufstrecke in `npm test`
 
 **C. Nachweis**
-- [ ] C1 Testkatalog erweitern (neue Inhalte, Mehrfach-Dialoge, Zahlen) und live laufen lassen → `tests/TESTBERICHT.md`
+- [x] C1 Testkatalog auf 58 Fragen erweitert (Zahlen, Dialoge, Zuständigkeit) und live gelaufen: **58/58** → `tests/TESTBERICHT.md`
 
 ## Schritt 3b – Antwortqualität laufend (🤖)
-- [ ] Zahlendreher beobachten (z. B. Tischler: 1 Jahr BFS + 2 Jahre Betrieb) → beim nächsten Testlauf (49 Fragen) prüfen
+- [x] Zahlendreher Tischler: behoben, im Testkatalog (C09–C11, B13)
 
 ## Schritt 4 – Extras (🤖)
 - [ ] Bildungsgang-Finder (Klick-Dialog)

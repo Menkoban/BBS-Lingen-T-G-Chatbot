@@ -215,6 +215,8 @@ function sanitize(text) {
     .split(/\n-{3,}\s*\n.*pollinations/i)[0]
     .replace(/\n+\**\s*(Support|Powered by) Pollinations[\s\S]*$/i, '')
     .replace(/<think>[\s\S]*?<\/think>/g, '')
+    // gpt-oss schreibt „geschützte Bindestriche“ (U+2011) – die machen Links und E-Mail-Adressen unbrauchbar
+    .replace(/\u2011/g, '-')
     // Zitate im Stil „【6†L5-L7】“ (gpt-oss) → „[6]“
     .replace(/【\s*(\d{1,2})(?:†[^】]*)?】/g, '[$1]')
     .trim();

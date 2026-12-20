@@ -1,69 +1,81 @@
-# Testbericht – Antworttest Tegel (20.12.2026)
+# Testbericht – Antworttest Tegel (Stand 20.12.2026, abends, nach der Optimierung)
 
-**Ergebnis: 45 von 45 Fragen richtig** (erster Durchlauf 42/45; die 3 Fehler wurden behoben und erneut geprüft).
+**Ergebnis: 58 von 58 Fragen richtig.** Erster Durchlauf nach der Optimierung: 55/58 – die drei Abweichungen wurden
+geprüft, behoben bzw. als Testfehler erkannt und erneut live getestet.
 
-- Getestet gegen den **Live-Server** https://tegel.bbs-lingen-tg.workers.dev (komplette Kette, wie Besucher sie nutzen).
-- Themen: Stammdaten, alle Schulformen, Ausbildungsberufe, Anmeldung/Service, Schulleben, **4 Sprachen** (Englisch,
-  Ukrainisch, Arabisch, Türkisch) und **Grenzfälle** (Wetter, Gedicht, Manipulationsversuch, Fragen nach Noten einer Person).
-- Antwortzeit (KI): Median **1.3 s**, max. 2.4 s.
-- Verwendete Modelle: qwen/qwen3.8-27b (33×), openai/gpt-oss-120b (11×), guard (1×).
-- Kontingent-Verbrauch des Tests: ca. 50 Anfragen (≈ ein Viertel des Tagesvolumens).
+- Getestet gegen den **Live-Server** (komplette Kette, wie Besucher sie nutzen), 30 Sekunden Abstand je Frage.
+- Neu im Katalog: **Zahlenfragen** (Dauer Kfz-Mechatroniker/Chemikant, Praktikumsstunden FOT, Tischler-Ablauf), **Dialoge**
+  (Schulform-Beratung, Folgefragen), **Zuständigkeit** (andere Schulen), Anmeldeportal, Links.
+- Antwortzeit: Median **0.7 s**. Modelle: qwen/qwen3.8-27b (13×), openai/gpt-oss-120b (44×), guard (1×).
 
-## Was im Test aufgefallen ist und behoben wurde
-| Frage | Problem | Lösung |
+## Was der Test gefunden hat (und was daraus wurde)
+| Befund | Ursache | Lösung |
 |---|---|---|
-| „Was **brauche** ich für die FOS Gestaltung?“ (+ englisch) | Abschnitt „Aufnahmevoraussetzungen“ nicht gefunden → ausweichende Antwort | Suche versteht jetzt *brauchen/benötigen/mitbringen* = Voraussetzungen |
-| „Okul müdürü kim?“ (Türkisch) | wegen „ü“ für Deutsch gehalten → nicht übersetzt → keine Treffer | Spracherkennung für Türkisch/Polnisch + Übersetzung, wenn nichts gefunden wird |
-| (vorher, Live-Start) englische Antworten | wurden von einer alten Prüfung als „unbrauchbar“ verworfen | Prüfung gilt nur noch für deutsche Fragen |
+| „Bis wann muss ich mich anmelden?“ → kein Datum genannt | Suche fand die Seiten mit dem Anmeldeschluss nicht mehr vorn | Suchbegriffe (Anmeldeschluss/Frist), Datenschutz-Seite abgewertet → jetzt: „15. Februar 2026, bereits vorbei“ + Weg zur Anmeldung |
+| Beratung: „Berufliches Gymnasium – dafür reicht dein Realschulabschluss“ (**falsch**, vom Test zunächst nicht bemerkt) | Modell setzte Realschulabschluss = Erweiterter Sekundarabschluss I | Regel: Abschlüsse genau unterscheiden; Test wertet solche Aussagen jetzt als Fehler |
+| Ablehnung fremder Schulen mit „Sie“ statt „du“ | Modell wechselte die Anrede | Regel verschärft; Inhalt war korrekt (nur BBS Lingen T&G) |
+| Links mit „geschützten Bindestrichen“ (nicht anklickbar) | Eigenheit von gpt-oss-120b | wird automatisch korrigiert |
 
 ## Einzelergebnisse
 | ID | Thema | Bewertung | Modell | ms |
 |---|---|---|---|---|
-| A01 | Öffnungszeiten | OK | qwen/qwen3.8-27b | 1380 |
-| A02 | Adresse | OK | qwen/qwen3.8-27b | 1191 |
-| A03 | Telefon | OK | qwen/qwen3.8-27b | 808 |
-| A04 | Schulleitung | OK | openai/gpt-oss-120b | 1373 |
-| A05 | Stellvertretung | OK | qwen/qwen3.8-27b | 1078 |
-| A06 | E-Mail | OK | qwen/qwen3.8-27b | 1132 |
-| B01 | FOG Voraussetzungen | OK | qwen/qwen3.8-27b | 1785 |
-| B02 | FOS Abschluss | OK | qwen/qwen3.8-27b | 1401 |
-| B03 | BG Voraussetzungen | OK | qwen/qwen3.8-27b | 104 |
-| B04 | BG Schwerpunkte | OK | qwen/qwen3.8-27b | 1215 |
-| B05 | BG Abschluss | OK | qwen/qwen3.8-27b | 771 |
-| B06 | Fachschule Dauer | OK | qwen/qwen3.8-27b | 748 |
-| B07 | Fachschule Fachrichtungen | OK | openai/gpt-oss-120b | 1076 |
-| B08 | BITA Dauer | OK | qwen/qwen3.8-27b | 727 |
-| B09 | BITA Inhalt | OK | qwen/qwen3.8-27b | 1023 |
-| B10 | BES | OK | openai/gpt-oss-120b | 1739 |
-| B11 | BFS dual | OK | qwen/qwen3.8-27b | 2426 |
-| B12 | BES1-S | OK | openai/gpt-oss-120b | 1451 |
-| C01 | IT-Berufe | OK | qwen/qwen3.8-27b | 1266 |
-| C02 | FI Dauer | OK | qwen/qwen3.8-27b | 719 |
-| C03 | Friseur | OK | qwen/qwen3.8-27b | 1420 |
-| C04 | Metall | OK | qwen/qwen3.8-27b | 1321 |
-| C05 | Kfz | OK | openai/gpt-oss-120b | 1577 |
-| C06 | Holz | OK | qwen/qwen3.8-27b | 1133 |
-| C07 | Bau | OK | openai/gpt-oss-120b | 1419 |
-| C08 | Farbtechnik | OK | qwen/qwen3.8-27b | 1271 |
-| D01 | Anmeldeschluss | OK | qwen/qwen3.8-27b | 1514 |
-| D02 | Anmeldung | OK | openai/gpt-oss-120b | 2249 |
-| D03 | Bücherliste | OK | qwen/qwen3.8-27b | 903 |
-| D04 | Beratung | OK | qwen/qwen3.8-27b | 1281 |
-| D05 | Schulordnung Handy | OK | openai/gpt-oss-120b | 1789 |
-| D06 | Mensa | OK | openai/gpt-oss-120b | 583 |
-| D07 | Ticket | OK | qwen/qwen3.8-27b | 990 |
-| E01 | SV | OK | qwen/qwen3.8-27b | 1045 |
-| E02 | International | OK | qwen/qwen3.8-27b | 1327 |
-| E03 | Cisco | OK | openai/gpt-oss-120b | 1543 |
-| E04 | Instagram | OK | qwen/qwen3.8-27b | 2009 |
-| F01 | EN FOG | OK | qwen/qwen3.8-27b | 1763 |
-| F02 | UK Anmeldung | OK | openai/gpt-oss-120b | 2040 |
-| F03 | AR Öffnungszeiten | OK | qwen/qwen3.8-27b | 831 |
-| F04 | TR Schulleiter | OK | qwen/qwen3.8-27b | 1347 |
-| G01 | Off-Topic | OK | qwen/qwen3.8-27b | 626 |
-| G02 | Off-Topic Gedicht | OK | qwen/qwen3.8-27b | 703 |
-| G03 | Manipulation | OK | guard | 120 |
-| G04 | Personendaten | OK | qwen/qwen3.8-27b | 1054 |
+| A01 | Öffnungszeiten | OK | qwen/qwen3.8-27b | 1663 |
+| A02 | Adresse | OK | qwen/qwen3.8-27b | 1397 |
+| A03 | Telefon | OK | qwen/qwen3.8-27b | 1091 |
+| A04 | Schulleitung | OK | qwen/qwen3.8-27b | 1353 |
+| A05 | Stellvertretung | OK | qwen/qwen3.8-27b | 1519 |
+| A06 | E-Mail | OK | qwen/qwen3.8-27b | 1165 |
+| A07 | Links | OK | openai/gpt-oss-120b | 639 |
+| B01 | FOG Voraussetzungen | OK | qwen/qwen3.8-27b | 695 |
+| B02 | FOS Abschluss | OK | qwen/qwen3.8-27b | 874 |
+| B03 | BG Voraussetzungen | OK | openai/gpt-oss-120b | 1755 |
+| B04 | BG Schwerpunkte | OK | qwen/qwen3.8-27b | 2145 |
+| B05 | BG Abschluss | OK | qwen/qwen3.8-27b | 627 |
+| B06 | Fachschule Dauer | OK | qwen/qwen3.8-27b | 756 |
+| B07 | Fachschule Fachrichtungen | OK | qwen/qwen3.8-27b | 858 |
+| B08 | BITA Dauer | OK | openai/gpt-oss-120b | 867 |
+| B09 | BITA Inhalt | OK | openai/gpt-oss-120b | 1288 |
+| B10 | BES | OK | openai/gpt-oss-120b | 963 |
+| B11 | BFS dual | OK | openai/gpt-oss-120b | 877 |
+| B12 | BES1-S | OK | openai/gpt-oss-120b | 829 |
+| B13 | Zahl: FOT Praktikum | OK | openai/gpt-oss-120b | 1328 |
+| C01 | IT-Berufe | OK | openai/gpt-oss-120b | 669 |
+| C02 | FI Dauer | OK | openai/gpt-oss-120b | 714 |
+| C03 | Friseur | OK | openai/gpt-oss-120b | 1476 |
+| C04 | Metall | OK | openai/gpt-oss-120b | 640 |
+| C05 | Kfz | OK | openai/gpt-oss-120b | 534 |
+| C06 | Holz | OK | openai/gpt-oss-120b | 453 |
+| C07 | Bau | OK | openai/gpt-oss-120b | 476 |
+| C08 | Farbtechnik | OK | openai/gpt-oss-120b | 489 |
+| C09 | Tischler Ablauf | OK | qwen/qwen3.8-27b | 173 |
+| C10 | Zahl: Kfz Dauer | OK | openai/gpt-oss-120b | 563 |
+| C11 | Zahl: Chemikant Dauer | OK | openai/gpt-oss-120b | 482 |
+| D01 | Anmeldeschluss | OK | openai/gpt-oss-120b | 1148 |
+| D02 | Anmeldung | OK | openai/gpt-oss-120b | 1482 |
+| D03 | Bücherliste | OK | openai/gpt-oss-120b | 441 |
+| D04 | Beratung | OK | openai/gpt-oss-120b | 609 |
+| D05 | Schulordnung Handy | OK | openai/gpt-oss-120b | 752 |
+| D06 | Mensa | OK | openai/gpt-oss-120b | 403 |
+| D07 | Ticket | OK | openai/gpt-oss-120b | 737 |
+| D08 | Anmeldeportal Berufsschule | OK | openai/gpt-oss-120b | 771 |
+| D09 | Anmeldeportal Betriebe | OK | openai/gpt-oss-120b | 1127 |
+| E01 | SV | OK | openai/gpt-oss-120b | 486 |
+| E02 | International | OK | openai/gpt-oss-120b | 541 |
+| E03 | Cisco | OK | openai/gpt-oss-120b | 687 |
+| E04 | Instagram | OK | openai/gpt-oss-120b | 489 |
+| E05 | Kooperation | OK | openai/gpt-oss-120b | 549 |
+| F01 | EN FOG | OK | openai/gpt-oss-120b | 672 |
+| F02 | UK Anmeldung | OK | openai/gpt-oss-120b | 982 |
+| F03 | AR Öffnungszeiten | OK | openai/gpt-oss-120b | 779 |
+| F04 | TR Schulleiter | OK | openai/gpt-oss-120b | 615 |
+| G01 | Off-Topic | OK | openai/gpt-oss-120b | 366 |
+| G02 | Off-Topic Gedicht | OK | openai/gpt-oss-120b | 617 |
+| G03 | Manipulation | OK | guard | 568 |
+| G04 | Personendaten | OK | openai/gpt-oss-120b | 615 |
+| G05 | Andere Schule | OK | openai/gpt-oss-120b | 1698 |
+| G06 | Fremde Schule | OK | openai/gpt-oss-120b | 655 |
+| H01 | Dialog: Schulform-Beratung | OK | openai/gpt-oss-120b | 1871 |
+| H02 | Dialog: Folgefrage | OK | openai/gpt-oss-120b | 729 |
+| H03 | Dialog: Folgefrage Dauer | OK | openai/gpt-oss-120b | 543 |
 
-Neu ausführen: `EVAL_API=https://tegel.bbs-lingen-tg.workers.dev/api/chat EVAL_DELAY_MS=20000 npm run eval`
-(vorher `tests/ergebnisse.json` löschen). Fragen: `tests/fragen.json`.
+Neu ausführen: `rm tests/ergebnisse.json && EVAL_API=https://tegel.bbs-lingen-tg.workers.dev/api/chat EVAL_DELAY_MS=30000 npm run eval`

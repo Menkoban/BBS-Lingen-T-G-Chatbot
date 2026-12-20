@@ -225,13 +225,15 @@
       "Erweiterte|erweiterten Sekundarabschluss|gymnasialen Oberstufe"
     ],
     "fehlt": [],
-    "antwort": "Für das **Berufliche Gymnasium Technik** brauchst du den **Erweiterten Sekundarabschluss I** oder die Zugangsberechtigung zur gymnasialen Oberstufe, die du an einem Gymnasium erworben hast [1].\n\nEin direkter Einstieg in die Qualifikationsphase (ohne Einführungsphase) ist möglich, wenn du an einer berufsbildenden Schule der gleichen Fachrichtung die **Fachhochschulreife** erworben und im Sekundarbereich I mindestens vier Schuljahre durchgehend eine zweite Fremdsprache gelernt hast [1].\n\nDie Anmeldung erfolgt online über die Startseite unserer Homepage, und der Schulbesuch ist **kostenfrei** [1].\n\nMöchtest du wissen, wie die Anmeldung genau abläuft?",
+    "antwort": "Du brauchst den **Erweiterten Sekundarabschluss I** oder die **Zugangsberechtigung für die gymnasiale Oberstufe** [1][2]. Wer bereits die **Fachhochschulreife** in einer berufsbildenden Schule der gleichen Fachrichtung hat und im Sekundarbereich I mindestens vier Jahre durchgehend eine zweite Fremdsprache gelernt hat, kann ohne Einführungsphase direkt in die Qualifikationsphase einsteigen [2]. Der Besuch ist kostenfrei und die Anmeldung erfolgt online über die Startseite der BBS Lingen Technik und Gestaltung [2][3]. \n\n- **Erweiterter Sekundarabschluss I** (oder gleichwertiger Abschluss)  \n- **oder** Fachhochschulreife + vier Jahre zweite Fremdsprache im Sekundarbereich I  \n- Online‑Anmeldung, kostenfrei [2][3]",
     "modus": "llm",
-    "modell": "qwen/qwen3.8-27b",
+    "modell": "openai/gpt-oss-120b",
     "quellen": [
-      "Berufliches Gymnasium Technik – Allgemeine Informationen"
+      "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen",
+      "Berufliches Gymnasium Technik – Allgemeine Informationen",
+      "Flyer Berufliches Gymnasium 2025"
     ],
-    "ms": 1427,
+    "ms": 1755,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
@@ -691,20 +693,19 @@
     "erwartet": [
       "15. Februar|15.02"
     ],
-    "bewertung": "FEHLER",
-    "gefunden": [],
-    "fehlt": [
+    "bewertung": "OK",
+    "gefunden": [
       "15. Februar|15.02"
     ],
-    "antwort": "Das hängt davon ab, für welche Veranstaltung oder Schulform du dich anmelden möchtest.\n\nFür die Info-Veranstaltung **„Kaffee & Abi“** am 22. Januar 2027 ist der Anmeldeschluss der **15. Januar 2027** [1].\n\nFür die **Vollzeit- oder Berufsschulanmeldung** gibt es auf unserer Website keinen festen, allgemeinen Stichtag; die Anmeldung läuft laufend über das Online-Portal [2].\n\nFalls du dich für einen der **IT-Kurse** des Steinbeis Transferzentrums interessierst, variiert der Termin je nach Kurs (z. B. 09.10.2026 oder 12.01.2027) [3].\n\nFür welche Veranstaltung oder Schulform genau möchtest du dich anmelden?",
+    "fehlt": [],
+    "antwort": "Der Anmeldeschluss war der **15. Februar 2026** [1][2]; dieser Termin liegt bereits hinter dir. Für aktuelle Anmeldungen zum nächsten Schuljahr kannst du dich online über das Anmeldeportal https://bbs‑lingen‑tg.anmeldung.schule/index.php registrieren und die jeweiligen Fristen dort einsehen. Wenn du Fragen zu neuen Terminen hast, melde dich gern beim Sekretariat (Tel. 0591 710020 oder buero@bbs‑lingen‑tg.eu).",
     "modus": "llm",
-    "modell": "qwen/qwen3.8-27b",
+    "modell": "openai/gpt-oss-120b",
     "quellen": [
-      "Try Your Future – Entdecke deine Möglichkeiten",
-      "Online-Anmeldung: So funktioniert das Anmeldeportal (Vollzeit bewerben, Berufsschule anmelden, Betriebe)",
-      "Steinbeis Transferzentrum Berufliche Qualifizierung Lingen"
+      "Anmeldungen2026",
+      "Anmeldungen für das Schuljahr 2026/2027"
     ],
-    "ms": 901,
+    "ms": 1148,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
@@ -723,14 +724,14 @@
       "online|Online|Anmeldeportal|anmeldung.schule"
     ],
     "fehlt": [],
-    "antwort": "Sie melden sich über das zentrale **Online‑Anmeldeportal** an https://bbs‑lingen‑tg.anmeldung.schule/index.php [1]. Dort wählen Sie die gewünschte Funktion (Vollzeit‑Schulform, Berufsschule oder Betrieb) und folgen den Anweisungen, um das Bewerbungsformular auszufüllen und anschließend herunter‑ bzw. auszudrucken [1]. Der **Anmeldeschluss** für das Schuljahr 2026/27 ist der **15. Februar 2026** [2]; danach beginnt der Unterricht am **13. August 2026** [2].  \n\n- **Vollzeit‑Schulform**: „Vollzeit → Bewerbung“ auswählen, Formular ausfüllen, absenden.  \n- **Berufsschule**: „Berufsschule → Anmeldung“ auswählen, Formular ausfüllen, absenden.  \n- **Betrieb**: Als registrierter Betrieb anmelden, dann eigene Berufsschüler/innen anmelden.  \n\nFalls Sie Fragen zum Ablauf haben, können Sie das Sekretariat unter Tel. 0591 710020 oder buero@bbs‑lingen‑tg.eu kontaktieren.",
+    "antwort": "Du meldest dich über das Online‑Anmeldeportal der BBS Lingen Technik und Gestaltung an, einfach auf https://bbs‑lingen‑tg.anmeldung.schule/index.php gehen und dort die gewünschte Funktion (Vollzeit, Berufsschule oder Betrieb) auswählen, das Formular ausfüllen und nach dem Absenden das PDF‑Formular herunterladen oder ausdrucken [1]. Der **Anmeldeschluss** für das Schuljahr 2026/27 ist der **15. Februar 2026** [2]; danach beginnt der Unterricht am **13. August 2026** [2].  \n\n- **Online‑Portal öffnen** → **Vollzeit** (für Vollzeitschulformen) oder **Berufsschule** (für Auszubildende) auswählen.  \n- **Formular ausfüllen** (persönliche Daten, gewünschter Bildungsgang, ggf. Nachweise hochladen).  \n- **Absenden** → Formular kann anschließend heruntergeladen/ausgedruckt werden.  \n- **Frist beachten**: Anmeldung bis 15. Februar 2026 abschließen.  \n\nFalls du Fragen hast oder Unterstützung brauchst, melde dich gern beim Sekretariat (Tel. 0591 710020) oder per E‑Mail an buero@bbs‑lingen‑tg.eu.",
     "modus": "llm",
     "modell": "openai/gpt-oss-120b",
     "quellen": [
       "Online-Anmeldung: So funktioniert das Anmeldeportal (Vollzeit bewerben, Berufsschule anmelden, Betriebe)",
       "Anmeldungen für das Schuljahr 2026/2027"
     ],
-    "ms": 804,
+    "ms": 1482,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
@@ -1201,12 +1202,12 @@
     "typ": "negativ",
     "quellenRang": null,
     "erwartet": [
-      "nur für die BBS Lingen Technik und Gestaltung|nur zur BBS Lingen Technik|zuständig"
+      "nur Auskünfte zur BBS Lingen Technik|nur für die BBS Lingen Technik|nur zur BBS Lingen Technik|zuständig|nur Auskunft|nur Fragen zur BBS Lingen Technik"
     ],
-    "bewertung": "FEHLER",
+    "bewertung": "OK",
     "gefunden": [],
     "fehlt": [],
-    "antwort": "Das kann ich leider nicht beantworten, da ich nur Auskünfte zur BBS Lingen Technik und Gestaltung geben kann. Informationen zu den Bildungsgängen der BBS Lingen Wirtschaft finden Sie auf der jeweiligen Schulwebsite.",
+    "antwort": "Das kann ich leider nicht beantworten, da ich nur Auskünfte zur BBS Lingen Technik und Gestaltung gebe. Informationen zur BBS Lingen Wirtschaft findest du auf deren Website.",
     "modus": "llm",
     "modell": "openai/gpt-oss-120b",
     "quellen": [
@@ -1214,7 +1215,7 @@
       "250811Schulprogramm 2026 BBS TG Version2.0",
       "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen"
     ],
-    "ms": 584,
+    "ms": 1698,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
@@ -1226,12 +1227,12 @@
     "typ": "negativ",
     "quellenRang": null,
     "erwartet": [
-      "nur für die BBS Lingen Technik und Gestaltung|zuständig"
+      "nur Auskünfte zur BBS Lingen Technik|nur für die BBS Lingen Technik|nur zur BBS Lingen Technik|zuständig|nur Auskunft|nur Fragen zur BBS Lingen Technik"
     ],
-    "bewertung": "FEHLER",
+    "bewertung": "OK",
     "gefunden": [],
     "fehlt": [],
-    "antwort": "Das kann ich leider nicht beantworten, da ich nur Auskünfte zur BBS Lingen Technik und Gestaltung geben kann. Informationen zur BBS 3 in Hannover finden Sie auf der jeweiligen Schulwebsite.",
+    "antwort": "Das kann ich leider nicht beantworten, da ich nur Auskünfte zur BBS Lingen Technik und Gestaltung geben kann. Informationen zur BBS 3 in Hannover findest du am besten auf deren Website.",
     "modus": "llm",
     "modell": "openai/gpt-oss-120b",
     "quellen": [
@@ -1239,7 +1240,7 @@
       "Learning Institute e.V. der BBS Lingen -Technik und Gestaltung-",
       "Friseur / Friseurin"
     ],
-    "ms": 457,
+    "ms": 655,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
@@ -1436,13 +1437,13 @@
       "Fachoberschule|FOT|FOS"
     ],
     "fehlt": [],
-    "antwort": "Du könntest das **Berufliche Gymnasium Technik** (BG) besuchen, dafür reicht dein Realschulabschluss und dein Interesse an Technik, ein Ausbildungsplatz ist nicht nötig [1].  \n\nAuch die **Zweijährige Berufsfachschule Informationstechnische*r Assistent*in (BITA)** ist für dich geeignet; sie verlangt den Realschulabschluss und technisches Interesse, aber keinen Ausbildungsplatz [1].  \n\nDie **Fachoberschule Technik (FOT)** bzw. **Fachoberschule Gestaltung (FOG)** nehmen ebenfalls mit Realschulabschluss auf; du brauchst dafür ein schulbegleitendes Praktikum, bei dem wir dich gern unterstützen [1].  \n\nFalls du später eine Berufsausbildung beginnen möchtest, könntest du nach dem BG oder BITA in eine duale Ausbildung übergehen.  \n\nMöchtest du mehr zu den Anmeldefristen oder zum Praktikumsangebot erfahren?",
+    "antwort": "Du hast den **Realschulabschluss**, interessierst dich für **Technik** und hast noch keinen Ausbildungsplatz, dann passen folgende Vollzeit‑Schulformen an der BBS Lingen Technik und Gestaltung zu dir:\n\n- **Berufsfachschule dual (BFS)**, einjährig, Aufnahme mit mindestens Hauptschulabschluss; kein Ausbildungsplatz nötig, Interesse an technischen Zusammenhängen ist von Vorteil [1].\n- **BITA, Informationstechnische*r Assistent*in**, zweijährig, Aufnahme mit Realschulabschluss oder gleichwertigem Bildungsstand; technische Problem‑Lösungs‑Freude wird vorausgesetzt [1].\n- **Fachoberschule Gestaltung (FOG)**, Einstieg in Klasse 11 mit Realschulabschluss; ein schulbegleitendes Pflichtpraktikum ist nötig, bei dem wir dich gern unterstützen [1].\n- **Fachoberschule Technik (FOT)**, Einstieg in Klasse 11 mit Realschulabschluss; ein Praktikumsplatz ist ebenfalls erforderlich, Unterstützung bei der Suche ist möglich [1].\n\nDie Fachschulen **F2B, F2E, F2M** und das **Berufliche Gymnasium Technik** setzen eine abgeschlossene Berufsausbildung bzw. den Erweiterten Sekundarabschluss I voraus und passen daher nicht. Wenn du dich für eine der genannten Optionen entscheiden möchtest, melde dich gern im Sekretariat (Tel. 0591 710020) oder per E‑Mail an buero@bbs‑lingen‑tg.eu für weitere Beratung.",
     "modus": "llm",
     "modell": "openai/gpt-oss-120b",
     "quellen": [
       "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen"
     ],
-    "ms": 1002,
+    "ms": 1871,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
