@@ -163,8 +163,8 @@ Eine Zeile in den Footer der WordPress-Seite (Plugin „WPCode“ oder Theme-Ein
 → „Custom JS“):
 
 ```html
-<script src="https://chat-bbs-lingen-tg.<konto>.workers.dev/widget.js"
-        data-api="https://chat-bbs-lingen-tg.<konto>.workers.dev/api/chat"
+<script src="https://tegel.bbs-lingen-tg.workers.dev/widget.js"
+        data-api="https://tegel.bbs-lingen-tg.workers.dev/api/chat"
         data-color="#1e73be" data-title="BBS Lingen T&G – Assistent" defer></script>
 ```
 

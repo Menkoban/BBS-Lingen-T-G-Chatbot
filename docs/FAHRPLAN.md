@@ -30,7 +30,7 @@ flowchart LR
 
 ### Wo steht der Server?
 - **Empfehlung: Cloudflare Workers** (kostenloser Tarif reicht). Es gibt keinen eigenen Rechner, den jemand warten muss.
-  Der Code läuft im Netz von Cloudflare und ist immer erreichbar. Adresse zuerst `https://tegel-bbs-lingen-tg.<konto>.workers.dev`,
+  Der Code läuft im Netz von Cloudflare und ist immer erreichbar. Adresse zuerst `https://tegel.bbs-lingen-tg.workers.dev`,
   später optional `https://chat.bbs-lingen-tg.de`, sofern die Schul-IT einen DNS-Eintrag setzt.
 - **Unabhängig von der Schul-Website:** Der Bot läuft **nicht** auf dem WordPress-Server. Fällt die Website aus,
   läuft Tegel weiter, und umgekehrt. WordPress lädt nur das kleine Widget-Skript nach.

@@ -2,8 +2,7 @@
 
 *Anleitung für die Betreuung der Schul-Website (WordPress). Dauer: ca. 5 Minuten.*
 
-> **Entwurf.** Die Adresse `https://<CHAT-ADRESSE>` wird eingesetzt, sobald der Assistent
-> veröffentlicht ist. Name und Farben können sich bis dahin noch ändern.
+> Der Assistent heißt **Tegel** und läuft unter `https://tegel.bbs-lingen-tg.workers.dev`.
 
 ## Was wird eingebaut?
 
@@ -22,8 +21,8 @@ der Seite liegt. Es öffnet sich kein neuer Tab und keine neue Seite. Ein zweite
 3. Titel: `Chat-Assistent`. Code einfügen:
 
    ```html
-   <script src="https://<CHAT-ADRESSE>/widget.js"
-           data-api="https://<CHAT-ADRESSE>/api/chat" defer></script>
+   <script src="https://tegel.bbs-lingen-tg.workers.dev/widget.js"
+           data-api="https://tegel.bbs-lingen-tg.workers.dev/api/chat" defer></script>
    ```
 
 4. Unten bei **Einfügen**: *Automatisch einfügen* → Position **Website-weiter Footer**.
@@ -36,8 +35,8 @@ der Seite liegt. Es öffnet sich kein neuer Tab und keine neue Seite. Ein zweite
    bitte statt der `<script>`-Zeile Folgendes verwenden:
 
    ```js
-   (function(){var s=document.createElement('script');s.src='https://<CHAT-ADRESSE>/widget.js';
-   s.defer=true;s.dataset.api='https://<CHAT-ADRESSE>/api/chat';document.body.appendChild(s);})();
+   (function(){var s=document.createElement('script');s.src='https://tegel.bbs-lingen-tg.workers.dev/widget.js';
+   s.defer=true;s.dataset.api='https://tegel.bbs-lingen-tg.workers.dev/api/chat';document.body.appendChild(s);})();
    ```
 
 3. Speichern.

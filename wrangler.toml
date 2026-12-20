@@ -1,5 +1,5 @@
 # Cloudflare Worker – kostenloser Tarif reicht vollständig aus.
-name = "chat-bbs-lingen-tg"
+name = "tegel"
 main = "worker.js"
 compatibility_date = "2026-10-01"
 

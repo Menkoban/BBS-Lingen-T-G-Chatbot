@@ -15,3 +15,4 @@
 | ~~18.12.2026~~ | ~~OpenRouter über Andres bestehendes Konto~~ (ersetzt am 20.12.) (eigener Schlüssel „Tegel BBS Lingen“, Credit limit 0) | frühere Einzahlung ≥ 10 $ → 1.000 Gratis-Anfragen/Tag; nur `:free`-Modelle, Guthaben bleibt unberührt; Limit gilt pro Konto (ggf. geteilt mit Seminar-Bot) |
 | 20.12.2026 | **Neue Konten auf Andres Namen** (Cloudflare, Groq, OpenRouter) statt bestehender Konten | sauber getrennt vom Seminar-Bot; neues OpenRouter-Konto hat 50 Gratis-Anfragen/Tag (1.000 nach einmalig 10 $) |
 | 20.12.2026 | **Vorzeigbare Online-Version zuerst über GitHub Pages** (Repo ist öffentlich) mit `vorschau.html` (Schulseite eingebettet + Tegel) | ohne Konten sofort online; volle KI-Qualität nach Cloudflare-Einrichtung |
+| 20.12.2026 | Server-Adresse **https://tegel.bbs-lingen-tg.workers.dev** (Cloudflare-Subdomain `bbs-lingen-tg`, Worker-Name `tegel`) | Adresse steht im Einbau-Code → danach nicht mehr ändern |
