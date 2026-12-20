@@ -255,6 +255,49 @@ export function humanize(text) {
     .replace(/\s*\(?Stand:? \d{1,2}\. \w+ \d{4}\)?(?=[ .]*(\[\d+\])?\s*\.?\s*$)/gm, '');
 }
 
+/**
+ * Belegprüfung: Welche überprüfbaren Angaben der Antwort stehen NICHT in den Quellen?
+ * Geprüft werden E-Mail-Adressen, Links, Telefonnummern, Zahlen ab drei Ziffern (Uhrzeiten, Jahre, Beträge),
+ * Namen nach „Herr/Frau“ und fett gesetzte Eigenbezeichnungen mit Bindestrich/Ziffern (z. B. ein WLAN-Name).
+ * Auslöser: Auf „Wie komme ich ins WLAN?“ erfanden zwei Modelle einen Netzwerknamen und eine Support-Adresse.
+ * @returns {string[]} die unbelegten Angaben (leer = alles belegt)
+ */
+export function ungrounded(answerText, contextText) {
+  const text = String(answerText).replace(/\[\d+\]/g, ' ').replace(/[\u2010-\u2015]/g, '-');
+  const ctx = String(contextText).toLowerCase().replace(/[\u00ad*_`\\]/g, '');
+  const digitsOf = (x) => x.replace(/\D/g, '').replace(/^0+/, '');
+  // Zahlen der Quellen: einzeln und mit zusammengezogenen Zifferngruppen („2 500“, „71 00 2-0“)
+  const ctxDigits = ` ${(ctx.match(/\d[\d.,:]*/g) || []).map(digitsOf).join(' ')} ${ctx.replace(/(\d)[\s./()–-]+(?=\d)/g, '$1').replace(/\D+/g, ' ')} `;
+  const squeezed = ctx.replace(/\D/g, '');
+  const bad = new Set();
+  for (const m of text.matchAll(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g)) if (!ctx.includes(m[0].toLowerCase())) bad.add(m[0]);
+  for (const m of text.matchAll(/\b(?:https?:\/\/|www\.)[^\s)\]>"']+/g)) {
+    const url = m[0].toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/[.,;:!?/]+$/, '');
+    if (!ctx.includes(url) && !ctx.includes(url.split('/')[0])) bad.add(m[0]);
+  }
+  const noMail = text.replace(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g, ' ').replace(/\b(?:https?:\/\/|www\.)\S+/g, ' ');
+  for (const m of noMail.matchAll(/(?:\+49|\b0)[\d\s/().–-]{6,}\d/g)) {
+    const d = m[0].replace(/^\+49/, '0').replace(/\D/g, '');
+    if (d.length >= 7 && !squeezed.includes(d) && !squeezed.includes(d.replace(/^0/, ''))) bad.add(m[0].trim());
+  }
+  for (const m of noMail.replace(/(?:\+49|\b0)[\d\s/().–-]{6,}\d/g, ' ').matchAll(/\d[\d.:,]*\d/g)) {
+    const d = digitsOf(m[0]);
+    if (d.length < 3) continue;
+    // „3,5“/„2.500“/„07:55“/„2027“: Ziffernfolge muss so in den Quellen vorkommen (auch als Teil einer längeren, z. B. Datum)
+    if (!ctxDigits.includes(` ${d} `) && !ctxDigits.includes(d) && !squeezed.includes(d)) bad.add(m[0]);
+  }
+  for (const m of text.matchAll(/\b(?:Herrn?|Frau|Hr\.|Fr\.)\s+(?:(?:Dr|Prof)\.\s+)?([A-ZÄÖÜ][a-zäöüß]+(?:-[A-ZÄÖÜ][a-zäöüß]+)?)/g)) {
+    if (!ctx.includes(m[1].toLowerCase())) bad.add(m[0]);
+  }
+  for (const m of text.matchAll(/\*\*([^*\n]{3,60})\*\*/g)) {
+    for (const w of m[1].split(/\s+/)) {
+      // Eigenbezeichnungen: mindestens zwei Bindestriche oder Ziffern („BBS-Lingen-TG-WLAN“, „eduroam2“)
+      if (/^(?=(?:.*-){2,}|.*\d)(?=.*[A-ZÄÖÜ])[\wÄÖÜäöüß-]{6,}$/.test(w) && !ctx.includes(w.toLowerCase()) && !ctx.includes(w.toLowerCase().replace(/-/g, ' '))) bad.add(w);
+    }
+  }
+  return [...bad];
+}
+
 /** Quellen je Dokument; `links[n]` führt direkt zur Fundstelle des Abschnitts n, `href` zur ersten davon */
 function uniqueSources(hits, hint = '') {
   const seen = new Map();
@@ -400,11 +443,27 @@ export async function answer({ question, history = [], index, env = {}, contactE
 
   try {
     const res = await complete(messages, env, { onDelta, onReset, foreign: !looksGerman(q) });
+    // Belegprüfung: Stehen E-Mail-Adressen, Nummern, Links, Zahlen und Namen der Antwort wirklich in den Quellen?
+    // Wenn nicht: einmal mit klarer Ansage neu schreiben lassen; hilft das nicht, kommt eine ehrliche Auskunft statt der erfundenen.
+    const proof = `${hits.map((h) => `${h.doc.title}\n${h.doc.url}\n${h.chunk.h || ''}\n${h.chunk.t}`).join('\n')}\n${q}\n${hist.map((m) => m.content).join('\n')}\n${contactEmail} 0591 710020 Beckstraße 23 49809 ${today()} ${new Date().getFullYear()} ${new Date().getFullYear() + 1}`;
+    let invented = ungrounded(res.text, proof);
+    if (invented.length) {
+      let fixed = null;
+      try {
+        const again = await complete([...messages, { role: 'assistant', content: res.text },
+          { role: 'user', content: `Deine Antwort enthält Angaben, die NICHT in den QUELLEN stehen: ${invented.join('; ')}. Schreib die Antwort neu und verwende ausschließlich Angaben, die wörtlich in den QUELLEN stehen. Steht die gefragte Information dort nicht, sag in einem Satz, dass dazu auf unserer Website nichts Genaues steht, und nenne das Sekretariat (Tel. 0591 710020). Erfinde nichts.` }],
+        env, { foreign: !looksGerman(q) });
+        if (!ungrounded(again.text, proof).length) fixed = again.text;
+      } catch { /* Reserve unten */ }
+      res.text = fixed || `Dazu steht auf unserer Website leider nichts Genaues, und raten möchte ich nicht. Am besten fragst du direkt im Sekretariat nach (Tel. 0591 710020) oder schreibst an ${contactEmail}.`;
+      res.corrected = invented;
+      onReset?.(); onDelta?.(res.text);
+    }
     // Zitate fortlaufend nummerieren; nur zitierte Quellen anzeigen (ohne Zitate: die drei besten)
     const r = renumber(humanize(res.text), hits);
     const shown = r.sources.length ? r.sources
       : uniqueSources(hits.slice(0, 3), q).map((s) => ({ ...s, n: undefined }));
-    return { answer: r.text, sources: shown, mode: 'llm', provider: res.provider, model: res.model, attempts: res.attempts };
+    return { answer: r.text, sources: shown, mode: 'llm', provider: res.provider, model: res.model, attempts: res.attempts, corrected: res.corrected };
   } catch (err) {
     if (!hits.length) return { answer: noHit, sources: [], mode: 'none', attempts: err.attempts };
     // Fallback: Suchmodus ohne KI – bevorzugt Fundstellen, die die Frage gut abdecken. Decken alle sie nur

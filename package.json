@@ -10,7 +10,7 @@
     "index": "node scripts/import-dokumente.mjs && node scripts/uebersichten.mjs && node scripts/build-index.mjs && node scripts/build-vectors.mjs",
     "build": "npm run crawl && npm run index",
     "dev": "node server.mjs",
-    "test": "node scripts/test-retrieval.mjs && node scripts/test-llm-aufruf.mjs && node scripts/test-muster.mjs && node scripts/test-plauderei.mjs && AUDIT_MIN=78 node scripts/test-audit.mjs",
+    "test": "node scripts/test-retrieval.mjs && node scripts/test-llm-aufruf.mjs && node scripts/test-muster.mjs && node scripts/test-plauderei.mjs && node scripts/test-belegpruefung.mjs && AUDIT_MIN=78 node scripts/test-audit.mjs",
     "test:audit": "node scripts/test-audit.mjs",
     "eval": "node scripts/eval-chatbot.mjs",
     "check": "node scripts/check-belege.mjs",
