@@ -87,13 +87,12 @@ Tegel läuft **kostenlos**. Jede Frage geht der Reihe nach an diese Dienste, bis
 
 | Reihenfolge | Dienst / Modell | Gratis pro Tag (gemessen 20.12.2026) |
 |---|---|---|
-| 1 | **Groq** – Qwen 3.8 (Hauptmodell, ~1 Sek.) | 100 Anfragen |
+| 1 | **Groq** – Qwen 3.8 und gpt-oss-120b (Hauptmodelle, ~1 Sek.) | zusammen ca. 80 Antworten (Grenze: 200.000 Tokens je Modell und Tag) |
 | 2 | **Cloudflare Workers AI** – Llama 3.3 | ca. 70–100 Anfragen |
 | 3 | **OpenRouter** – wechselnde Gratis-Modelle (Reserve) | 50 Anfragen (ohne Einzahlung) |
-| 4 | **Groq** – gpt-oss-20b (Reserve) | 100 Anfragen |
-| 5 | **Suchmodus** – zeigt die passenden Fundstellen ohne KI | unbegrenzt |
+| 4 | **Suchmodus** – zeigt die passenden Fundstellen ohne KI | unbegrenzt |
 
-**Zusammen ca. 300–400 KI-Antworten pro Tag.** Gleiche Fragen innerhalb von 24 Stunden kommen aus dem Speicher und
+**Zusammen ca. 200 KI-Antworten pro Tag** (gemessen am 20.12.2026). Gleiche Fragen innerhalb von 24 Stunden kommen aus dem Speicher und
 zählen nicht. Ist alles aufgebraucht, zeigt Tegel die Fundstellen – der Chat fällt nie aus.
 Aktueller Stand live: https://tegel.bbs-lingen-tg.workers.dev/api/kontingent
 

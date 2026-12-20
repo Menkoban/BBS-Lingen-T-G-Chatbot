@@ -35,16 +35,22 @@ Jede Frage geht nacheinander an die folgenden Stellen, bis eine antwortet:
 
 | Reihenfolge | Anbieter | Gratis pro Tag (ca.) | Tempo | Bemerkung |
 |---|---|---|---|---|
-| 1 | **Groq** – Qwen 3.8 / gpt-oss-120b | **100 Anfragen je Modell** (gemessen), 8.000 Tokens/Minute → bei Andrang max. ~1–2 Fragen/Minute je Modell | ~1 s | beste Antworten |
-| 2 | **Cloudflare Workers AI** – Llama 3.3 | ca. **70–100 Antworten** (10.000 „Neurons“/Tag) | ~4 s | läuft im selben Konto wie der Server |
+| 1 | **Groq** – Qwen 3.8 / gpt-oss-120b | **ca. 40 Antworten je Modell**: Die Grenze sind 200.000 Tokens pro Tag und Modell (gemessen 20.12.2026), eine Antwort braucht ca. 4.900. Dazu 8.000 Tokens/Minute → bei Andrang ca. 1 Frage/Minute je Modell | ~1 s | beste Antworten |
+| 2 | **Cloudflare Workers AI** – Llama 3.3 | ca. **70–100 Antworten** (10.000 „Neurons“/Tag) | ~4 s | läuft im selben Konto wie der Server; lässt bei langen Listen gelegentlich einen Eintrag weg |
 | 3 | **OpenRouter** – Gratis-Modelle | **50 Anfragen** (ohne Einzahlung) | 5–20 s | oft überlastet, nur Reserve |
-| 4 | Groq – gpt-oss-20b | weitere **100 Anfragen** (gemessen) | <1 s | einfachere Antworten |
-| 5 | **Suchmodus** | **unbegrenzt** | sofort | zeigt die passenden Fundstellen ohne KI |
+| 4 | **Suchmodus** | **unbegrenzt** | sofort | zeigt die passenden Fundstellen ohne KI |
+
+Das kleine Modell gpt-oss-20b ist seit dem 20.12.2026 **nicht mehr** in der Kette: Es hat im Test Angaben erfunden.
+
+**Bedeutungs-Suche und Workers AI teilen sich ein Kontingent.** Die Bedeutungs-Suche (sie versteht „krank abmelden“ ↔ „Krankmeldung“)
+braucht fast nichts (ca. 0,02 Neurons je Frage), läuft aber über dasselbe Cloudflare-Tageskontingent wie das Reserve-Modell Llama.
+Ist es aufgebraucht, sucht Tegel bis zum nächsten Tag nur noch nach Wörtern (im Prüflauf 60 % statt 87 % Treffer).
+Wer das vermeiden will: Workers Paid (5 $/Monat) oder Option B unten, dann wird Llama kaum noch gebraucht.
 
 Dazu kommt der **Antwortspeicher**: Wird dieselbe Frage innerhalb von 24 Stunden noch einmal gestellt, kommt die Antwort
 aus dem Speicher – das kostet **kein** Kontingent. Bei einer Schule sind viele Fragen gleich („Wann ist das Büro offen?“).
 
-**Zusammen: ca. 300–400 KI-Antworten pro Tag** (Groq 3 × 100, Workers AI ~70–100, OpenRouter 50), **danach Suchmodus.** Groq zählt gleitend über 24 Stunden, Cloudflare und OpenRouter setzen täglich zurück.
+**Zusammen: ca. 200 KI-Antworten pro Tag** (Groq 2 × ca. 40, Workers AI ~70–100, OpenRouter 50), **danach Suchmodus.** Groq zählt gleitend über 24 Stunden, Cloudflare und OpenRouter setzen täglich zurück.
 
 ## Wie viel wird gebraucht?
 

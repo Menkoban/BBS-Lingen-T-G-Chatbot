@@ -23,7 +23,7 @@
 2. Später (🤖): Bildungsgang-Finder als Klick-Dialog, Vorschläge je Seite, Wissens-Manager `/admin`.
 
 ## Kapazität (Stand 20.12.2026, Details: `docs/KONTINGENT.md`)
-- **Gemessen:** Groq 100 Anfragen/Tag je Modell (3 Modelle), 8.000 Tokens/Min.; OpenRouter Gratis-Konto (0 $ eingezahlt) → 50/Tag; Workers AI ~70–100. **Zusammen ca. 300–400 KI-Antworten/Tag** + Antwortspeicher; danach Suchmodus. **Live:** https://tegel.bbs-lingen-tg.workers.dev/api/kontingent
+- **Gemessen:** Groq 200.000 Tokens/Tag je Modell ≈ 40 Antworten je Modell (2 Modelle; gpt-oss-20b seit 20.12. entfernt), 8.000 Tokens/Min.; OpenRouter Gratis-Konto (0 $ eingezahlt) → 50/Tag; Workers AI ~70–100. **Zusammen ca. 200 KI-Antworten/Tag** (Bedeutungs-Suche teilt sich das Workers-AI-Kontingent: ist es leer, nur noch Wort-Suche) + Antwortspeicher; danach Suchmodus. **Live:** https://tegel.bbs-lingen-tg.workers.dev/api/kontingent
   Erweiterung: einmalig 10 $ OpenRouter (→ 1.000/Tag) oder OVHcloud-Schlüssel (EU, ca. 5–8 €/Monat).
 - **Erwarteter Bedarf** (1.600–1.800 Schüler:innen + Interessierte): normal ca. **20–150 Fragen/Tag**,
   Startwoche / Anmeldephase (Jan–Feb) ca. **300–500/Tag**. Echte Besucherzahlen: Google Analytics der Schule (Zugang nur Schule).
