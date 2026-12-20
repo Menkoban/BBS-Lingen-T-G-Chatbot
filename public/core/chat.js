@@ -56,6 +56,7 @@ const FOLLOWUP_RE = /^(und|aber|oder|auch|ok(ay)?|ja|nein|genau|danke,? (und|abe
 const ALL_JOBS_RE = /(welche|was für|alle)\s+(\w+\s+)?(ausbildungs)?berufe|ausbildungsberufe (gibt|habt|bietet)|welche ausbildungen|was kann (man|ich) (bei euch|hier|an der bbs)[^?]*(lernen|machen)/i;
 const EVENT_RE = /infoveranstaltung|infotag|infoabend|informationsabend|informationsveranstaltung|schnuppertag|tag der offenen|veranstaltung|was steht an|\btermine?\b|wann (ist|sind|findet|finden|gibt)[^?]*(nächste|wieder)|(jetzt|aktuell|immer|gerade) noch anmelden|noch anmelden|anmelde(schluss|frist)|bis wann[^?]*(anmeld|bewerb)|wann[^?]*(anmelden|bewerben)/i;
 const WORRY_RE = /stress|sorgen|kummer|mobbing|gemobbt|ärger (zu ?hause|daheim|mit)|probleme? (zu ?hause|daheim|mit|in der|bei)|mit wem[^?]*(reden|sprechen)|jemand\w* zum reden|geht(’|'| e)?s mir nicht gut|geht mir (nicht gut|schlecht)|weiß nicht (mehr )?weiter|sozialarbeit|beratungslehr|vertrauenslehr/i;
+const HISTORY_RE = /seit wann (gibt|besteht|existiert)[^?]*(schule|bbs|euch)|wie alt ist die (schule|bbs)|wann wurde die (schule|bbs)[^?]*(gegründet|gebaut|eröffnet)|gründung|schulgeschichte|geschichte (der|eurer|unserer|von der) (schule|bbs)/i;
 const FIELD_RE = /elektr|metall|holz|bau|chemi|farb|maler|lack|fahrzeug|kfz|auto|it-|\bit\b|informat|friseur|körper|kosmet|mechatron|tischler|maurer|zimmer/i;
 
 /** Benachbarte Abschnitte desselben Dokuments zu einem zusammenhängenden Text verbinden (gegen zerrissene Angaben). */
@@ -117,6 +118,11 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000 } = {}) {
   if (WORRY_RE.test(qq) && index.docChunks) {
     const help = index.docChunks('02_anmeldung_beratung/beratung-sozialarbeit.md');
     if (help.length) hits = [...help, ...hits.filter((h) => !/beratung-sozialarbeit\.md$/.test(h.doc.path)).slice(0, 3)];
+  }
+  // Fragen zur Schulgeschichte („seit wann gibt es die Schule?“) → die Chronik ganz mitgeben
+  if (HISTORY_RE.test(qq) && index.docChunks) {
+    const chron = index.docChunks('00_stammdaten/geschichte.md');
+    if (chron.length) hits = [...chron, ...hits.filter((h) => !/00_stammdaten\/geschichte\.md$/.test(h.doc.path)).slice(0, 3)];
   }
   // Ein Dokument beherrscht die Treffer (z. B. „Geschichte der Schule“) → das kurze Dokument ganz und in Lesereihenfolge mitgeben,
   // sonst fehlt der Anfang (Praxistest: Schulgeschichte begann bei 1949 statt 1832)
