@@ -2,9 +2,16 @@
 # Einmalig aktivieren: Settings → Pages → Source: "GitHub Actions".
 name: Demo auf GitHub Pages
 
-# Nur manuell: GitHub Pages ist für private Repositories im Free-Tarif nicht verfügbar (Läufe schlugen fehl).
-# Wird das Repository öffentlich, hier wieder automatische Auslöser ergänzen (push auf main, workflow_run).
+# Das Repository ist öffentlich → GitHub Pages ist kostenlos. Demo-Adresse: https://menkoban.github.io/BBS-Lingen-T-G-Chatbot/
+# Ohne Server: Suche läuft im Browser, Antworten kommen direkt von OVHcloud (EU, ohne Schlüssel, Limit pro Besucher-IP).
 on:
+  push:
+    branches: [main, claude/blissful-goldberg-kvphc1]
+    paths: ['public/**', '.github/workflows/pages.yml']
+  workflow_run:
+    workflows: ['Wissensbasis aktualisieren']
+    types: [completed]
+    branches: [main, claude/blissful-goldberg-kvphc1]
   workflow_dispatch:
 
 permissions:
@@ -24,8 +31,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

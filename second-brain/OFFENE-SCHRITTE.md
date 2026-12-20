@@ -5,13 +5,18 @@
 ## ✅ Schritt 1 – Entscheidungen (erledigt 18.12.2026)
 - [x] Betrieb **gratis** · [x] Server **Cloudflare** · [ ] Konten-Inhaber: vorerst eigene Funktions-E-Mail, später an Schule übergeben
 
-## ⏳ Schritt 2 – Konten anlegen (👤 mit 🤖) ← **als Nächstes**
+## ⏳ Schritt 1b – Demo online über GitHub Pages ← **als Nächstes**
+- [x] 🤖 Workflows auf den Standard-Branch umgestellt, `vorschau.html` (Schulseite + Tegel) gebaut
+- [ ] 👤 einmalig: GitHub → Settings → Pages → Source: **GitHub Actions**, dann Actions → „Demo auf GitHub Pages“ → Run workflow
+- [ ] 🤖 prüfen: https://menkoban.github.io/BBS-Lingen-T-G-Chatbot/vorschau.html
+
+## Schritt 2 – Konten anlegen (👤 mit 🤖) – **neue Konten auf Andres Namen**
 - [ ] Funktions-E-Mail anlegen
 - [ ] Cloudflare-Konto → API-Token + Account-ID als GitHub-Secrets
 - [ ] Groq-Konto → Schlüssel als Secret
-- [ ] OpenRouter: **bestehendes Konto von Andre** – Guthaben/Einzahlung prüfen, Schlüssel „Tegel BBS Lingen“ mit Credit limit 0, Training aus, Secret `OPENROUTER_API_KEY`
+- [ ] OpenRouter: **neues Konto** – Schlüssel „Tegel BBS Lingen“ mit Credit limit 0, Training aus, Secret `OPENROUTER_API_KEY` (50/Tag; optional 10 $ → 1.000/Tag)
 - [ ] optional SambaNova → Schlüssel als Secret
-- [x] ~~einmalig 10 $ OpenRouter~~ – entfällt, Andre hat bereits eingezahlt (1.000/Tag)
+- [ ] optional einmalig 10 $ OpenRouter (nur bei Engpässen)
 
 ## Schritt 3 – Antwortqualität (🤖, 👤 prüft)
 - [ ] FOS-Gestaltung-Frage: Aufnahmevoraussetzungen sicher finden

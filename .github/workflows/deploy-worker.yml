@@ -11,12 +11,12 @@ name: Server aktualisieren
 
 on:
   push:
-    branches: [main]
+    branches: [main, claude/blissful-goldberg-kvphc1]
     paths: ['public/**', 'worker.js', 'wrangler.toml', '.github/workflows/deploy-worker.yml']
   workflow_run:
     workflows: ['Wissensbasis aktualisieren']
     types: [completed]
-    branches: [main]
+    branches: [main, claude/blissful-goldberg-kvphc1]
   workflow_dispatch:
 
 permissions:
@@ -73,8 +73,6 @@ jobs:
           echo "✓ Zugangsdaten sehen gültig aus"
       - uses: actions/checkout@v4
         if: steps.check.outputs.skip != 'true'
-        with:
-          ref: main
       - uses: actions/setup-node@v4
         if: steps.check.outputs.skip != 'true'
         with:
