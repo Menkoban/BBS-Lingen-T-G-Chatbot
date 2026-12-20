@@ -57,6 +57,44 @@ function corsHeaders(req, env) {
     'Access-Control-Allow-Headers': 'Content-Type', Vary: 'Origin' };
 }
 
+
+/**
+ * Kontingent-Anzeige (/api/kontingent): fragt die echten Tagesgrenzen und Restmengen bei Groq und OpenRouter ab.
+ * Keine Schlüssel in der Antwort. Ergebnis 10 Minuten zwischengespeichert, damit niemand per Dauerabfrage
+ * Kontingent verbraucht (Groq-Abfrage kostet 1 Mini-Anfrage).
+ */
+let quotaCache = { t: 0, data: null };
+async function quota(env) {
+  if (quotaCache.data && Date.now() - quotaCache.t < 600e3) return { ...quotaCache.data, ausSpeicher: true };
+  const out = { stand: new Date().toISOString() };
+  const num = (v) => (v == null || v === '' ? null : Number.isFinite(Number(v)) ? Number(v) : v);
+  if (env.GROQ_API_KEY) {
+    out.groq = {};
+    for (const model of ['qwen/qwen3.8-27b', 'openai/gpt-oss-20b']) {
+      try {
+        const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+          method: 'POST', headers: { Authorization: `Bearer ${env.GROQ_API_KEY}`, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ model, messages: [{ role: 'user', content: 'OK' }], max_tokens: 1 }),
+        });
+        const g = (n) => num(r.headers.get(n));
+        out.groq[model] = { status: r.status, anfragenProTag: g('x-ratelimit-limit-requests'), anfragenUebrig: g('x-ratelimit-remaining-requests'),
+          tokensProMinute: g('x-ratelimit-limit-tokens'), tokensUebrig: g('x-ratelimit-remaining-tokens'), zuruecksetzenIn: r.headers.get('x-ratelimit-reset-requests') };
+      } catch (e) { out.groq[model] = { fehler: String(e.message).slice(0, 80) }; }
+    }
+  } else out.groq = 'kein Schlüssel';
+  if (env.OPENROUTER_API_KEY) {
+    try {
+      const r = await fetch('https://openrouter.ai/api/v1/key', { headers: { Authorization: `Bearer ${env.OPENROUTER_API_KEY}` } });
+      const d = (await r.json()).data || {};
+      out.openrouter = { status: r.status, gratisKonto: d.is_free_tier, guthabenLimit: d.limit, verbrauchtUSD: d.usage,
+        hinweis: d.is_free_tier ? 'ohne Einzahlung: 50 Gratis-Anfragen/Tag, 20/Minute' : 'mit Einzahlung >= 10 $: 1.000 Gratis-Anfragen/Tag' };
+    } catch (e) { out.openrouter = { fehler: String(e.message).slice(0, 80) }; }
+  } else out.openrouter = 'kein Schlüssel';
+  out.workersAi = '10.000 Neurons/Tag gratis – Verbrauch: dash.cloudflare.com → AI → Workers AI';
+  quotaCache = { t: Date.now(), data: out };
+  return out;
+}
+
 const json = (body, status, headers) => new Response(JSON.stringify(body), {
   status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...headers } });
 
@@ -75,6 +113,8 @@ export default {
       }
       return json({ ok: true, chunks: index.size }, 200, h);
     }
+
+    if (url.pathname === '/api/kontingent') return json(await quota(env), 200, { ...h, 'Cache-Control': 'no-store' });
 
     if (url.pathname === '/api/chat' && req.method === 'POST') {
       const ip = req.headers.get('CF-Connecting-IP') || 'x';
