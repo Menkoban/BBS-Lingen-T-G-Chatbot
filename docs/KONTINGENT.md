@@ -35,14 +35,14 @@ Jede Frage geht nacheinander an die folgenden Stellen, bis eine antwortet:
 Dazu kommt der **Antwortspeicher**: Wird dieselbe Frage innerhalb von 24 Stunden noch einmal gestellt, kommt die Antwort
 aus dem Speicher – das kostet **kein** Kontingent. Bei einer Schule sind viele Fragen gleich („Wann ist das Büro offen?“).
 
-**Zusammen: ca. 300–400 KI-Antworten pro Tag** (Groq 3 × 100, Workers AI ~70–100, OpenRouter 50), **danach Suchmodus.** Die Tageskontingente werden nachts (UTC) zurückgesetzt.
+**Zusammen: ca. 300–400 KI-Antworten pro Tag** (Groq 3 × 100, Workers AI ~70–100, OpenRouter 50), **danach Suchmodus.** Groq zählt gleitend über 24 Stunden, Cloudflare und OpenRouter setzen täglich zurück.
 
 ## Wie viel wird gebraucht?
 
 - Normalbetrieb (1.600–1.800 Schüler:innen + Interessierte): geschätzt **20–150 Fragen/Tag** → reicht gratis.
 - Startwoche, Infotag, Anmeldephase (Jan./Feb.): geschätzt **300–500 Fragen/Tag** → an Spitzentagen kommt ein Teil
   aus dem Suchmodus. Dann lohnt eine der Erweiterungen unten.
-- Der große Antworttest (45 Fragen) verbraucht etwa ein Drittel eines Tageskontingents – kein Problem.
+- Der große Antworttest (45 Fragen) verbraucht ca. 40 Anfragen beim Groq-Hauptmodell (gemessen) – kein Problem.
 
 ## Wo sehe ich den Verbrauch?
 
