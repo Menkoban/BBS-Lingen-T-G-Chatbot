@@ -1,0 +1,1208 @@
+[
+ {
+  "frage": "wo find ich die lernplattform für elektroniker azubis",
+  "pfad": "07_service/bfe-e-learning.md",
+  "beleg": "Lernplattform des Landesinnungsverbandes ILIAS",
+  "abweichend": false
+ },
+ {
+  "frage": "woher krieg ich login für ilias",
+  "pfad": "07_service/bfe-e-learning.md",
+  "beleg": "von den Ausbildungsbetrieben zu Verfügung gestellt",
+  "abweichend": true
+ },
+ {
+  "frage": "wen frag ich bei fragen zum online lernen als eeg azubi",
+  "pfad": "07_service/bfe-e-learning.md",
+  "beleg": "Weitere Auskünfte erteilt Herr Albermann",
+  "abweichend": true
+ },
+ {
+  "frage": "ab wann darf man ohne fahrkarte nicht mehr bus fahren",
+  "pfad": "07_service/digitales-emsland-jugendticket-2.md",
+  "beleg": "Ab Montag, den 15.09.2025",
+  "abweichend": true
+ },
+ {
+  "frage": "was passiert wenn ich ohne ticket im bus erwischt werde",
+  "pfad": "07_service/digitales-emsland-jugendticket-2.md",
+  "beleg": "ein erhöhtes Beförderungsentgeld erhoben werden kann",
+  "abweichend": true
+ },
+ {
+  "frage": "gibts das schülerticket noch als karte aus papier",
+  "pfad": "07_service/digitales-emsland-jugendticket-2.md",
+  "beleg": "ausschließlich als digitales Ticket ausgegeben",
+  "abweichend": true
+ },
+ {
+  "frage": "busticket beantragen wo",
+  "pfad": "07_service/digitales-emsland-jugendticket.md",
+  "beleg": "können ihr Ticket online auf",
+  "abweichend": true
+ },
+ {
+  "frage": "wie zeig ich meine fahrkarte beim busfahrer",
+  "pfad": "07_service/digitales-emsland-jugendticket.md",
+  "beleg": "über das Handy im Bus vorgezeigt werden",
+  "abweichend": true
+ },
+ {
+  "frage": "bekomm ich das jugendticket automatisch oder muss ich was machen",
+  "pfad": "07_service/digitales-emsland-jugendticket.md",
+  "beleg": "automatisch per Mail übersandt",
+  "abweichend": false
+ },
+ {
+  "frage": "gibts ne anleitung für iserv videokonferenz",
+  "pfad": "07_service/e-learning.md",
+  "beleg": "Gut gekleidet in die **IServ-Videokonferenz**",
+  "abweichend": false
+ },
+ {
+  "frage": "wie geb ich hausaufgaben online ab ohne mail",
+  "pfad": "07_service/e-learning.md",
+  "beleg": "ausgeben und einsammeln OHNE E-Mail-Chaos",
+  "abweichend": true
+ },
+ {
+  "frage": "chatten mit lehrern statt mails schreiben geht das",
+  "pfad": "07_service/e-learning.md",
+  "beleg": "**IServ-Messenger** schafft Abhilfe",
+  "abweichend": true
+ },
+ {
+  "frage": "online lernprogramm kfz mechatroniker link",
+  "pfad": "07_service/electude.md",
+  "beleg": "E-Learning-Plattform für Fahrzeugtechnik",
+  "abweichend": true
+ },
+ {
+  "frage": "electude passwort vergessen an wen wenden",
+  "pfad": "07_service/electude.md",
+  "beleg": "Administrator Herrn Surmann",
+  "abweichend": false
+ },
+ {
+  "frage": "ab welchem lehrjahr kann ich mich bei electude als schüler einloggen",
+  "pfad": "07_service/electude.md",
+  "beleg": "2. bis 4. Ausbildungsjahr",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lade ich handgeschriebene aufgaben bei iserv hoch",
+  "pfad": "07_service/iserv-nuetzliche-tools.md",
+  "beleg": "Handschriftlich verfasste Aufgaben schnell mit Handy",
+  "abweichend": true
+ },
+ {
+  "frage": "iserv erste schritte video für schüler",
+  "pfad": "07_service/iserv-nuetzliche-tools.md",
+  "beleg": "Erste Schritte für Schüler, Anmeldung und Co",
+  "abweichend": false
+ },
+ {
+  "frage": "zusammen an einem word dokument arbeiten in iserv",
+  "pfad": "07_service/iserv-nuetzliche-tools.md",
+  "beleg": "Erstellung von Office-Dokumenten und gemeinsames Bearbeiten",
+  "abweichend": true
+ },
+ {
+  "frage": "iserv passwort vergessen was tun",
+  "pfad": "07_service/iserv-passwort-resetten.md",
+  "beleg": "bittet der Schüler den Klassenlehrer darum",
+  "abweichend": true
+ },
+ {
+  "frage": "ich komm nicht mehr in iserv rein wer kann mir helfen",
+  "pfad": "07_service/iserv-passwort-resetten.md",
+  "beleg": "Auf “Passwort zurücksetzen” klicken",
+  "abweichend": true
+ },
+ {
+  "frage": "was für einen code bekomm ich wenn das iserv kennwort neu gemacht wird",
+  "pfad": "07_service/iserv-passwort-resetten.md",
+  "beleg": "die 6stellige Nummer nennen",
+  "abweichend": true
+ },
+ {
+  "frage": "wo kann ich mich über etwas beschweren",
+  "pfad": "07_service/service.md",
+  "beleg": "Anregung / Beschwerde",
+  "abweichend": true
+ },
+ {
+  "frage": "gibt es eine infobroschüre über die schule als pdf",
+  "pfad": "07_service/service.md",
+  "beleg": "BBS Broschüre",
+  "abweichend": true
+ },
+ {
+  "frage": "wo gibts infos zu beratung und sozialarbeit",
+  "pfad": "07_service/service.md",
+  "beleg": "Beratung / Sozialarbeit",
+  "abweichend": false
+ },
+ {
+  "frage": "termin elternsprechtag buchen",
+  "pfad": "07_service/sprechtag.md",
+  "beleg": "zum Buchungssystem zu gelangen",
+  "abweichend": true
+ },
+ {
+  "frage": "wie reserviere ich ein gespräch mit dem lehrer am sprechtag",
+  "pfad": "07_service/sprechtag.md",
+  "beleg": "Terminbuchung Sprechtag",
+  "abweichend": true
+ },
+ {
+  "frage": "sprechtag anmelden link",
+  "pfad": "07_service/sprechtag.md",
+  "beleg": "Bitte klicken Sie hier, um zum Buchungssystem",
+  "abweichend": false
+ },
+ {
+  "frage": "wo seh ich meinen stundenplan",
+  "pfad": "07_service/stundenplan.md",
+  "beleg": "Den Stundenplan finden Sie im [IServ]",
+  "abweichend": false
+ },
+ {
+  "frage": "wann hab ich morgen unterricht wo steht das",
+  "pfad": "07_service/stundenplan.md",
+  "beleg": "klicken Sie dort auf “Infobildschirm”",
+  "abweichend": true
+ },
+ {
+  "frage": "vertretungsplan online anschauen",
+  "pfad": "07_service/stundenplan.md",
+  "beleg": "mit Ihren Anmeldedaten an",
+  "abweichend": true
+ },
+ {
+  "frage": "welche bücher brauch ich als chemikant azubi",
+  "pfad": "07_service/buecherlisten/20230308-buecherliste.md",
+  "beleg": "Liste der Fachbücher: Chemikant /-in",
+  "abweichend": false
+ },
+ {
+  "frage": "welcher taschenrechner für chemikanten",
+  "pfad": "07_service/buecherlisten/20230308-buecherliste.md",
+  "beleg": "Netzunabhängiger, nicht programmierbarer Taschenrechner",
+  "abweichend": false
+ },
+ {
+  "frage": "was kosten die bücher für maler berufsfachschule wenn ich sie kaufe",
+  "pfad": "07_service/buecherlisten/bff-1-buecherliste-24-25.md",
+  "beleg": "Lernfeldbuch für Maler/-innen u. Lackierer/-innen",
+  "abweichend": true
+ },
+ {
+  "frage": "bücher bfs farbtechnik leihen oder kaufen",
+  "pfad": "07_service/buecherlisten/bff-1-buecherliste-24-25.md",
+  "beleg": "selbst kaufen oder ausleihen wollen",
+  "abweichend": false
+ },
+ {
+  "frage": "welche bücher brauch ich bfs bau",
+  "pfad": "07_service/buecherlisten/buecherliste-bfb-25-26.md",
+  "beleg": "Lernfelder Bautechnik Grundwissen",
+  "abweichend": true
+ },
+ {
+  "frage": "welchen taschenrechner soll ich für die bfs bautechnik kaufen",
+  "pfad": "07_service/buecherlisten/buecherliste-bfb-25-26.md",
+  "beleg": "Vorzugsweise CASIO fx-991 DE X",
+  "abweichend": false
+ },
+ {
+  "frage": "was kostet das fachkundebuch für bfs elektro",
+  "pfad": "07_service/buecherlisten/buecherliste-bfs-elektrotechnik-2026.md",
+  "beleg": "Fachkunde Elektrotechnik",
+  "abweichend": false
+ },
+ {
+  "frage": "muss ich für die elektro berufsfachschule ein englischbuch kaufen",
+  "pfad": "07_service/buecherlisten/buecherliste-bfs-elektrotechnik-2026.md",
+  "beleg": "Ob ein Englischbuch angeschafft werden soll",
+  "abweichend": false
+ },
+ {
+  "frage": "schulbücher bfs mechatronik",
+  "pfad": "07_service/buecherlisten/buecherliste-bfsmechtronik-2026.md",
+  "beleg": "Fachkunde Mechatronik",
+  "abweichend": true
+ },
+ {
+  "frage": "welches buch brauch ich bei mechatronik erst im zweiten halbjahr",
+  "pfad": "07_service/buecherlisten/buecherliste-bfsmechtronik-2026.md",
+  "beleg": "erst im zweiten Semester (Februar 2027) benötigt",
+  "abweichend": true
+ },
+ {
+  "frage": "wo finde ich die bücherliste für die bita",
+  "pfad": "07_service/buecherlisten/buecherliste-bita-2026-2.md",
+  "beleg": "Liste der Fachbücher",
+  "abweichend": false
+ },
+ {
+  "frage": "brauch ich einen laptop als it assistent",
+  "pfad": "07_service/buecherlisten/buecherliste-bita-2026-2.md",
+  "beleg": "die Verwendung eines Notebooks",
+  "abweichend": true
+ },
+ {
+  "frage": "was kosten die online lizenzen bei den informationstechnischen assistenten im jahr",
+  "pfad": "07_service/buecherlisten/buecherliste-bita-2026-2.md",
+  "beleg": "in Höhe von ca. 50",
+  "abweichend": false
+ },
+ {
+  "frage": "welche bücher fachinformatiker 1. lehrjahr",
+  "pfad": "07_service/buecherlisten/buecherliste-fachinformatiker-2026.md",
+  "beleg": "Grundstufe Lernfelder 1-5",
+  "abweichend": true
+ },
+ {
+  "frage": "englischbuch für it azubis",
+  "pfad": "07_service/buecherlisten/buecherliste-fachinformatiker-2026.md",
+  "beleg": "IT matters 3rd Edition",
+  "abweichend": true
+ },
+ {
+  "frage": "welche bücher brauch ich bfs kfz",
+  "pfad": "07_service/buecherlisten/buecherliste-kfz-bfs-2026.md",
+  "beleg": "Fachkunde Kraftfahrzeugtechnik",
+  "abweichend": true
+ },
+ {
+  "frage": "darf ich die bücher für fahrzeugtechnik als ebook kaufen",
+  "pfad": "07_service/buecherlisten/buecherliste-kfz-bfs-2026.md",
+  "beleg": "nur Printversionen, keine E-Books!",
+  "abweichend": false
+ },
+ {
+  "frage": "muss ich ein messgerät für die kfz klasse selber kaufen",
+  "pfad": "07_service/buecherlisten/buecherliste-kfz-bfs-2026.md",
+  "beleg": "ca. 25 € für ein Multimeter",
+  "abweichend": true
+ },
+ {
+  "frage": "bücher für landmaschinenmechaniker berufsfachschule",
+  "pfad": "07_service/buecherlisten/buecherliste-labau-bfs-2026.md",
+  "beleg": "Fachkunde Land- und Baumaschinentechnik",
+  "abweichend": true
+ },
+ {
+  "frage": "was kostet das tabellenbuch für land und baumaschinen",
+  "pfad": "07_service/buecherlisten/buecherliste-labau-bfs-2026.md",
+  "beleg": "Tabellenbuch Land- und Baumaschinentechnik",
+  "abweichend": false
+ },
+ {
+  "frage": "was muss ich am ersten tag mitbringen bfs maler",
+  "pfad": "07_service/dokumente/bff-1-arbeitsmaterialien.md",
+  "beleg": "am ersten Schultag mitbringt",
+  "abweichend": true
+ },
+ {
+  "frage": "wieviel bargeld muss mein kind für die farbtechnik klasse mitbringen",
+  "pfad": "07_service/dokumente/bff-1-arbeitsmaterialien.md",
+  "beleg": "120 € in bar",
+  "abweichend": true
+ },
+ {
+  "frage": "brauch ich arbeitsschuhe für die malerklasse",
+  "pfad": "07_service/dokumente/2-brief-arbeitsmaterialien24-25.md",
+  "beleg": "1 Paar Sicherheitsschuhe",
+  "abweichend": true
+ },
+ {
+  "frage": "wann fängt die schule an bfs elektrotechnik 2026",
+  "pfad": "07_service/dokumente/bfe-bfem-info-arbeitsmaterial-2026-1.md",
+  "beleg": "Donnerstag, 13. August 2026 um 07:55 Uhr",
+  "abweichend": true
+ },
+ {
+  "frage": "brauch ich ein ärztliches attest zum schulstart elektro bfs",
+  "pfad": "07_service/dokumente/bfe-bfem-info-arbeitsmaterial-2026-1.md",
+  "beleg": "Vorlage der Erstuntersuchung",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele schlösser für den spind bfs mechatronik",
+  "pfad": "07_service/dokumente/bfe-bfem-info-arbeitsmaterial-2026-1.md",
+  "beleg": "2 Vorhängeschlösser (nur Mechatronik sonst eins)",
+  "abweichend": true
+ },
+ {
+  "frage": "erster schultag bfs fahrzeugtechnik uhrzeit",
+  "pfad": "07_service/dokumente/bfr-info-arbeitsmaterial-2026-neu.md",
+  "beleg": "Donnerstag, den 13. August 2026, um 07:55 Uhr",
+  "abweichend": true
+ },
+ {
+  "frage": "was für klamotten brauch ich in der kfz werkstatt",
+  "pfad": "07_service/dokumente/bfr-info-arbeitsmaterial-2026-neu.md",
+  "beleg": "Latzhose und Jacke, alternativ ein Overall",
+  "abweichend": true
+ },
+ {
+  "frage": "wo geb ich mein zeugnis ab für die kfz berufsfachschule",
+  "pfad": "07_service/dokumente/bfr-info-arbeitsmaterial-2026-neu.md",
+  "beleg": "in den Briefkasten der Schule einwerfen",
+  "abweichend": true
+ },
+ {
+  "frage": "wie läuft die buchbestellung in der bfs holz",
+  "pfad": "07_service/dokumente/einschulung-2526-holztechnik.md",
+  "beleg": "per Sammelbestellung über die Schule bezogen",
+  "abweichend": true
+ },
+ {
+  "frage": "wann ist das betriebspraktikum bfs holztechnik",
+  "pfad": "07_service/dokumente/einschulung-2526-holztechnik.md",
+  "beleg": "1. Zeitraum: 29.09.25 bis 10.10.25",
+  "abweichend": true
+ },
+ {
+  "frage": "zeichenplatte ausleihen was kostet das",
+  "pfad": "07_service/dokumente/einschulung-2526-holztechnik.md",
+  "beleg": "Leihgebühr:15€, Pfand 25€",
+  "abweichend": true
+ },
+ {
+  "frage": "welche farbe muss die arbeitshose bei den tischlern haben",
+  "pfad": "07_service/dokumente/einschulung-2526-holztechnik.md",
+  "beleg": "Latzhose (Farbe: Beige)",
+  "abweichend": true
+ },
+ {
+  "frage": "welche bücher brauch ich bfs holz",
+  "pfad": "07_service/dokumente/einschulung-2526-holztechnik.md",
+  "beleg": "Arbeitsbuch Grundwissen LF 1-6",
+  "abweichend": true
+ },
+ {
+  "frage": "was brauche ich für die fachoberschule gestaltung an stiften und material",
+  "pfad": "07_service/dokumente/fog-arbeitsmaterialien-1.md",
+  "beleg": "Grundausstattung für das Fach Gestaltung",
+  "abweichend": true
+ },
+ {
+  "frage": "was für ein skizzenbuch für fos gestaltung",
+  "pfad": "07_service/dokumente/fog-arbeitsmaterialien-1.md",
+  "beleg": "DIN A4, Hochformat mit Spiralbindung",
+  "abweichend": false
+ },
+ {
+  "frage": "bin krank was tun",
+  "pfad": "07_service/dokumente/infos-eltern-2025.md",
+  "beleg": "ab dem ersten Fehltag einen Anruf",
+  "abweichend": true
+ },
+ {
+  "frage": "ab wann brauch ich eine krankschreibung vom arzt",
+  "pfad": "07_service/dokumente/infos-eltern-2025.md",
+  "beleg": "ab drei Kalendertagen ist ein ärztliches Attest erforderlich",
+  "abweichend": true
+ },
+ {
+  "frage": "klausur verpasst wegen krankheit was jetzt",
+  "pfad": "07_service/dokumente/infos-eltern-2025.md",
+  "beleg": "ärztliche Schulunfähigkeitsbescheinigung",
+  "abweichend": true
+ },
+ {
+  "frage": "frei bekommen für führerscheinprüfung",
+  "pfad": "07_service/dokumente/infos-eltern-2025.md",
+  "beleg": "Urlaubsanträge während des Unterrichts",
+  "abweichend": true
+ },
+ {
+  "frage": "wo seh ich meine fehlstunden",
+  "pfad": "07_service/dokumente/infos-eltern-2025.md",
+  "beleg": "jederzeit in WebUntis eingesehen werden",
+  "abweichend": true
+ },
+ {
+  "frage": "wann ist elternsprechtag",
+  "pfad": "07_service/dokumente/infos-eltern-2025.md",
+  "beleg": "am letzten Dienstag im November",
+  "abweichend": false
+ },
+ {
+  "frage": "bei welchen firmen kann man chemikant lernen",
+  "pfad": "07_service/dokumente/infos-eltern-2025.md",
+  "beleg": "Ausbildungs- und Praktikumsbetriebe Chemikant",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lange praktikum in der bfs chemie",
+  "pfad": "07_service/dokumente/infos-eltern-2025.md",
+  "beleg": "ein insgesamt vierwöchiges betriebliches Praktikum",
+  "abweichend": false
+ },
+ {
+  "frage": "wann hat chemikant block",
+  "pfad": "07_service/dokumente/blockplan-chemikant-26-27.md",
+  "beleg": "Jahresplaner Blockunterricht ChemikantInnen 2026 / 2027",
+  "abweichend": true
+ },
+ {
+  "frage": "wann ist die schriftliche abschlussprüfung teil 1 chemikanten",
+  "pfad": "07_service/dokumente/blockplan-chemikant-26-27.md",
+  "beleg": "AP 1 Schriftlich",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich schulbücher gegen gebühr leihen statt kaufen fos gestaltung",
+  "pfad": "07_service/dokumente/fog-lernmittelleihe.md",
+  "beleg": "entgeltliche Ausleihe von Lernmitteln",
+  "abweichend": true
+ },
+ {
+  "frage": "muss ich bei der bücherausleihe mitmachen",
+  "pfad": "07_service/dokumente/fog-lernmittelleihe.md",
+  "beleg": "Ausleihverfahren ist freiwillig",
+  "abweichend": true
+ },
+ {
+  "frage": "bücher mieten berufsfachschule farbtechnik",
+  "pfad": "07_service/dokumente/ausleihe-anschreiben-bff-2024-broeker.md",
+  "beleg": "gegen Zahlung eines Entgelts ausgeliehen werden",
+  "abweichend": true
+ },
+ {
+  "frage": "was kostet photoshop über die schule",
+  "pfad": "07_service/dokumente/fog-adobecc-lizenz.md",
+  "beleg": "10 € je Schuljahr",
+  "abweichend": true
+ },
+ {
+  "frage": "wie komm ich an eine adobe lizenz als schüler",
+  "pfad": "07_service/dokumente/fog-adobecc-lizenz.md",
+  "beleg": "wenden sich für den Erwerb an die Klassenlehrerin",
+  "abweichend": false
+ },
+ {
+  "frage": "darf ich die adobe programme von der schule auch privat nutzen",
+  "pfad": "07_service/dokumente/fog-adobecc-lizenz.md",
+  "beleg": "ausschließlich für den schulischen Gebrauch",
+  "abweichend": true
+ },
+ {
+  "frage": "formular bescheinigung vom betrieb nach dem fos praktikum",
+  "pfad": "07_service/dokumente/fog-rueckmeldung-beurteilung-beidseitiger-druck.md",
+  "beleg": "Praktikumsbescheinigung und Beurteilung",
+  "abweichend": true
+ },
+ {
+  "frage": "vorlage wochenbericht praktikum fos gestaltung",
+  "pfad": "07_service/dokumente/fog-taetigkeitsnachweis.md",
+  "beleg": "Tätigkeitsnachweis Nr.",
+  "abweichend": true
+ },
+ {
+  "frage": "berichtsheft vorlage praktikum fachoberschule technik",
+  "pfad": "07_service/dokumente/fos-taetigkeitsnachweis.md",
+  "beleg": "Unterweisungen, Tätigkeiten usw.",
+  "abweichend": true
+ },
+ {
+  "frage": "wie kann ich einen verbesserungsvorschlag einreichen",
+  "pfad": "07_service/dokumente/formular-fuer-verbesserungsvorschlaege-und-beschwerden.md",
+  "beleg": "Formular für Verbesserungsvorschläge und Beschwerden",
+  "abweichend": false
+ },
+ {
+  "frage": "ich will mich über einen lehrer beschweren gibts dafür ein blatt",
+  "pfad": "07_service/dokumente/formular-fuer-verbesserungsvorschlaege-und-beschwerden.md",
+  "beleg": "Sie erhalten zeitnah eine Rückmeldung",
+  "abweichend": true
+ },
+ {
+  "frage": "kein geld für klassenfahrt wer zahlt",
+  "pfad": "07_service/dokumente/antrag-ausfluege-klassenfahrten.md",
+  "beleg": "Antrag auf Kostenübernahme für eintägige Ausflüge",
+  "abweichend": true
+ },
+ {
+  "frage": "wohin schick ich den antrag für die klassenfahrt kosten",
+  "pfad": "07_service/dokumente/antrag-ausfluege-klassenfahrten.md",
+  "beleg": "Ordeniederung 1",
+  "abweichend": true
+ },
+ {
+  "frage": "zuschuss für schulsachen beantragen",
+  "pfad": "07_service/dokumente/schulbedarf-2972-1.md",
+  "beleg": "Antrag auf Kostenübernahme für Schulbedarf",
+  "abweichend": true
+ },
+ {
+  "frage": "wer hat anspruch auf bildung und teilhabe",
+  "pfad": "07_service/dokumente/info-bildung-und-teilhabe.md",
+  "beleg": "Wer ist anspruchsberechtigt?",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viel geld gibts vom amt für hefte und stifte pro schuljahr",
+  "pfad": "07_service/dokumente/info-bildung-und-teilhabe.md",
+  "beleg": "zum 01.August 100,00 Euro",
+  "abweichend": true
+ },
+ {
+  "frage": "bekommt man nachhilfe bezahlt wenn man bürgergeld bekommt",
+  "pfad": "07_service/dokumente/info-bildung-und-teilhabe.md",
+  "beleg": "Lernförderung für Schüler/-innen",
+  "abweichend": true
+ },
+ {
+  "frage": "von wann bis wann ist das holz praktikum im frühjahr 2026",
+  "pfad": "07_service/dokumente/betriebliche-ausbildung2526-ostern.md",
+  "beleg": "09. März 2026 bis 20. März 2026",
+  "abweichend": true
+ },
+ {
+  "frage": "muss der betrieb dem praktikanten der bfs holztechnik lohn zahlen",
+  "pfad": "07_service/dokumente/betriebliche-ausbildung2526-ostern.md",
+  "beleg": "Zahlung eines Entgeltes besteht grundsätzlich nicht",
+  "abweichend": true
+ },
+ {
+  "frage": "praktikum bfs holz herbst 2025 termin",
+  "pfad": "07_service/dokumente/betriebliche-ausbildung2526-herbst.md",
+  "beleg": "29. September 2025 bis 10. Oktober 2025",
+  "abweichend": true
+ },
+ {
+  "frage": "ist der schüler im betrieb versichert bfs holz",
+  "pfad": "07_service/dokumente/betriebliche-ausbildung2526-herbst.md",
+  "beleg": "versicherungsrechtlich abgesichert",
+  "abweichend": true
+ },
+ {
+  "frage": "wir sind ein betrieb, wie bewerten wir den bfs praktikanten",
+  "pfad": "07_service/dokumente/beurteilungsbogen-praktische-ausbildung-bfs.md",
+  "beleg": "Bewertungsbogen – Praktische Ausbildung",
+  "abweichend": true
+ },
+ {
+  "frage": "zählt die einschätzung vom betrieb für die note",
+  "pfad": "07_service/dokumente/beurteilungsbogen-praktische-ausbildung-bfs.md",
+  "beleg": "fließt in die schulische Praxisnote ein",
+  "abweichend": true
+ },
+ {
+  "frage": "schreiben für betriebe praktikum bfs farbtechnik",
+  "pfad": "07_service/dokumente/4-brief-betriebsbestaetigung-broeker-24-25.md",
+  "beleg": "An die Betriebe für die Betriebliche Ausbildung",
+  "abweichend": true
+ },
+ {
+  "frage": "was ist bfs dual",
+  "pfad": "07_service/dokumente/250909ueberblick-bfs-dual-traeger1.md",
+  "beleg": "Berufsfachschule dual (BFS dual) – Überblick",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viele stunden im betrieb bei bfs dual wenn ich danach zur fos will",
+  "pfad": "07_service/dokumente/250909ueberblick-bfs-dual-traeger1.md",
+  "beleg": "F-Strang gesamt: mind. 600 Std.",
+  "abweichend": true
+ },
+ {
+  "frage": "ab wann gibt es die neue duale berufsfachschule",
+  "pfad": "07_service/dokumente/250909ueberblick-bfs-dual-traeger1.md",
+  "beleg": "Start: Schuljahr 2026/27",
+  "abweichend": true
+ },
+ {
+  "frage": "bfs dual wie viele tage schule und wie viele im betrieb",
+  "pfad": "07_service/flyer/flyer-bfs-dual.md",
+  "beleg": "drei Tage Betriebspraxis, zwei Tage Unterricht",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich in der bfs dual den realschulabschluss machen",
+  "pfad": "07_service/flyer/flyer-bfs-dual.md",
+  "beleg": "Deine Abschlussmöglichkeiten",
+  "abweichend": true
+ },
+ {
+  "frage": "was lernt man in der technikerschule bau, gibts eine übersicht der module",
+  "pfad": "07_service/dokumente/2024-modulhandbuch-bautechnik-online.md",
+  "beleg": "Modulhandbuch für die zweijährige Fachschule",
+  "abweichend": true
+ },
+ {
+  "frage": "inhalte techniker elektrotechnik module",
+  "pfad": "07_service/dokumente/2024-modulhandbuch-fachschule-elektrotechnik-online.md",
+  "beleg": "Modul 3: Technische Lösungen entwickeln",
+  "abweichend": true
+ },
+ {
+  "frage": "modulbeschreibung techniker maschinenbau",
+  "pfad": "07_service/dokumente/2024-modulhandbuch-fachschule-maschinentechnik-online.md",
+  "beleg": "Modulhandbuch für die zweijährige Fachschule",
+  "abweichend": true
+ },
+ {
+  "frage": "in welchem semester schreibt man die abschlussarbeit als techniker",
+  "pfad": "07_service/dokumente/vorgaben-projektarbeit-fachschulen-01-2026.md",
+  "beleg": "für die Vollzeitform im vierten Semester",
+  "abweichend": true
+ },
+ {
+  "frage": "regeln für die technikerarbeit fachschule",
+  "pfad": "07_service/dokumente/vorgaben-projektarbeit-fachschulen-01-2026.md",
+  "beleg": "Leitfaden zur",
+  "abweichend": true
+ },
+ {
+  "frage": "handy im unterricht erlaubt?",
+  "pfad": "07_service/dokumente/schreiben-ministerin-handyhandreichung-sus-sekii-13-11-2025.md",
+  "beleg": "Regeln für den Umgang mit Handys und",
+  "abweichend": true
+ },
+ {
+  "frage": "wer entscheidet über die smartphone regeln an der schule",
+  "pfad": "07_service/dokumente/schreiben-ministerin-handyhandreichung-sus-sekii-13-11-2025.md",
+  "beleg": "Die Regeln sollen gemeinsam entstehen",
+  "abweichend": true
+ },
+ {
+  "frage": "gibt es ein handyverbot an schulen in niedersachsen, info für eltern",
+  "pfad": "07_service/dokumente/schreiben-ministerin-handyhandreichung-erziehungsberechtigte-13-11-2025.md",
+  "beleg": "Handys und Smartwatches in die Schule mit",
+  "abweichend": true
+ },
+ {
+  "frage": "smartwatch in der schule brief in einfacher sprache",
+  "pfad": "07_service/dokumente/schreiben-ministerin-handyhandreichung-erziehungsberechtigte-einfsprache-13-11-2.md",
+  "beleg": "Handys und Smartwatches können im Unterricht stören",
+  "abweichend": false
+ },
+ {
+  "frage": "bekommen schüler tablets vom land",
+  "pfad": "07_service/dokumente/2026-03-18-osterbrief-eltern-und-erziehungsberechtigte.md",
+  "beleg": "mit digitalen Endgeräten auszustatten",
+  "abweichend": true
+ },
+ {
+  "frage": "müssen eltern das schul ipad bezahlen",
+  "pfad": "07_service/dokumente/2026-03-18-osterbrief-eltern-und-erziehungsberechtigte-einfachere-sprache.md",
+  "beleg": "Die Eltern müssen nichts bezahlen",
+  "abweichend": true
+ },
+ {
+  "frage": "fällt in niedersachsen viel unterricht aus, wie hoch ist die versorgung",
+  "pfad": "07_service/dokumente/2026-02-04-sek-ii.md",
+  "beleg": "bei 97,2 Prozent",
+  "abweichend": true
+ },
+ {
+  "frage": "homeschooling bei schnee und glatteis möglich?",
+  "pfad": "07_service/dokumente/2026-02-04-schulen.md",
+  "beleg": "in solchen Extremwetterlagen bald auf Distanzunterricht",
+  "abweichend": true
+ },
+ {
+  "frage": "welche schule hat den deutschen schulpreis bekommen",
+  "pfad": "07_service/dokumente/2026-10-09-herbstbrief-sek-ii.md",
+  "beleg": "Oberschule Berenbostel in Garbsen",
+  "abweichend": false
+ },
+ {
+  "frage": "ab welchem alter sollte man tiktok und insta nutzen laut ministerin",
+  "pfad": "07_service/dokumente/brief-osterferien-2025-erziehungsberechtigte.md",
+  "beleg": "Mindestalter von 14 Jahren",
+  "abweichend": true
+ },
+ {
+  "frage": "alkohol an karneval infos für eltern",
+  "pfad": "07_service/dokumente/2026-elternbrief-karneval.md",
+  "beleg": "Elterninformation (nicht nur) für die Karnevalstage",
+  "abweichend": false
+ },
+ {
+  "frage": "saufen an fasching was muss ich als schüler wissen",
+  "pfad": "07_service/dokumente/2026-schuelerinfo-karneval.md",
+  "beleg": "Faktencheck (nicht nur) für die Karnevalstage",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich als schüler mal einen landtagsabgeordneten begleiten",
+  "pfad": "07_service/dokumente/anlage-aushang-sus-begleiten-abgeordnete.md",
+  "beleg": "Schülerinnen und Schüler begleiten Abgeordnete",
+  "abweichend": false
+ },
+ {
+  "frage": "welche bücher brauchen elektroniker für automatisierungstechnik",
+  "pfad": "07_service/dokumente/literaturliste-2020.md",
+  "beleg": "Elektroniker / Elektronikerin für Automatisierungstechnik",
+  "abweichend": false
+ },
+ {
+  "frage": "buchempfehlung sps programmieren azubi",
+  "pfad": "07_service/dokumente/literaturliste-2020.md",
+  "beleg": "Automatisieren mit SPS",
+  "abweichend": true
+ },
+ {
+  "frage": "wer regelt was der schulvorstand und die gesamtkonferenz dürfen",
+  "pfad": "07_service/dokumente/230315organisationsrahmen-bbslingen.md",
+  "beleg": "§ 2 Der Schulvorstand",
+  "abweichend": true
+ },
+ {
+  "frage": "welche abschlüsse kann man an der bbs lingen technik machen überblick",
+  "pfad": "07_service/dokumente/230424portfolio-bbstg.md",
+  "beleg": "Übersicht der angebotenen Schulabschlüsse",
+  "abweichend": true
+ },
+ {
+  "frage": "seit wann gibt es die berufsschule in lingen",
+  "pfad": "07_service/dokumente/190509-rz-bbs-lingen-es.md",
+  "beleg": "1832 war die Geburtsstunde",
+  "abweichend": true
+ },
+ {
+  "frage": "lehrplan chemikant berufsschule",
+  "pfad": "07_service/dokumente/cck-chemikant-rplneu.md",
+  "beleg": "RAHMENLEHRPLAN für den Ausbildungsberuf",
+  "abweichend": true
+ },
+ {
+  "frage": "was lernt eine produktionsfachkraft chemie in der schule",
+  "pfad": "07_service/dokumente/prodfkchemie.md",
+  "beleg": "Produktionsfachkraft Chemie",
+  "abweichend": false
+ },
+ {
+  "frage": "was machen industriemechaniker im 2. lehrjahr im unterricht",
+  "pfad": "07_service/dokumente/makroabersicht-stoffverteilung-min2-1-24-25.md",
+  "beleg": "Übersicht Stoffverteilung",
+  "abweichend": true
+ },
+ {
+  "frage": "welche themen kommen im letzten jahr zerspanungsmechaniker dran",
+  "pfad": "07_service/dokumente/makroabersicht-stoffverteilung-mze4-1-24-25.md",
+  "beleg": "Vorbereitung auf das Prüfungsgespräch",
+  "abweichend": true
+ },
+ {
+  "frage": "lingener modell fahrzeugtechnik was muss mein kind mitbringen",
+  "pfad": "07_service/dokumente/28-04-21-fahrzeugtechnik-projektbeschreibung-lingener-modell-1.md",
+  "beleg": "Arbeitskleidung (Arbeitsjacke oder Latzhose)",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lange dauert das kfz projekt für neuntklässler",
+  "pfad": "07_service/dokumente/28-04-21-fahrzeugtechnik-projektbeschreibung-lingener-modell-1.md",
+  "beleg": "Dauer: 36 Stunden",
+  "abweichend": true
+ },
+ {
+  "frage": "wettbewerb für schüler mit eigener geschäftsidee",
+  "pfad": "07_service/dokumente/machacademy.md",
+  "beleg": "MACHacademy School Edition",
+  "abweichend": true
+ },
+ {
+  "frage": "cisco kurs netzwerksicherheit für lehrer wie viele module",
+  "pfad": "07_service/dokumente/network-security-als-self-paced-mit-pruefungsabnahme-vor-ort.md",
+  "beleg": "insgesamt 22 Modulen",
+  "abweichend": true
+ },
+ {
+  "frage": "tipps strom und heizung sparen in der schule",
+  "pfad": "07_service/dokumente/kean-a3-plakat-energiesparschule-druck-mitrahmen-060922.md",
+  "beleg": "Energie sparen und Klima schützen",
+  "abweichend": true
+ },
+ {
+  "frage": "welche berufsfelder gibt es an der bbs lingen tg",
+  "pfad": "07_service/dokumente/upload-bbs-schulpraesentationen-stand-24-02-1.md",
+  "beleg": "Wohin führt mein Weg an der",
+  "abweichend": true
+ },
+ {
+  "frage": "wie melde ich mich für die fos technik an",
+  "pfad": "07_service/dokumente/schulfolder-neu-fot-2024.md",
+  "beleg": "erfolgt online auf der Homepage",
+  "abweichend": true
+ },
+ {
+  "frage": "wer ist ansprechpartnerin für die fachoberschule technik",
+  "pfad": "07_service/dokumente/schulfolder-neu-fot-2024.md",
+  "beleg": "Frau Albers, Bildungsgangleiterin",
+  "abweichend": false
+ },
+ {
+  "frage": "bis wann muss ich mich für die bfs metall bewerben",
+  "pfad": "07_service/dokumente/schulfolder-neu-bfs23.md",
+  "beleg": "in der Regel bis zum 15. Februar",
+  "abweichend": true
+ },
+ {
+  "frage": "welche unterlagen für anmeldung berufsfachschule metalltechnik",
+  "pfad": "07_service/dokumente/schulfolder-neu-bfs23.md",
+  "beleg": "unterschriebenes Bewerbungsformular",
+  "abweichend": false
+ },
+ {
+  "frage": "brauch ich einen nachweis von der berufsberatung für die anmeldung bfs mechatronik",
+  "pfad": "07_service/dokumente/schulfolder-neuelektrotechnikmechatronik.md",
+  "beleg": "Bescheinigung der Bundesagentur für Arbeit",
+  "abweichend": true
+ },
+ {
+  "frage": "wer leitet die bfs elektrotechnik mechatronik",
+  "pfad": "07_service/dokumente/schulfolder-neuelektrotechnikmechatronik.md",
+  "beleg": "Herr Le Calvez, Bildungsgangleiter",
+  "abweichend": true
+ },
+ {
+  "frage": "was kostet die technikerschule bau",
+  "pfad": "07_service/flyer/2021-01-22-flyer-fsbt-ttenger.md",
+  "beleg": "die Prüfung sind gebührenfrei",
+  "abweichend": true
+ },
+ {
+  "frage": "gibt es bafög für die technikerschule bautechnik",
+  "pfad": "07_service/flyer/2021-01-22-flyer-fsbt-ttenger.md",
+  "beleg": "beruflichen Aufstiegsfortbildung AFBG",
+  "abweichend": true
+ },
+ {
+  "frage": "was brauch ich für die berufsfachschule chemie für einen abschluss",
+  "pfad": "07_service/flyer/20221010-flyer-bfc.md",
+  "beleg": "Hauptschulabschluss oder einen höherwertigen Abschluss",
+  "abweichend": true
+ },
+ {
+  "frage": "wird die bfs chemie auf die chemikanten lehre angerechnet",
+  "pfad": "07_service/flyer/20221010-flyer-bfc.md",
+  "beleg": "als 1. Ausbildungsjahr im Beruf Chemikant/-in",
+  "abweichend": true
+ },
+ {
+  "frage": "ansprechpartner berufsfachschule farbtechnik",
+  "pfad": "07_service/flyer/bff-1-flyer.md",
+  "beleg": "Frau Bröker, Klassenlehrerin",
+  "abweichend": false
+ },
+ {
+  "frage": "ich hab keinen hauptschulabschluss, kann ich den bei euch nachholen",
+  "pfad": "07_service/flyer/flyer-bek.md",
+  "beleg": "Qualifikationen zum Erwerb des Hauptschulabschlusses",
+  "abweichend": true
+ },
+ {
+  "frage": "bis wann anmelden für die berufseinstiegsklasse",
+  "pfad": "07_service/flyer/flyer-bek.md",
+  "beleg": "schriftlich bis zum 15.02. eines jeden Jahres",
+  "abweichend": true
+ },
+ {
+  "frage": "ich hab probleme zuhause mit wem kann ich in der schule reden",
+  "pfad": "07_service/flyer/flyer-beratung-2021.md",
+  "beleg": "bei persönlichen Problemen außerhalb der",
+  "abweichend": true
+ },
+ {
+  "frage": "in welchem raum sitzt die schulsozialarbeiterin",
+  "pfad": "07_service/flyer/flyer-beratung-2021.md",
+  "beleg": "Raum V 119",
+  "abweichend": true
+ },
+ {
+  "frage": "gibt es hausaufgabenhilfe und wann",
+  "pfad": "07_service/flyer/flyer-beratung-2021.md",
+  "beleg": "13:15 Uhr bis 14:45 Uhr",
+  "abweichend": true
+ },
+ {
+  "frage": "kann man an der bbs lingen technik abitur machen",
+  "pfad": "07_service/flyer/flyer-berufliches-gymnasium-2025.md",
+  "beleg": "erwirbst du die Allgemeine Hochschulreife",
+  "abweichend": true
+ },
+ {
+  "frage": "voraussetzung berufliches gymnasium technik",
+  "pfad": "07_service/flyer/flyer-berufliches-gymnasium-2025.md",
+  "beleg": "der Erweiterte Sekundarabschluss I",
+  "abweichend": false
+ },
+ {
+  "frage": "welche schwerpunkte hat das technische gymnasium",
+  "pfad": "07_service/flyer/flyer-berufliches-gymnasium-2025.md",
+  "beleg": "Gestaltungs- u. Medientechnik",
+  "abweichend": true
+ },
+ {
+  "frage": "bis wann bewerben bfs kfz",
+  "pfad": "07_service/flyer/flyer-bfs-fahrzeugtechnik-2022.md",
+  "beleg": "in der Regel bis zum 15. Februar",
+  "abweichend": true
+ },
+ {
+  "frage": "wer ist zuständig für die berufsfachschule fahrzeugtechnik",
+  "pfad": "07_service/flyer/flyer-bfs-fahrzeugtechnik-2022.md",
+  "beleg": "Herr Becker, Bildungsgangleiter",
+  "abweichend": true
+ },
+ {
+  "frage": "wird die bfs holz als erstes lehrjahr tischler anerkannt",
+  "pfad": "07_service/flyer/flyer-bfs-holz.md",
+  "beleg": "1. Ausbildungsjahr ist möglich",
+  "abweichend": true
+ },
+ {
+  "frage": "an wen wende ich mich wegen bfs holztechnik",
+  "pfad": "07_service/flyer/flyer-bfs-holz.md",
+  "beleg": "Herr Kollmann, Bildungsgangleiter",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich als it assistent auch fachabi machen",
+  "pfad": "07_service/flyer/flyer-bita-2023.md",
+  "beleg": "Schulischen Teil der Fachhochschulreife",
+  "abweichend": true
+ },
+ {
+  "frage": "welche noten brauch ich für die bita",
+  "pfad": "07_service/flyer/flyer-bita-2023.md",
+  "beleg": "mindestens befriedigende Leistungen",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lange praktikum im betrieb bei den it assistenten",
+  "pfad": "07_service/flyer/flyer-bita-2023.md",
+  "beleg": "über 4 ganze Unterrichtswochen",
+  "abweichend": true
+ },
+ {
+  "frage": "schnupperkurs 3d drucker für schüler wann",
+  "pfad": "07_service/flyer/flyer-cad-und-3d-druck-herbst-2026.md",
+  "beleg": "am 27.10., 03.11. und 10.11.2026",
+  "abweichend": true
+ },
+ {
+  "frage": "kostet der cad workshop was",
+  "pfad": "07_service/flyer/flyer-cad-und-3d-druck-herbst-2026.md",
+  "beleg": "Die Teilnahme ist für dich kostenlos",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viele stunden praktikum fos gestaltung klasse 11",
+  "pfad": "07_service/flyer/flyer-fog-2023.md",
+  "beleg": "Das Praktikum umfasst mind. 960 Stunden",
+  "abweichend": false
+ },
+ {
+  "frage": "muss ich mir den praktikumsplatz für die fos selber suchen",
+  "pfad": "07_service/flyer/flyer-fog-2023.md",
+  "beleg": "eigenständig um einen geeigneten Praktikumsplatz bemühen",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich mit ausbildung direkt in klasse 12 fos gestaltung",
+  "pfad": "07_service/flyer/flyer-fog-2023.md",
+  "beleg": "Aufnahmevoraussetzungen Klasse 12",
+  "abweichend": true
+ },
+ {
+  "frage": "was kann ich nach der fos gestaltung studieren",
+  "pfad": "07_service/flyer/flyer-fog-2023.md",
+  "beleg": "Architektur, der Innenarchitektur und des Grafikdesigns",
+  "abweichend": true
+ },
+ {
+  "frage": "was kostet techniker elektrotechnik",
+  "pfad": "07_service/flyer/flyer-fset-wfocke2020-02-09.md",
+  "beleg": "ca. 2.000,00 Euro",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lange dauert die technikerschule",
+  "pfad": "07_service/flyer/flyer-fsmt-21-10-01.md",
+  "beleg": "In der Teilzeitform beträgt die Ausbildungsdauer vier Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "was brauch ich um techniker maschinenbau zu werden",
+  "pfad": "07_service/flyer/flyer-fsmt-21-10-01.md",
+  "beleg": "mindestens einjährige einschlägige",
+  "abweichend": true
+ },
+ {
+  "frage": "welche zertifikate kann man beim maschinenbautechniker zusätzlich machen",
+  "pfad": "07_service/flyer/flyer-fsmt-21-10-01.md",
+  "beleg": "HEIDENHAIN Zertifikat",
+  "abweichend": true
+ },
+ {
+  "frage": "roboter workshop für schüler termine",
+  "pfad": "07_service/flyer/flyer-industrierobotik-herbst-2026.md",
+  "beleg": "am 17.11., 24.11. und 01.12.2026",
+  "abweichend": true
+ },
+ {
+  "frage": "für welche klassen ist der robotik kurs",
+  "pfad": "07_service/flyer/flyer-industrierobotik-herbst-2026.md",
+  "beleg": "Jahrgangsstufen 9-12",
+  "abweichend": true
+ },
+ {
+  "frage": "programmieren lernen schnupperkurs app bauen",
+  "pfad": "07_service/flyer/flyer-informatik-herbst-2026.md",
+  "beleg": "MIT App Inventor",
+  "abweichend": true
+ },
+ {
+  "frage": "wann ist der informatik workshop im herbst",
+  "pfad": "07_service/flyer/flyer-informatik-herbst-2026.md",
+  "beleg": "am 22.09., 29.09. und 06.10.2026",
+  "abweichend": false
+ },
+ {
+  "frage": "lingener modell wie wähle ich meine projekte aus",
+  "pfad": "07_service/flyer/flyer-limo-rueckseite.md",
+  "beleg": "sechs Berufsfelder aus der Übersicht",
+  "abweichend": true
+ },
+ {
+  "frage": "was macht eine fachkraft für metalltechnik",
+  "pfad": "07_service/flyer/infoflyer-zum-ausbildungsberuf-fachkraft-fuer-metalltechnik.md",
+  "beleg": "FACHKRAFT FÜR METALLTECHNIK",
+  "abweichend": false
+ },
+ {
+  "frage": "app um ausbildungsplatz im emsland zu finden",
+  "pfad": "07_service/flyer/findaflyerschuelerdigital.md",
+  "beleg": "Unternehmen per",
+  "abweichend": true
+ },
+ {
+  "frage": "tipps für betriebe die schülerpraktikanten nehmen",
+  "pfad": "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md",
+  "beleg": "Ein Leitfaden für Betriebe",
+  "abweichend": true
+ },
+ {
+  "frage": "wie oft darf ich den praktikumsbetrieb wechseln fos gestaltung",
+  "pfad": "07_service/praktikum/fog-praktikumsbestimmungen.md",
+  "beleg": "darf maximal zweimal gewechselt werden",
+  "abweichend": true
+ },
+ {
+  "frage": "bekomm ich im fos praktikum mindestlohn",
+  "pfad": "07_service/praktikum/fog-praktikumsbestimmungen.md",
+  "beleg": "kein Mindestlohn zu zahlen",
+  "abweichend": false
+ },
+ {
+  "frage": "wann muss ich die praktikumsmappe abgeben fog",
+  "pfad": "07_service/praktikum/fog-praktikumsbestimmungen.md",
+  "beleg": "spätestens aber am ersten Schultag der Klasse 12",
+  "abweichend": true
+ },
+ {
+  "frage": "darf ich im fos praktikum während der schulzeit urlaub nehmen",
+  "pfad": "07_service/praktikum/fog-praktikumsbestimmungen.md",
+  "beleg": "Urlaub kann nur während der Ferienzeiten",
+  "abweichend": true
+ },
+ {
+  "frage": "wo kann ich praktikum für fos gestaltung machen firmenliste",
+  "pfad": "07_service/praktikum/fog-praktikumspartner.md",
+  "beleg": "Mögliche Praktikumsbetriebe",
+  "abweichend": true
+ },
+ {
+  "frage": "werbeagenturen für jahrespraktikum gestaltung",
+  "pfad": "07_service/praktikum/fog-praktikumspartner.md",
+  "beleg": "Mediengestaltung Digital und Print",
+  "abweichend": true
+ },
+ {
+  "frage": "was ist ein praktikumsplan und wofür",
+  "pfad": "07_service/praktikum/fos-praktikumsplan.md",
+  "beleg": "Aufgaben der Praktikantin bzw. des Praktikanten umrissen",
+  "abweichend": false
+ },
+ {
+  "frage": "vorlage vertrag praktikum fachoberschule",
+  "pfad": "07_service/praktikum/fos-praktikumsvertrag.md",
+  "beleg": "PRAKTIKUMSVERTRAG Zwischen (Praktikumsbetrieb)",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele tage pro woche bin ich im fos praktikum im betrieb",
+  "pfad": "07_service/praktikum/fos-praktikumsvertrag.md",
+  "beleg": "an 3 Tagen in der Woche",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele stunden praktikum fos technik",
+  "pfad": "07_service/praktikum/fos-praktikumsbestimmungen.md",
+  "beleg": "im Gesamtumfang von mindestens 800 Stunden",
+  "abweichend": false
+ },
+ {
+  "frage": "darf ein teil vom fos praktikum in der schulwerkstatt sein",
+  "pfad": "07_service/praktikum/fos-praktikumsbestimmungen.md",
+  "beleg": "sollen 240 Stunden nicht überschreiten",
+  "abweichend": true
+ },
+ {
+  "frage": "firmen für praktikum fos technik",
+  "pfad": "07_service/praktikum/praktikumspartner-fot.md",
+  "beleg": "Praktikumspartner der Fachoberschule Technik",
+  "abweichend": true
+ },
+ {
+  "frage": "geht praktikum fos technik auch in einer it firma",
+  "pfad": "07_service/praktikum/praktikumspartner-fot.md",
+  "beleg": "IT und Fachinformatik",
+  "abweichend": true
+ },
+ {
+  "frage": "tischlereien für praktikum bfs holz",
+  "pfad": "07_service/praktikum/praktikumsbetriebe.md",
+  "beleg": "Tischlereien für die Betriebliche Ausbildung",
+  "abweichend": false
+ },
+ {
+  "frage": "pflichtpraktikum it assistent firma in lingen",
+  "pfad": "07_service/praktikum/praktikum-information-wocken-it-partner.md",
+  "beleg": "Pflichtpraktikum für",
+  "abweichend": true
+ },
+ {
+  "frage": "welche fächer hat man in der technikerschule bautechnik",
+  "pfad": "07_service/stundentafeln/s22-stundentafel-fsbt.md",
+  "beleg": "Stundentafel für die Fachschule Bautechnik",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele stunden pro woche hat der techniker elektro in teilzeit",
+  "pfad": "07_service/stundentafeln/stundentafel-fset-stand-2020-2.md",
+  "beleg": "in allen vier Jahren 14 Stunden",
+  "abweichend": true
+ },
+ {
+  "frage": "fächer und module maschinenbau techniker",
+  "pfad": "07_service/stundentafeln/stundentafel-fsmt.md",
+  "beleg": "Stundentafel für die Fachschule Maschinentechnik",
+  "abweichend": true
+ },
+ {
+  "frage": "hat man robotik im maschinentechnik techniker",
+  "pfad": "07_service/stundentafeln/stundentafel-fsmt.md",
+  "beleg": "CNC Fertigungstechnik, Robotik",
+  "abweichend": false
+ }
+]

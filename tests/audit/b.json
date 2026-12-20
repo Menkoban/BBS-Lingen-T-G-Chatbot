@@ -1,0 +1,1094 @@
+[
+ {
+  "frage": "welche lehrer gibts im baubereich",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/fachgruppe-bautechnik.md",
+  "beleg": "Herr Böhme / Lehrer für Fachtheorie",
+  "abweichend": true
+ },
+ {
+  "frage": "kann man bei euch bautechniker werden?",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/fachgruppe-bautechnik.md",
+  "beleg": "staatlich geprüften Bautechniker – Schwerpunkt Hochbau",
+  "abweichend": false
+ },
+ {
+  "frage": "welche bauberufe kann man in lingen lernen",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/fachgruppe-bautechnik.md",
+  "beleg": "Hochbaufacharbeiter(in)",
+  "abweichend": true
+ },
+ {
+  "frage": "wer unterrichtet die dachdecker bzw zimmerleute",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/fachgruppe-bautechnik.md",
+  "beleg": "Grund- und Fachstufen Zimmerer",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lange lernt man technischer zeichner am bau",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bbz.md",
+  "beleg": "Die Ausbildung dauert 3 Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "bauzeichner schule in lingen oder meppen?",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bbz.md",
+  "beleg": "Lingen, Meppen oder Nordhorn nach dem Rotationsprinzip",
+  "abweichend": false
+ },
+ {
+  "frage": "welche schwerpunkte gibt es wenn ich baupläne zeichnen lernen will",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bbz.md",
+  "beleg": "Tief-, Straßen- und Landschaftsbau",
+  "abweichend": true
+ },
+ {
+  "frage": "arbeitet man als bauzeichner mit cad",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bbz.md",
+  "beleg": "mit Hilfe von CAD – Programmen",
+  "abweichend": false
+ },
+ {
+  "frage": "was verdient man als maurer azubi",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bma.md",
+  "beleg": "Ausbildungsjahr: ca.850€",
+  "abweichend": true
+ },
+ {
+  "frage": "wie oft schule in der maurerlehre",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bma.md",
+  "beleg": "besucht an einem Wochentag die Berufsschule",
+  "abweichend": true
+ },
+ {
+  "frage": "maurer durchgefallen wie oft nochmal versuchen",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bma.md",
+  "beleg": "zweimal wiederholen",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich nach 2 jahren auf dem bau schon einen abschluss kriegen",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bma.md",
+  "beleg": "Prüfung zum Hochbaufacharbeiter ablegen",
+  "abweichend": true
+ },
+ {
+  "frage": "zimmermann lehre wie viele tage schule",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bzi.md",
+  "beleg": "1 Berufsschultag pro Woche",
+  "abweichend": true
+ },
+ {
+  "frage": "muss man als zimmerer schwindelfrei sein",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bzi.md",
+  "beleg": "körperlich fit und schwindelfrei",
+  "abweichend": false
+ },
+ {
+  "frage": "wo ist die überbetriebliche ausbildung für dachstuhlbauer",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bzi.md",
+  "beleg": "Baugewerbeinnung in Herzlake",
+  "abweichend": true
+ },
+ {
+  "frage": "wen kann ich wegen zimmerer anrufen",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bzi.md",
+  "beleg": "Herr Frank Bierbaum",
+  "abweichend": true
+ },
+ {
+  "frage": "wer hat den vortrag über vermessung gehalten",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/vermessung-fachschule-bautechnik.md",
+  "beleg": "Dipl.-Ing. Ansgar Suding",
+  "abweichend": false
+ },
+ {
+  "frage": "welche geräte durften die bautechniker beim vermessen ausprobieren",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/vermessung-fachschule-bautechnik.md",
+  "beleg": "Eine Robotikstation, sowie der Laserscanner",
+  "abweichend": true
+ },
+ {
+  "frage": "laserscan wie viel daten",
+  "pfad": "03_teilzeit_berufsschule/bautechnik/vermessung-fachschule-bautechnik.md",
+  "beleg": "Rohdaten von 15 GB",
+  "abweichend": true
+ },
+ {
+  "frage": "gibt es eine kurze chemie ausbildung nur 2 jahre",
+  "pfad": "03_teilzeit_berufsschule/chemietechnik/produktionsfachkraft-chemie.md",
+  "beleg": "dauert zwei Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "wer ist zuständig für produktionsfachkräfte chemie",
+  "pfad": "03_teilzeit_berufsschule/chemietechnik/produktionsfachkraft-chemie.md",
+  "beleg": "Herr Sebastian Heile, Bildungsgangleiter",
+  "abweichend": false
+ },
+ {
+  "frage": "was lernt man im zweiten jahr als chemie produktionshelfer",
+  "pfad": "03_teilzeit_berufsschule/chemietechnik/produktionsfachkraft-chemie.md",
+  "beleg": "LF 8: Stoffe lagern und transportieren",
+  "abweichend": true
+ },
+ {
+  "frage": "chemie fachkraft was macht man da so",
+  "pfad": "03_teilzeit_berufsschule/chemietechnik/produktionsfachkraft-chemie.md",
+  "beleg": "bereiten nach Rezepturen Mischungen",
+  "abweichend": true
+ },
+ {
+  "frage": "blockunterricht chemikant?",
+  "pfad": "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
+  "beleg": "Der Unterricht erfolgt in Form von Blockunterricht",
+  "abweichend": false
+ },
+ {
+  "frage": "wie lang geht die lehre im chemiewerk",
+  "pfad": "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
+  "beleg": "dauert dreieinhalb Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "wann ist ap1 bei den chemikanten",
+  "pfad": "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
+  "beleg": "zum Ende des zweiten Ausbildungsjahres",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich nach der chemikanten ausbildung meister machen",
+  "pfad": "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
+  "beleg": "Industriemeister/-in Chemie",
+  "abweichend": true
+ },
+ {
+  "frage": "wer hat der schule die anlage für die mechatroniker gespendet",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/rwe-uebergibt-einen-pruefungsaufbau-fuer-die-mechatroniker-ausbildung.md",
+  "beleg": "RWE – Kernkraftwerk Lingen",
+  "abweichend": true
+ },
+ {
+  "frage": "können mechatroniker azubis sps programmieren üben",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/rwe-uebergibt-einen-pruefungsaufbau-fuer-die-mechatroniker-ausbildung.md",
+  "beleg": "eine SPS-Steuerung zu programmieren",
+  "abweichend": false
+ },
+ {
+  "frage": "prüfungsgestell mechatroniker",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/rwe-uebergibt-einen-pruefungsaufbau-fuer-die-mechatroniker-ausbildung.md",
+  "beleg": "Fertigstellung des Prüfungsgestells",
+  "abweichend": false
+ },
+ {
+  "frage": "automatisierungstechniker lehre wie viele jahre",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-eau.md",
+  "beleg": "Die Ausbildung dauert dreieinhalb Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "lernt man in der berufsschule siemens sps",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-eau.md",
+  "beleg": "SPS Programmierung mit der Siemens Steuerung",
+  "abweichend": false
+ },
+ {
+  "frage": "gibt es ein cisco zertifikat für elektroniker azubis",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-eau.md",
+  "beleg": "Cisco – Online Course in Englischer Sprache",
+  "abweichend": true
+ },
+ {
+  "frage": "bücherliste elektroniker automatisierung",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-eau.md",
+  "beleg": "Liste der im Unterricht verwendeten Bücher",
+  "abweichend": false
+ },
+ {
+  "frage": "betriebselektriker ausbildung dauer",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ebt.md",
+  "beleg": "Ausbildungsdauer: 3 ½ Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "wann ist die erste prüfung als industrieelektriker",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ebt.md",
+  "beleg": "Teil 1 nach 18 Monaten",
+  "abweichend": true
+ },
+ {
+  "frage": "was macht ein elektroniker für betriebstechnik",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ebt.md",
+  "beleg": "Montage von elektrischen Anlagen",
+  "abweichend": false
+ },
+ {
+  "frage": "wie lange dauert die elektriker lehre",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-eeg.md",
+  "beleg": "Die Ausbildung dauert 3 ½ Jahre und findet in einem Handwerksbetrieb statt",
+  "abweichend": true
+ },
+ {
+  "frage": "elektroinstallateur welche lernfelder",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-eeg.md",
+  "beleg": "Elektrische Systeme planen und installieren",
+  "abweichend": true
+ },
+ {
+  "frage": "wird das bfs jahr elektro angerechnet",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-eeg.md",
+  "beleg": "Die Entscheidung der Anrechnung liegt beim Ausbildungsbetrieb",
+  "abweichend": true
+ },
+ {
+  "frage": "gesellenprüfung elektroniker gebäudetechnik teil 2 was kommt dran",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-eeg.md",
+  "beleg": "eine Arbeitsaufgabe, die einem Kundenauftrag entspricht",
+  "abweichend": false
+ },
+ {
+  "frage": "fernsehtechniker ausbildung wie lange",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ein.md",
+  "beleg": "Die Regelausbildungszeit beträgt dreieinhalb Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lange dauert die praktische prüfung beim informationselektroniker",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ein.md",
+  "beleg": "insgesamt ca. 14 Stunden",
+  "abweichend": false
+ },
+ {
+  "frage": "brauche ich abi für informationselektroniker",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ein.md",
+  "beleg": "keine bestimmte Schulbildung als Zugangsvoraussetzung",
+  "abweichend": true
+ },
+ {
+  "frage": "fachgespräch dauer",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ein.md",
+  "beleg": "nicht länger als 30 Minuten",
+  "abweichend": true
+ },
+ {
+  "frage": "was macht ein mechatroniker",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ema.md",
+  "beleg": "installieren Steuerungssoftware und halten die Systeme instand",
+  "abweichend": false
+ },
+ {
+  "frage": "mechatronik lehre aufgaben",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ema.md",
+  "beleg": "bauen mechanische, elektrische und elektronische Komponenten",
+  "abweichend": true
+ },
+ {
+  "frage": "elektromaschinenbauer lehre dauer",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
+  "beleg": "Die Ausbildung dauert 3 ½ Jahre und findet in einem Handwerksbetrieb oder in einem Industriebetrieb statt",
+  "abweichend": true
+ },
+ {
+  "frage": "wie zählt die zwischenprüfung bei den antriebstechnik elektronikern",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
+  "beleg": "Teil 1 der Abschlussprüfung / Gesellenprüfung mit 40 Prozent",
+  "abweichend": false
+ },
+ {
+  "frage": "motoren wickeln lernen ausbildung",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
+  "beleg": "nehmen Maschinen- und Wickeldaten auf",
+  "abweichend": true
+ },
+ {
+  "frage": "seit wann gibt es den beruf elektroniker für maschinen und antriebstechnik",
+  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
+  "beleg": "seit dem 1. August 2003",
+  "abweichend": false
+ },
+ {
+  "frage": "wo waren die kfz azubis auf exkursion",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/fahrzeugtechniker-zu-gast-bei-isp-the-testing-institute.md",
+  "beleg": "die Firma ISP in Salzbergen",
+  "abweichend": true
+ },
+ {
+  "frage": "betriebsbesichtigung prüfstände",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/fahrzeugtechniker-zu-gast-bei-isp-the-testing-institute.md",
+  "beleg": "Motorenprüfstände für die Schmiermittel- und Kraftstofferprobung",
+  "abweichend": true
+ },
+ {
+  "frage": "isp besuch",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/fahrzeugtechniker-zu-gast-bei-isp-the-testing-institute.md",
+  "beleg": "Testcenter für Hochvoltbatterien",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viele automechaniker haben den gesellenbrief bekommen",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/lossprechung-der-kfz-mechatroniker.md",
+  "beleg": "21 Kfz-Mechatroniker",
+  "abweichend": true
+ },
+ {
+  "frage": "lossprechung kfz",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/lossprechung-der-kfz-mechatroniker.md",
+  "beleg": "2 Kfz-Mechatronikerinnen",
+  "abweichend": false
+ },
+ {
+  "frage": "wer war innungssieger bei den landmaschinenmechanikern",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/lossprechung-der-land-u-baumaschinenelektroniker.md",
+  "beleg": "Jannik Heidhaus",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele landmaschinen azubis haben bestanden",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/lossprechung-der-land-u-baumaschinenelektroniker.md",
+  "beleg": "22 erfolgreichen Absolventen",
+  "abweichend": true
+ },
+ {
+  "frage": "lossprechung baumaschinen obermeister",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/lossprechung-der-land-u-baumaschinenelektroniker.md",
+  "beleg": "Obermeister Hubert Riepenhausen",
+  "abweichend": false
+ },
+ {
+  "frage": "fahrradmechaniker vortrag getriebe",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/pinion-getriebe-in-der-zweiradtechnik.md",
+  "beleg": "Hersteller von Getriebeschaltungen für Fahrräder",
+  "abweichend": true
+ },
+ {
+  "frage": "wer von pinion war da",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/pinion-getriebe-in-der-zweiradtechnik.md",
+  "beleg": "Herr Tobias Reimann",
+  "abweichend": false
+ },
+ {
+  "frage": "pinion übersetzung wie viel prozent",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/pinion-getriebe-in-der-zweiradtechnik.md",
+  "beleg": "mehr als 630 Prozent",
+  "abweichend": false
+ },
+ {
+  "frage": "wie oft muss ich als kfz azubi zur schule",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
+  "beleg": "ein Berufsschultag pro Woche",
+  "abweichend": true
+ },
+ {
+  "frage": "automechaniker lehre wie lange",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
+  "beleg": "Dauer der Ausbildung: 3,5 Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "welche bücher brauche ich für kfz",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
+  "beleg": "Tabellenbuch Kraftfahrzeugtechnik, Europa – Lehrmittel",
+  "abweichend": false
+ },
+ {
+  "frage": "kfz lehrer",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
+  "beleg": "Herr T. Becker",
+  "abweichend": true
+ },
+ {
+  "frage": "landmaschinenmechaniker wie viele schultage",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rlb.md",
+  "beleg": "Fachstufe 1 – ein Berufsschultag pro Woche",
+  "abweichend": true
+ },
+ {
+  "frage": "ansprechperson trecker schrauber ausbildung",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rlb.md",
+  "beleg": "Herr Ludger Jaske",
+  "abweichend": true
+ },
+ {
+  "frage": "wer meldet mich zur berufsschule an als landmaschinen azubi",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rlb.md",
+  "beleg": "erfolgt durch den Ausbildungsbetrieb",
+  "abweichend": false
+ },
+ {
+  "frage": "was lernt man im 2. lehrjahr baumaschinenmechatroniker",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rlb.md",
+  "beleg": "Instandhalten von Verbrennungsmotoren",
+  "abweichend": false
+ },
+ {
+  "frage": "fahrradmechaniker ausbildung wo ist die schule",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md",
+  "beleg": "für das gesamte Emsland und die Grafschaft Bentheim",
+  "abweichend": true
+ },
+ {
+  "frage": "motorradmechaniker lehre dauer",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md",
+  "beleg": "Dauer der Ausbildung: 3,5 Jahre Ausbildungszeit",
+  "abweichend": true
+ },
+ {
+  "frage": "zweirad ansprechpartner",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md",
+  "beleg": "Herr T. Büscher",
+  "abweichend": false
+ },
+ {
+  "frage": "kann ich mich auf e-bikes bzw fahrrad spezialisieren",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md",
+  "beleg": "Schwerpunkten Fahrradtechnik oder Motorradtechnik",
+  "abweichend": true
+ },
+ {
+  "frage": "bei welchem lohnunternehmen waren die landmaschinen schüler",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/unterricht-am-feldhaecksler-krone-big-x-1180.md",
+  "beleg": "Lohnunternehmen Deeters aus Lingen",
+  "abweichend": false
+ },
+ {
+  "frage": "häcksler ausflug",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/unterricht-am-feldhaecksler-krone-big-x-1180.md",
+  "beleg": "Neuentwicklungen der Fa. Krone am BIG X",
+  "abweichend": true
+ },
+ {
+  "frage": "was wurde am maishäcksler gezeigt",
+  "pfad": "03_teilzeit_berufsschule/fahrzeugtechnik/unterricht-am-feldhaecksler-krone-big-x-1180.md",
+  "beleg": "das neueste Vorsatzgebiss für Mais",
+  "abweichend": true
+ },
+ {
+  "frage": "welche berufe mit farbe kann man bei euch lernen",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/ausbildungsberufe-im-bereich-farbtechnik-und-raumgestaltung.md",
+  "beleg": "Verfahrensmechaniker für Beschichtungstechnik",
+  "abweichend": true
+ },
+ {
+  "frage": "ansprechpartner maler",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/ausbildungsberufe-im-bereich-farbtechnik-und-raumgestaltung.md",
+  "beleg": "Herr Etmann",
+  "abweichend": false
+ },
+ {
+  "frage": "an wen wende ich mich wegen anstreicher lehre",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/ausbildungsberufe-im-bereich-farbtechnik-und-raumgestaltung.md",
+  "beleg": "Herr Etmann, Tel.: 0591",
+  "abweichend": true
+ },
+ {
+  "frage": "autolackierer wie viele tage schule im ersten jahr",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/fahrzeuglackierer.md",
+  "beleg": "Ausbildungsjahr: 2 Berufsschultage pro Woche",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lange lernt man autos lackieren",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/fahrzeuglackierer.md",
+  "beleg": "Ausbildungsdauer: 3 Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "fahrzeuglackierer weiterbildung",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/fahrzeuglackierer.md",
+  "beleg": "Karosserietechnik, Korrosionsschutz und Airbrush",
+  "abweichend": false
+ },
+ {
+  "frage": "wann ist zwischenprüfung lackierer",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/fahrzeuglackierer.md",
+  "beleg": "Zwischenprüfung am Ende des 2. Ausbildungsjahres",
+  "abweichend": false
+ },
+ {
+  "frage": "pulverbeschichter ausbildung",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/oberflaechenbeschichter.md",
+  "beleg": "Pulver-, Spritz-, und Tauchlackierungen",
+  "abweichend": true
+ },
+ {
+  "frage": "industrielackierer was macht der",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/oberflaechenbeschichter.md",
+  "beleg": "veredeln verschiedenste Oberflächen aus Metallen, Kunststoffen und Holz",
+  "abweichend": true
+ },
+ {
+  "frage": "verfahrensmechaniker beschichtungstechnik voraussetzung",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/oberflaechenbeschichter.md",
+  "beleg": "abgeschlossener Berufsausbildungsvertrag",
+  "abweichend": false
+ },
+ {
+  "frage": "maler ausbildung mit behinderung",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fbm.md",
+  "beleg": "duale Ausbildung für Menschen mit Behinderung",
+  "abweichend": false
+ },
+ {
+  "frage": "wer zahlt die reha ausbildung zum maler",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fbm.md",
+  "beleg": "übernimmt die zuständige Agentur für Arbeit",
+  "abweichend": true
+ },
+ {
+  "frage": "wo ist die praxis für fachpraktiker maler",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fbm.md",
+  "beleg": "in den Werkstätten des Campus Handwerk in Lingen",
+  "abweichend": false
+ },
+ {
+  "frage": "brauche ich einen schulabschluss für die werker ausbildung maler",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fbm.md",
+  "beleg": "nicht die schulische Vorbildung",
+  "abweichend": true
+ },
+ {
+  "frage": "anstreicher lehre wie lang",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fml.md",
+  "beleg": "3 Jahre (Teilzeitberufsschule)",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich als maler den realschulabschluss bekommen",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fml.md",
+  "beleg": "Mittlere Reife bei entsprechenden Noten",
+  "abweichend": true
+ },
+ {
+  "frage": "maler lackierer berufsschultage",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fml.md",
+  "beleg": "2. und 3. Ausbildungsjahr: 1 Berufsschultag pro Woche",
+  "abweichend": false
+ },
+ {
+  "frage": "was kann ich nach der malerlehre machen",
+  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fml.md",
+  "beleg": "Technikerschule",
+  "abweichend": true
+ },
+ {
+  "frage": "wer ist ansprechpartner für schreiner",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/ausbildungsberufe-im-bereich-holztechnik.md",
+  "beleg": "Ansprechpartner Tischler",
+  "abweichend": true
+ },
+ {
+  "frage": "holz ansprechperson",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/ausbildungsberufe-im-bereich-holztechnik.md",
+  "beleg": "Herr Kollmann",
+  "abweichend": false
+ },
+ {
+  "frage": "an wen wenden bei holzbearbeitung fachpraktiker",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/ausbildungsberufe-im-bereich-holztechnik.md",
+  "beleg": "Ansprechpartner Fachpraktiker für Holzbearbeitung",
+  "abweichend": false
+ },
+ {
+  "frage": "wer hat den schreinern gezeigt wie man fenster richtig einbaut",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/fachgerechte-fenstermontage-anschaulich-erklaert.md",
+  "beleg": "Herr Oliver Wolf",
+  "abweichend": true
+ },
+ {
+  "frage": "fenster einbauen vortrag firma",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/fachgerechte-fenstermontage-anschaulich-erklaert.md",
+  "beleg": "Fachberater Architekten und Planer der Firma bti",
+  "abweichend": true
+ },
+ {
+  "frage": "fenstermontage welches lehrjahr",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/fachgerechte-fenstermontage-anschaulich-erklaert.md",
+  "beleg": "im 3. Ausbildungsjahr",
+  "abweichend": false
+ },
+ {
+  "frage": "holz ausbildung für förderschüler",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/tz-hhp.md",
+  "beleg": "überwiegend Schüler aus Förderschulen",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele jahre geht die holzwerker ausbildung",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/tz-hhp.md",
+  "beleg": "dreijährige Ausbildung",
+  "abweichend": true
+ },
+ {
+  "frage": "welchen abschluss hat man als fachpraktiker holz",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/tz-hhp.md",
+  "beleg": "Sekundarabschluss I – Hauptschulabschluss",
+  "abweichend": false
+ },
+ {
+  "frage": "wo werden die fachpraktiker für holzbearbeitung ausgebildet",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/tz-hhp.md",
+  "beleg": "Berufsbildungswerk des",
+  "abweichend": false
+ },
+ {
+  "frage": "schreiner lehre wie oft berufsschule",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/tz-hti.md",
+  "beleg": "an einem Tag in der Woche",
+  "abweichend": true
+ },
+ {
+  "frage": "muss ich als tischler erst ein jahr vollzeit in die schule",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/tz-hti.md",
+  "beleg": "Besuch der",
+  "abweichend": false
+ },
+ {
+  "frage": "welche lehrgänge macht man als schreiner bei der handwerkskammer",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/tz-hti.md",
+  "beleg": "Holzbearbeitungsmaschinen und Oberflächenbehandlung",
+  "abweichend": true
+ },
+ {
+  "frage": "lernt man cnc in der holz bfs",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/tz-hti.md",
+  "beleg": "CNC, CAD und Pneumatik",
+  "abweichend": false
+ },
+ {
+  "frage": "wer hat den schreiner azubis t-shirts geschenkt",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/wir-sind-born-to-be-tischler.md",
+  "beleg": "Josef Wiesweg",
+  "abweichend": true
+ },
+ {
+  "frage": "lehrlingswart tischler innung",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/wir-sind-born-to-be-tischler.md",
+  "beleg": "Lehrlingswart der Tischler-Innung Lingen",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viele azubis sind in der tischlerklasse 2. jahr",
+  "pfad": "03_teilzeit_berufsschule/holztechnik/wir-sind-born-to-be-tischler.md",
+  "beleg": "25 Auszubildenden des 2. Ausbildungsjahres",
+  "abweichend": false
+ },
+ {
+  "frage": "friseur lehre wie lange",
+  "pfad": "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md",
+  "beleg": "Beide Ausbildungen dauern 3 Jahre",
+  "abweichend": false
+ },
+ {
+  "frage": "kosmetikerin ausbildung wo ist die berufsschule",
+  "pfad": "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md",
+  "beleg": "in Bezirksklassen (z.B. Hannover)",
+  "abweichend": true
+ },
+ {
+  "frage": "gibt es schnuppertage haare schneiden für 8. klasse",
+  "pfad": "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md",
+  "beleg": "für alle SchülerInnen der Klassen 8 und 9",
+  "abweichend": true
+ },
+ {
+  "frage": "friseur wettbewerb hannover",
+  "pfad": "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md",
+  "beleg": "Niedersachsenmeisterschaft im Friseurhandwerk in Hannover",
+  "abweichend": false
+ },
+ {
+  "frage": "it systemelektroniker 3. lehrjahr auch in lingen?",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/it-systemelektroniker-in.md",
+  "beleg": "Ausbildungsjahr: keine Beschulung an unserer Schule möglich",
+  "abweichend": true
+ },
+ {
+  "frage": "an welchen wochentagen ist schule im 1. jahr it systemelektroniker",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/it-systemelektroniker-in.md",
+  "beleg": "Ausbildungsjahr: Montags und Dienstags",
+  "abweichend": false
+ },
+ {
+  "frage": "wann fängt der unterricht morgens an it systemelektroniker",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/it-systemelektroniker-in.md",
+  "beleg": "beginnt grundsätzlich um 7:55 Uhr",
+  "abweichend": true
+ },
+ {
+  "frage": "it-se ansprechpartner",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/it-systemelektroniker-in.md",
+  "beleg": "Herr Göhler",
+  "abweichend": true
+ },
+ {
+  "frage": "digitalisierungsmanagement kaufleute welche jahre in lingen",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-digitalisierungsmanagement.md",
+  "beleg": "ausschließlich für das 1. Ausbildungsjahr",
+  "abweichend": false
+ },
+ {
+  "frage": "informatikkaufmann neu wie lange ausbildung",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-digitalisierungsmanagement.md",
+  "beleg": "**Ausbildungsdauer:** 3 Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "kaufmann digitalisierung 2. lehrjahr wo schule",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-digitalisierungsmanagement.md",
+  "beleg": "Ausbildungsjahr: keine Beschulung an unserer Schule möglich",
+  "abweichend": true
+ },
+ {
+  "frage": "was macht man als kaufmann für digitalisierungsmanagement",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-digitalisierungsmanagement.md",
+  "beleg": "analysierst du Daten sowie bestehende Arbeits-, Geschäfts- und Wertschöpfungsprozesse",
+  "abweichend": false
+ },
+ {
+  "frage": "it systemkaufmann berufsschule lingen?",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-it-system-management.md",
+  "beleg": "ausschließlich für das 1. Ausbildungsjahr",
+  "abweichend": true
+ },
+ {
+  "frage": "kaufmann it system management aufgaben",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-it-system-management.md",
+  "beleg": "berätst du Kunden bei der Planung und Anschaffung von IT-Systemen",
+  "abweichend": false
+ },
+ {
+  "frage": "it vertrieb ausbildung schultage",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-it-system-management.md",
+  "beleg": "Ausbildungsjahr: Montags und Dienstags",
+  "abweichend": true
+ },
+ {
+  "frage": "wie melde ich meinen azubi it-system-management an",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-it-system-management.md",
+  "beleg": "Die Anmeldung zur Berufsschule kann",
+  "abweichend": true
+ },
+ {
+  "frage": "welche informatik ausbildungen gibt es bei euch",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-2.md",
+  "beleg": "sieben Ausbildungsberufe",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viel zählt das projekt in der abschlussprüfung informatiker",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-2.md",
+  "beleg": "Die Hälfte (50%) der Abschlussnote",
+  "abweichend": true
+ },
+ {
+  "frage": "wer unterrichtet it",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-2.md",
+  "beleg": "Herr Tattermusch",
+  "abweichend": true
+ },
+ {
+  "frage": "it kaufleute wechseln schule?",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-2.md",
+  "beleg": "wechseln nach dem ersten bzw. zweiten Jahr an Nachbarschulen",
+  "abweichend": false
+ },
+ {
+  "frage": "fachinformatiker daten prozessanalyse welche tage schule",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-3.md",
+  "beleg": "Ausbildungsjahr: Freitags",
+  "abweichend": false
+ },
+ {
+  "frage": "data analyst ausbildung berufsschule",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-3.md",
+  "beleg": "Analyse und Optimierung von Geschäftsprozessen",
+  "abweichend": true
+ },
+ {
+  "frage": "fidp bücherliste",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-3.md",
+  "beleg": "Bücherliste Fachinformatiker 2026",
+  "abweichend": true
+ },
+ {
+  "frage": "fachinformatiker digitale vernetzung was macht man",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-4.md",
+  "beleg": "planst und implementierst du im eigenen Haus oder bei Kunden Netzumgebungen",
+  "abweichend": false
+ },
+ {
+  "frage": "netzwerk informatiker lehre schultage 2. jahr",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-4.md",
+  "beleg": "Ausbildungsjahr: Montags",
+  "abweichend": true
+ },
+ {
+  "frage": "voraussetzung berufsschule fachinformatiker vernetzung",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-4.md",
+  "beleg": "Ausbildungsvertrag zum Fachinformatiker für Digitale Vernetzung",
+  "abweichend": false
+ },
+ {
+  "frage": "programmierer ausbildung wie lange",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-5.md",
+  "beleg": "**Ausbildungsdauer:** 3 Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "fiae berufsschultage",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-5.md",
+  "beleg": "Ausbildungsjahr: Freitags",
+  "abweichend": true
+ },
+ {
+  "frage": "softwareentwickler lehre wann ist unterricht zu ende",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-5.md",
+  "beleg": "endet um 15:00 Uhr",
+  "abweichend": true
+ },
+ {
+  "frage": "fachinformatiker anwendungsentwicklung aufgaben",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-5.md",
+  "beleg": "entwickelst und programmierst du Software",
+  "abweichend": false
+ },
+ {
+  "frage": "fisi wann schule",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2.md",
+  "beleg": "Ausbildungsjahr: Montags und Dienstags",
+  "abweichend": true
+ },
+ {
+  "frage": "admin ausbildung was macht man",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2.md",
+  "beleg": "Planung, Installation, Betrieb und Verwaltung von IT-Systemen",
+  "abweichend": true
+ },
+ {
+  "frage": "fachinformatiker systemintegration ansprechpartner",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2.md",
+  "beleg": "Herr Haim",
+  "abweichend": false
+ },
+ {
+  "frage": "systemintegrator anmelden online?",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2.md",
+  "beleg": "Ausbildungsvertrag zum Fachinformatiker für Systemintegration",
+  "abweichend": true
+ },
+ {
+  "frage": "welche metallberufe kann man in lingen lernen",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
+  "beleg": "Zerspanungsmechaniker(in) – Dreh- und Frästechnik",
+  "abweichend": false
+ },
+ {
+  "frage": "schlosser lehre ansprechpartner",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
+  "beleg": "Herr Bussmann",
+  "abweichend": true
+ },
+ {
+  "frage": "gibt es metall ausbildungen die nur 2 jahre gehen",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
+  "beleg": "Ausbildungsberufe mit 2-jähriger Dauer",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele schultage im ersten jahr metall ohne bfs",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
+  "beleg": "zwei Berufsschultage in der Woche",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele industriemechaniker wurden losgesprochen",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/losprechung-industtrielle-metallberufe.md",
+  "beleg": "24 Industriemechaniker",
+  "abweichend": false
+ },
+ {
+  "frage": "abschlussfeier dreher fräser",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/losprechung-industtrielle-metallberufe.md",
+  "beleg": "19 Zerspanungsmechaniker",
+  "abweichend": true
+ },
+ {
+  "frage": "maschinenführer lehre wie lange",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-maf.md",
+  "beleg": "**Ausbildungsdauer** 2 Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "welche betriebe bilden maschinen und anlagenführer aus",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-maf.md",
+  "beleg": "BENK Laserschneidservice KG",
+  "abweichend": false
+ },
+ {
+  "frage": "maf ansprechpartner",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-maf.md",
+  "beleg": "Herr Patrick Schulte",
+  "abweichend": true
+ },
+ {
+  "frage": "brauch ich nen abschluss für anlagenbediener ausbildung",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-maf.md",
+  "beleg": "keine bestimmten Schulvoraussetzungen vorgeschrieben",
+  "abweichend": true
+ },
+ {
+  "frage": "fachkraft metalltechnik dauer",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mfk.md",
+  "beleg": "**Ausbildungsdauer** 2 Jahre",
+  "abweichend": false
+ },
+ {
+  "frage": "metallhelfer ausbildung wo prüfung",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mfk.md",
+  "beleg": "Prüfung bei der IHK und HWK",
+  "abweichend": true
+ },
+ {
+  "frage": "gibts einen flyer zur metall fachkraft",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mfk.md",
+  "beleg": "Infoflyer zum Ausbildungsberuf",
+  "abweichend": true
+ },
+ {
+  "frage": "firmen die fachkraft für metalltechnik ausbilden",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mfk.md",
+  "beleg": "Eichholz Silo- und Anlagenbau GmbH",
+  "abweichend": false
+ },
+ {
+  "frage": "feinmechaniker lehre wie lange",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mfw.md",
+  "beleg": "**Ausbildungsdauer:** 3 ½ Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "werkzeugmacher ausbildung schwerpunkte",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mfw.md",
+  "beleg": "Feinmechanik, Maschinenbau, Werkzeugbau und Zerspanungsmechanik",
+  "abweichend": true
+ },
+ {
+  "frage": "feinwerkmechaniker betriebe",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mfw.md",
+  "beleg": "Holmatec Maschinenbau GmbH",
+  "abweichend": false
+ },
+ {
+  "frage": "feinwerkmechaniker 1. jahr bfs?",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mfw.md",
+  "beleg": "in der Berufsfachschule Metalltechnik stattfinden",
+  "abweichend": false
+ },
+ {
+  "frage": "industrieschlosser lehre dauer",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-min.md",
+  "beleg": "Die Ausbildungsdauer beträgt 3 ½ Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viel zählt teil 1 beim industriemechaniker",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-min.md",
+  "beleg": "trägt mit 40% zum Ergebnis der Abschlussprüfung bei",
+  "abweichend": false
+ },
+ {
+  "frage": "was wird in der fachstufe 2 industriemechaniker unterrichtet",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-min.md",
+  "beleg": "Unterrichtsinhalte Fachstufe 2",
+  "abweichend": false
+ },
+ {
+  "frage": "an wen wenden industriemechaniker",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-min.md",
+  "beleg": "Herr Franz-Josef Bußmann",
+  "abweichend": true
+ },
+ {
+  "frage": "blechschlosser ausbildung ansprechpartner",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mm11.md",
+  "beleg": "Herr Bußmann",
+  "abweichend": true
+ },
+ {
+  "frage": "welche firmen bilden konstruktionsmechaniker aus",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mm11.md",
+  "beleg": "Belu Tec Produktionsges. mbH",
+  "abweichend": false
+ },
+ {
+  "frage": "stahlbauer lehre lernt man schweißen",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mm11.md",
+  "beleg": "führen Schweißverfahren unter Beachtung der Arbeitssicherheit",
+  "abweichend": true
+ },
+ {
+  "frage": "schlosser lehre wie lange",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mmk.md",
+  "beleg": "BFS wird als erstes Ausbildungsjahr, bei Erfolg, angerechnet",
+  "abweichend": true
+ },
+ {
+  "frage": "metallbauer gesellenprüfung teil 1 gewichtung",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mmk.md",
+  "beleg": "mit 30% Gewichtung",
+  "abweichend": false
+ },
+ {
+  "frage": "wer meldet metallbauer azubi zur schule an",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mmk.md",
+  "beleg": "(2. Lehrjahr-Fachstufe1) erfolgt durch den Ausbildungsbetrieb",
+  "abweichend": false
+ },
+ {
+  "frage": "bauschlosser was baut der",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mmk.md",
+  "beleg": "fertigt Fenster, Türen, Tore aus Stahl",
+  "abweichend": true
+ },
+ {
+  "frage": "dreher lehre wie lange",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mze.md",
+  "beleg": "Die Ausbildungsdauer beträgt 3 ½ Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "cnc fräser ausbildung betriebe",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mze.md",
+  "beleg": "CNC-Technik Andreas Jansen GmbH",
+  "abweichend": true
+ },
+ {
+  "frage": "zerspaner muss ich vorher bfs machen",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mze.md",
+  "beleg": "Das BFS Metall wird als erstes Ausbildungsjahr vorausgesetzt",
+  "abweichend": true
+ },
+ {
+  "frage": "zerspanungsmechaniker unterrichtsinhalte fachstufe 3",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mze.md",
+  "beleg": "Unterrichtsinhalte Fachstufe 3",
+  "abweichend": false
+ },
+ {
+  "frage": "wann war die lossprechung der industriemechaniker 2024",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/verabschiedung-der-neuen-facharbeiterinnen-und-facharbeiter-in-der-industrie.md",
+  "beleg": "Am Freitag, den 9.2.24",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viele dreher haben 2024 ausgelernt",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/verabschiedung-der-neuen-facharbeiterinnen-und-facharbeiter-in-der-industrie.md",
+  "beleg": "11 Zerspanungsmechaniker",
+  "abweichend": true
+ },
+ {
+  "frage": "abschlussfeier metall azubis krone",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/verabschiedung-der-neuen-facharbeiterinnen-und-facharbeiter-in-der-industrie.md",
+  "beleg": "Maschinenfabrik Bernard Krone GmbH, Spelle",
+  "abweichend": true
+ }
+]

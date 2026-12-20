@@ -55,6 +55,14 @@ Bestandsaufnahme (Audit gegen die echte Website) → Lücken → Maßnahmen:
 - [x] GitHub-Lauf „tests“ repariert (veraltete Seminar-Testfälle in `scripts/test-llm-chain.mjs`)
 - [ ] Beobachten: Reserve-Modell (Llama) hängt fast immer eine Anschlussfrage an; bei arabischer Frage nennt es nur die Berufsfelder
 
+## ⏳ Voll-Audit der Suche (begonnen 20.12.2026 nachts) – Auslöser: Andre findet im Praxistest immer wieder Fehler
+Grund: Bisherige Tests kamen aus Claudes eigenen Ideen, nicht systematisch von der Website. Die Suche arbeitet mit Wörtern, nicht mit Bedeutung.
+- [ ] 1. Zu JEDER Seite der Wissensbasis Fragen in Alltagssprache erzeugen (`tests/audit/*.json`, mit erwarteter Seite + Kernaussage)
+- [ ] 2. Offline prüfen, ob die richtige Seite im Kontext landet (`scripts/test-audit.mjs`, ohne KI-Kontingent)
+- [ ] 3. Fehlschläge nach Ursache gruppieren, an der Wurzel beheben
+- [ ] 4. Entscheiden: reichen Korrekturen oder braucht es Bedeutungs-Suche (Embeddings) bzw. KI-Umformulierung der Frage?
+- [ ] 5. Stichprobe live, Audit in `npm test` aufnehmen, Bericht an Andre
+
 ## Schritt 3b – Antwortqualität laufend (🤖)
 - [x] Zahlendreher Tischler: behoben, im Testkatalog (C09–C11, B13)
 

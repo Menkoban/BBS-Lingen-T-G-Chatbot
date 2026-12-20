@@ -1,0 +1,884 @@
+[
+ {
+  "frage": "deutsch lernen klasse für geflüchtete wie alt muss man sein",
+  "pfad": "04_vollzeit/bes/vz-bes1-s.md",
+  "beleg": "zwischen 16 und 18 Jahren",
+  "abweichend": true
+ },
+ {
+  "frage": "sprachklasse wie lange geht die",
+  "pfad": "04_vollzeit/bes/vz-bes1-s.md",
+  "beleg": "einen einjährigen Bildungsgang",
+  "abweichend": true
+ },
+ {
+  "frage": "bes sprache und integration teilzeit wer wird aufgenommen",
+  "pfad": "04_vollzeit/bes/vz-bes1-s.md",
+  "beleg": "Einstiegsqualifizierung nach §54a SGB III",
+  "abweichend": false
+ },
+ {
+  "frage": "mein sohn ist neu in deutschland und kann kaum deutsch, welche klasse gibt es?",
+  "pfad": "04_vollzeit/bes/vz-bes1-s.md",
+  "beleg": "neu eingereiste Jugendliche",
+  "abweichend": true
+ },
+ {
+  "frage": "nach der 8. klasse ohne abschluss abgegangen was kann ich machen",
+  "pfad": "04_vollzeit/bes/vz-bes1.md",
+  "beleg": "aus der achten Klasse der Hauptschule",
+  "abweichend": true
+ },
+ {
+  "frage": "bes 1 stundenplan",
+  "pfad": "04_vollzeit/bes/vz-bes1.md",
+  "beleg": "Fachpraxis 12 Std.",
+  "abweichend": false
+ },
+ {
+  "frage": "kriegt man in der bes1 einen abschluss",
+  "pfad": "04_vollzeit/bes/vz-bes1.md",
+  "beleg": "wird kein Abschluss vergeben",
+  "abweichend": false
+ },
+ {
+  "frage": "praktikum in der bes 1 wie lange",
+  "pfad": "04_vollzeit/bes/vz-bes1.md",
+  "beleg": "ein dreiwöchiges Betriebspraktikum",
+  "abweichend": true
+ },
+ {
+  "frage": "wer ist zuständig für berufseinstiegsschule klasse 1",
+  "pfad": "04_vollzeit/bes/vz-bes1.md",
+  "beleg": "Frau Korfage",
+  "abweichend": true
+ },
+ {
+  "frage": "hauptschulabschluss nachholen",
+  "pfad": "04_vollzeit/bes/vz-bes2.md",
+  "beleg": "erwirbt diesen mit dem erfolgreichen Besuch",
+  "abweichend": true
+ },
+ {
+  "frage": "bes2 wie viele stunden pro woche",
+  "pfad": "04_vollzeit/bes/vz-bes2.md",
+  "beleg": "33 Wochenstunden Unterricht",
+  "abweichend": false
+ },
+ {
+  "frage": "kann man die bes nochmal machen wenn man durchfällt",
+  "pfad": "04_vollzeit/bes/vz-bes2.md",
+  "beleg": "eine Wiederholung einmal möglich",
+  "abweichend": true
+ },
+ {
+  "frage": "zählt das jahr bes für die lehre",
+  "pfad": "04_vollzeit/bes/vz-bes2.md",
+  "beleg": "Eine Anrechnung des Besuches der BES",
+  "abweichend": true
+ },
+ {
+  "frage": "wen anrufen wegen berufseinstiegsklasse",
+  "pfad": "04_vollzeit/bes/vz-bes2.md",
+  "beleg": "Herrn Jürgen Landwehr",
+  "abweichend": true
+ },
+ {
+  "frage": "was stellt die schülerfirma bbs-ich-bau her",
+  "pfad": "04_vollzeit/bvj/bvj-bbs-ich-bau.md",
+  "beleg": "Wir fertigen für Sie individuelle Produkte",
+  "abweichend": false
+ },
+ {
+  "frage": "kann man bei euch eine gartenbank nach eigenen maßen bestellen",
+  "pfad": "04_vollzeit/bvj/bvj-bbs-ich-bau.md",
+  "beleg": "Individuelle Kundenwünsche möglich",
+  "abweichend": true
+ },
+ {
+  "frage": "macht die schülerfirma den handwerkern konkurrenz",
+  "pfad": "04_vollzeit/bvj/bvj-bbs-ich-bau.md",
+  "beleg": "nur Nischenprodukte",
+  "abweichend": true
+ },
+ {
+  "frage": "bvj friseur voraussetzungen",
+  "pfad": "04_vollzeit/bvj/vz-bvj-koerperpflege.md",
+  "beleg": "Es gibt keine Aufnahmevoraussetzungen",
+  "abweichend": true
+ },
+ {
+  "frage": "was lernt man im bvj körperpflege",
+  "pfad": "04_vollzeit/bvj/vz-bvj-koerperpflege.md",
+  "beleg": "Haarreinigung und Haarpflege",
+  "abweichend": false
+ },
+ {
+  "frage": "kreativ ag wie viele stunden",
+  "pfad": "04_vollzeit/bvj/vz-bvj-koerperpflege.md",
+  "beleg": "wöchentlich 4 Unterrichtsstunden",
+  "abweichend": false
+ },
+ {
+  "frage": "berufsvorbereitung haare und kosmetik was kommt danach",
+  "pfad": "04_vollzeit/bvj/vz-bvj-koerperpflege.md",
+  "beleg": "kann sich das Berufsgrundbildungsjahr",
+  "abweichend": true
+ },
+ {
+  "frage": "bfs bau wie viel theorie pro woche",
+  "pfad": "04_vollzeit/bfs/vz-bfb.md",
+  "beleg": "9 Stunden/Woche",
+  "abweichend": false
+ },
+ {
+  "frage": "maurer grundjahr was muss ich selber kaufen",
+  "pfad": "04_vollzeit/bfs/vz-bfb.md",
+  "beleg": "Fachbücher und Zeichengeräte müssen selbst gekauft",
+  "abweichend": true
+ },
+ {
+  "frage": "busticket berufsfachschule bau umsonst?",
+  "pfad": "04_vollzeit/bfs/vz-bfb.md",
+  "beleg": "erhalten einen Fahrausweis durch die Landkreise",
+  "abweichend": true
+ },
+ {
+  "frage": "bfs bautechnik prüfung am ende",
+  "pfad": "04_vollzeit/bfs/vz-bfb.md",
+  "beleg": "aus einer Jahrgangsabschlussarbeit",
+  "abweichend": false
+ },
+ {
+  "frage": "lehrer bau vollzeit telefon",
+  "pfad": "04_vollzeit/bfs/vz-bfb.md",
+  "beleg": "Herr Frank Bierbaum",
+  "abweichend": true
+ },
+ {
+  "frage": "chemikant erstes lehrjahr in der schule machen",
+  "pfad": "04_vollzeit/bfs/vz-bfc.md",
+  "beleg": "als erstes Ausbildungsjahr vollständig anerkannt",
+  "abweichend": true
+ },
+ {
+  "frage": "bfc praktikum wann",
+  "pfad": "04_vollzeit/bfs/vz-bfc.md",
+  "beleg": "für jeweils zwei Wochen",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viele mädchen machen chemikantin",
+  "pfad": "04_vollzeit/bfs/vz-bfc.md",
+  "beleg": "ca. 20 % der Auszubildenden weiblich",
+  "abweichend": true
+ },
+ {
+  "frage": "chemie berufsfachschule wie viel werkstatt und labor pro woche",
+  "pfad": "04_vollzeit/bfs/vz-bfc.md",
+  "beleg": "Fachpraxis (18 Std./Woche)",
+  "abweichend": true
+ },
+ {
+  "frage": "wer leitet bfs chemietechnik",
+  "pfad": "04_vollzeit/bfs/vz-bfc.md",
+  "beleg": "Herr Heile, Bildungsgangleiter",
+  "abweichend": false
+ },
+ {
+  "frage": "was brauch ich an material für bfs elektro",
+  "pfad": "04_vollzeit/bfs/vz-bfe.md",
+  "beleg": "die Sie für den fachpraktischen Unterricht benötigen",
+  "abweichend": true
+ },
+ {
+  "frage": "bfe praktikum selber suchen?",
+  "pfad": "04_vollzeit/bfs/vz-bfe.md",
+  "beleg": "für das Sie selbst zu sorgen haben",
+  "abweichend": false
+ },
+ {
+  "frage": "welche berufe nach bfs elektrotechnik",
+  "pfad": "04_vollzeit/bfs/vz-bfe.md",
+  "beleg": "Elektroniker für Betriebstechnik",
+  "abweichend": false
+ },
+ {
+  "frage": "elektriker lehre verkürzen mit berufsfachschule",
+  "pfad": "04_vollzeit/bfs/vz-bfe.md",
+  "beleg": "kann als erstes Ausbildungsjahr",
+  "abweichend": true
+ },
+ {
+  "frage": "an wen wende ich mich elektro vollzeit ein jahr",
+  "pfad": "04_vollzeit/bfs/vz-bfe.md",
+  "beleg": "Herr Le Calvez",
+  "abweichend": true
+ },
+ {
+  "frage": "mechatroniker vollzeitschule ein jahr was brauche ich",
+  "pfad": "04_vollzeit/bfs/vz-bfem.md",
+  "beleg": "Hauptschulabschluss mit guten Leistungen",
+  "abweichend": true
+ },
+ {
+  "frage": "bfem wie viele stunden unterricht",
+  "pfad": "04_vollzeit/bfs/vz-bfem.md",
+  "beleg": "36 Stunden in der Woche",
+  "abweichend": false
+ },
+ {
+  "frage": "bis wann anmelden bfs mechatronik",
+  "pfad": "04_vollzeit/bfs/vz-bfem.md",
+  "beleg": "bis zum 15. Februar",
+  "abweichend": false
+ },
+ {
+  "frage": "mechatronik berufsfachschule wie lange im betrieb",
+  "pfad": "04_vollzeit/bfs/vz-bfem.md",
+  "beleg": "eine vierwöchige betriebliche Ausbildung",
+  "abweichend": true
+ },
+ {
+  "frage": "mittlere reife nach mechatroniker lehre?",
+  "pfad": "04_vollzeit/bfs/vz-bfem.md",
+  "beleg": "Realschulabschluss erwirbt jeder",
+  "abweichend": true
+ },
+ {
+  "frage": "tischler berufsfachschule was kostet das",
+  "pfad": "04_vollzeit/bfs/vz-bfh.md",
+  "beleg": "Fachbücher und Zeichengeräte müssen gekauft werden",
+  "abweichend": true
+ },
+ {
+  "frage": "bfh was am ersten schultag mitbringen",
+  "pfad": "04_vollzeit/bfs/vz-bfh.md",
+  "beleg": "am ersten Schultag mitzubringen",
+  "abweichend": false
+ },
+ {
+  "frage": "schreiner grundjahr muss ich werkzeug selber kaufen",
+  "pfad": "04_vollzeit/bfs/vz-bfh.md",
+  "beleg": "werden von der Schule gestellt",
+  "abweichend": true
+ },
+ {
+  "frage": "holztechnik bfs wie viel praxis in der woche",
+  "pfad": "04_vollzeit/bfs/vz-bfh.md",
+  "beleg": "ca. 18 Wochenstunden",
+  "abweichend": false
+ },
+ {
+  "frage": "ansprechpartner holz",
+  "pfad": "04_vollzeit/bfs/vz-bfh.md",
+  "beleg": "Herr Kollmann",
+  "abweichend": false
+ },
+ {
+  "frage": "friseur lehre wie lange",
+  "pfad": "04_vollzeit/bfs/vz-bfk.md",
+  "beleg": "läuft über drei Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "friseurin werden erstes jahr nur schule ohne salon",
+  "pfad": "04_vollzeit/bfs/vz-bfk.md",
+  "beleg": "vollschulisch in der ein-jährigen Berufsfachschule Körperpflege",
+  "abweichend": true
+ },
+ {
+  "frage": "bfk lernfelder",
+  "pfad": "04_vollzeit/bfs/vz-bfk.md",
+  "beleg": "Haare dauerhaft umformen",
+  "abweichend": false
+ },
+ {
+  "frage": "kann ich friseur lernen mit allergie oder asthma",
+  "pfad": "04_vollzeit/bfs/vz-bfk.md",
+  "beleg": "Keine Haut-, Atemwegs- und Skeletterkrankungen",
+  "abweichend": true
+ },
+ {
+  "frage": "ansprechpartnerin körperpflege",
+  "pfad": "04_vollzeit/bfs/vz-bfk.md",
+  "beleg": "Frau Carola Radke",
+  "abweichend": false
+ },
+ {
+  "frage": "metaller grundjahr praktikum wann",
+  "pfad": "04_vollzeit/bfs/vz-bfm.md",
+  "beleg": "14 Tage vor den Herbst- und",
+  "abweichend": true
+ },
+ {
+  "frage": "bfm was baut man da",
+  "pfad": "04_vollzeit/bfs/vz-bfm.md",
+  "beleg": "einen lauffähigen Druckluftmotor",
+  "abweichend": true
+ },
+ {
+  "frage": "ist mit bfs metall die schulpflicht erledigt",
+  "pfad": "04_vollzeit/bfs/vz-bfm.md",
+  "beleg": "die Schulpflicht erfüllt",
+  "abweichend": false
+ },
+ {
+  "frage": "berufsfachschule metall schwerpunkte",
+  "pfad": "04_vollzeit/bfs/vz-bfm.md",
+  "beleg": "Konstruktions- und Metallbautechnik",
+  "abweichend": false
+ },
+ {
+  "frage": "wer leitet bfs metalltechnik",
+  "pfad": "04_vollzeit/bfs/vz-bfm.md",
+  "beleg": "Frank Krämer, Bildungsgangleiter",
+  "abweichend": false
+ },
+ {
+  "frage": "kfz mechatroniker ausbildung dauer",
+  "pfad": "04_vollzeit/bfs/vz-bfr.md",
+  "beleg": "dauern 3,5 Jahre",
+  "abweichend": false
+ },
+ {
+  "frage": "autoschrauber lehre erstes jahr komplett schule?",
+  "pfad": "04_vollzeit/bfs/vz-bfr.md",
+  "beleg": "einjährigen Berufsfachschule dual",
+  "abweichend": true
+ },
+ {
+  "frage": "bfr praktikum pflicht?",
+  "pfad": "04_vollzeit/bfs/vz-bfr.md",
+  "beleg": "mindestens vierwöchige betriebliche Ausbildung",
+  "abweichend": false
+ },
+ {
+  "frage": "landmaschinenmechaniker welche bücher",
+  "pfad": "04_vollzeit/bfs/vz-bfr.md",
+  "beleg": "Land- und Baumaschinenmechatroniker/in",
+  "abweichend": true
+ },
+ {
+  "frage": "ansprechpartner fahrzeugtechnik",
+  "pfad": "04_vollzeit/bfs/vz-bfr.md",
+  "beleg": "Herr H. Schmidt",
+  "abweichend": false
+ },
+ {
+  "frage": "bfs ohne hauptschulabschluss möglich?",
+  "pfad": "04_vollzeit/bfs/vz-bfsdual-2.md",
+  "beleg": "ohne Hauptschulabschluss ist der Besuch einer",
+  "abweichend": false
+ },
+ {
+  "frage": "welche richtungen gibt es bei der einjährigen berufsfachschule",
+  "pfad": "04_vollzeit/bfs/vz-bfsdual-2.md",
+  "beleg": "Elektrotechnik, Fahrzeugtechnik, Metalltechnik, Bautechnik, Holztechnik",
+  "abweichend": true
+ },
+ {
+  "frage": "zählt berufsfachschule als erstes lehrjahr",
+  "pfad": "04_vollzeit/bfs/vz-bfsdual-2.md",
+  "beleg": "mögliche Anrechnung als erstes Ausbildungsjahr",
+  "abweichend": true
+ },
+ {
+  "frage": "nach der neunten ein jahr schule handwerk ausprobieren wie lange",
+  "pfad": "04_vollzeit/bfs/vz-bfsdual-2.md",
+  "beleg": "Die Berufsfachschule dauert",
+  "abweichend": true
+ },
+ {
+  "frage": "ausflug tobit software",
+  "pfad": "04_vollzeit/bg/ahaus-digital-tobit-software.md",
+  "beleg": "in Ahaus besucht",
+  "abweichend": false
+ },
+ {
+  "frage": "klassenfahrt informatik assistenten firma digitalisierung münsterland",
+  "pfad": "04_vollzeit/bg/ahaus-digital-tobit-software.md",
+  "beleg": "Firmenportrait im hauseigenen Kino",
+  "abweichend": true
+ },
+ {
+  "frage": "museumsgang deutschunterricht gymnasium was ist das",
+  "pfad": "04_vollzeit/bg/in-die-welt-der-impressionisten-eintauchen-kreatives-schreiben-zu-bildern.md",
+  "beleg": "kreative Schreiben zu Kunstwerken der Malerei",
+  "abweichend": true
+ },
+ {
+  "frage": "waren schüler vom gymnasium mal an der uni zuhören",
+  "pfad": "04_vollzeit/bg/klasse-11-besucht-marketingvorlesung-am-campus-lingen.md",
+  "beleg": "Campus Lingen der Hochschule Osnabrück",
+  "abweichend": true
+ },
+ {
+  "frage": "alten pc spenden schule",
+  "pfad": "04_vollzeit/bg/pcircle-die-schuelergenossenschaft-gutech-eroeffnet-neuen-geschaeftszweig.md",
+  "beleg": "alte Computer zu upcyclen",
+  "abweichend": true
+ },
+ {
+  "frage": "kostenloser rechner für schüler mit wenig geld",
+  "pfad": "04_vollzeit/bg/pcircle-die-schuelergenossenschaft-gutech-eroeffnet-neuen-geschaeftszweig.md",
+  "beleg": "Dem Schüler entstehen keine Kosten",
+  "abweichend": true
+ },
+ {
+  "frage": "bbs live radio wann",
+  "pfad": "04_vollzeit/bg/radiosendung-bbs-live-am-himmelfahrtstag.md",
+  "beleg": "Von 18:05 bis 19.00 Uhr",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viel geld hat gutech gewonnen",
+  "pfad": "04_vollzeit/bg/schuelerfirma-gutech-erhaelt-preisgeld.md",
+  "beleg": "Preisgeld in Höhe von 2750€",
+  "abweichend": true
+ },
+ {
+  "frage": "wer macht bei gutech mit welche klassen",
+  "pfad": "04_vollzeit/bg/schuelergenossenschaft-gutech-auf-der-schuelerfirmen-messe.md",
+  "beleg": "Jahrgangsstufen 11 und 12",
+  "abweichend": true
+ },
+ {
+  "frage": "seit wann gibt es gutech",
+  "pfad": "04_vollzeit/bg/schuelergenossenschaft-gutech-auf-der-schuelerfirmen-messe.md",
+  "beleg": "Erst im Frühjahr 2017 offiziell gegründet",
+  "abweichend": true
+ },
+ {
+  "frage": "preis volksbank schülergenossenschaften",
+  "pfad": "04_vollzeit/bg/volksbank-verleiht-preise-finanzielle-bildung-fuer-die-bbs.md",
+  "beleg": "Preisverleihung in der Lingener Volksbank",
+  "abweichend": false
+ },
+ {
+  "frage": "abi mit realschule?",
+  "pfad": "04_vollzeit/bg/vz-bg.md",
+  "beleg": "mit erweitertem Sekundarabschluss I",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lange dauert abi an der bbs",
+  "pfad": "04_vollzeit/bg/vz-bg.md",
+  "beleg": "in drei Jahren die allgemeine Hochschulreife",
+  "abweichend": true
+ },
+ {
+  "frage": "kostet das berufliche gymnasium was",
+  "pfad": "04_vollzeit/bg/vz-bg.md",
+  "beleg": "Der Besuch des Beruflichen Gymnasiums ist kostenfrei",
+  "abweichend": false
+ },
+ {
+  "frage": "hatte nur englisch, muss ich fürs abi noch eine sprache lernen",
+  "pfad": "04_vollzeit/bg/vz-bg.md",
+  "beleg": "Niederländisch oder Spanisch",
+  "abweichend": true
+ },
+ {
+  "frage": "bg technik schwerpunkte",
+  "pfad": "04_vollzeit/bg/vz-bg.md",
+  "beleg": "Gestaltungs- und Medientechnik",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viele prüfungen im abi",
+  "pfad": "04_vollzeit/bg/vz-bg.md",
+  "beleg": "wird in fünf Fächern",
+  "abweichend": true
+ },
+ {
+  "frage": "ansprechpartner abitur",
+  "pfad": "04_vollzeit/bg/vz-bg.md",
+  "beleg": "Herr Hardt",
+  "abweichend": true
+ },
+ {
+  "frage": "informatik schule vollzeit mit realschulabschluss",
+  "pfad": "04_vollzeit/bita/vz-bita-2.md",
+  "beleg": "Sekundarabschluss I – Realschulabschluss (Erworben im Realschulbildungsgang)",
+  "abweichend": true
+ },
+ {
+  "frage": "bita dauer",
+  "pfad": "04_vollzeit/bita/vz-bita-2.md",
+  "beleg": "Die Ausbildungsdauer beträgt 2 Jahre",
+  "abweichend": false
+ },
+ {
+  "frage": "fachabi mit bita?",
+  "pfad": "04_vollzeit/bita/vz-bita-2.md",
+  "beleg": "Den schulischen Teil der Fachhochschulreife erwirbt",
+  "abweichend": true
+ },
+ {
+  "frage": "muss ich schon programmieren können für it assistent",
+  "pfad": "04_vollzeit/bita/vz-bita-2.md",
+  "beleg": "wird ausdrücklich nicht vorausgesetzt",
+  "abweichend": true
+ },
+ {
+  "frage": "bita praktikum",
+  "pfad": "04_vollzeit/bita/vz-bita-2.md",
+  "beleg": "eine vierwöchige betriebliche Ausbildung",
+  "abweichend": false
+ },
+ {
+  "frage": "cisco zertifikat an der schule machen",
+  "pfad": "04_vollzeit/bita/vz-bita-2.md",
+  "beleg": "im hauseigenen Testcenter",
+  "abweichend": true
+ },
+ {
+  "frage": "bücherliste bita",
+  "pfad": "04_vollzeit/bita/vz-bita-2.md",
+  "beleg": "Bücherliste BITA 2026",
+  "abweichend": false
+ },
+ {
+  "frage": "lehrer it assistenten kontakt",
+  "pfad": "04_vollzeit/bita/vz-bita-2.md",
+  "beleg": "Herr Göhler",
+  "abweichend": true
+ },
+ {
+  "frage": "perspektive zeichnen lernen pdf",
+  "pfad": "04_vollzeit/fos/perspektivuebung.md",
+  "beleg": "Informationen zur Perspektivkonstruktion",
+  "abweichend": true
+ },
+ {
+  "frage": "fachabi gestaltung voraussetzungen",
+  "pfad": "04_vollzeit/fos/vz-fog.md",
+  "beleg": "Sekundarabschluss I – Realschulabschluss",
+  "abweichend": true
+ },
+ {
+  "frage": "fos gestaltung anmeldefrist",
+  "pfad": "04_vollzeit/fos/vz-fog.md",
+  "beleg": "ist in der Regel jedes Jahr der",
+  "abweichend": true
+ },
+ {
+  "frage": "fachabi design nach der ausbildung in einem jahr?",
+  "pfad": "04_vollzeit/fos/vz-fog.md",
+  "beleg": "nur Klasse 12",
+  "abweichend": true
+ },
+ {
+  "frage": "welche programme benutzt man in der fog",
+  "pfad": "04_vollzeit/fos/vz-fog.md",
+  "beleg": "Adobe Creative Cloud für Grafik und Layout",
+  "abweichend": true
+ },
+ {
+  "frage": "hab noch keinen praktikumsplatz für fog was tun",
+  "pfad": "04_vollzeit/fos/vz-fog.md",
+  "beleg": "unterstützen wir dich gerne bei der Suche",
+  "abweichend": false
+ },
+ {
+  "frage": "wer leitet die fos gestaltung",
+  "pfad": "04_vollzeit/fos/vz-fog.md",
+  "beleg": "Frau Brinkmann",
+  "abweichend": false
+ },
+ {
+  "frage": "brauch ich praktikum für fos",
+  "pfad": "04_vollzeit/fos/vz-fos_praktikum.md",
+  "beleg": "verpflichtender Bestandteil der Fachoberschule Klasse 11",
+  "abweichend": false
+ },
+ {
+  "frage": "fos 11 an welchen tagen schule",
+  "pfad": "04_vollzeit/fos/vz-fos_praktikum.md",
+  "beleg": "Donnerstag und Freitag",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele stunden muss man in der elften im betrieb arbeiten fachoberschule",
+  "pfad": "04_vollzeit/fos/vz-fos_praktikum.md",
+  "beleg": "800 Praktikumsstunden",
+  "abweichend": true
+ },
+ {
+  "frage": "berichtsheft praktikum fos vorlage",
+  "pfad": "04_vollzeit/fos/vz-fos_praktikum.md",
+  "beleg": "wöchentlich zu führen",
+  "abweichend": true
+ },
+ {
+  "frage": "liste betriebe praktikum fos",
+  "pfad": "04_vollzeit/fos/vz-fos_praktikum.md",
+  "beleg": "Suche geeigneter Praktikumspartner",
+  "abweichend": true
+ },
+ {
+  "frage": "fachabi technik wie lange",
+  "pfad": "04_vollzeit/fos/vz-fot.md",
+  "beleg": "2 Jahre, Vollzeit",
+  "abweichend": true
+ },
+ {
+  "frage": "fachabi technik nach der lehre wie lange",
+  "pfad": "04_vollzeit/fos/vz-fot.md",
+  "beleg": "1 Jahr, Vollzeit",
+  "abweichend": true
+ },
+ {
+  "frage": "fot welcher schwerpunkt",
+  "pfad": "04_vollzeit/fos/vz-fot.md",
+  "beleg": "im Schwerpunkt Ingenieurwissenschaften",
+  "abweichend": false
+ },
+ {
+  "frage": "was brauch ich für die bewerbung fos technik",
+  "pfad": "04_vollzeit/fos/vz-fot.md",
+  "beleg": "Kopie des letzten Schulzeugnisses",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich mit fot an der fh ingenieur studieren",
+  "pfad": "04_vollzeit/fos/vz-fot.md",
+  "beleg": "Hochschule für angewandte Wissenschaften",
+  "abweichend": true
+ },
+ {
+  "frage": "ansprechpartner fachoberschule technik",
+  "pfad": "04_vollzeit/fos/vz-fot.md",
+  "beleg": "Frau Albers",
+  "abweichend": false
+ },
+ {
+  "frage": "in welchen fächern wird man im fachabi geprüft",
+  "pfad": "04_vollzeit/pruefungsfaecher-fs-fot-fog.md",
+  "beleg": "Prüfungsfächer Fachschulen Fachoberschulen Sommer 2022",
+  "abweichend": true
+ },
+ {
+  "frage": "prüfungsfächer techniker",
+  "pfad": "04_vollzeit/pruefungsfaecher-fs-fot-fog.md",
+  "beleg": "Prüfungsfächer Fachschulen Fachoberschulen Sommer 2022",
+  "abweichend": true
+ },
+ {
+  "frage": "techniker betriebsbesichtigung krone",
+  "pfad": "04_vollzeit/technikerschule/bbs-meets-big-m.md",
+  "beleg": "Maschinenfabrik Bernard Krone in Spelle",
+  "abweichend": true
+ },
+ {
+  "frage": "technikerschule mit gutschein vom arbeitsamt möglich?",
+  "pfad": "04_vollzeit/technikerschule/berufliche-weiterbildung-weiterhin-erfolgreich-zertifiziert.md",
+  "beleg": "Bildungsgutschein gefördert werden",
+  "abweichend": true
+ },
+ {
+  "frage": "ist die fachschule azav zertifiziert",
+  "pfad": "04_vollzeit/technikerschule/berufliche-weiterbildung-weiterhin-erfolgreich-zertifiziert.md",
+  "beleg": "durch den TÜV Rheinland geprüft",
+  "abweichend": false
+ },
+ {
+  "frage": "bildungsurlaub techniker prüfungsvorbereitung",
+  "pfad": "04_vollzeit/technikerschule/bildungsveranstaltungen-nach-dem-niedersaechsischen-bildungsurlaubsgesetz-nbildu.md",
+  "beleg": "zwei Bildungsveranstaltungen angeboten",
+  "abweichend": false
+ },
+ {
+  "frage": "krieg ich frei vom chef für prüfungsvorbereitung technikerschule",
+  "pfad": "04_vollzeit/technikerschule/bildungsveranstaltungen-nach-dem-niedersaechsischen-bildungsurlaubsgesetz-nbildu.md",
+  "beleg": "nach dem Niedersächsischen Bildungsurlaubsgesetz",
+  "abweichend": true
+ },
+ {
+  "frage": "was sagen firmen über die technikerschule umfrage",
+  "pfad": "04_vollzeit/technikerschule/ergebnisse-der-unternehmensbefragung.md",
+  "beleg": "Ergebnisse der Befragung der Betriebe 2021",
+  "abweichend": true
+ },
+ {
+  "frage": "beispiel abschlussprojekt techniker elektro mit firma",
+  "pfad": "04_vollzeit/technikerschule/fachschueler-entwickeln-rollenwechsler-fuer-silikonpapieraufleger.md",
+  "beleg": "13 Projektarbeiten der Fachschule Elektrotechnik",
+  "abweichend": true
+ },
+ {
+  "frage": "projekt enpro wilsum",
+  "pfad": "04_vollzeit/technikerschule/fachschueler-entwickeln-rollenwechsler-fuer-silikonpapieraufleger.md",
+  "beleg": "Enpro GmbH in Wilsum",
+  "abweichend": false
+ },
+ {
+  "frage": "alumni technikerschule adresse hinterlassen",
+  "pfad": "04_vollzeit/technikerschule/kontaktdaten-ehemalige-fs.md",
+  "beleg": "um zum Formular zu gelangen",
+  "abweichend": true
+ },
+ {
+  "frage": "knx zertifikat an der technikerschule?",
+  "pfad": "04_vollzeit/technikerschule/schueler-der-fachschule-elektrotechnik-erhalten-knx-zertifikate.md",
+  "beleg": "Der 40-stündige KNX-Kurs",
+  "abweichend": false
+ },
+ {
+  "frage": "smart home schulung gebäudeautomation techniker",
+  "pfad": "04_vollzeit/technikerschule/schueler-der-fachschule-elektrotechnik-erhalten-knx-zertifikate.md",
+  "beleg": "zertifizierten Schulungsstätten der KNX-Association",
+  "abweichend": true
+ },
+ {
+  "frage": "umfrage für betriebe technikerschule link",
+  "pfad": "04_vollzeit/technikerschule/unternehmensbefragung-fachschulen-technik.md",
+  "beleg": "gelangen Sie zur Unternehmensbefragung",
+  "abweichend": true
+ },
+ {
+  "frage": "was kostet bautechniker",
+  "pfad": "04_vollzeit/technikerschule/vz-f2b.md",
+  "beleg": "Gesamtausgaben von etwa",
+  "abweichend": true
+ },
+ {
+  "frage": "bautechniker ohne lehre möglich?",
+  "pfad": "04_vollzeit/technikerschule/vz-f2b.md",
+  "beleg": "eine einschlägige Berufstätigkeit von sieben Jahren",
+  "abweichend": true
+ },
+ {
+  "frage": "wann ist unterricht technikerschule bau",
+  "pfad": "04_vollzeit/technikerschule/vz-f2b.md",
+  "beleg": "von 7:55 bis 13:00 Uhr",
+  "abweichend": false
+ },
+ {
+  "frage": "soll ich schon laptop kaufen vor der technikerschule",
+  "pfad": "04_vollzeit/technikerschule/vz-f2b.md",
+  "beleg": "vor Schulbeginn keinen Laptop",
+  "abweichend": false
+ },
+ {
+  "frage": "kann man nach bautechniker studieren",
+  "pfad": "04_vollzeit/technikerschule/vz-f2b.md",
+  "beleg": "Studium an Fachhochschulen und Hochschulen",
+  "abweichend": false
+ },
+ {
+  "frage": "klassenfahrt bautechniker wie teuer",
+  "pfad": "04_vollzeit/technikerschule/vz-f2b.md",
+  "beleg": "Die Kosten liegen erfahrungsgemäß zwischen",
+  "abweichend": true
+ },
+ {
+  "frage": "ansprechpartner f2b",
+  "pfad": "04_vollzeit/technikerschule/vz-f2b.md",
+  "beleg": "Herr Tenger",
+  "abweichend": false
+ },
+ {
+  "frage": "elektrotechniker abends neben der arbeit wie lange",
+  "pfad": "04_vollzeit/technikerschule/vz-f2e.md",
+  "beleg": "In der Abendschule dauert die Ausbildung vier Jahre",
+  "abweichend": true
+ },
+ {
+  "frage": "was kostet techniker elektro",
+  "pfad": "04_vollzeit/technikerschule/vz-f2e.md",
+  "beleg": "ca. 2.000,00 Euro",
+  "abweichend": false
+ },
+ {
+  "frage": "gibt es mathe auffrischung vor der technikerschule",
+  "pfad": "04_vollzeit/technikerschule/vz-f2e.md",
+  "beleg": "einen Mathevorkurs an",
+  "abweichend": true
+ },
+ {
+  "frage": "bafög techniker wo beantragen",
+  "pfad": "04_vollzeit/technikerschule/vz-f2e.md",
+  "beleg": "zuständigen Ausbildungsförderungsamt",
+  "abweichend": true
+ },
+ {
+  "frage": "welchen titel hat man nach f2e",
+  "pfad": "04_vollzeit/technikerschule/vz-f2e.md",
+  "beleg": "Bachelor Professional in Elektrotechnik",
+  "abweichend": false
+ },
+ {
+  "frage": "an welchen abenden ist teilzeit techniker",
+  "pfad": "04_vollzeit/technikerschule/vz-f2e.md",
+  "beleg": "Dienstag- und Donnerstagabend",
+  "abweichend": false
+ },
+ {
+  "frage": "welche bücher vorher kaufen fachschule elektrotechnik",
+  "pfad": "04_vollzeit/technikerschule/vz-f2e.md",
+  "beleg": "keine Bücheranschaffungen empfehlen",
+  "abweichend": false
+ },
+ {
+  "frage": "bildungsgangleiter elektrotechniker",
+  "pfad": "04_vollzeit/technikerschule/vz-f2e.md",
+  "beleg": "Herr Albermann",
+  "abweichend": false
+ },
+ {
+  "frage": "maschinenbautechniker voraussetzungen",
+  "pfad": "04_vollzeit/technikerschule/vz-f2m.md",
+  "beleg": "Berufsausbildung im Bereich Metalltechnik oder Mechatronik",
+  "abweichend": true
+ },
+ {
+  "frage": "techniker maschinenbau berufsbegleitend dauer",
+  "pfad": "04_vollzeit/technikerschule/vz-f2m.md",
+  "beleg": "Wird sie mit Teilzeitunterricht durchgeführt",
+  "abweichend": true
+ },
+ {
+  "frage": "anmeldeschluss fachschule maschinentechnik",
+  "pfad": "04_vollzeit/technikerschule/vz-f2m.md",
+  "beleg": "bis zum 15. Februar",
+  "abweichend": false
+ },
+ {
+  "frage": "hat man nach dem maschinentechniker bachelor",
+  "pfad": "04_vollzeit/technikerschule/vz-f2m.md",
+  "beleg": "Bachelor Professional in Maschinentechnik",
+  "abweichend": false
+ },
+ {
+  "frage": "wer leitet f2m",
+  "pfad": "04_vollzeit/technikerschule/vz-f2m.md",
+  "beleg": "Herr Scholz",
+  "abweichend": false
+ },
+ {
+  "frage": "projektwoche technikerschule elektro im januar",
+  "pfad": "04_vollzeit/technikerschule/workshop-in-der-fachschule-elektrotechnik.md",
+  "beleg": "ein einwöchiger Workshop",
+  "abweichend": true
+ },
+ {
+  "frage": "sps programmieren techniker siemens projektwoche",
+  "pfad": "04_vollzeit/technikerschule/workshops-der-fachschule-elektrotechnik.md",
+  "beleg": "Siemens TIA-Portal",
+  "abweichend": true
+ },
+ {
+  "frage": "f2e-2 workshops codesys",
+  "pfad": "04_vollzeit/technikerschule/workshops-der-fachschule-elektrotechnik.md",
+  "beleg": "eine Linearachse mit Frequenzumrichter",
+  "abweichend": false
+ },
+ {
+  "frage": "workshops 2020 fachschule elektro themen",
+  "pfad": "04_vollzeit/technikerschule/workshops-in-der-fachschule-elektrotechnik-2020.md",
+  "beleg": "Aufbau und Programmierung einer Niveauregelung",
+  "abweichend": false
+ }
+]

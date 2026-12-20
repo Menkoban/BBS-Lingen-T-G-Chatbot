@@ -1,0 +1,860 @@
+[
+ {
+  "frage": "an wen wende ich mich wenn ich wissen will was ihr über mich speichert",
+  "pfad": "00_stammdaten/datenschutz.md",
+  "beleg": "datenschutzbeauftragter@bbs-lingen-tg.eu",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lange werden die logfiles der homepage gespeichert",
+  "pfad": "00_stammdaten/datenschutz.md",
+  "beleg": "für 8 Wochen gespeichert",
+  "abweichend": false
+ },
+ {
+  "frage": "wo kann ich mich beschweren wenn die schule meine daten falsch behandelt",
+  "pfad": "00_stammdaten/datenschutz.md",
+  "beleg": "Landesbeauftragte für den Datenschutz Niedersachsen",
+  "abweichend": true
+ },
+ {
+  "frage": "seit wann gibts die schule eigentlich",
+  "pfad": "00_stammdaten/geschichte.md",
+  "beleg": "Gewerblichen Sonntagsschule zu Lingen",
+  "abweichend": true
+ },
+ {
+  "frage": "wie alt ist die bbs",
+  "pfad": "00_stammdaten/geschichte.md",
+  "beleg": "175-jähriges Schuljubiläum",
+  "abweichend": true
+ },
+ {
+  "frage": "wer war vor herrn korte der direktor",
+  "pfad": "00_stammdaten/geschichte.md",
+  "beleg": "OStD Hermann Jänen",
+  "abweichend": true
+ },
+ {
+  "frage": "wann wurde die fachoberschule gestaltung eingerichtet",
+  "pfad": "00_stammdaten/geschichte.md",
+  "beleg": "Einrichtung der Fachoberschule Gestaltung",
+  "abweichend": false
+ },
+ {
+  "frage": "wem gehört die schule, wer ist der träger",
+  "pfad": "00_stammdaten/impressum.md",
+  "beleg": "Landkreis Emsland",
+  "abweichend": true
+ },
+ {
+  "frage": "wer ist für die homepage verantwortlich",
+  "pfad": "00_stammdaten/impressum.md",
+  "beleg": "Inhaltlich verantwortlich gemäß",
+  "abweichend": true
+ },
+ {
+  "frage": "wann hat das sekretariat auf",
+  "pfad": "00_stammdaten/kontakt-adresse-oeffnungszeiten.md",
+  "beleg": "07:30–13:30 Uhr",
+  "abweichend": true
+ },
+ {
+  "frage": "was gibts heute zu essen in der kantine",
+  "pfad": "00_stammdaten/kontakt-adresse-oeffnungszeiten.md",
+  "beleg": "Speiseplan der Mensa",
+  "abweichend": true
+ },
+ {
+  "frage": "wo kann ich als betrieb sehen ob mein azubi gefehlt hat",
+  "pfad": "00_stammdaten/kontakt-adresse-oeffnungszeiten.md",
+  "beleg": "WebUntis-Zugang für Ausbildungsbetriebe",
+  "abweichend": true
+ },
+ {
+  "frage": "habt ihr tiktok",
+  "pfad": "00_stammdaten/kontakt-adresse-oeffnungszeiten.md",
+  "beleg": "tiktok.com/@bbs.lingen.tg",
+  "abweichend": false
+ },
+ {
+  "frage": "mailadresse von der schule?",
+  "pfad": "00_stammdaten/kontakt.md",
+  "beleg": "buero@bbs-lingen-tg.eu",
+  "abweichend": true
+ },
+ {
+  "frage": "wo ist die schule, straße?",
+  "pfad": "00_stammdaten/kontakt.md",
+  "beleg": "Beckstraße 23",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich nachmittags noch jemanden erreichen",
+  "pfad": "00_stammdaten/kontakt.md",
+  "beleg": "14:00 Uhr – 15:00 Uhr",
+  "abweichend": true
+ },
+ {
+  "frage": "darf ich mein handy im unterricht benutzen",
+  "pfad": "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
+  "beleg": "nur zu Bildungs- und Erziehungszwecken",
+  "abweichend": true
+ },
+ {
+  "frage": "wann fängt die erste stunde an",
+  "pfad": "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
+  "beleg": "07:55 – 08:40 Uhr",
+  "abweichend": true
+ },
+ {
+  "frage": "darf man auf dem schulhof vapen",
+  "pfad": "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
+  "beleg": "Das Rauchen (auch E-Zigaretten",
+  "abweichend": true
+ },
+ {
+  "frage": "ich bin krank, wie melde ich mich ab",
+  "pfad": "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
+  "beleg": "per E-Mail der Klassenlehrkraft",
+  "abweichend": true
+ },
+ {
+  "frage": "was ist das leitbild der schule",
+  "pfad": "01_schule/250811schulprogramm-2026-bbs-tg-version2-0.md",
+  "beleg": "Berufsbildung ist Menschenbildung",
+  "abweichend": false
+ },
+ {
+  "frage": "welche behörde kontrolliert die schule",
+  "pfad": "01_schule/250811schulprogramm-2026-bbs-tg-version2-0.md",
+  "beleg": "Regionales Landesamt für Schule und Bildung",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele schüler gehen auf die bbs",
+  "pfad": "01_schule/schulprogramm-2026-bbs-tg.md",
+  "beleg": "ca. 1800, davon ca. 1/3 Vollzeit",
+  "abweichend": true
+ },
+ {
+  "frage": "wieviele lehrer arbeiten da",
+  "pfad": "01_schule/schulprogramm-2026-bbs-tg.md",
+  "beleg": "30 Kolleginnen und 67 Kollegen",
+  "abweichend": true
+ },
+ {
+  "frage": "aus wie vielen ländern kommen die schüler",
+  "pfad": "01_schule/schulprogramm-2026-bbs-tg.md",
+  "beleg": "aus fast 40 Nationen",
+  "abweichend": true
+ },
+ {
+  "frage": "schulprogramm aktuelle fassung",
+  "pfad": "01_schule/schulprogramm-2026-bbs-tg.md",
+  "beleg": "Fassung vom September 2026",
+  "abweichend": false
+ },
+ {
+  "frage": "wer ist brandschutzbeauftragter",
+  "pfad": "01_schule/261123orgaplan2026.md",
+  "beleg": "Brandschutz Herr Tenger",
+  "abweichend": false
+ },
+ {
+  "frage": "wer sitzt im sekretariat",
+  "pfad": "01_schule/261123orgaplan2026.md",
+  "beleg": "Frau Dombert",
+  "abweichend": true
+ },
+ {
+  "frage": "gibts einen schulpastor",
+  "pfad": "01_schule/261123orgaplan2026.md",
+  "beleg": "Herr Wilke-Ewert (Schulpastor)",
+  "abweichend": false
+ },
+ {
+  "frage": "wer ist chef vom elternrat",
+  "pfad": "01_schule/261123orgaplan2026.md",
+  "beleg": "Herr Thießen",
+  "abweichend": true
+ },
+ {
+  "frage": "was macht die firma storm",
+  "pfad": "01_schule/august-storm.md",
+  "beleg": "Servicedienstleister für Verbrennungsmotoren",
+  "abweichend": true
+ },
+ {
+  "frage": "wird man bei bp nach der lehre übernommen",
+  "pfad": "01_schule/ausbildung-bei-bp-europa-se.md",
+  "beleg": "Angebot über einen Zwei-Jahresvertrag",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele leute arbeiten in der raffinerie lingen",
+  "pfad": "01_schule/ausbildung-bei-bp-europa-se.md",
+  "beleg": "rund 750 Mitarbeiter",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich als schüler kostenlos ki nutzen",
+  "pfad": "01_schule/auszeichnung_digital.md",
+  "beleg": "Kostenloser Zugang zu sicheren KI-Tools",
+  "abweichend": true
+ },
+ {
+  "frage": "wie komme ich an einen fobizz zugang",
+  "pfad": "01_schule/auszeichnung_digital.md",
+  "beleg": "Fragt einfach eure Lehrkraft",
+  "abweichend": true
+ },
+ {
+  "frage": "welche lehrstellen hat bücker essing",
+  "pfad": "01_schule/buecker-essing.md",
+  "beleg": "Zerspanungsmechaniker (m/w/d)",
+  "abweichend": true
+ },
+ {
+  "frage": "wie groß ist bücker + essing",
+  "pfad": "01_schule/buecker-essing.md",
+  "beleg": "Mit 155 Mitarbeitern",
+  "abweichend": true
+ },
+ {
+  "frage": "wer stellt in lingen brennstäbe für atomkraftwerke her",
+  "pfad": "01_schule/framatome.md",
+  "beleg": "Advanced Nuclear Fuels GmbH",
+  "abweichend": true
+ },
+ {
+  "frage": "wer hilft lehrerinnen bei fragen zu elternzeit",
+  "pfad": "01_schule/gleichstellungsbeauftragte.md",
+  "beleg": "Mutterschutz, Elternzeit, Teilzeit",
+  "abweichend": true
+ },
+ {
+  "frage": "an wen wenden bei sexueller belästigung im kollegium",
+  "pfad": "01_schule/gleichstellungsbeauftragte.md",
+  "beleg": "sexueller Belästigung",
+  "abweichend": false
+ },
+ {
+  "frage": "was ist pib",
+  "pfad": "01_schule/isento.md",
+  "beleg": "printable intelligent bot",
+  "abweichend": false
+ },
+ {
+  "frage": "gibts an der schule einen roboter aus dem 3d drucker",
+  "pfad": "01_schule/isento.md",
+  "beleg": "humanoiden Open-Source-Roboter",
+  "abweichend": true
+ },
+ {
+  "frage": "was stellt kampmann her",
+  "pfad": "01_schule/karriere-bei-kampmann.md",
+  "beleg": "Heizung, Kühlung, Lüftung",
+  "abweichend": true
+ },
+ {
+  "frage": "seit wann gibt es kampmann",
+  "pfad": "01_schule/karriere-bei-kampmann.md",
+  "beleg": "wurde 1972 gegründet",
+  "abweichend": false
+ },
+ {
+  "frage": "mit welchen firmen arbeitet die schule zusammen",
+  "pfad": "01_schule/partner_und_sponsoren.md",
+  "beleg": "Partnern und Sponsoren verantwortet",
+  "abweichend": true
+ },
+ {
+  "frage": "kann man bei rosen dual studieren",
+  "pfad": "01_schule/rosen-gruppe.md",
+  "beleg": "Bachelor of Engineering (Wirtschaftsingenieurwesen)",
+  "abweichend": false
+ },
+ {
+  "frage": "wo bewerbe ich mich bei rosen für eine lehre",
+  "pfad": "01_schule/rosen-gruppe.md",
+  "beleg": "jobs.rosen-group.com/Jobs",
+  "abweichend": true
+ },
+ {
+  "frage": "bildet rosen fachinformatiker aus",
+  "pfad": "01_schule/rosen-gruppe.md",
+  "beleg": "Fachinformatiker Anwendungsentwicklung (m/w/d)",
+  "abweichend": false
+ },
+ {
+  "frage": "ingenieurbüro mit ausbildung zum bauzeichner?",
+  "pfad": "01_schule/rueckenpartner.md",
+  "beleg": "Bauzeichner, Schwerpunkt Architektur",
+  "abweichend": true
+ },
+ {
+  "frage": "bietet rücken und partner praktika an",
+  "pfad": "01_schule/rueckenpartner.md",
+  "beleg": "Bauingenieurwesen in allen Fachbereichen",
+  "abweichend": false
+ },
+ {
+  "frage": "welche schüler sitzen im schulvorstand",
+  "pfad": "01_schule/schulvorstand.md",
+  "beleg": "Krzysztof Kalkucinski",
+  "abweichend": false
+ },
+ {
+  "frage": "wer vertritt die eltern im vorstand",
+  "pfad": "01_schule/schulvorstand.md",
+  "beleg": "Maik Thießen",
+  "abweichend": true
+ },
+ {
+  "frage": "was macht sps electronic",
+  "pfad": "01_schule/sps-elctronic-twist.md",
+  "beleg": "Funktion und Sicherheit mit Technik",
+  "abweichend": false
+ },
+ {
+  "frage": "hausmeister nummer?",
+  "pfad": "01_schule/unser-team.md",
+  "beleg": "0591 71002 24",
+  "abweichend": false
+ },
+ {
+  "frage": "wer ist hier der chef",
+  "pfad": "01_schule/unser-team.md",
+  "beleg": "Jürgen Korte",
+  "abweichend": true
+ },
+ {
+  "frage": "Abteilungsleiter?",
+  "pfad": "01_schule/unser-team.md",
+  "beleg": "Herr Steinweg",
+  "abweichend": true
+ },
+ {
+  "frage": "wer ist stellvertretender direktor",
+  "pfad": "01_schule/unser-team.md",
+  "beleg": "Ständiger Vertreter des Schulleiters",
+  "abweichend": true
+ },
+ {
+  "frage": "wer kümmert sich um die finanzen der schule",
+  "pfad": "01_schule/unser-team.md",
+  "beleg": "Niklas Laumann",
+  "abweichend": true
+ },
+ {
+  "frage": "welche apps nutzen die lehrer im unterricht",
+  "pfad": "01_schule/unterrichttools.md",
+  "beleg": "Classroomscreen",
+  "abweichend": true
+ },
+ {
+  "frage": "welche ki programme werden an der schule verwendet",
+  "pfad": "01_schule/unterrichttools.md",
+  "beleg": "DeepSeek",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele leute arbeiten bei nordland papier",
+  "pfad": "01_schule/upm.md",
+  "beleg": "ca. 1.150 Mitarbeiter",
+  "abweichend": true
+ },
+ {
+  "frage": "ist die schule lgbt freundlich",
+  "pfad": "01_schule/vielfalt.md",
+  "beleg": "alle Menschen willkommen sind",
+  "abweichend": true
+ },
+ {
+  "frage": "was heißt schule der vielfalt",
+  "pfad": "01_schule/vielfalt.md",
+  "beleg": "diskriminierungsfreies Miteinander",
+  "abweichend": false
+ },
+ {
+  "frage": "tut die schule was gegen rassismus und mobbing",
+  "pfad": "01_schule/vielfalt.md",
+  "beleg": "diskriminierende Strukturen aktiv abzubauen",
+  "abweichend": true
+ },
+ {
+  "frage": "telefon vhs lingen",
+  "pfad": "01_schule/volkshochschule-lingen.md",
+  "beleg": "0591 91202 0",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele betriebe sind im wirtschaftsverband",
+  "pfad": "01_schule/wirtschaftsverband-emsland.md",
+  "beleg": "rund 420 emsländischen Unternehmen",
+  "abweichend": true
+ },
+ {
+  "frage": "wo kann ich als bita mein pflichtpraktikum machen",
+  "pfad": "01_schule/wocken-it-partner.md",
+  "beleg": "Pflichtpraktikum für Informationstechnische Assistenten",
+  "abweichend": true
+ },
+ {
+  "frage": "bildet venta fachinformatiker aus",
+  "pfad": "01_schule/wocken-it-partner.md",
+  "beleg": "Fachinformatiker | Systemintegration",
+  "abweichend": false
+ },
+ {
+  "frage": "wie lange dauert die ausbildung beim zoll",
+  "pfad": "01_schule/zoll.md",
+  "beleg": "Dauer: 2 Jahre",
+  "abweichend": false
+ },
+ {
+  "frage": "welchen abschluss brauch ich um zöllner zu werden",
+  "pfad": "01_schule/zoll.md",
+  "beleg": "Mittlerer Schulabschluss / Realschulabschluss",
+  "abweichend": true
+ },
+ {
+  "frage": "kann man beim zoll studieren",
+  "pfad": "01_schule/zoll.md",
+  "beleg": "FH Bund in Münster",
+  "abweichend": true
+ },
+ {
+  "frage": "wohin schicke ich das formular für die berufsberatung",
+  "pfad": "02_anmeldung_beratung/anmeldebogen-bbs-tg.md",
+  "beleg": "Lingen-Berufsberatung@arbeitsagentur.de",
+  "abweichend": true
+ },
+ {
+  "frage": "bis wann muss ich mich anmelden",
+  "pfad": "02_anmeldung_beratung/anmeldungen2026.md",
+  "beleg": "Anmeldeschluss ist am 15. Februar 2026",
+  "abweichend": true
+ },
+ {
+  "frage": "kostet die schule was",
+  "pfad": "02_anmeldung_beratung/anmeldungen2026.md",
+  "beleg": "Der Besuch aller Schulformen ist gebührenfrei",
+  "abweichend": true
+ },
+ {
+  "frage": "wann geht die schule nach den sommerferien los",
+  "pfad": "02_anmeldung_beratung/anmeldungen2026.md",
+  "beleg": "Der Unterricht beginnt am 13. August 2026",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich den techniker auch abends neben der arbeit machen",
+  "pfad": "02_anmeldung_beratung/anmeldungen2026.md",
+  "beleg": "werden auch als Teilzeitform angeboten",
+  "abweichend": true
+ },
+ {
+  "frage": "wo kann ich mich über einen lehrer beschweren",
+  "pfad": "02_anmeldung_beratung/anregungen-und-beschwerden.md",
+  "beleg": "Formular für Verbesserungsvorschläge und Beschwerden",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich kritik abgeben ohne meinen namen zu nennen",
+  "pfad": "02_anmeldung_beratung/anregungen-und-beschwerden.md",
+  "beleg": "anonyme Durchführung möglich",
+  "abweichend": true
+ },
+ {
+  "frage": "wer liest die beschwerden",
+  "pfad": "02_anmeldung_beratung/anregungen-und-beschwerden.md",
+  "beleg": "vom Schulleiter persönlich und vertraulich",
+  "abweichend": false
+ },
+ {
+  "frage": "ich hab stress zuhause, mit wem kann ich reden",
+  "pfad": "02_anmeldung_beratung/beratung-sozialarbeit.md",
+  "beleg": "Schulsozialarbeiterin",
+  "abweichend": true
+ },
+ {
+  "frage": "in welchem raum sitzt herr pesch",
+  "pfad": "02_anmeldung_beratung/beratung-sozialarbeit.md",
+  "beleg": "Raum L106",
+  "abweichend": false
+ },
+ {
+  "frage": "erfahren meine eltern davon wenn ich zur beratung gehe",
+  "pfad": "02_anmeldung_beratung/beratung-sozialarbeit.md",
+  "beleg": "unterliegt der **Schweigepflicht**",
+  "abweichend": true
+ },
+ {
+  "frage": "wann hat der beratungslehrer sprechstunde",
+  "pfad": "02_anmeldung_beratung/beratung-sozialarbeit.md",
+  "beleg": "mittwochs von 9.45-11.15 Uhr",
+  "abweichend": false
+ },
+ {
+  "frage": "an welchen tagen haben friseure im ersten lehrjahr schule",
+  "pfad": "02_anmeldung_beratung/berufsschultage.md",
+  "beleg": "montags und donnerstags",
+  "abweichend": true
+ },
+ {
+  "frage": "wann ist einschulung für tischler azubis",
+  "pfad": "02_anmeldung_beratung/berufsschultage.md",
+  "beleg": "HTI Tischler",
+  "abweichend": true
+ },
+ {
+  "frage": "mein azubi lernt mechatroniker, wann hat er berufsschule",
+  "pfad": "02_anmeldung_beratung/berufsschultage.md",
+  "beleg": "EMA Mechatroniker",
+  "abweichend": true
+ },
+ {
+  "frage": "wo trifft man sich am ersten schultag",
+  "pfad": "02_anmeldung_beratung/berufsschultage.md",
+  "beleg": "in der Pausenhalle oder im angegebenen Raum",
+  "abweichend": true
+ },
+ {
+  "frage": "kommen menschen mit behinderung an die schule",
+  "pfad": "02_anmeldung_beratung/gelebte-inklusion.md",
+  "beleg": "Christophorus Werkes Lingen",
+  "abweichend": true
+ },
+ {
+  "frage": "was lernen die leute vom christophorus werk bei euch",
+  "pfad": "02_anmeldung_beratung/gelebte-inklusion.md",
+  "beleg": "Politik, Allgemeinbildung, Klimaschutz",
+  "abweichend": false
+ },
+ {
+  "frage": "anmeldeschluss 2023",
+  "pfad": "02_anmeldung_beratung/informationen-zu-den-anmeldungen-23-24.md",
+  "beleg": "Anmeldeschluss ist am 15. Februar 2023",
+  "abweichend": false
+ },
+ {
+  "frage": "faxnummer der schule",
+  "pfad": "02_anmeldung_beratung/informationen-zu-den-anmeldungen-23-24.md",
+  "beleg": "Fax 0591 7100240",
+  "abweichend": false
+ },
+ {
+  "frage": "wie bewerbe ich mich online",
+  "pfad": "02_anmeldung_beratung/online-anmeldung-portal.md",
+  "beleg": "bbs-lingen-tg.anmeldung.schule",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich als firma meine lehrlinge selbst eintragen",
+  "pfad": "02_anmeldung_beratung/online-anmeldung-portal.md",
+  "beleg": "selber Ihre Berufsschüler/innen anmelden",
+  "abweichend": true
+ },
+ {
+  "frage": "wo kann ich meine bewerbung nochmal ausdrucken",
+  "pfad": "02_anmeldung_beratung/online-anmeldung-portal.md",
+  "beleg": "Bewerbung abrufen",
+  "abweichend": false
+ },
+ {
+  "frage": "gibts gratis onlinekurse zu it sicherheit",
+  "pfad": "05_weiterbildung/cisco-kurse-zum-selbstlernen.md",
+  "beleg": "Einführung in Cybersicherheit",
+  "abweichend": true
+ },
+ {
+  "frage": "wie lange dauert der get connected kurs",
+  "pfad": "05_weiterbildung/cisco-kurse-zum-selbstlernen.md",
+  "beleg": "30 Stunden",
+  "abweichend": false
+ },
+ {
+  "frage": "kurs zum thema firma gründen",
+  "pfad": "05_weiterbildung/cisco-kurse-zum-selbstlernen.md",
+  "beleg": "wie starte ich mein eigenes Unternehmen",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich an der schule ein netzwerk zertifikat machen",
+  "pfad": "05_weiterbildung/cisco-networking-academy.md",
+  "beleg": "CCNA (Cisco Certified Network Associate)",
+  "abweichend": true
+ },
+ {
+  "frage": "wer ist ansprechpartner für cisco",
+  "pfad": "05_weiterbildung/cisco-networking-academy.md",
+  "beleg": "Herr Malte Zilinski",
+  "abweichend": false
+ },
+ {
+  "frage": "gibts einen förderverein für technik ausbildung",
+  "pfad": "05_weiterbildung/learning-institut.md",
+  "beleg": "Förderung der Ausbildung auf technisch-naturwissenschaftlichen Gebieten",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich in lingen eine linux prüfung ablegen",
+  "pfad": "05_weiterbildung/pearsonvue-testcenter-lingen.md",
+  "beleg": "LPIC (Linux Professional Institute Certificate)",
+  "abweichend": true
+ },
+ {
+  "frage": "dürfen auch leute von außerhalb im testcenter prüfungen schreiben",
+  "pfad": "05_weiterbildung/pearsonvue-testcenter-lingen.md",
+  "beleg": "externen Kandidaten",
+  "abweichend": true
+ },
+ {
+  "frage": "wann kriege ich mein ergebnis nach der zertifizierungsprüfung",
+  "pfad": "05_weiterbildung/pearsonvue-testcenter-lingen.md",
+  "beleg": "sofort Ihr Prüfungsergebnis",
+  "abweichend": true
+ },
+ {
+  "frage": "welche lehrerfortbildungen gibts dieses schuljahr",
+  "pfad": "05_weiterbildung/steinbeis-transferzentrum.md",
+  "beleg": "Instruktorenkurs Network Security",
+  "abweichend": true
+ },
+ {
+  "frage": "wo finden die steinbeis kurse statt",
+  "pfad": "05_weiterbildung/steinbeis-transferzentrum.md",
+  "beleg": "zvoove, 49835 Wietmarschen",
+  "abweichend": false
+ },
+ {
+  "frage": "fortbildung chatgpt für lehrkräfte",
+  "pfad": "05_weiterbildung/steinbeis-transferzentrum.md",
+  "beleg": "Lernsituationen mit ChatGPT und Fobizz",
+  "abweichend": true
+ },
+ {
+  "frage": "warum stehen behälter für flaschendeckel im treppenhaus",
+  "pfad": "06_schulleben/deckel-sammeln-gegen-polio.md",
+  "beleg": "Deckelsammelaktion gegen Polio",
+  "abweichend": true
+ },
+ {
+  "frage": "wofür wird das geld von den deckeln verwendet",
+  "pfad": "06_schulleben/deckel-sammeln-gegen-polio.md",
+  "beleg": "Impfaktionen gegen Polio",
+  "abweichend": true
+ },
+ {
+  "frage": "kann ich ein auslandspraktikum machen",
+  "pfad": "06_schulleben/europa.md",
+  "beleg": "Auslandserfahrungen",
+  "abweichend": true
+ },
+ {
+  "frage": "macht die schule bei erasmus mit",
+  "pfad": "06_schulleben/europa.md",
+  "beleg": "Erasmus+ Netzwerk",
+  "abweichend": false
+ },
+ {
+  "frage": "in welche länder kann man während der ausbildung",
+  "pfad": "06_schulleben/europa.md",
+  "beleg": "Skandinavien, Polen, Frankreich, den Niederlanden",
+  "abweichend": true
+ },
+ {
+  "frage": "wer ist zuständig für die friseure",
+  "pfad": "06_schulleben/fachgruppe-koerperpflege.md",
+  "beleg": "Bildungsgangleiterin Carola Radke",
+  "abweichend": true
+ },
+ {
+  "frage": "welche lehrer unterrichten kosmetik und haare",
+  "pfad": "06_schulleben/fachgruppe-koerperpflege.md",
+  "beleg": "E. Thole, A. Windus",
+  "abweichend": true
+ },
+ {
+  "frage": "kriegt man an der schule einen gebrauchten rechner umsonst",
+  "pfad": "06_schulleben/gutech-findet-weiteren-pc-paten-die-barlage-gmbh.md",
+  "beleg": "PCs Schülern kostenlos zur Verfügung",
+  "abweichend": true
+ },
+ {
+  "frage": "was ist ein pc pate",
+  "pfad": "06_schulleben/gutech-findet-weiteren-pc-paten-die-barlage-gmbh.md",
+  "beleg": "PC-Patenschaft",
+  "abweichend": false
+ },
+ {
+  "frage": "gibt es projekte extra für mädchen die technik mögen",
+  "pfad": "06_schulleben/leitstelle.md",
+  "beleg": "MinT (Mädchen in Technik)",
+  "abweichend": true
+ },
+ {
+  "frage": "was ist region des lernens",
+  "pfad": "06_schulleben/leitstelle.md",
+  "beleg": "zentrale Koordinations- und Vernetzungsstelle",
+  "abweichend": false
+ },
+ {
+  "frage": "wer macht die schnuppertage für realschüler",
+  "pfad": "06_schulleben/leitstelle.md",
+  "beleg": "RS – Praxistage",
+  "abweichend": true
+ },
+ {
+  "frage": "was bedeutet abv",
+  "pfad": "06_schulleben/leitstelle.md",
+  "beleg": "Aktive Berufswahl und Vorbereitung",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viel geld kam beim weihnachtsmarkt der schüler zusammen",
+  "pfad": "06_schulleben/lingener-bbs-schueler-spenden-1400-euro.md",
+  "beleg": "1400 Euro erwirtschafteten",
+  "abweichend": true
+ },
+ {
+  "frage": "mit welchem programm lernt man cnc programmieren",
+  "pfad": "06_schulleben/neue-cnc-pal-software-eingefuehrt.md",
+  "beleg": "CNC-PAL Software der Firma Keller",
+  "abweichend": true
+ },
+ {
+  "frage": "welche cnc maschine steht in der schule",
+  "pfad": "06_schulleben/neue-cnc-pal-software-eingefuehrt.md",
+  "beleg": "Heidenhain CNC-Bearbeitungszentrum",
+  "abweichend": true
+ },
+ {
+  "frage": "wer war 2018 schulsprecher",
+  "pfad": "06_schulleben/neue-schuelervertretung.md",
+  "beleg": "Jan Sebastian als Schulsprecher",
+  "abweichend": false
+ },
+ {
+  "frage": "was hat die sv schon so gemacht",
+  "pfad": "06_schulleben/neue-schuelervertretung.md",
+  "beleg": "Anschaffung eines Schülerkopierers",
+  "abweichend": true
+ },
+ {
+  "frage": "gibts schüleraustausch mit anderen ländern",
+  "pfad": "06_schulleben/partnerschulen.md",
+  "beleg": "Schüleraustauschprogrammen",
+  "abweichend": true
+ },
+ {
+  "frage": "mit welchen schulen im ausland seid ihr befreundet",
+  "pfad": "06_schulleben/partnerschulen.md",
+  "beleg": "Polen (Bielawa)",
+  "abweichend": true
+ },
+ {
+  "frage": "hat die schule mal einen roboter wettbewerb gewonnen",
+  "pfad": "06_schulleben/robotic-ag-ist-deutscher-meister.md",
+  "beleg": "VEX-Robotics-German-Masters in Hamburg",
+  "abweichend": true
+ },
+ {
+  "frage": "gibts eine robotik ag",
+  "pfad": "06_schulleben/robotic-ag-ist-deutscher-meister.md",
+  "beleg": "Die Robotic-AG der BBS Lingen",
+  "abweichend": false
+ },
+ {
+  "frage": "wie viele teilnehmer hatte die roboter wm",
+  "pfad": "06_schulleben/robotic-ag-zu-german-massters-2022.md",
+  "beleg": "12.693 Teilnehmern",
+  "abweichend": true
+ },
+ {
+  "frage": "was ist gutech",
+  "pfad": "06_schulleben/schuelerfirma-gutech-sucht-unterstuetzer.md",
+  "beleg": "Schülergenossenschaft",
+  "abweichend": false
+ },
+ {
+  "frage": "was macht die schülerfirma für alte leute",
+  "pfad": "06_schulleben/schuelerfirma-gutech-sucht-unterstuetzer.md",
+  "beleg": "Seniorinnen und Senioren",
+  "abweichend": true
+ },
+ {
+  "frage": "neuigkeiten von der sv",
+  "pfad": "06_schulleben/schuelervertretung.md",
+  "beleg": "SV Wahl im Schuljahr 2022/2023",
+  "abweichend": true
+ },
+ {
+  "frage": "wer unterstützt die schülersprecher bei ihrer arbeit",
+  "pfad": "06_schulleben/sv-beraterteam.md",
+  "beleg": "Serviceteam der SV-Berater",
+  "abweichend": true
+ },
+ {
+  "frage": "was machen sv berater",
+  "pfad": "06_schulleben/sv-beraterteam.md",
+  "beleg": "Rechte und Pflichten der SV",
+  "abweichend": false
+ },
+ {
+  "frage": "ich hab ärger mit einem lehrer, wer kann vermitteln",
+  "pfad": "06_schulleben/sv-schuelervertretung.md",
+  "beleg": "Vermittler zwischen Schülern",
+  "abweichend": true
+ },
+ {
+  "frage": "was macht die sv eigentlich",
+  "pfad": "06_schulleben/sv-schuelervertretung.md",
+  "beleg": "vertritt ihr gegenüber die Interessen der Schüler",
+  "abweichend": false
+ },
+ {
+  "frage": "ich will eine theater ag gründen, an wen wenden",
+  "pfad": "06_schulleben/sv-schuelervertretung.md",
+  "beleg": "Initiative oder AG (Theater, Lerngruppe",
+  "abweichend": true
+ },
+ {
+  "frage": "wie viele leute wurden 2022 in die sv gewählt",
+  "pfad": "06_schulleben/sv-wahl-im-schuljahr-2022-2023.md",
+  "beleg": "insgesamt 11 neue Mitglieder",
+  "abweichend": true
+ },
+ {
+  "frage": "wie erreiche ich die schülervertretung",
+  "pfad": "06_schulleben/sv-wahl-im-schuljahr-2022-2023.md",
+  "beleg": "sv\\[ät\\]bbs-lingen-tg.eu",
+  "abweichend": true
+ },
+ {
+  "frage": "wann war die sv wahl 2021",
+  "pfad": "06_schulleben/sv-wahlen-21.md",
+  "beleg": "Freitag, den 24.09.2021",
+  "abweichend": false
+ },
+ {
+  "frage": "wer sind die vertrauenslehrer der sv",
+  "pfad": "06_schulleben/sv-wahlen-21.md",
+  "beleg": "Daniela Schimmöller und Ellen Bröker",
+  "abweichend": true
+ },
+ {
+  "frage": "wer wurde 2020 in die schülervertretung gewählt",
+  "pfad": "06_schulleben/sv-wahlen.md",
+  "beleg": "Denis Klauser, Berat Burgazi",
+  "abweichend": false
+ },
+ {
+  "frage": "sv wahl in der corona zeit",
+  "pfad": "06_schulleben/sv-wahlen.md",
+  "beleg": "unter freiem Himmel",
+  "abweichend": true
+ }
+]
