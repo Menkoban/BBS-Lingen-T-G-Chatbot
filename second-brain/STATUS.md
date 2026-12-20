@@ -9,12 +9,12 @@
 - Vorschau auf Smartphone/Tablet/Laptop/PC (`docs/geraete/`), Einbau-Anleitung (`docs/EINBAU-ANLEITUNG.md`)
 
 ## Online (seit 20.12.2026)
-- **Server:** https://tegel.bbs-lingen-tg.workers.dev (Cloudflare-Konto menke@bbs-lingen-tg.eu) – KI über Workers AI (Llama 3.3), noch ohne Groq/OpenRouter
+- **Server:** https://tegel.bbs-lingen-tg.workers.dev (Cloudflare-Konto menke@bbs-lingen-tg.eu) – KI-Kette: **Groq** (Qwen 3.8, ~1 s) → Workers AI (Llama 3.3) → OpenRouter-Gratis → Suchmodus; alle Schlüssel aktiv (20.12.)
 - **Demo zum Herzeigen:** https://tegel.bbs-lingen-tg.workers.dev/vorschau.html bzw. https://menkoban.github.io/BBS-Lingen-T-G-Chatbot/vorschau.html
 - getestet: Deutsch, Englisch, Ukrainisch ✓ · `DEBUG = "1"` in wrangler.toml noch an (vor Livegang entfernen)
 
 ## Nächster Schritt
-**Schritt 2 (Rest):** Groq + OpenRouter (neue Konten) für mehr Kapazität; danach Schritt 3 Antwortqualität.
+**Schritt 3 – Antwortqualität:** 40–60 Testfragen, dann Bildungsgang-Finder.
 
 ## Kapazität (Schätzung 18.12.2026)
 - **Gratis-Kette schafft ca. 330–430 KI-Antworten/Tag** (Workers AI ~150–250, Groq ~90, OpenRouter 50, SambaNova 40);

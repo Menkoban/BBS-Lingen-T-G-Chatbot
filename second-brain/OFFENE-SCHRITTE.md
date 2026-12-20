@@ -9,15 +9,16 @@
 - [x] 🤖 Workflows auf den Standard-Branch umgestellt, `vorschau.html` (Schulseite + Tegel) gebaut
 - [x] 👤 GitHub Pages eingeschaltet · [x] 🤖 geprüft: Pages + Server antworten mit KI
 
-## ⏳ Schritt 2 – Konten anlegen (👤 mit 🤖) – **neue Konten auf Andres Namen** ← **als Nächstes**
-- [ ] Funktions-E-Mail anlegen
+## ✅ Schritt 2 – Konten anlegen (erledigt 20.12.2026)
+- [x] Konten laufen auf menke@bbs-lingen-tg.eu
 - [x] Cloudflare-Konto (menke@bbs-lingen-tg.eu), Subdomain `bbs-lingen-tg`, API-Token + Account-ID als Secrets (20.12.2026) → Server online
-- [ ] Groq-Konto → Schlüssel als Secret
-- [ ] OpenRouter: **neues Konto** – Schlüssel „Tegel BBS Lingen“ mit Credit limit 0, Training aus, Secret `OPENROUTER_API_KEY` (50/Tag; optional 10 $ → 1.000/Tag)
+- [x] Groq-Konto → `GROQ_API_KEY` (getestet: Qwen 3.8 in 0,9 s)
+- [x] OpenRouter: neues Konto, Schlüssel „Tegel“ mit Credit limit 0 → `OPENROUTER_API_KEY` (Schlüssel gültig; Gratis-Modelle zeitweise überlastet)
+- [ ] OpenRouter: Datenschutz-Einstellung (Training/Logging aus) noch nicht gefunden → gemeinsam nachholen
 - [ ] optional SambaNova → Schlüssel als Secret
 - [ ] optional einmalig 10 $ OpenRouter (nur bei Engpässen)
 
-## Schritt 3 – Antwortqualität (🤖, 👤 prüft)
+## ⏳ Schritt 3 – Antwortqualität (🤖, 👤 prüft) ← **als Nächstes**
 - [x] Fremdsprachige Antworten wurden verworfen → behoben (20.12.)
 - [ ] Gemma 4 / GLM bei Workers AI liefern leer (Nachdenk-Modelle) → Parameter prüfen, sonst Llama behalten
 - [ ] vor Livegang: `DEBUG` in wrangler.toml entfernen, `ALLOWED_ORIGINS` auf Schul-Domain begrenzen

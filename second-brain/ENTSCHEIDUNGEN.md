@@ -16,3 +16,4 @@
 | 20.12.2026 | **Neue Konten auf Andres Namen** (Cloudflare, Groq, OpenRouter) statt bestehender Konten | sauber getrennt vom Seminar-Bot; neues OpenRouter-Konto hat 50 Gratis-Anfragen/Tag (1.000 nach einmalig 10 $) |
 | 20.12.2026 | **Vorzeigbare Online-Version zuerst über GitHub Pages** (Repo ist öffentlich) mit `vorschau.html` (Schulseite eingebettet + Tegel) | ohne Konten sofort online; volle KI-Qualität nach Cloudflare-Einrichtung |
 | 20.12.2026 | Server-Adresse **https://tegel.bbs-lingen-tg.workers.dev** (Cloudflare-Subdomain `bbs-lingen-tg`, Worker-Name `tegel`) | Adresse steht im Einbau-Code → danach nicht mehr ändern |
+| 20.12.2026 | KI-Reihenfolge: **Groq zuerst**, dann Workers AI, dann OpenRouter | Live-Test: Groq 0,9 s und genauer; Workers AI 3,9 s |

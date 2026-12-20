@@ -20,8 +20,8 @@ binding = "AI"
 binding = "CF_VERSION_METADATA"
 
 [vars]
-# Reihenfolge laut docs/KI-ANBIETER-RECHERCHE.md (12/2026). Anbieter ohne Schlüssel werden übersprungen.
-LLM_CHAIN = "ovh-eu,workers-ai,groq,openrouter,groq-lite,sambanova,ovh,pollinations"
+# Reihenfolge (Live-Test 20.12.2026): Groq zuerst (0,9 s, genaueste Antworten), dann Workers AI, dann OpenRouter-Gratis. Ohne Schlüssel → übersprungen.
+LLM_CHAIN = "ovh-eu,groq,workers-ai,openrouter,groq-lite,sambanova,ovh,pollinations"
 # Gesamtzeit-Budget pro Frage (ms): danach Suchmodus bzw. Ausweichweg über das Gerät.
 # 30 s, weil die OpenRouter-Gratis-Modelle für ausführliche Antworten oft 15–20 s brauchen.
 LLM_DEADLINE_MS = "30000"
