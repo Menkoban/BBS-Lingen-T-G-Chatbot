@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-21e';
+export const SEARCH_VERSION = 's2026-12-21f';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 export const SYNONYMS = {
@@ -66,7 +66,7 @@ export const SYNONYMS = {
   stundenplan: 'stundenplan webuntis', praktikum: 'praktikumsvertrag praktikumsbestimmungen praktikumspartner',
   termine: 'orgaplan termin veranstaltungen', infoveranstaltung: 'termine veranstaltungen infoveranstaltungen', infoveranstaltungen: 'termine veranstaltungen', infotag: 'termine infoveranstaltungen veranstaltungen', infoabend: 'termine infoveranstaltungen veranstaltungen', veranstaltung: 'termine veranstaltungen', veranstaltungen: 'termine', schnuppertag: 'termine infoveranstaltungen veranstaltungen', ferien: 'orgaplan ferien', krank: 'krankmeldung entschuldigung fehlzeiten',
   entschuldigung: 'fehlzeiten krankmeldung', handy: 'smartphone schulordnung', regeln: 'schulordnung',
-  beratung: 'sozialarbeit beratungslehrkraft', probleme: 'beratung sozialarbeit', sorgen: 'beratung sozialarbeit', stress: 'beratung sozialarbeit probleme', ärger: 'beratung sozialarbeit probleme', mobbing: 'beratung sozialarbeit probleme', gemobbt: 'beratung sozialarbeit probleme', kummer: 'beratung sozialarbeit', streit: 'beratung sozialarbeit konflikten', reden: 'beratung einzelberatung', sozialarbeiter: 'schulsozialarbeiter sozialarbeit beratung', sozialarbeiterin: 'schulsozialarbeiterin sozialarbeit beratung', vertrauenslehrer: 'beratungslehrer beratung', beratungslehrer: 'beratung sozialarbeit', geschichte: 'schulgeschichte gegründet', gegründet: 'geschichte',
+  beratung: 'sozialarbeit beratungslehrkraft', probleme: 'beratung sozialarbeit', sorgen: 'beratung sozialarbeit', abteilungsleiter: 'abteilung verantwortliche zuständig', abteilungsleiterin: 'abteilung verantwortliche zuständig', abteilungsleitung: 'abteilung verantwortliche zuständig', schulleiter: 'schulleitung', schulleiterin: 'schulleitung', direktor: 'schulleiter schulleitung', rektor: 'schulleiter schulleitung', chef: 'schulleiter schulleitung', stress: 'beratung sozialarbeit probleme', ärger: 'beratung sozialarbeit probleme', mobbing: 'beratung sozialarbeit probleme', gemobbt: 'beratung sozialarbeit probleme', kummer: 'beratung sozialarbeit', streit: 'beratung sozialarbeit konflikten', reden: 'beratung einzelberatung', sozialarbeiter: 'schulsozialarbeiter sozialarbeit beratung', sozialarbeiterin: 'schulsozialarbeiterin sozialarbeit beratung', vertrauenslehrer: 'beratungslehrer beratung', beratungslehrer: 'beratung sozialarbeit', geschichte: 'schulgeschichte gegründet', gegründet: 'geschichte',
   ticket: 'jugendticket fahrkarte', bus: 'jugendticket schülerbeförderung', fahrkarte: 'jugendticket schülerbeförderung',
   ausland: 'internationales austausch erasmus partnerschulen', austausch: 'internationales partnerschulen erasmus',
   ag: 'arbeitsgemeinschaft projekte', ags: 'arbeitsgemeinschaft projekte', robotik: 'robotic vex',
