@@ -10,3 +10,4 @@
 - **20.12.2026** – Ziel-Sitzung: Upload-Ordner für Dokumente, Antworttest 45/45 (3 Fehler behoben), Kontingent-Übersicht, Bedienungsanleitung, Einbau-Anleitung + PDF, Datenschutz-Baustein, Server abgesichert (Domains, Diagnose aus, Geräte-Ausweichweg aus).
 - **20.12.2026** – Live-Kontingentanzeige `/api/kontingent` gebaut; gemessen: Groq 100/Tag je Modell, OpenRouter Gratis 50/Tag.
 - **20.12.2026** – Upload-Ordner live nachgewiesen (Testdokument nach ~2 Min. beantwortet, nach Löschen ~1,5 Min. vergessen); Einbau-Seite mit Kopier-Knöpfen `einbau.html`, Code als TXT, PDF mit kopierbarem Code; OVHcloud in KONTINGENT.md erklärt.
+- **20.12.2026** – Einbau-Code beider Varianten (aus der PDF kopiert) auf www.bbs-lingen-tg.de getestet: Tegel lädt und antwortet (KI). Offen nur noch: Datenschutz-Abstimmung + Einbau durch Koordinator (Schulseite).
