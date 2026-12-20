@@ -86,26 +86,28 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = n
   // Muster auch an der (bei Fremdsprachen ins Deutsche übersetzten) Suchfrage prüfen, sonst greifen sie nur bei deutschen Fragen
   const qq = searchQ && searchQ !== q ? `${q} ${searchQ}` : q;
   const guidance = WEGWEISER_RE.test(qq) || askedGuidance(hist) || (WEGWEISER_RE.test(prevUser) && q.split(' ').length < 14);
-  let hits = index.search(searchQ, { k: 10, perDoc: 3, qvec });
+  // Abschnitte sind ca. 600 Zeichen lang (benachbarte werden unten wieder zusammengefügt): 20 Kandidaten, bis zu 6 je Dokument.
+  // Im Audit besser als größere Abschnitte (79 % → 82,5 %), weil mehr verschiedene Stellen ins Zeichen-Budget passen.
+  let hits = index.search(searchQ, { k: 20, perDoc: 6, qvec });
   if (prevUser && (q.split(' ').length < 8 || FOLLOWUP_RE.test(q) || guidance)) {
-    const merged = index.search(`${searchQ} ${prevUser}`, { k: 10, perDoc: 3, qvec: qvecHist || qvec });
+    const merged = index.search(`${searchQ} ${prevUser}`, { k: 20, perDoc: 6, qvec: qvecHist || qvec });
     const seen = new Set(hits.map((h) => h.chunk));
     // Kurze Folgefragen: Treffer mit Verlauf zuerst (die Frage allein ist zu unbestimmt)
     hits = q.split(' ').length < 5 || FOLLOWUP_RE.test(q)
       ? [...merged, ...hits.filter((h) => !merged.some((m) => m.chunk === h.chunk))]
       : [...hits, ...merged.filter((h) => !seen.has(h.chunk))];
-    hits = hits.slice(0, 11);
+    hits = hits.slice(0, 22);
   }
   if (guidance && index.docChunks) {
     const guide = index.docChunks('04_vollzeit/wegweiser.md');
-    const overview = index.docChunks('04_vollzeit/uebersicht.md').slice(0, 1);
-    const rest = hits.filter((h) => !/04_vollzeit\/(wegweiser|uebersicht)\.md$/.test(h.doc.path)).slice(0, 4);
+    const overview = index.docChunks('04_vollzeit/uebersicht.md').slice(0, 2);
+    const rest = hits.filter((h) => !/04_vollzeit\/(wegweiser|uebersicht)\.md$/.test(h.doc.path)).slice(0, 8);
     if (guide.length) hits = [...guide, ...overview, ...rest];
   }
   // Allgemeine Frage nach allen Ausbildungsberufen (ohne bestimmtes Berufsfeld) → die komplette Berufe-Übersicht mitgeben
   if (ALL_JOBS_RE.test(qq) && !FIELD_RE.test(qq) && index.docChunks) {
     const all = index.docChunks('03_teilzeit_berufsschule/uebersicht.md');
-    if (all.length) hits = [...all, ...hits.filter((h) => !/03_teilzeit_berufsschule\/uebersicht\.md$/.test(h.doc.path)).slice(0, 3)];
+    if (all.length) hits = [...all, ...hits.filter((h) => !/03_teilzeit_berufsschule\/uebersicht\.md$/.test(h.doc.path)).slice(0, 6)];
   }
   // Fragen nach Berufen: die Berufe-Übersicht (was hier unterrichtet wird) gehört an den Anfang, vor Seiten der Berufsfachschulen
   if (/beruf|ausbildung|lehre|azubi/i.test(qq)) {
@@ -115,12 +117,12 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = n
   // Fragen nach Terminen/Veranstaltungen/Anmeldefristen → die Terminübersicht (kommende Termine) zuerst
   if (EVENT_RE.test(qq) && index.docChunks) {
     const dates = index.docChunks('08_aktuelles/termine.md');
-    if (dates.length) hits = [...dates, ...hits.filter((h) => !/08_aktuelles\/termine\.md$/.test(h.doc.path)).slice(0, 5)];
+    if (dates.length) hits = [...dates, ...hits.filter((h) => !/08_aktuelles\/termine\.md$/.test(h.doc.path)).slice(0, 10)];
   }
   // Persönliche Sorgen → Seite „Beratung / Sozialarbeit“ mit den Ansprechpersonen vollständig mitgeben
   if (WORRY_RE.test(qq) && index.docChunks) {
     const help = index.docChunks('02_anmeldung_beratung/beratung-sozialarbeit.md');
-    if (help.length) hits = [...help, ...hits.filter((h) => !/beratung-sozialarbeit\.md$/.test(h.doc.path)).slice(0, 3)];
+    if (help.length) hits = [...help, ...hits.filter((h) => !/beratung-sozialarbeit\.md$/.test(h.doc.path)).slice(0, 6)];
   }
   // Fragen nach Leitung/Abteilungsleitern/Zuständigen → Seite „Unser Team“ (Schulleitung, Abteilungen 1 bis 5, Hausmeister …) ganz mitgeben.
   // Dort heißen die Abteilungsleiter „Verantwortliche“, deshalb fand die Suche sie nicht (Praxistest: nur 2 von 5 genannt).
@@ -130,7 +132,7 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = n
     // „Ansprechpartner für Maler?“ meint meist die Person auf der Berufsseite → nur die kurze Leitungs-Übersicht ergänzen,
     // nicht die ganze Team-Seite (sie verdrängte im Audit die Berufsseiten)
     const brief = index.docChunks('01_schule/leitung-uebersicht.md');
-    if (team.length) hits = LEAD_FIRST_RE.test(qq) || !rest.length ? [...team, ...rest.slice(0, 3)] : [...rest.slice(0, 4), ...(brief.length ? brief : team), ...rest.slice(4, 7)];
+    if (team.length) hits = LEAD_FIRST_RE.test(qq) || !rest.length ? [...team, ...rest.slice(0, 6)] : [...rest.slice(0, 8), ...(brief.length ? brief : team), ...rest.slice(8, 14)];
   }
   // Fragen nach Berufsschultagen/Block → die passenden Zeilen der Liste „Berufsschultage“ zuerst (dort stehen Tag, Block und Raum je Klasse).
   // Die Berufsseiten selbst nennen die Tage oft nicht (Praxistest: „mein Azubi lernt Mechatroniker, wann hat er Berufsschule?“).
@@ -141,14 +143,17 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = n
     const stemOf = (w) => w.replace(/(innen|erin|in|er|en|e|s)$/, '');
     const lines = all.flatMap((h) => h.chunk.t.split('\n')).filter((l) => /Klasse:/.test(l) && words.some((w) => l.toLowerCase().includes(stemOf(w))));
     if (all.length && lines.length && lines.length <= 30) {
-      const hit = { ...all[0], chunk: { ...all[0].chunk, t: `Auszug aus der Liste der Berufsschultage (Klasse, Beruf, Ausbildungsjahr, Unterrichtstag oder Block, Raum):\n${lines.join('\n')}` } };
-      hits = [hit, ...hits.filter((h) => !/berufsschultage\.md$/.test(h.doc.path)).slice(0, 5)];
+      // Zeilen, in denen das gefragte Wort als eigener Berufsname steht („Mechatroniker“), vor Zusammensetzungen („Kfz-Mechatroniker“)
+      const exact = (l) => words.some((w) => new RegExp(`(^|[\\s/·:])${w}(?![a-zäöüß])`, 'i').test(l));
+      lines.sort((a, b) => exact(b) - exact(a));
+      const hit = { ...all[0], chunk: { ...all[0].chunk, t: `Auszug aus der Liste der Berufsschultage (Klasse, Beruf, Ausbildungsjahr, Unterrichtstag oder Block, Raum). Zeilen, deren Beruf genau zur Frage passt, stehen zuerst; nenne deren Tage bzw. „Blockunterricht“ für jedes Ausbildungsjahr und erwähne ähnliche Berufe nur kurz:\n${lines.join('\n')}` } };
+      hits = [hit, ...hits.filter((h) => !/berufsschultage\.md$/.test(h.doc.path)).slice(0, 10)];
     }
   }
   // Fragen zur Schulgeschichte („seit wann gibt es die Schule?“) → die Chronik ganz mitgeben
   if (HISTORY_RE.test(qq) && index.docChunks) {
     const chron = index.docChunks('00_stammdaten/geschichte.md');
-    if (chron.length) hits = [...chron, ...hits.filter((h) => !/00_stammdaten\/geschichte\.md$/.test(h.doc.path)).slice(0, 3)];
+    if (chron.length) hits = [...chron, ...hits.filter((h) => !/00_stammdaten\/geschichte\.md$/.test(h.doc.path)).slice(0, 6)];
   }
   // Ein Dokument beherrscht die Treffer (z. B. „Geschichte der Schule“) → das kurze Dokument ganz und in Lesereihenfolge mitgeben,
   // sonst fehlt der Anfang (Praxistest: Schulgeschichte begann bei 1949 statt 1832)

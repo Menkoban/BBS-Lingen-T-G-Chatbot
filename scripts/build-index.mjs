@@ -13,8 +13,8 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const KB = path.join(ROOT, 'knowledge');
 const OUT = process.env.INDEX_OUT || path.join(ROOT, 'public', 'data', 'index.json');
 
-const MAX = +(process.env.CHUNK_MAX || 1100); // Zeichen pro Chunk (≈ 250–300 Tokens)
-const OVERLAP = +(process.env.CHUNK_OVERLAP || 150);
+const MAX = +(process.env.CHUNK_MAX || 600); // Zeichen pro Chunk (≈ 250–300 Tokens)
+const OVERLAP = +(process.env.CHUNK_OVERLAP || 100);
 
 async function walk(dir) {
   const entries = await readdir(dir, { withFileTypes: true });

@@ -20,7 +20,8 @@ Schul-Website und kommen **in der Sprache der Frage**.
 |---|---|
 | **Konfiguration** | `config/schule.json`: Name, Farben, Adresse, Kategorien → Ordner, Ausschlüsse. Für eine andere Schule genügt fast eine neue Datei |
 | **Wissensbasis** | `scripts/crawl.mjs` liest die Beiträge (nach Bildungsgang sortiert), Seiten, PDFs (je Dokument nur die neueste Fassung) und den Instagram-Feed der Startseite und legt alles als Markdown in `knowledge/` ab |
-| **Suche** | Deutsche Stammformen-Suche (BM25) mit Schul-Abkürzungen (BES, BFS, FOS/FOT/FOG, BG, BITA, F2T …); neuere Quellen werden bevorzugt |
+| **Suche** | Zwei Suchen kombiniert: deutsche Stammformen-Suche (BM25) mit Schul-Abkürzungen und Alltagswörtern **plus Bedeutungs-Suche** (Embeddings `bge-m3`, `scripts/build-vectors.mjs` → `public/data/vectors.bin`; die Frage bettet Cloudflare Workers AI ein). Veraltete/doppelte Dokumente stehen in `config/schule.json` → `index_ausschliessen` |
+| **Qualitätskontrolle** | `npm test`: Kernfragen, Mustertest (432 Fragen), Plaudereien, **Voll-Audit** (`tests/audit/`: ca. 780 Alltagsfragen zu allen Seiten, je mit wörtlichem Beleg). Inhaltsmängel der Website: `tests/audit/INHALTSMAENGEL.md` |
 | **Mehrsprachig** | Fremdsprachige Fragen werden für die Suche ins Deutsche übersetzt; die Antwort kommt in der Sprache der Frage |
 | **KI** | Ausweich-Kette: OVHcloud (EU) → Cloudflare Workers AI → Groq → OpenRouter → … → Suchmodus ohne KI |
 | **Widget** | `public/widget.js`: eine Datei, Shadow DOM (keine Konflikte mit WordPress), barrierearm, mobil Vollbild |

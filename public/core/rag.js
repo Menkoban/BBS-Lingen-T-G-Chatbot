@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-21f';
+export const SEARCH_VERSION = 's2026-12-21g';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 /** Mindest-Ähnlichkeit, ab der ein reiner Bedeutungs-Treffer zählt (darunter: Plauderei/Unsinn → keine Quelle) */
@@ -36,6 +36,23 @@ const SEM_MIN = 0.4;
 /** Rundbriefe des Kultusministeriums u. Ä.: allgemein gehalten, ähneln vielen Fragen ein wenig → abwerten */
 const LETTER_RE = /brief|ministerin|schreiben-|datenschutz|impressum/i;
 export const SYNONYMS = {
+  // Umgangssprachliche Berufsnamen (Fund aus dem Voll-Audit: kommen auf den Seiten der Schule nicht vor)
+  schreiner: 'tischler holztechnik', schreinerin: 'tischler holztechnik', dreher: 'zerspanungsmechaniker', fräser: 'zerspanungsmechaniker', zerspaner: 'zerspanungsmechaniker',
+  schlosser: 'metallbauer konstruktionsmechaniker', blechschlosser: 'konstruktionsmechaniker feinblechbautechnik', bauschlosser: 'metallbauer konstruktionstechnik',
+  automechaniker: 'kraftfahrzeugmechatroniker', autoschrauber: 'kraftfahrzeugmechatroniker', kfzler: 'kraftfahrzeugmechatroniker', mechatroniker: 'mechatroniker',
+  autolackierer: 'fahrzeuglackierer', anstreicher: 'maler lackierer', zimmermann: 'zimmerer', zimmerleute: 'zimmerer',
+  landmaschinenmechaniker: 'land baumaschinenmechatroniker', trecker: 'land baumaschinenmechatroniker', traktor: 'land baumaschinenmechatroniker', landmaschinen: 'land baumaschinenmechatroniker',
+  fahrradmechaniker: 'zweiradmechatroniker', motorradmechaniker: 'zweiradmechatroniker', fahrrad: 'zweiradmechatroniker', motorrad: 'zweiradmechatroniker',
+  programmierer: 'fachinformatiker anwendungsentwicklung', softwareentwickler: 'fachinformatiker anwendungsentwicklung', admin: 'fachinformatiker systemintegration',
+  systemadministrator: 'fachinformatiker systemintegration', fidp: 'fachinformatiker daten prozessanalyse', fidv: 'fachinformatiker digitale vernetzung',
+  haare: 'friseur körperpflege', frisörin: 'friseur körperpflege', betriebselektriker: 'elektroniker betriebstechnik', elektroinstallateur: 'elektroniker energie gebäudetechnik',
+  // Alltagsfragen
+  kostet: 'kosten gebührenfrei schulgeld', kosten: 'gebührenfrei schulgeld', schulgeld: 'gebührenfrei kosten', gebühren: 'gebührenfrei kosten', umsonst: 'gebührenfrei kostenlos', gratis: 'gebührenfrei kostenlos',
+  tiktok: 'tiktok instagram kontakt', insta: 'instagram', instagram: 'instagram kontakt', facebook: 'facebook kontakt', youtube: 'youtube kontakt',
+  elternsprechtag: 'sprechtag buchungssystem', sprechtag: 'sprechtag buchungssystem', mail: 'e-mail email', email: 'e-mail', mailadresse: 'e-mail email buero',
+  hauptschule: 'hauptschulabschluss', realschule: 'realschulabschluss sekundarabschluss', quali: 'hauptschulabschluss', 'mittlere': 'realschulabschluss sekundarabschluss',
+  sekretärin: 'sekretariat', sekretariat: 'sekretariat büro öffnungszeiten', büro: 'sekretariat öffnungszeiten', verspätung: 'fehlzeiten verspätet', spät: 'verspätet fehlzeiten',
+  ausland: 'auslandspraktikum erasmus europa', auslandspraktikum: 'erasmus europa ausland', wlan: 'wlan internet iserv', passwort: 'iserv kennwort',
   // Schulformen / Bildungsgänge
   bes: 'berufseinstiegsschule', bes1: 'berufseinstiegsschule klasse', bes2: 'berufseinstiegsschule klasse',
   bfs: 'berufsfachschule', bfsdual: 'berufsfachschule dual', bita: 'informationstechnische assistent berufsfachschule',
@@ -50,7 +67,7 @@ export const SYNONYMS = {
   kfz: 'fahrzeugtechnik kraftfahrzeug mechatroniker', auto: 'fahrzeugtechnik kfz',
   friseur: 'körperpflege', friseurin: 'körperpflege', frisör: 'körperpflege friseur',
   maler: 'farbtechnik raumgestaltung', lackierer: 'farbtechnik raumgestaltung', tischler: 'holztechnik',
-  schreiner: 'holztechnik', elektriker: 'elektrotechnik elektroniker', maurer: 'bautechnik', zimmerer: 'bautechnik',
+  schreiner: 'tischler holztechnik', elektriker: 'elektrotechnik elektroniker', maurer: 'bautechnik', zimmerer: 'bautechnik',
   mechaniker: 'metalltechnik fahrzeugtechnik', chemie: 'chemietechnik',
   // Abschlüsse
   abi: 'abitur allgemeine hochschulreife berufliches gymnasium', abitur: 'hochschulreife berufliches gymnasium',
@@ -98,7 +115,7 @@ export const SYNONYMS = {
 const ABBREVIATIONS = new Set(['bes', 'bes1', 'bes2', 'bfs', 'bfsdual', 'bita', 'ita', 'fos', 'fot', 'fog', 'bg', 'f2t', 'fs',
   'bvj', 'bek', 'tz', 'sv', 'rdl', 'fiae', 'fisi', 'kfz', 'abi', 'fachabi', 'ag', 'ags']);
 /** Alltagswörter, deren Synonym das eigentliche Anliegen ist → Synonyme mit vollem Gewicht */
-const INTENT_WORDS = new Set(['friseur', 'friseurin', 'frisör', 'maler', 'lackierer', 'tischler', 'schreiner', 'elektriker',
+const INTENT_WORDS = new Set(['friseur', 'friseurin', 'frisör', 'maler', 'lackierer', 'tischler', 'schreiner', 'elektriker', 'dreher', 'fräser', 'zerspaner', 'schlosser', 'blechschlosser', 'automechaniker', 'autolackierer', 'anstreicher', 'zimmermann', 'trecker', 'traktor', 'landmaschinenmechaniker', 'fahrradmechaniker', 'motorradmechaniker', 'programmierer', 'softwareentwickler', 'admin', 'schreinerin', 'kostet', 'schulgeld', 'elternsprechtag', 'betriebselektriker',
   'maurer', 'zimmerer', 'melde', 'meldet', 'brauche', 'braucht', 'benötige', 'benötigt', 'mitbringen', 'reinkommen', 'mensa', 'essen', 'sorgen', 'probleme', 'stress', 'ärger', 'mobbing', 'gemobbt', 'kummer', 'streit', 'infoveranstaltung', 'infotag', 'infoabend', 'schnuppertag', 'handy', 'techniker', 'technikerin', 'azubi', 'azubis', 'fachabitur', 'technikerschule', 'beruf', 'berufe', 'ausbildungen', 'elektro', 'metall', 'holz', 'bau', 'farbe', 'fahrzeug', 'fahrzeuge', 'tagen', 'schultag', 'schultage', 'berufsschultag', 'berufsschultage', 'einschulung']);
 /** Wörter, mit denen Fragende meist nur sich selbst beschreiben ("ich als Schüler …") → kaum Themengewicht */
 const SELF_WORDS = new Set(['schüler', 'schülerin', 'schülerinnen', 'eltern', 'mutter', 'vater', 'sohn', 'tochter', 'kind']);

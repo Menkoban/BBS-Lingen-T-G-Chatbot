@@ -99,5 +99,8 @@ Vor dem Versenden: Datenschutz mit der Schulleitung/dem Datenschutzbeauftragten 
 |---|---|
 | eine E-Mail „Wissensbasis prüfen“ kommt | meist hat sich die Website geändert; Claude fragen („Schau dir das Issue an“) |
 | Tegel nur noch Fundstellen zeigt | Tageskontingent aufgebraucht → am nächsten Tag wieder normal; bei Dauer: KONTINGENT.md |
+| Tegel eine Frage falsch oder gar nicht beantwortet | Frage notieren und Claude geben („Tegel antwortet auf … falsch“). Sie kommt in die Testfragen (`tests/audit/`), damit der Fehler nicht wiederkommt |
+| Tegel etwas Veraltetes zitiert (alter Flyer, alte Liste) | das Dokument in `config/schule.json` unter `index_ausschliessen` eintragen lassen, oder besser: auf der Website löschen |
+| auf der Website etwas fehlt (z. B. Ferientermine, WLAN) | Tegel kann nur wiedergeben, was dort steht. Entweder auf der Website ergänzen oder als eigenes Dokument hochladen (Abschnitt 3b) |
 | ein KI-Schlüssel ungültig wird | neuen Schlüssel beim Anbieter erzeugen → bei GitHub-Secret „Update“ → Actions → „Server aktualisieren“ |
 | die Konten an die Schule übergeben werden sollen | E-Mail in den Konten ändern bzw. neue Schlüssel als Secrets eintragen (ca. 30 Min.) |
