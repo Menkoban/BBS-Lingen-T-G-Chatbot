@@ -12,3 +12,4 @@
 - **20.12.2026** – Upload-Ordner live nachgewiesen (Testdokument nach ~2 Min. beantwortet, nach Löschen ~1,5 Min. vergessen); Einbau-Seite mit Kopier-Knöpfen `einbau.html`, Code als TXT, PDF mit kopierbarem Code; OVHcloud in KONTINGENT.md erklärt.
 - **20.12.2026** – Einbau-Code beider Varianten (aus der PDF kopiert) auf www.bbs-lingen-tg.de getestet: Tegel lädt und antwortet (KI). Offen nur noch: Datenschutz-Abstimmung + Einbau durch Koordinator (Schulseite).
 - **20.12.2026** – Abschnitt „Betrieb & Kontingent“ (Modelle, Tagesgrenzen, Erweiterung: OpenRouter einmalig 10 $ vs. OVHcloud laufend nach Verbrauch) in Einbau-Anleitung, PDF, einbau.html und Bedienungsanleitung.
+- **20.12.2026** – Optik überarbeitet (nur Name im Kopf, menschlichere Begrüßung, 3 Vorschlagsfragen, „Deine Frage“), Antworten ohne Gedankenstriche, automatische Übersichten aller Ausbildungsberufe/Schulformen.
