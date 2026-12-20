@@ -20,10 +20,9 @@
 **Schritt 7:** Vorstellung bei der Schulleitung + Datenschutz-Abstimmung → dann PDF an den Koordinator (Einbau, 5 Min.).
 Parallel (🤖): Bildungsgang-Finder, Vorschläge je Seite, Wissens-Manager `/admin`.
 
-## Kapazität (Schätzung 18.12.2026)
-- **Gratis-Kette schafft ca. 330–430 KI-Antworten/Tag** (Workers AI ~150–250, Groq ~90, OpenRouter 50, SambaNova 40);
-  mit einmalig 10 $ bei OpenRouter ca. **1.300/Tag** (neues Konto: zunächst 50/Tag bei OpenRouter). Häufige Fragen kommen aus dem Antwortspeicher (zählen nicht).
-  Darüber hinaus: Suchmodus (Fundstellen ohne KI) – der Chat fällt nie ganz aus.
+## Kapazität (Stand 20.12.2026, Details: `docs/KONTINGENT.md`)
+- **Gratis ca. 200–300 KI-Antworten/Tag** (Groq ~100–150, Workers AI ~70–100, OpenRouter 50 ohne Einzahlung) + Antwortspeicher; danach Suchmodus.
+  Erweiterung: einmalig 10 $ OpenRouter (→ 1.000/Tag) oder OVHcloud-Schlüssel (EU, ca. 5–8 €/Monat).
 - **Erwarteter Bedarf** (1.600–1.800 Schüler:innen + Interessierte): normal ca. **20–150 Fragen/Tag**,
   Startwoche / Anmeldephase (Jan–Feb) ca. **300–500/Tag**. Echte Besucherzahlen: Google Analytics der Schule (Zugang nur Schule).
 - Nach dem Start: anonymen Tageszähler einbauen (nur Anzahl, keine Inhalte) und nach 2 Wochen neu bewerten.
