@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-21h';
+export const SEARCH_VERSION = 's2026-12-21i';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 /** Mindest-Ähnlichkeit, ab der ein reiner Bedeutungs-Treffer zählt (darunter: Plauderei/Unsinn → keine Quelle) */
@@ -46,6 +46,9 @@ export const SYNONYMS = {
   programmierer: 'fachinformatiker anwendungsentwicklung', softwareentwickler: 'fachinformatiker anwendungsentwicklung', admin: 'fachinformatiker systemintegration',
   systemadministrator: 'fachinformatiker systemintegration', fidp: 'fachinformatiker daten prozessanalyse', fidv: 'fachinformatiker digitale vernetzung',
   haare: 'friseur körperpflege', frisörin: 'friseur körperpflege', betriebselektriker: 'elektroniker betriebstechnik', elektroinstallateur: 'elektroniker energie gebäudetechnik',
+  fernsehtechniker: 'informationselektroniker', radiotechniker: 'informationselektroniker', industrieelektriker: 'elektroniker betriebstechnik', stahlbauer: 'konstruktionsmechaniker metallbauer',
+  industrielackierer: 'verfahrensmechaniker beschichtungstechnik', lackierer: 'fahrzeuglackierer maler lackierer farbtechnik', maschinenbautechniker: 'fachschule maschinentechnik techniker', bautechniker: 'fachschule bautechnik techniker',
+  elektrotechniker: 'fachschule elektrotechnik techniker', elternrat: 'schulelternrat elternvertretung', elternvertreter: 'schulelternrat elternvertretung', firmen: 'partner sponsoren betriebe', partnerfirmen: 'partner sponsoren',
   // Alltagsfragen
   vertretungsplan: 'stundenplan iserv infobildschirm vertretung', vertretung: 'stundenplan vertretungsplan', ausfällt: 'stundenplan vertretungsplan unterrichtsausfall', ausfall: 'stundenplan vertretungsplan unterrichtsausfall',
   schließfach: 'spind schloss schlösser', schliessfach: 'spind schloss schlösser', spind: 'schließfach schloss', fehlstunden: 'fehlzeiten webuntis', berichtsheft: 'tätigkeitsnachweis ausbildungsnachweis', wochenbericht: 'tätigkeitsnachweis',
@@ -221,7 +224,8 @@ export function createIndex(raw) {
   // Aussagekräftige Wörter je Seitentitel (ohne Schulname, Kürzel wie „FOT“, Füllwörter) für den Titel-Treffer
   const TITLE_SKIP = new Set(['bbs', 'lingen', 'allgemein', 'allgemeine', 'information', 'informationen', 'in', 'fur', 'und', 'der', 'die', 'das'].map((w) => stem(w)));
   const titleTokens = docs.map((d) => {
-    const title = String(d.title || '').replace(/&shy;/g, '').toLowerCase().replace(/bbs lingen[ –-]*technik und gestaltung/g, ' ');
+    // Für den Titel-Treffer zählt der eigentliche Titel, nicht der Zusatz „(Kürzel XYZ)“ aus dem Index-Bau
+    const title = String(d.title || '').replace(/&shy;/g, '').replace(/\(Kürzel [A-Z0-9]+\)/g, ' ').toLowerCase().replace(/bbs lingen[ –-]*technik und gestaltung/g, ' ');
     const words = (title.match(WORD_RE) || []).filter((w) => w.length >= 3 && !STOPWORDS.has(w));
     let toks = [...new Set(words.map((w) => stem(w)))].filter((t) => !TITLE_SKIP.has(t));
     // Kürzel am Titelanfang („FOT – Fachoberschule Technik“) nicht verlangen, wenn der Titel sonst genug aussagt

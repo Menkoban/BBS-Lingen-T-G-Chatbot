@@ -60,18 +60,6 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "mit welchen firmen arbeitet die schule zusammen",
-  "pfad": "01_schule/partner_und_sponsoren.md",
-  "beleg": "Partnern und Sponsoren verantwortet",
-  "abweichend": true,
-  "top": [
-   "06_schulleben/leitstelle.md",
-   "06_schulleben/leitstelle.md",
-   "04_vollzeit/bvj/bvj-bbs-ich-bau.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "wer kümmert sich um die finanzen der schule",
   "pfad": "01_schule/unser-team.md",
@@ -127,7 +115,7 @@
   "abweichend": true,
   "top": [
    "04_vollzeit/technikerschule/vz-f2m.md",
-   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
+   "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md",
    "04_vollzeit/technikerschule/vz-f2e.md"
   ]
  },
@@ -288,27 +276,15 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "wann ist die erste prüfung als industrieelektriker",
-  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ebt.md",
-  "beleg": "Teil 1 nach 18 Monaten",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
-   "03_teilzeit_berufsschule/elektrotechnik/tz-eeg.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-min.md"
-  ]
- },
- {
-  "r": "fehl",
+  "r": "datei",
   "frage": "fernsehtechniker ausbildung wie lange",
   "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ein.md",
   "beleg": "Die Regelausbildungszeit beträgt dreieinhalb Jahre",
   "abweichend": true,
   "top": [
    "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
-   "03_teilzeit_berufsschule/it_berufe/tz-it-2-4.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-mfw.md"
+   "03_teilzeit_berufsschule/metalltechnik/tz-mfw.md",
+   "03_teilzeit_berufsschule/it_berufe/tz-it-2-4.md"
   ]
  },
  {
@@ -324,18 +300,6 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "industrielackierer was macht der",
-  "pfad": "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/oberflaechenbeschichter.md",
-  "beleg": "veredeln verschiedenste Oberflächen aus Metallen, Kunststoffen und Holz",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
-   "01_schule/zoll.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-min.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "it systemkaufmann berufsschule lingen?",
   "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-it-system-management.md",
@@ -348,7 +312,7 @@
   ]
  },
  {
-  "r": "datei",
+  "r": "fehl",
   "frage": "schlosser lehre ansprechpartner",
   "pfad": "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
   "beleg": "Herr Bussmann",
@@ -361,26 +325,14 @@
  },
  {
   "r": "fehl",
-  "frage": "maf ansprechpartner",
-  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-maf.md",
-  "beleg": "Herr Patrick Schulte",
+  "frage": "metallhelfer ausbildung wo prüfung",
+  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mfk.md",
+  "beleg": "Prüfung bei der IHK und HWK",
   "abweichend": true,
   "top": [
-   "04_vollzeit/bfs/vz-bfb.md",
-   "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-digitalisierungsmanagement.md",
-   "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-it-system-management.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "stahlbauer lehre lernt man schweißen",
-  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mm11.md",
-  "beleg": "führen Schweißverfahren unter Beachtung der Arbeitssicherheit",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/bautechnik/tz-bma.md",
-   "07_service/flyer/infoflyer-zum-ausbildungsberuf-fachkraft-fuer-metalltechnik.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
+   "03_teilzeit_berufsschule/metalltechnik/tz-mmk.md",
+   "03_teilzeit_berufsschule/elektrotechnik/tz-eeg.md",
+   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md"
   ]
  },
  {
@@ -457,6 +409,18 @@
  },
  {
   "r": "fehl",
+  "frage": "autoschrauber lehre erstes jahr komplett schule?",
+  "pfad": "04_vollzeit/bfs/vz-bfr.md",
+  "beleg": "einjährigen Berufsfachschule dual",
+  "abweichend": true,
+  "top": [
+   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
+   "03_teilzeit_berufsschule/bautechnik/tz-bzi.md",
+   "04_vollzeit/bfs/vz-bfsdual-2.md"
+  ]
+ },
+ {
+  "r": "fehl",
   "frage": "landmaschinenmechaniker welche bücher",
   "pfad": "04_vollzeit/bfs/vz-bfr.md",
   "beleg": "Land- und Baumaschinenmechatroniker/in",
@@ -475,8 +439,20 @@
   "abweichend": true,
   "top": [
    "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
-   "04_vollzeit/fos/vz-fog.md",
-   "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md"
+   "03_teilzeit_berufsschule/elektrotechnik/tz-ein.md",
+   "04_vollzeit/fos/vz-fog.md"
+  ]
+ },
+ {
+  "r": "fehl",
+  "frage": "abi mit realschule?",
+  "pfad": "04_vollzeit/bg/vz-bg.md",
+  "beleg": "mit erweitertem Sekundarabschluss I",
+  "abweichend": true,
+  "top": [
+   "04_vollzeit/wegweiser.md",
+   "04_vollzeit/uebersicht.md",
+   "02_anmeldung_beratung/anmeldungen2026.md"
   ]
  },
  {
@@ -500,7 +476,7 @@
   "top": [
    "07_service/flyer/flyer-fog-2023.md",
    "04_vollzeit/fos/vz-fot.md",
-   "04_vollzeit/bg/vz-bg.md"
+   "04_vollzeit/fos/vz-fog.md"
   ]
  },
  {
@@ -552,15 +528,15 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "maschinenbautechniker voraussetzungen",
-  "pfad": "04_vollzeit/technikerschule/vz-f2m.md",
-  "beleg": "Berufsausbildung im Bereich Metalltechnik oder Mechatronik",
-  "abweichend": true,
+  "r": "datei",
+  "frage": "ansprechpartner f2b",
+  "pfad": "04_vollzeit/technikerschule/vz-f2b.md",
+  "beleg": "Herr Tenger",
+  "abweichend": false,
   "top": [
-   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
-   "04_vollzeit/wegweiser.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-maf.md"
+   "04_vollzeit/technikerschule/vz-f2b.md",
+   "04_vollzeit/technikerschule/vz-f2b.md",
+   "04_vollzeit/technikerschule/vz-f2b.md"
   ]
  },
  {
@@ -643,7 +619,7 @@
   "abweichend": true,
   "top": [
    "04_vollzeit/bfs/vz-bfr.md",
-   "07_service/electude.md",
+   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
    "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md"
   ]
  },
@@ -655,8 +631,8 @@
   "abweichend": true,
   "top": [
    "04_vollzeit/bfs/vz-bfh.md",
-   "04_vollzeit/bfs/vz-bfb.md",
-   "07_service/flyer/flyer-bfs-holz.md"
+   "07_service/flyer/flyer-bfs-holz.md",
+   "04_vollzeit/bfs/vz-bfb.md"
   ]
  },
  {
@@ -717,18 +693,6 @@
    "04_vollzeit/bfs/vz-bfh.md",
    "04_vollzeit/fos/vz-fos_praktikum.md",
    "02_anmeldung_beratung/berufsschultage.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "muss der betrieb dem praktikanten der bfs holztechnik lohn zahlen",
-  "pfad": "07_service/dokumente/betriebliche-ausbildung2526-ostern.md",
-  "beleg": "Zahlung eines Entgeltes besteht grundsätzlich nicht",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfh.md",
-   "04_vollzeit/bfs/vz-bfr.md",
-   "07_service/flyer/flyer-bfs-holz.md"
   ]
  },
  {
@@ -896,19 +860,7 @@
   "top": [
    "03_teilzeit_berufsschule/metalltechnik/tz-min.md",
    "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-min.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "welche themen kommen im letzten jahr zerspanungsmechaniker dran",
-  "pfad": "07_service/dokumente/makroabersicht-stoffverteilung-mze4-1-24-25.md",
-  "beleg": "Vorbereitung auf das Prüfungsgespräch",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/metalltechnik/tz-mze.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-mze.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-mze.md"
+   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md"
   ]
  },
  {
@@ -960,6 +912,18 @@
   ]
  },
  {
+  "r": "fehl",
+  "frage": "bis wann bewerben bfs kfz",
+  "pfad": "07_service/flyer/flyer-bfs-fahrzeugtechnik-2022.md",
+  "beleg": "in der Regel bis zum 15. Februar",
+  "abweichend": true,
+  "top": [
+   "08_aktuelles/termine.md",
+   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
+   "04_vollzeit/bfs/vz-bfr.md"
+  ]
+ },
+ {
   "r": "datei",
   "frage": "welche noten brauch ich für die bita",
   "pfad": "07_service/flyer/flyer-bita-2023.md",
@@ -992,7 +956,7 @@
   "top": [
    "04_vollzeit/fos/vz-fos_praktikum.md",
    "04_vollzeit/fos/vz-fot.md",
-   "07_service/praktikum/fos-praktikumsbestimmungen.md"
+   "04_vollzeit/fos/vz-fos_praktikum.md"
   ]
  },
  {
@@ -1063,8 +1027,8 @@
   "abweichend": true,
   "top": [
    "04_vollzeit/technikerschule/vz-f2b.md",
-   "04_vollzeit/bfs/vz-bfb.md",
-   "03_teilzeit_berufsschule/bautechnik/fachgruppe-bautechnik.md"
+   "03_teilzeit_berufsschule/bautechnik/fachgruppe-bautechnik.md",
+   "04_vollzeit/bfs/vz-bfb.md"
   ]
  },
  {
@@ -1076,7 +1040,7 @@
   "top": [
    "04_vollzeit/wegweiser.md",
    "04_vollzeit/technikerschule/vz-f2m.md",
-   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md"
+   "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md"
   ]
  },
  {

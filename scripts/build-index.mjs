@@ -61,6 +61,9 @@ const ARTEN = [
   [/modulhandbuch/i, 'Modulhandbuch, Inhalte der Module'], [/flyer|schulfolder/i, 'Flyer, Kurzinfo zum Bildungsgang'], [/infos-eltern|elternbrief/i, 'Informationen für Eltern (Fehlzeiten, Krankmeldung, Regeln)'],
 ];
 function describe(title, rel) {
+  // Seiten der Berufe/Schulformen heißen intern nach ihrem Kürzel (tz-maf, vz-bfem); so fragen auch Azubis („MAF Ansprechpartner“)
+  const kz = path.basename(rel, '.md').match(/^(?:tz|vz)-([a-z]{2,5}\d?)$/);
+  if (kz && !new RegExp(`\\b${kz[1]}\\b`, 'i').test(title)) return `${title} (Kürzel ${kz[1].toUpperCase()})`;
   if (!/^07_service\/(dokumente|flyer|buecherlisten|praktikum|stundentafeln)\//.test(rel)) return title;
   const key = `${title} ${path.basename(rel, '.md')}`;
   const add = [...KUERZEL.filter(([re]) => re.test(key)).slice(0, 2).map(([, t]) => t), ...ARTEN.filter(([re]) => re.test(key)).slice(0, 1).map(([, t]) => t)]
