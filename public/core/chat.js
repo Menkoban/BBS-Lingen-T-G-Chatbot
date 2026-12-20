@@ -80,14 +80,14 @@ export function mergeAdjacent(hits) {
 }
 
 /** Abschnitte für die KI auswählen: Suche (mit Verlauf), bei Beratungsfragen der komplette Wegweiser, Zeichen-Budget. */
-export function selectContext(index, searchQ, q, hist, { budget = 7000 } = {}) {
+export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = null, qvecHist = null } = {}) {
   const prevUser = [...hist].reverse().find((m) => m.role === 'user')?.content || '';
   // Muster auch an der (bei Fremdsprachen ins Deutsche übersetzten) Suchfrage prüfen, sonst greifen sie nur bei deutschen Fragen
   const qq = searchQ && searchQ !== q ? `${q} ${searchQ}` : q;
   const guidance = WEGWEISER_RE.test(qq) || askedGuidance(hist) || (WEGWEISER_RE.test(prevUser) && q.split(' ').length < 14);
-  let hits = index.search(searchQ, { k: 10, perDoc: 3 });
+  let hits = index.search(searchQ, { k: 10, perDoc: 3, qvec });
   if (prevUser && (q.split(' ').length < 8 || FOLLOWUP_RE.test(q) || guidance)) {
-    const merged = index.search(`${searchQ} ${prevUser}`, { k: 10, perDoc: 3 });
+    const merged = index.search(`${searchQ} ${prevUser}`, { k: 10, perDoc: 3, qvec: qvecHist || qvec });
     const seen = new Set(hits.map((h) => h.chunk));
     // Kurze Folgefragen: Treffer mit Verlauf zuerst (die Frage allein ist zu unbestimmt)
     hits = q.split(' ').length < 5 || FOLLOWUP_RE.test(q)
@@ -135,7 +135,7 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000 } = {}) {
   }
   // Ein Dokument beherrscht die Treffer (z. B. „Geschichte der Schule“) → das kurze Dokument ganz und in Lesereihenfolge mitgeben,
   // sonst fehlt der Anfang (Praxistest: Schulgeschichte begann bei 1949 statt 1832)
-  if (index.docChunks && hits.length > 1 && hits[0].doc === hits[1].doc && hits[0].doc.type !== 'Übersicht') {
+  if (index.docChunks && hits.length > 1 && hits[0].doc === hits[1].doc && hits[0].doc.type !== 'Übersicht' && hits[0].score > 0) {
     const other = hits.find((h) => h.doc !== hits[0].doc);
     const whole = index.docChunks(hits[0].doc.path);
     const size = whole.reduce((n, h) => n + h.chunk.t.length, 0);
@@ -312,12 +312,19 @@ export async function answer({ question, history = [], index, env = {}, contactE
 
   // Fremdsprachige Frage → für die Suche ins Deutsche übersetzen (Original-Frage bleibt für die Antwort erhalten)
   const searchQ = looksGerman(q) ? q : `${await toGerman(q, env)} ${q}`;
-  let { hits } = selectContext(index, searchQ, q, hist);
+  // Bedeutungs-Vektor der Frage (nur auf dem Server, wenn Vektoren geladen sind). Fehler → einfach Wort-Suche.
+  let qvec = null; let qvecHist = null;
+  if (env.EMBED && index.hasVectors?.()) {
+    const prev = [...hist].reverse().find((m) => m.role === 'user')?.content || '';
+    const texts = prev && q.split(' ').length < 8 ? [q, `${prev} ${q}`] : [q];
+    try { [qvec, qvecHist = null] = await env.EMBED(texts); } catch { qvec = null; }
+  }
+  let { hits } = selectContext(index, searchQ, q, hist, { qvec, qvecHist });
 
   // Keine Treffer, obwohl die Frage für Deutsch gehalten wurde (z. B. unbekannte Sprache) → übersetzen und neu suchen
   if (!hits.length && searchQ === q && !DE_WORDS.test(q)) {
     const de = await toGerman(q, env);
-    if (de && de !== q) hits = selectContext(index, `${de} ${q}`, q, hist).hits;
+    if (de && de !== q) hits = selectContext(index, `${de} ${q}`, q, hist, { qvec, qvecHist }).hits;
   }
   const sources = uniqueSources(hits);
   const noHit = `Dazu habe ich auf der Website der Schule leider nichts gefunden. Bei Fragen zu Ausbildungsberufen, Schulformen, Anmeldung oder Ansprechpersonen helfe ich dir gern. Für alles andere meldest du dich am besten im Sekretariat (Tel. 0591 710020) oder unter ${contactEmail}.`;

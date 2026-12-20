@@ -11,8 +11,43 @@ import { probe, PROVIDERS, recentErrors } from './public/core/llm.js';
 import { cacheKey, cacheable, createMemoryCache, toCached } from './public/core/cache.js';
 
 let indexPromise;
-const getIndex = (env, req) => (indexPromise ||= env.ASSETS.fetch(new URL('/data/index.json', req.url))
-  .then((r) => r.json()).then((raw) => Object.assign(createIndex(raw), { version: raw.built || '' })));
+let vectorInfo = { aktiv: false, grund: 'noch nicht geladen' };
+/** Suchindex laden; dazu (falls vorhanden und zum Index passend) die Bedeutungs-Vektoren. Fehlen sie, bleibt die Wort-Suche. */
+const getIndex = (env, req) => (indexPromise ||= (async () => {
+  const raw = await (await env.ASSETS.fetch(new URL('/data/index.json', req.url))).json();
+  const index = Object.assign(createIndex(raw), { version: raw.built || '' });
+  try {
+    const metaRes = await env.ASSETS.fetch(new URL('/data/vectors.json', req.url));
+    if (!metaRes.ok) throw new Error('keine Vektoren vorhanden');
+    const meta = await metaRes.json();
+    if (meta.built !== raw.built || meta.count !== raw.chunks.length) throw new Error('Vektoren passen nicht zum Index');
+    const bin = new Int8Array(await (await env.ASSETS.fetch(new URL('/data/vectors.bin', req.url))).arrayBuffer());
+    if (!index.setVectors(bin, meta.dim)) throw new Error('Vektor-Datei hat die falsche Größe');
+    vectorInfo = { aktiv: true, abschnitte: meta.count, modell: meta.model, calibration: meta.calibration };
+  } catch (err) { vectorInfo = { aktiv: false, grund: String(err.message || err) }; }
+  return index;
+})());
+
+/** Bedeutungs-Vektor für Fragen über Cloudflare Workers AI (bge-m3, mehrsprachig; kostet praktisch nichts: ca. 0,02 Neuronen je Frage) */
+const EMBED_MODEL = '@cf/baai/bge-m3';
+async function embed(env, texts) {
+  const r = await env.AI.run(EMBED_MODEL, { text: texts });
+  const data = r?.data || r?.response || [];
+  if (!Array.isArray(data) || !Array.isArray(data[0])) throw new Error('Embedding-Antwort leer');
+  return data;
+}
+const withEmbed = (env) => (env.AI ? { ...env, EMBED: (texts) => Promise.race([embed(env, texts), new Promise((_, rej) => setTimeout(() => rej(new Error('Embedding-Zeit')), 2500))]) } : env);
+/** Eich-Prüfung: Passen Server-Modell und die beim Bau benutzten Vektoren zusammen? (Kosinus nahe 1 = ja) */
+async function vectorCheck(env) {
+  if (!vectorInfo.aktiv) return { aktiv: false, grund: vectorInfo.grund };
+  try {
+    const [v] = await embed(env, ['Wie melde ich mich krank, wenn ich nicht zur Schule kommen kann?']);
+    const c = vectorInfo.calibration;
+    let s = 0; let a = 0; let b = 0;
+    for (let i = 0; i < c.length; i++) { s += v[i] * c[i]; a += v[i] * v[i]; b += c[i] * c[i]; }
+    return { aktiv: true, abschnitte: vectorInfo.abschnitte, modell: vectorInfo.modell, eichung: Math.round((1000 * s) / Math.sqrt(a * b)) / 1000 };
+  } catch (err) { return { aktiv: true, fehler: String(err.message || err) }; }
+}
 
 // Antwortspeicher: im Arbeitsspeicher der Worker-Instanz + (falls verfügbar) Cloudflare-Cache über Instanzen hinweg.
 // Hinweis: Auf *.workers.dev-Adressen ist der Cloudflare-Cache u. U. wirkungslos – dann greift nur der Arbeitsspeicher.
@@ -123,7 +158,7 @@ export default {
       return json({ ok: true, chunks: index.size }, 200, h);
     }
 
-    if (url.pathname === '/api/kontingent') return json({ ...(await quota(env)), letzteFehler: recentErrors.slice(-12) }, 200, { ...h, 'Cache-Control': 'no-store' });
+    if (url.pathname === '/api/kontingent') return json({ ...(await quota(env)), bedeutungsSuche: (await getIndex(env, req), await vectorCheck(env)), letzteFehler: recentErrors.slice(-12) }, 200, { ...h, 'Cache-Control': 'no-store' });
 
     if (url.pathname === '/api/chat' && req.method === 'POST') {
       const ip = req.headers.get('CF-Connecting-IP') || 'x';
@@ -157,7 +192,7 @@ export default {
             let result = cached ? { ...cached, cached: true } : null;
             if (!result) {
               result = await answer({
-                question: body.question, history, index, env, contactEmail: env.CONTACT_EMAIL, bot: { name: env.BOT_NAME },
+                question: body.question, history, index, env: withEmbed(env), contactEmail: env.CONTACT_EMAIL, bot: { name: env.BOT_NAME },
                 onDelta: (t) => send('delta', { t }), onReset: () => send('reset', {}),
               });
               if (key && cacheable(result, history)) await cachePut(key, toCached(result), ctx);
@@ -179,7 +214,7 @@ export default {
       }
 
       if (cached) return json({ ...cached, cached: true }, 200, h);
-      const result = await answer({ question: body.question, history, index, env, contactEmail: env.CONTACT_EMAIL, bot: { name: env.BOT_NAME } });
+      const result = await answer({ question: body.question, history, index, env: withEmbed(env), contactEmail: env.CONTACT_EMAIL, bot: { name: env.BOT_NAME } });
       if (key && cacheable(result, history)) await cachePut(key, toCached(result), ctx);
       result.trace = trace(result);
       if (env.DEBUG !== '1') delete result.attempts;

@@ -216,5 +216,17 @@
         "04_vollzeit"
       ]
     ]
-  }
+  },
+  "index_ausschliessen": [
+    "07_service/dokumente/(2022|22\\d{4}|23\\d{4}|24\\d{4}|2501\\d\\d|2024-03)[^/]*(brief|schreiben|lffp|fachkraft|lehrkraeftegewinnung|europawahl|afd-portal|ausschreibung)",
+    "07_service/dokumente/(brief-august-2022|brief-osterferien-2025|mk-exit-plan|auswertung-(alle-schulen|bbs)|friedensgebet2022|070316-wv-mint|talent-magazin-2019|ergebnisse-der-befragung-der-betriebe-2021|einladung-online-informationsveransaltung|einladung-youngminds|elternveranstaltung-29-1|2024verwaltungskraft|weihnachtsschreiben[^/]*2023|winterbrief-gs-2024|pruefungsfaecher-fachschulen-fachoberschulen-sommer-2022|anlage-aushang-sus-begleiten)",
+    "02_anmeldung_beratung/informationen-zu-den-anmeldungen-23-24",
+    "01_schule/250811schulprogramm-2026-bbs-tg-version2-0",
+    "07_service/dokumente/vorgaben-projektarbeit-fachschulen\\.md$",
+    "07_service/flyer/(flyer-bfs-holz-stand-07-02|flyer-bita-2021|flyer-beratung-2021|flyer-fset-wfocke2020|2021-01-22-flyer-fsbt|flyer-bek)\\.md$",
+    "07_service/buecherlisten/(buecherliste-bfb-1|buecherliste-bfb-23-24|buecherliste-bfb-24-25|bff-1-buecherliste|buecherliste-land-bfs-2023|material-und-buecherliste-2024-2025)\\.md$",
+    "07_service/dokumente/(betriebliche-ausbildung-herbst-22|betriebliche-ausbildung2324|betriebliche-ausbildung2425|einschulung-2022|einschulung-2023-bfh|bff-1-arbeitsmaterialien|bff-1-betriebsbestaetigung|bff-1-ausleihe)",
+    "07_service/praktikum/(praktikumsbetriebe|fog-praktikumsbetriebe|fog-praktikumsbestimmungen|fog-praktikumsvertrag)\\.md$"
+  ],
+  "_index_ausschliessen_hinweis": "Veraltete oder doppelte Dokumente (alte Ministerbriefe, Corona, abgelaufene Stellenausschreibungen, alte Fassungen, wenn es eine neuere gibt). Sie bleiben in knowledge/, kommen aber nicht in den Suchindex, weil sie richtige Treffer verdrängen und veraltete Angaben liefern."
 }

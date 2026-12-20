@@ -98,7 +98,11 @@ function chunkMarkdown(body) {
   return merged.filter((s) => s.text.replace(/\*/g, '').trim().length > 2).flatMap((s) => split(s.text).map((t) => ({ h: s.h, t })));
 }
 
-const files = (await walk(KB)).sort();
+// Veraltete/doppelte Dokumente laut config/schule.json (index_ausschliessen) kommen nicht in den Suchindex
+const SKIP = (JSON.parse(await readFile(path.join(ROOT, 'config', 'schule.json'), 'utf8')).index_ausschliessen || []).map((r) => new RegExp(r, 'i'));
+const allFiles = (await walk(KB)).sort();
+const files = allFiles.filter((f) => !SKIP.some((re) => re.test(path.relative(KB, f))));
+if (allFiles.length !== files.length) console.log(`  ${allFiles.length - files.length} veraltete/doppelte Dokumente ausgelassen (index_ausschliessen)`);
 const docs = [];
 const chunks = [];
 for (const file of files) {

@@ -36,6 +36,11 @@ jobs:
       - name: PDF-, Word- und Texterkennungs-Werkzeuge installieren
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils pandoc tesseract-ocr tesseract-ocr-deu
       - run: npm ci
+      - name: Sprachmodell für die Bedeutungs-Suche zwischenspeichern (ca. 570 MB, sonst bei jedem Lauf neu geladen)
+        uses: actions/cache@v4
+        with:
+          path: node_modules/@huggingface/transformers/.cache
+          key: bge-m3-q8-v1
       - name: Crawlen (bei Zeitplan/manuell oder wenn die Datei .jetzt-aktualisieren geändert wurde) und Index bauen
         env:
           VOLL: ${{ contains(github.event.head_commit.message, '[voll-aktualisieren]') && '1' || '' }}
@@ -51,7 +56,7 @@ jobs:
         run: |
           git config user.name "wissensbasis-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add knowledge public/data/index.json public/dokumente
+          git add knowledge public/data/index.json public/data/vectors.bin public/data/vectors.json public/dokumente
           if git diff --cached --quiet; then echo "Keine Änderungen." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
           git diff --cached --stat | tail -1 >> "$GITHUB_STEP_SUMMARY"
           git commit -m "Wissensbasis automatisch aktualisiert ($(date -u +%Y-%m-%d))"

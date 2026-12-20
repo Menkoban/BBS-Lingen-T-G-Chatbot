@@ -31,6 +31,10 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 export const SEARCH_VERSION = 's2026-12-21f';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
+/** Mindest-Ähnlichkeit, ab der ein reiner Bedeutungs-Treffer zählt (darunter: Plauderei/Unsinn → keine Quelle) */
+const SEM_MIN = 0.4;
+/** Rundbriefe des Kultusministeriums u. Ä.: allgemein gehalten, ähneln vielen Fragen ein wenig → abwerten */
+const LETTER_RE = /brief|ministerin|schreiben-|datenschutz|impressum/i;
 export const SYNONYMS = {
   // Schulformen / Bildungsgänge
   bes: 'berufseinstiegsschule', bes1: 'berufseinstiegsschule klasse', bes2: 'berufseinstiegsschule klasse',
@@ -293,9 +297,28 @@ export function createIndex(raw) {
    * @param {{k?: number, perDoc?: number}} [opts]
    * @returns {{chunk: object, doc: object, score: number}[]}
    */
-  function search(query, { k = 6, perDoc = 2 } = {}) {
+  /**
+   * Bedeutungs-Vektoren (optional, vom Server geladen): ein Int8-Vektor je Abschnitt. Mit ihnen und dem Vektor der Frage
+   * (`qvec`) kombiniert `search` Wort- und Bedeutungs-Suche. Ohne sie bleibt alles bei der Wort-Suche.
+   */
+  let vectors = null;
+  function setVectors(bin, dim) { vectors = bin && bin.length === chunks.length * dim ? { bin, dim } : null; return !!vectors; }
+  function semantic(qvec, n) {
+    const { bin, dim } = vectors;
+    const sims = new Float32Array(chunks.length);
+    for (let i = 0; i < chunks.length; i++) {
+      let s = 0; let a = 0;
+      const o = i * dim;
+      for (let j = 0; j < dim; j++) { const v = bin[o + j]; s += qvec[j] * v; a += v * v; }
+      sims[i] = a ? s / Math.sqrt(a) : 0;
+    }
+    return [...sims.keys()].sort((x, y) => sims[y] - sims[x]).slice(0, n).map((i) => ({ i, sim: sims[i] }));
+  }
+
+  function search(query, { k = 6, perDoc = 2, qvec = null } = {}) {
     const terms = expand(queryTerms(query), query);
-    if (!terms.size) return [];
+    const useVec = !!(vectors && qvec && qvec.length === vectors.dim);
+    if (!terms.size && !useVec) return [];
     const N = chunks.length;
     const k1 = 1.2;
     const b = 0.75;
@@ -332,21 +355,37 @@ export function createIndex(raw) {
       })
       .sort((a, b2) => b2.score - a.score);
 
+    // Kombination (Reciprocal Rank Fusion): Platz in der Wort-Suche + Platz in der Bedeutungs-Suche.
+    // Messung am Voll-Audit (799 Alltagsfragen): richtige Stelle im Kontext 60 % (nur Wörter) → 82 % (kombiniert).
+    let order = ranked;
+    if (useVec) {
+      const fused = new Map();
+      ranked.slice(0, 30).forEach((r, n) => fused.set(r.i, { i: r.i, score: r.score, f: 1 / (30 + n) }));
+      semantic(qvec, 30).forEach((r, n) => {
+        if (r.sim < SEM_MIN) return;
+        const e = fused.get(r.i) || { i: r.i, score: 0, f: 0 };
+        // Rundbriefe des Ministeriums ähneln vielen Fragen ein wenig → abwerten. (Eine Gewichtung nach Dokumentart wie bei der
+        // Wort-Suche hat im Audit geschadet: 74 % statt 78 %, viele Antworten stehen in PDFs.)
+        const w = LETTER_RE.test(docs[chunks[r.i].d].path) ? 0.7 : 1;
+        e.f += w / (30 + n); e.sim = r.sim; fused.set(r.i, e);
+      });
+      order = [...fused.values()].sort((a, b2) => b2.f - a.f);
+    }
     const perDocCount = new Map();
     const out = [];
-    for (const r of ranked) {
+    for (const r of order) {
       const c = chunks[r.i];
       const n = perDocCount.get(c.d) || 0;
       if (n >= perDoc) continue;
       perDocCount.set(c.d, n + 1);
-      out.push({ chunk: c, doc: docs[c.d], score: r.score, i: r.i });
+      out.push({ chunk: c, doc: docs[c.d], score: r.score, i: r.i, sim: r.sim });
       if (out.length >= k) break;
     }
     // Sehr schwache Treffer (< 25 % des besten) verwerfen
-    const best = out[0]?.score || 0;
+    const best = Math.max(0, ...out.map((r) => r.score));
     // Abdeckung: Anteil der eigentlichen Suchbegriffe, die im Abschnitt vorkommen (für den Suchmodus)
     const core = [...queryTerms(query)].filter(([, w]) => w === 1).map(([t]) => t);
-    return out.filter((r) => r.score >= best * 0.25).map((r) => {
+    return out.filter((r) => useVec || r.score >= best * 0.25).map((r) => {
       const words = new Set([...tokenize(r.doc.title), ...tokenize(r.chunk.h), ...tokenize(r.chunk.t)]);
       const found = core.filter((t) => words.has(t) || [...words].some((w) => w.startsWith(t) && t.length >= 4));
       return { ...r, coverage: core.length ? found.length / core.length : 0 };
@@ -360,5 +399,5 @@ export function createIndex(raw) {
     return out;
   }
 
-  return { search, docChunks, size: chunks.length, docs };
+  return { search, docChunks, setVectors, hasVectors: () => !!vectors, size: chunks.length, docs };
 }
