@@ -13,8 +13,8 @@
 - **Demo zum Herzeigen:** https://tegel.bbs-lingen-tg.workers.dev/vorschau.html bzw. https://menkoban.github.io/BBS-Lingen-T-G-Chatbot/vorschau.html
 - **Antworttest 45/45** (`tests/TESTBERICHT.md`), Deutsch/Englisch/Ukrainisch/Arabisch/Türkisch ✓
 - Diagnose aus, erlaubte Domains: Schulseite + eigene Demo-Seiten; Geräte-Ausweichweg aus (Datenschutz)
-- **Eigene Dokumente:** Ordner `DOKUMENTE-HIER-HOCHLADEN/` (Drag & Drop auf GitHub) → automatisch in die Wissensbasis
-- Anleitungen: `docs/BEDIENUNGSANLEITUNG.md` (Andre), `docs/EINBAU-ANLEITUNG.md` + **PDF** (Koordinator), `docs/DATENSCHUTZ-BAUSTEIN.md`, `docs/KONTINGENT.md`
+- **Eigene Dokumente:** Ordner `DOKUMENTE-HIER-HOCHLADEN/` (Drag & Drop auf GitHub) → automatisch in die Wissensbasis (live getestet: ~2 Min. bis zur Antwort)
+- Anleitungen: `docs/BEDIENUNGSANLEITUNG.md` (Andre), **https://tegel.bbs-lingen-tg.workers.dev/einbau.html** (mit Kopier-Knöpfen), `docs/EINBAU-ANLEITUNG.md` + **PDF** + `docs/Tegel-Einbau-Code.txt` (Koordinator), `docs/DATENSCHUTZ-BAUSTEIN.md`, `docs/KONTINGENT.md`
 
 ## Nächster Schritt
 **Schritt 7:** Vorstellung bei der Schulleitung + Datenschutz-Abstimmung → dann PDF an den Koordinator (Einbau, 5 Min.).
