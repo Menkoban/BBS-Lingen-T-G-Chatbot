@@ -27,12 +27,12 @@
 - [x] 45 Testfragen live (inkl. EN/UK/AR/TR, Grenzfälle) → `tests/TESTBERICHT.md`: 45/45
 - [ ] 👤 liest 10–15 Antworten gegen
 
-## ✅ Optimierung 20.12.2026 (bis auf A1: wartet auf Andre) – „fachlich richtig + hilfsbereiter Gesprächspartner“ (Ziel von Andre)
+## ✅ Optimierung 20.12.2026 (abgeschlossen) – „fachlich richtig + hilfsbereiter Gesprächspartner“ (Ziel von Andre)
 
 Bestandsaufnahme (Audit gegen die echte Website) → Lücken → Maßnahmen:
 
 **A. Wissensbasis (was Tegel gar nicht wissen konnte)**
-- [ ] **A1 – WARTET AUF FREIGABE VON ANDRE:** Kategorie `_unsichtbar` ist NICHT intern, sondern „nicht im News-Strom“: dort liegen alle Berufsfachschulen (BFS Bau/Chemie/Elektro/Holz/Metall/Fahrzeug),
+- [x] **A1 – von Andre freigegeben (20.12.), umgesetzt als „zugeordnet“ (19 Bildungsangebots-/Service-Seiten):** Kategorie `_unsichtbar` ist NICHT intern, sondern „nicht im News-Strom“: dort liegen alle Berufsfachschulen (BFS Bau/Chemie/Elektro/Holz/Metall/Fahrzeug),
       IT-Berufe (IT-Systemelektroniker, Kaufleute), „Einschulung und Berufsschultage“, Jugendticket, DKS 360° → technisch vorbereitet (`config/schule.json` → `versteckte_kategorie.aufnehmen: true`), aber wegen Andres Entscheidung vom 18.12. noch AUS
 - [x] A2 16 Beiträge bestehen nur aus Bildern (Plakate/Einladungen), 6 PDFs sind Scans → Texterkennung (OCR) eingebaut (4 Bild-Beiträge + 4 Scan-PDFs gelesen, mit Hinweis „aus Bild erkannt“)
 - [x] A3 Anmeldeportal (Vollzeit bewerben / Berufsschule anmelden / Betriebe) und wichtige Links (WebUntis-Ausbilderzugang, IServ, Schulbroschüre) fehlen
@@ -47,7 +47,7 @@ Bestandsaufnahme (Audit gegen die echte Website) → Lücken → Maßnahmen:
 - [x] B5 Eigener Fehler am 20.12. abends behoben (Groq ~40 Min. ohne Antwort, Ersatzmodell sprang ein) + Test der Aufrufstrecke in `npm test`
 
 **C. Nachweis**
-- [x] C1 Testkatalog auf 58 Fragen erweitert (Zahlen, Dialoge, Zuständigkeit) und live gelaufen: **58/58** → `tests/TESTBERICHT.md`
+- [x] C1 Testkatalog auf 58 Fragen erweitert (Zahlen, Dialoge, Zuständigkeit) und live gelaufen: **62/62** → `tests/TESTBERICHT.md`
 
 ## Schritt 3b – Antwortqualität laufend (🤖)
 - [x] Zahlendreher Tischler: behoben, im Testkatalog (C09–C11, B13)

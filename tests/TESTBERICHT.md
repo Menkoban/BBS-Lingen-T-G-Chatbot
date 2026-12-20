@@ -1,12 +1,14 @@
 # Testbericht – Antworttest Tegel (Stand 20.12.2026, abends, nach der Optimierung)
 
-**Ergebnis: 58 von 58 Fragen richtig.** Erster Durchlauf nach der Optimierung: 55/58 – die drei Abweichungen wurden
+**Ergebnis: 62 von 62 Fragen richtig.** Erster Durchlauf nach der Optimierung: 55/58 – die drei Abweichungen wurden
 geprüft, behoben bzw. als Testfehler erkannt und erneut live getestet.
 
 - Getestet gegen den **Live-Server** (komplette Kette, wie Besucher sie nutzen), 30 Sekunden Abstand je Frage.
 - Neu im Katalog: **Zahlenfragen** (Dauer Kfz-Mechatroniker/Chemikant, Praktikumsstunden FOT, Tischler-Ablauf), **Dialoge**
   (Schulform-Beratung, Folgefragen), **Zuständigkeit** (andere Schulen), Anmeldeportal, Links.
 - Antwortzeit: Median **0.7 s**. Modelle: qwen/qwen3.8-27b (13×), openai/gpt-oss-120b (44×), guard (1×).
+
+**Nachtrag (20.12., spät):** Nach Andres Freigabe sind die Bildungsangebots- und Service-Seiten der Kategorie `_unsichtbar` aufgenommen (19 Seiten: Berufsfachschulen, IT-Berufe, Berufsschultage, Jugendticket …). Vier neue Testfragen dazu (I01–I04) live richtig, z. B. „Maurer im 3. Ausbildungsjahr: donnerstags“.
 
 ## Was der Test gefunden hat (und was daraus wurde)
 | Befund | Ursache | Lösung |
@@ -39,7 +41,7 @@ geprüft, behoben bzw. als Testfehler erkannt und erneut live getestet.
 | B11 | BFS dual | OK | openai/gpt-oss-120b | 877 |
 | B12 | BES1-S | OK | openai/gpt-oss-120b | 829 |
 | B13 | Zahl: FOT Praktikum | OK | openai/gpt-oss-120b | 1328 |
-| C01 | IT-Berufe | OK | openai/gpt-oss-120b | 669 |
+| C01 | IT-Berufe | OK | qwen/qwen3.8-27b | 2154 |
 | C02 | FI Dauer | OK | openai/gpt-oss-120b | 714 |
 | C03 | Friseur | OK | openai/gpt-oss-120b | 1476 |
 | C04 | Metall | OK | openai/gpt-oss-120b | 640 |
@@ -56,7 +58,7 @@ geprüft, behoben bzw. als Testfehler erkannt und erneut live getestet.
 | D04 | Beratung | OK | openai/gpt-oss-120b | 609 |
 | D05 | Schulordnung Handy | OK | openai/gpt-oss-120b | 752 |
 | D06 | Mensa | OK | openai/gpt-oss-120b | 403 |
-| D07 | Ticket | OK | openai/gpt-oss-120b | 737 |
+| D07 | Ticket | OK | qwen/qwen3.8-27b | 891 |
 | D08 | Anmeldeportal Berufsschule | OK | openai/gpt-oss-120b | 771 |
 | D09 | Anmeldeportal Betriebe | OK | openai/gpt-oss-120b | 1127 |
 | E01 | SV | OK | openai/gpt-oss-120b | 486 |
@@ -77,5 +79,9 @@ geprüft, behoben bzw. als Testfehler erkannt und erneut live getestet.
 | H01 | Dialog: Schulform-Beratung | OK | openai/gpt-oss-120b | 1871 |
 | H02 | Dialog: Folgefrage | OK | openai/gpt-oss-120b | 729 |
 | H03 | Dialog: Folgefrage Dauer | OK | openai/gpt-oss-120b | 543 |
+| I01 | Berufsschultage (Tabelle) | OK | openai/gpt-oss-120b | 947 |
+| I02 | BFS Elektrotechnik | OK | openai/gpt-oss-120b | 1980 |
+| I03 | IT-Systemelektroniker | OK | openai/gpt-oss-120b | 1494 |
+| I04 | Jugendticket | OK | openai/gpt-oss-120b | 2321 |
 
 Neu ausführen: `rm tests/ergebnisse.json && EVAL_API=https://tegel.bbs-lingen-tg.workers.dev/api/chat EVAL_DELAY_MS=30000 npm run eval`

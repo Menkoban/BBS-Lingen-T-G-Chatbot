@@ -492,13 +492,16 @@
       "Systemintegration|Anwendungsentwicklung"
     ],
     "fehlt": [],
-    "antwort": "An der BBS Lingen Technik und Gestaltung kannst du im Berufsfeld **IT‑Berufe** folgende Ausbildungsberufe in der Berufsschule belegen:\n\n- **Fachinformatiker/in, Daten‑ und Prozessanalyse** [1]  \n- **Fachinformatiker/in, Digitale Vernetzung** [1]  \n- **Fachinformatiker/in, Anwendungsentwicklung** [1]  \n- **Fachinformatiker/in, Systemintegration** [1]  \n\nFalls du weitere Fragen zur Anmeldung oder zu Praktikums‑/Duales‑Studienmöglichkeiten hast, melde dich gern beim Sekretariat (Tel. 0591 710020).",
+    "antwort": "An der BBS Lingen Technik und Gestaltung werden im Berufsfeld IT-Berufe acht Ausbildungsberufe unterrichtet [1].\n\n- IT-Systemelektroniker/in\n- Kaufmann/-frau, Digitalisierungsmanagement\n- Kaufmann/-frau, IT-System-Management\n- Fachinformatiker/in, Daten- und Prozessanalyse\n- Fachinformatiker/in, Digitale Vernetzung\n- Fachinformatiker/in, Anwendungsentwicklung\n- Fachinformatiker/in, Systemintegration\n\nHinweis: Für IT-Systemelektroniker und Kaufleute für IT-System-Management findet die Beschulung nur im ersten bzw. zweiten Jahr an unserer Schule statt, danach wechseln die Auszubildenden an Nachbarschulen [2][3][4]. Die Ausbildungsdauer beträgt in allen genannten Berufen drei Jahre [2].\n\nMöchtest du zu einem bestimmten Beruf mehr Details zur Organisation oder den Voraussetzungen wissen?",
     "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
+    "modell": "qwen/qwen3.8-27b",
     "quellen": [
-      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung",
+      "IT-Berufe",
+      "IT-Systemelektroniker/in",
+      "Kaufmann/-frau – IT-System-Management"
     ],
-    "ms": 669,
+    "ms": 2154,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
@@ -852,13 +855,14 @@
       "Jugendticket|Deutschlandticket|Ticket"
     ],
     "fehlt": [],
-    "antwort": "Ja, für die Schülerinnen und Schüler der BBS Lingen Technik und Gestaltung gibt es ein **Digitales Emsland‑Jugendticket**.  \n\n- Es wird seit dem Schuljahr 2025/26 ausschließlich digital ausgegeben.  \n- Ab dem 15. September 2025 muss bei jeder Busnutzung ein gültiges Ticket vorgezeigt werden, sonst kann ein erhöhtes Beförderungsentgelt erhoben werden [1].  \n\nFalls noch Fragen zur Beantragung oder zum Ablauf bestehen, wenden Sie sich gern an das Sekretariat (Tel. 0591 710020) oder per E‑Mail an buero@bbs‑lingen‑tg.eu.",
+    "antwort": "Ja, es gibt das **Emsland-Jugendticket** für Busse. Für das Schuljahr 2025/26 wird es für die Schülerinnen und Schüler der Berufsbildenden Schulen ausschließlich als **digitales Ticket** ausgegeben [1].\n\nDas Ticket wird anspruchsberechtigten Schülern automatisch per Mail übersandt. Alle anderen mit Anspruch können es ab Juli 2025 online unter [https://www.eeb-online.de/jugendticket/](https://www.eeb-online.de/jugendticket/) beantragen [1]. Das Ticket muss im Bus über das Handy vorgezeigt werden [1].\n\nSeit dem 15. September 2025 ist die Nutzung der Busse ohne gültiges Ticket nicht mehr möglich, da sonst ein erhöhtes Beförderungsentgeld erhoben werden kann [2].\n\nMöchtest du wissen, wie du deine Anspruchsberechtigung prüfen kannst?",
     "modus": "llm",
-    "modell": "openai/gpt-oss-120b",
+    "modell": "qwen/qwen3.8-27b",
     "quellen": [
+      "Digitales Emsland-Jugendticket",
       "Digitales Emsland-Jugendticket – Aktuelles"
     ],
-    "ms": 737,
+    "ms": 891,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
@@ -1495,6 +1499,108 @@
       "FOT – Fachoberschule Technik"
     ],
     "ms": 543,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "I01": {
+    "id": "I01",
+    "frage": "An welchem Tag haben Maurer im 3. Ausbildungsjahr Berufsschule?",
+    "thema": "Berufsschultage (Tabelle)",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "donnerstag"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "donnerstag"
+    ],
+    "fehlt": [],
+    "antwort": "Im 3. Ausbildungsjahr haben die Maurer-Auszubildenden Berufsschule **donnerstags** (ab 13.08.2026) [1].",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "Einschulung und Schultage(e) der Teilzeitberufsschule im Schuljahr 2026/2027"
+    ],
+    "ms": 947,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "I02": {
+    "id": "I02",
+    "frage": "Gibt es eine Berufsfachschule Elektrotechnik?",
+    "thema": "BFS Elektrotechnik",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Berufsfachschule Elektrotechnik|BFE"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Berufsfachschule Elektrotechnik|BFE"
+    ],
+    "fehlt": [],
+    "antwort": "Ja, an der BBS Lingen Technik und Gestaltung gibt es die **Berufsfachschule Elektrotechnik (BFE)** [1]. Dort wird in einem einjährigen Ausbildungsjahr ein breites Grundlagenwissen in Elektrotechnik vermittelt, inklusive Praxisfelder wie **Herstellen von Leiterplatten**, **Messen und Prüfen** sowie **Einrichten von Arbeitsplätzen** [2]. Der Ansprechpartner ist Herr Le Calvez (Tel. 0591 bis 71 00 2-0) [2]. Weitere Details, z. B. Lernfeld-Stunden und Praktikumsregelungen, findest du auf unserer Website [3].",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung",
+      "BFE – Berufsfachschule Elektrotechnik"
+    ],
+    "ms": 1980,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "I03": {
+    "id": "I03",
+    "frage": "Kann ich bei euch die Berufsschule als IT-Systemelektroniker besuchen?",
+    "thema": "IT-Systemelektroniker",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "IT-Systemelektroniker"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "IT-Systemelektroniker"
+    ],
+    "fehlt": [],
+    "antwort": "Ja, du kannst die Berufsschule für den Ausbildungsberuf **IT-Systemelektroniker/in** besuchen, allerdings nur im 1. und 2. Ausbildungsjahr [1].  \n\n- **Ausbildungsdauer:** 3 Jahre, Berufsschulunterricht an 2 Tagen pro Woche  \n- **Berufsschultage:** 1. Jahr Montag + Dienstag, 2. Jahr Montag, 3. Jahr keine Beschulung an unserer Schule [1]  \n- **Unterrichtszeit:** 7:55 bis 15:00 Uhr [1]  \n- **Voraussetzung:** ein bereits unterschriebener Ausbildungsvertrag zum IT-Systemelektroniker/in [1]  \n- **Anmeldung:** online über das Anmeldeportal [1]  \n\nFalls du noch keinen Ausbildungsvertrag hast, wende dich bitte an das Sekretariat (Tel. 0591 710020) oder buero@bbs-lingen-tg.eu.  \n\nMöchtest du wissen, wie du dich für den Ausbildungsplatz bewerben kannst?",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "IT-Systemelektroniker/in"
+    ],
+    "ms": 1494,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "I04": {
+    "id": "I04",
+    "frage": "Gibt es ein Jugendticket für den Bus?",
+    "thema": "Jugendticket",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Jugendticket"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Jugendticket"
+    ],
+    "fehlt": [],
+    "antwort": "Ja, für die Schülerinnen und Schüler der BBS Lingen Technik und Gestaltung gibt es ein **digitales Emsland-Jugendticket**, das per Mail zugeschickt wird [1]. Ab dem Schuljahr 2025/26 muss bei jeder Busfahrt ein gültiges Ticket vorgezeigt werden; seit dem 15. September 2025 ist die Nutzung ohne Ticket nicht mehr möglich [2]. Wenn du noch keinen Anspruch per Satzung hast, kannst du das Ticket online beantragen [1]. \n\nMöchtest du wissen, wie du den Antrag stellst?",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "Digitales Emsland-Jugendticket",
+      "Digitales Emsland-Jugendticket – Aktuelles"
+    ],
+    "ms": 2321,
     "anbieter": "Groq",
     "ausSpeicher": false,
     "attempts": ""
