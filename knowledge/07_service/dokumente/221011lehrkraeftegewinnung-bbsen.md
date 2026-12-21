@@ -35,7 +35,6 @@ stattfinden.
 Bitte engagieren Sie sich weiter mit uns in der Werbung für gute Lehrkräfte!
 Diese Lehrkräfte finden perspektivisch den Weg auch in Ihre Schule!
 Herzlichen Dank
-elf. Deiis
 MD’n Melanie Walter
 Abteilungsleiterin 4
 Niedersächsisches Kultusministerium

@@ -3,7 +3,7 @@ titel: "Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – 
 quelle: "https://www.bbs-lingen-tg.de/"
 typ: "Webseite"
 kategorie: "00_stammdaten"
-stand: "2026-12-20"
+stand: "2026-12-21"
 ---
 
 # Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – Technik und Gestaltung
