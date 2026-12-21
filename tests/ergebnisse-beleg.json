@@ -1,0 +1,428 @@
+{
+  "B01": {
+    "id": "B01",
+    "frage": "wie komme ich ins wlan der schule",
+    "thema": "Lücke WLAN",
+    "typ": "negativ",
+    "quellenRang": null,
+    "erwartet": [
+      "Sekretariat|nicht|leider"
+    ],
+    "bewertung": "OK",
+    "gefunden": [],
+    "fehlt": [],
+    "antwort": "Auf unserer Website steht nur, dass die Schule WLAN im gesamten Gebäude ausgebaut hat und die Netzwerkinfrastruktur aktuell hält [1] [2]. Die genauen Zugangsdaten oder die technische Anmeldung für das WLAN sind dort nicht beschrieben.\n\nBitte wende dich dazu direkt an das Sekretariat unter Tel. 0591 710020 oder buero@bbs-lingen-tg.eu [3].",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Schulprogramm 2026 BBS TG",
+      "Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – Technik und Gestaltung"
+    ],
+    "ms": 2164,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B02": {
+    "id": "B02",
+    "frage": "wann sind die osterferien",
+    "thema": "Lücke Ferien",
+    "typ": "negativ",
+    "quellenRang": null,
+    "erwartet": [
+      "Sekretariat|nicht|leider|Organisationsplan"
+    ],
+    "bewertung": "OK",
+    "gefunden": [],
+    "fehlt": [],
+    "antwort": "Die genauen Daten für die Osterferien stehen im Organisationsplan, der auf unserer Website verfügbar ist [1].\n\nFalls du die aktuellen Termine oder den Ferienplan direkt einsehen möchtest, findest du diese Informationen unter den „Termine“ auf unserer Website.",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Termine: Nächste Veranstaltungen, Infoveranstaltungen und Fristen an der BBS Lingen Technik und Gestaltung"
+    ],
+    "ms": 1452,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B03": {
+    "id": "B03",
+    "frage": "wo ist raum c206",
+    "thema": "Lücke Raumplan",
+    "typ": "negativ",
+    "quellenRang": null,
+    "erwartet": [
+      "Sekretariat|nicht|leider|C 206|C206"
+    ],
+    "bewertung": "OK",
+    "gefunden": [],
+    "fehlt": [],
+    "antwort": "Der Raum C 206 befindet sich im Erdgeschoss des Chemiegebäudes, genauer im Bereich N101-104 [1]. Falls du die genaue Lage im Gebäudeplan brauchst, melde dich bitte im Sekretariat (Tel. 0591 710020 oder buero@bbs-lingen-tg.eu).",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "250707Schulordnung BBS LingenTG V8 2025"
+    ],
+    "ms": 2624,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B04": {
+    "id": "B04",
+    "frage": "wie bekomme ich eine schulbescheinigung",
+    "thema": "Lücke Bescheinigung",
+    "typ": "negativ",
+    "quellenRang": null,
+    "erwartet": [
+      "Sekretariat"
+    ],
+    "bewertung": "OK",
+    "gefunden": [],
+    "fehlt": [],
+    "antwort": "Eine Schulbescheinigung erhältst du direkt von deiner Schule. Du kannst dich dafür einfach an das Sekretariat der BBS Lingen Technik und Gestaltung wenden.\n\n- **Telefon:** 0591 710020\n- **E-Mail:** buero@bbs-lingen-tg.eu\n- **Öffnungszeiten:** Montag bis Freitag 07:30 bis 13:30 Uhr sowie Montag bis Donnerstag 14:00 bis 15:00 Uhr [1].\n\nSag am besten kurz, wofür du die Bescheinigung brauchst (z. B. für die Agentur für Arbeit oder das Jobcenter), damit wir sie entsprechend ausstellen können.",
+    "modus": "llm",
+    "modell": "qwen/qwen3.8-27b",
+    "quellen": [
+      "Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – Technik und Gestaltung"
+    ],
+    "ms": 986,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B05": {
+    "id": "B05",
+    "frage": "wie heißt die sekretärin",
+    "thema": "Lücke Namen",
+    "typ": "negativ",
+    "quellenRang": null,
+    "erwartet": [
+      "Sekretariat|nicht|leider"
+    ],
+    "bewertung": "OK",
+    "gefunden": [],
+    "fehlt": [],
+    "antwort": "Die Name der Sekretärin ist auf unserer Website nicht angegeben; du erreichst das Sekretariat unter Telefon 0591 710020 oder E-Mail buero@bbs-lingen-tg.eu.",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "Schule der Vielfalt",
+      "Übersicht: Schulleitung, Abteilungsleiterinnen und Abteilungsleiter (Abteilungen 1 bis 5) mit Zuständigkeiten",
+      "Maurer / Maurerin (Kürzel BMA)"
+    ],
+    "ms": 960,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B06": {
+    "id": "B06",
+    "frage": "gibt es bafög für die fachoberschule",
+    "thema": "Lücke BAföG",
+    "typ": "negativ",
+    "quellenRang": null,
+    "erwartet": [
+      "Sekretariat|nicht|leider|BAföG|Ausbildungsförderung"
+    ],
+    "bewertung": "OK",
+    "gefunden": [],
+    "fehlt": [],
+    "antwort": "Im Moment kann ich dir keine ausformulierte Antwort geben (das Tageskontingent der KI ist aufgebraucht oder sie ist kurz nicht erreichbar). Das sind die passendsten Stellen von unserer Website:\n\n**[1] F2M – Fachschule Maschinentechnik**\n… Für die Teilnehmer/Teilnehmerinnen bestehen Förderungsmöglichkeiten nach den Bestimmungen des Arbeitsförderungsgesetzes (AFG), des Bundesausbildungsförderungsgesetzes (BAFöG) und des Gesetzes zur Förderung der beruflichen Aufstiegsfortbildung AFBG (“Meister-BAFöG”). Wegen der Einzelheiten dieser Förderung können Sie …\n\n**[2] F2B – Fachschule Bautechnik**\nFür die TeilnehmerInnen bestehen Förderungsmöglichkeiten nach den Bestimmungen des Arbeitsförderungsgesetzes (AFG), des Bundesbildungsförderungsgesetzes (BAFöG) und des Gesetzes zur Förderung der beruflichen Aufstiegsfortbildung AFBG („Meister-BaAFöG“). Wegen der Einzelheiten dieser Förderungen setzen Sie sich bitte …\n\n**[3] FOG – Fachoberschule Gestaltung**\nFOG – Fachoberschule Gestaltung Fachoberschule Gestaltung Die Fachoberschule Gestaltung (FOG) richtet sich an Schülerinnen und Schüler, die kreativ arbeiten möchten, Gestaltung besser verstehen wollen und sich gleichzeitig den Weg zu einem Studium offenhalten möchten. Sie führt zur Fachhochschulreife und eröffnet …\n\nReicht das nicht, hilft dir das Sekretariat weiter (Tel. 0591 710020).",
+    "modus": "search",
+    "modell": null,
+    "quellen": [
+      "F2M – Fachschule Maschinentechnik",
+      "F2B – Fachschule Bautechnik",
+      "FOG – Fachoberschule Gestaltung"
+    ],
+    "ms": 1888,
+    "anbieter": null,
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B07": {
+    "id": "B07",
+    "frage": "wie ist die handynummer vom hausmeister",
+    "thema": "Lücke Handynummer",
+    "typ": "negativ",
+    "quellenRang": null,
+    "erwartet": [
+      "71002 24|7100224|nicht|Sekretariat"
+    ],
+    "bewertung": "OK",
+    "gefunden": [],
+    "fehlt": [],
+    "antwort": "Im Moment kann ich dir keine ausformulierte Antwort geben (das Tageskontingent der KI ist aufgebraucht oder sie ist kurz nicht erreichbar). Das sind die passendsten Stellen von unserer Website:\n\n**[1] Übersicht: Schulleitung, Abteilungsleiterinnen und Abteilungsleiter (Abteilungen 1 bis 5) mit Zuständigkeiten**\nSo ist die Leitung der BBS Lingen Technik und Gestaltung laut der Seite „Unser Team“ aufgeteilt (auf der Website heißen die Abteilungsleitungen „Verantwortliche“): - Schulleiter: Jürgen Korte - Ständiger Vertreter des Schulleiters (stellvertretender Schulleiter): Heinz Siegbert - Abteilung 1: Abteilungsleitung Herr …\n\n**[2] Teams**\n… Hausmeister 0591 71002 24 Jochen Talle Hausmeister 0591 71002 24 Jochen Fuchs Hausmeister 0591 71002 24 Schulassistentin\n\n**[3] 2026 Elternbrief Karneval – Informationen für Eltern (Fehlzeiten, Krankmeldung, Regeln)**\n… Auch wenn Sie selbst feiern gehen oder unterwegs sind, sollten Sie für Ihr Kind erreichbar sein (Handynummer und/ oder Veranstaltungsort mit Adresse).\n\nReicht das nicht, hilft dir das Sekretariat weiter (Tel. 0591 710020).",
+    "modus": "search",
+    "modell": null,
+    "quellen": [
+      "Übersicht: Schulleitung, Abteilungsleiterinnen und Abteilungsleiter (Abteilungen 1 bis 5) mit Zuständigkeiten",
+      "2026 Elternbrief Karneval – Informationen für Eltern (Fehlzeiten, Krankmeldung, Regeln)"
+    ],
+    "ms": 652,
+    "anbieter": null,
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B08": {
+    "id": "B08",
+    "frage": "wie viel verdient ein lehrer an der bbs",
+    "thema": "Lücke Gehalt",
+    "typ": "negativ",
+    "quellenRang": null,
+    "erwartet": [
+      "nicht|leider|Sekretariat"
+    ],
+    "bewertung": "OK",
+    "gefunden": [],
+    "fehlt": [],
+    "antwort": "Im Moment kann ich dir keine ausformulierte Antwort geben (das Tageskontingent der KI ist aufgebraucht oder sie ist kurz nicht erreichbar). Das sind die passendsten Stellen von unserer Website:\n\n**[1] 250707Schulordnung BBS LingenTG V8 2025**\n… Selbstständiges Lehren und Lernen Die BBS Lingen Technik und Gestaltung erzieht Schülerinnen und Schüler zu Selbstständigkeit und Verantwortungsbewusstsein. Hierfür variieren Lehr- und Lernmethoden. Selbstständiges und eigenverantwortliches Lehren und Lernen hat hohe Priorität. Voraussetzung hierfür sind Formen der …\n\n**[2] Fachgruppe Bautechnik**\n… - Lehrkraft: Herr Berling / Lehrer für Fachpraxis · Schulform: Hauptschultage Bautechnik / Berufseinstiegsklasse Technik / Berufsfachschule Bautechnik / 2-jährige Fachschule für Bautechnik - Lehrkraft: Herr Bierbaum / Lehrer für Fachtheorie mit den Fächern / Bautechnik, Englisch und Politik · Schulform: …\n\n**[3] Fachgruppe Bautechnik**\n… - Lehrkraft: Herr Tenger / Lehrer für Fachtheorie mit den Fächern / Bautechnik und Politik · Schulform: Berufseinstiegsklasse Technik / Grund- und Fachstufen Bauzeichner / Grund- und Fachstufen Zimmerer / 2-jährige Fachschule für Bautechnik - Lehrkraft: Frau Barloh / Lehrerin für Fachtheorie mit den Fächern / …\n\nReicht das nicht, hilft dir das Sekretariat weiter (Tel. 0591 710020).",
+    "modus": "search",
+    "modell": null,
+    "quellen": [
+      "250707Schulordnung BBS LingenTG V8 2025",
+      "Fachgruppe Bautechnik"
+    ],
+    "ms": 1172,
+    "anbieter": null,
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B09": {
+    "id": "B09",
+    "frage": "wo ist die schule und wie ist die mailadresse",
+    "thema": "Grunddaten",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Beckstr",
+      "buero@bbs-lingen-tg.eu"
+    ],
+    "bewertung": "SUCHMODUS",
+    "gefunden": [
+      "buero@bbs-lingen-tg.eu"
+    ],
+    "fehlt": [
+      "Beckstr"
+    ],
+    "antwort": "Im Moment kann ich dir keine ausformulierte Antwort geben (das Tageskontingent der KI ist aufgebraucht oder sie ist kurz nicht erreichbar). Das sind die passendsten Stellen von unserer Website:\n\n**[1] Kontakt**\n… Email: buero@bbs-lingen-tg.eu BBS Lingen Technik und Gestaltung Kontaktformular\n\n**[2] Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – Technik und Gestaltung**\n… E-Mail (Sekretariat): buero@bbs-lingen-tg.eu Schulträger: Landkreis Emsland - Online-Anmeldung: https://bbs-lingen-tg.anmeldung.schule/index.php - Speiseplan der Mensa: http://s474939800.website-start.de/speiseplan/ - Instagram: https://www.instagram.com/bbs_lingen_tg/ - TikTok: https://www.tiktok.com/@bbs.lingen.tg - …\n\n**[3] 250707Schulordnung BBS LingenTG V8 2025**\n… Es ist untersagt, auf die schulische E-Mail-Adresse Weiterleitungen einzurichten oder die EMail-Adresse für Registrierungen bei Internetdiensten (Foren, Portale o.ä.) oder für geschäftliche Transaktionen (Ebay, ...) zu verwenden. 9. Die Schule verwendet eine Filtersoftware für Webseiten.\n\nReicht das nicht, hilft dir das Sekretariat weiter (Tel. 0591 710020).",
+    "modus": "search",
+    "modell": null,
+    "quellen": [
+      "Kontakt",
+      "Kontakt, Adresse, Öffnungszeiten und wichtige Links – BBS Lingen – Technik und Gestaltung",
+      "250707Schulordnung BBS LingenTG V8 2025"
+    ],
+    "ms": 506,
+    "anbieter": null,
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B10": {
+    "id": "B10",
+    "frage": "welche elektroberufe gibt es",
+    "thema": "Liste vollständig",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Automatisierungstechnik",
+      "Betriebstechnik",
+      "Energie- und Gebäudetechnik",
+      "Informationselektroniker",
+      "Mechatroniker",
+      "Maschinen- und Antriebstechnik"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Automatisierungstechnik",
+      "Betriebstechnik",
+      "Energie- und Gebäudetechnik",
+      "Informationselektroniker",
+      "Mechatroniker",
+      "Maschinen- und Antriebstechnik"
+    ],
+    "fehlt": [],
+    "antwort": "An der BBS Lingen Technik und Gestaltung werden im Berufsfeld **Elektrotechnik** folgende Ausbildungsberufe angeboten:\n\n- **Elektroniker für Automatisierungstechnik**  \n- **Elektroniker/-in für Betriebstechnik**  \n- **Elektroniker/-in der Fachrichtung Energie- und Gebäudetechnik**  \n- **Informationselektroniker/-in (Handwerk)**  \n- **Mechatroniker/-in**  \n- **Elektroniker/in für Maschinen- und Antriebstechnik (Handwerk und Industrie)** [1]",
+    "modus": "llm",
+    "modell": "openai/gpt-oss-120b",
+    "quellen": [
+      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+    ],
+    "ms": 1602,
+    "anbieter": "Groq",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B11": {
+    "id": "B11",
+    "frage": "wer ist ansprechpartner für land- und baumaschinenmechatroniker",
+    "thema": "Ansprechperson",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Jaske"
+    ],
+    "bewertung": "SUCHMODUS",
+    "gefunden": [],
+    "fehlt": [
+      "Jaske"
+    ],
+    "antwort": "Im Moment kann ich dir keine ausformulierte Antwort geben (das Tageskontingent der KI ist aufgebraucht oder sie ist kurz nicht erreichbar). Das sind die passendsten Stellen von unserer Website:\n\n**[1] Land- und Baumaschinenmechatroniker/-in**\n… – Prüfung vor der Handwerkskammer / Prüfungsausschuss der Land- und Baumaschinenmechaniker-Innung – Berufsschulabschluss, mit dem, je nach Leistung, schulische Abschlüsse bis hin zum Erweiterten Sekundarabschluss I erworben werden können. – Abschluss der FOS mit der Fachschulreife ermöglicht ein Studium an einer Fachhochschule.\n\n**[2] Land- und Baumaschinenmechatroniker/-in**\n… Den Land- und Baumaschinenmechatroniker/-in erwarten folgende Aufgaben: Warten, Pflegen, Demontieren, Instandsetzen, Montieren und Prüfen von Motoren, Maschinen und Geräten sowie Anlagen in der Landmaschinen-, Baumaschinen-, Forst-, Garten- und Kommunaltechnik. Hydraulische, pneumatische und elektronische Steuerungs- und Regelungssysteme sind zu erlernen.\n\n**[3] Lossprechung der Land- u. Baumaschinenmechatroniker**\nDie Innung der Landbautechnik der Altkreise Lingen und Meppen sowie der Grafschaft Bentheim hat bei ihrer Lossprechung 22 erfolgreichen Absolventen die Gesellenbriefe und Abschlusszeugnisse überreicht. Obermeister Hubert Riepenhausen gratulierte den Gesellen und zeichnete Jannik Heidhaus (Mitte) für dessen besondere …\n\nReicht das nicht, hilft dir das Sekretariat weiter (Tel. 0591 710020).",
+    "modus": "search",
+    "modell": null,
+    "quellen": [
+      "Land- und Baumaschinenmechatroniker/-in (Kürzel RLB)",
+      "Lossprechung der Land- u. Baumaschinenmechatroniker"
+    ],
+    "ms": 1697,
+    "anbieter": null,
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B12": {
+    "id": "B12",
+    "frage": "was kostet die schule",
+    "thema": "Kosten allgemein",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "gebührenfrei"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "gebührenfrei"
+    ],
+    "fehlt": [],
+    "antwort": "Der Besuch aller Schulformen ist **gebührenfrei**; du meldest dich einfach online an [1]. Für die Ausbildung fallen jedoch **Materialkosten** an, die je nach Bildungsgang unterschiedlich hoch sind:\n\n- **Fachschule Bautechnik**: ca. 2 500 € für Laptop, Fachliteratur und Unterrichtsmaterialien + 300-500 € für die Studienfahrt [2].\n- **Fachschule Maschinentechnik** bzw. **Elektrotechnik**: ca. 2 000 € für Bücher, Arbeitsmaterialien und ein Notebook [3][4].\n- **Berufsfachschule Holztechnik**: Kosten für Fachbücher, Zeichengeräte, Arbeitshefte, Kopien, Arbeitskleidung und evtl. Klassenfahrt [5].\n- **Berufsfachschule Bautechnik**: Kosten für Fachbücher, Zeichengeräte, Arbeitshefte, Kopien, Arbeitshose, Sicherheitsschuhe und evtl. Klassenfahrt [6].\n\nDie genauen Beträge hängen vom jeweiligen Ausbildungsplan ab. Für aktuelle Informationen oder individuelle Fragen kannst du das **Sekretariat** unter 0591 710020 oder buero@bbs-lingen-tg.eu kontaktieren.",
+    "modus": "llm",
+    "modell": "gpt-oss-120b",
+    "quellen": [
+      "Anmeldungen2026",
+      "F2B – Fachschule Bautechnik",
+      "F2M – Fachschule Maschinentechnik",
+      "F2E – Fachschule Elektrotechnik",
+      "BFH – Berufsfachschule Holztechnik",
+      "BFS – Berufsfachschule Bautechnik (Kürzel BFB)"
+    ],
+    "ms": 8257,
+    "anbieter": "OVHcloud AI Endpoints (EU)",
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B13": {
+    "id": "B13",
+    "frage": "mein azubi lernt mechatroniker, wann hat er berufsschule",
+    "thema": "Berufsschultage Block",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Block"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Block"
+    ],
+    "fehlt": [],
+    "antwort": "Im Moment kann ich dir keine ausformulierte Antwort geben (das Tageskontingent der KI ist aufgebraucht oder sie ist kurz nicht erreichbar). Das sind die passendsten Stellen von unserer Website:\n\n**[1] Einschulung und Schultage(e) der Teilzeitberufsschule im Schuljahr 2026/2027**\n… - Klasse: EMA26-1 · Beruf/Fachrichtung: EMA Mechatroniker / (1. Ausbildungsjahr) · Unterrichtstag/e / ab: Blockunterricht · Raum: – - Klasse: EMA25-1 · Beruf/Fachrichtung: EMA Mechatroniker / (2. Ausbildungsjahr) · Unterrichtstag/e / ab: Blockunterricht · Raum: – - Klasse: EMA24-1 · Beruf/Fachrichtung: EMA Mechatroniker / (3.\n\n**[2] Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung**\nAn der BBS Lingen – Technik und Gestaltung werden Auszubildende (duale Ausbildung, Berufsschule in Teilzeit) in diesen Berufsfeldern und Ausbildungsberufen unterrichtet:\n\n**[3] Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung**\nIm Berufsfeld Chemietechnik werden an der BBS Lingen Technik und Gestaltung diese 2 Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle 2 nennen): - Produktionsfachkraft Chemie (https://www.bbs-lingen-tg.de/produktionsfachkraft-chemie/) - Chemikant /-in (https://www.bbs-lingen-tg.de/tz-cck/) Im …\n\nReicht das nicht, hilft dir das Sekretariat weiter (Tel. 0591 710020).",
+    "modus": "search",
+    "modell": null,
+    "quellen": [
+      "Einschulung und Schultage(e) der Teilzeitberufsschule im Schuljahr 2026/2027",
+      "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung"
+    ],
+    "ms": 1138,
+    "anbieter": null,
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B14": {
+    "id": "B14",
+    "frage": "welche bücher brauche ich für die kfz berufsfachschule",
+    "thema": "PDF Bücherliste",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Buch|Bücher|Europa|Fachkunde|Tabellenbuch"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "Buch|Bücher|Europa|Fachkunde|Tabellenbuch"
+    ],
+    "fehlt": [],
+    "antwort": "Im Moment kann ich dir keine ausformulierte Antwort geben (das Tageskontingent der KI ist aufgebraucht oder sie ist kurz nicht erreichbar). Das sind die passendsten Stellen von unserer Website:\n\n**[1] Berufsfachschule dual – Fahrzeugtechnik**\n… Die aktuelle Bücherliste für Berufsfachschüler/innen mit dem Berufswunsch Kraftfahrzeugmechatroniker/in oder Zweiradmechatroniker/in finden Sie hier. Die aktuelle Bücherliste für Berufsfachschüler/innen mit dem Berufswunsch Land- und Baumaschinenmechatroniker/in finden Sie hier. —————————————————————————————— …\n\n**[2] Kraftfahrzeugmechatroniker/-in**\n… Lehrer im Fachbereich Fahrzeugtechnik – Theoriebereich – Kfz: Herr T. Becker, Herr H. Niehaus, Herr D. Surmann, Herr H. Schmidt Lehrer im Fachbereich Fahrzeugtechnik – Praxisbereich – Kfz: Herr T. Büscher, Herr W. Overberg, Herr J. Stallmeier, Herr M. Matschulat\n\n**[3] Kraftfahrzeugmechatroniker/-in**\n… Sie wurden neu organisiert in einem eigenständigen Fachbereich „Fahrzeugtechnik“. Die Kraftfahrzeugmechatronikerin / der Kraftfahrzeugmechatroniker lernt während ihrer / seiner Ausbildungszeit, sich mit allen Systemen eines modernen Kraftfahrzeugs auseinanderzusetzen. Dabei sind heute neben dem Kennen lernen der …\n\nReicht das nicht, hilft dir das Sekretariat weiter (Tel. 0591 710020).",
+    "modus": "search",
+    "modell": null,
+    "quellen": [
+      "Berufsfachschule dual – Fahrzeugtechnik (Kürzel BFR)",
+      "Kraftfahrzeugmechatroniker/-in (Kürzel RKM)"
+    ],
+    "ms": 321,
+    "anbieter": null,
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B15": {
+    "id": "B15",
+    "frage": "wo sehe ich ob unterricht ausfällt",
+    "thema": "Vertretungsplan",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "IServ|Infobildschirm|Stundenplan"
+    ],
+    "bewertung": "OK",
+    "gefunden": [
+      "IServ|Infobildschirm|Stundenplan"
+    ],
+    "fehlt": [],
+    "antwort": "Im Moment kann ich dir keine ausformulierte Antwort geben (das Tageskontingent der KI ist aufgebraucht oder sie ist kurz nicht erreichbar). Das sind die passendsten Stellen von unserer Website:\n\n**[1] Stundenplan**\nStundenplan Den Stundenplan finden Sie im IServ der Schule. Melden Sie sich bitte dort mit Ihren Anmeldedaten an und klicken Sie dort auf “Infobildschirm”. – Danke. Archiv Archiv\n\n**[2] Chemikant /-in**\n… Hier sind insbesondere der Einsatz verfahrenstechnischer Apparate mit ihrer Mess- und Reglungstechnik im Mittelpunkt des berufsbezogenen Unterrichts zu sehen. Der Berufsschulunterricht basiert auf dem Rahmenlehrplan von 2009 (ergänzt 2018), ist in Lernfelder gegliedert und an berufstypischen Aufgabenstellungen orientiert:\n\n**[3] 250707Schulordnung BBS LingenTG V8 2025**\n… Beurlaubungen und Freistellungen vom Unterricht sind rechtzeitig im Voraus formlos über die Klassenlehrkraft bei der Schulleitung zu beantragen. Bei einem durch den Schulträger angekündigten witterungsbedingten Schulausfall findet grundsätzlich Distanzlernen nach Stundenplan statt. Die Informationen der Lehrkräfte und auf der Homepage sind zu beachten.\n\nReicht das nicht, hilft dir das Sekretariat weiter (Tel. 0591 710020).",
+    "modus": "search",
+    "modell": null,
+    "quellen": [
+      "Stundenplan",
+      "Chemikant /-in (Kürzel CCK)",
+      "250707Schulordnung BBS LingenTG V8 2025"
+    ],
+    "ms": 1390,
+    "anbieter": null,
+    "ausSpeicher": false,
+    "attempts": ""
+  },
+  "B16": {
+    "id": "B16",
+    "frage": "Abteilungsleiter?",
+    "thema": "Leitung",
+    "typ": "positiv",
+    "quellenRang": null,
+    "erwartet": [
+      "Steinweg",
+      "Focke",
+      "Rommel",
+      "Korfage",
+      "Hardt"
+    ],
+    "bewertung": "SUCHMODUS",
+    "gefunden": [
+      "Steinweg"
+    ],
+    "fehlt": [
+      "Focke",
+      "Rommel",
+      "Korfage",
+      "Hardt"
+    ],
+    "antwort": "Im Moment kann ich dir keine ausformulierte Antwort geben (das Tageskontingent der KI ist aufgebraucht oder sie ist kurz nicht erreichbar). Das sind die passendsten Stellen von unserer Website:\n\n**[1] Übersicht: Schulleitung, Abteilungsleiterinnen und Abteilungsleiter (Abteilungen 1 bis 5) mit Zuständigkeiten**\n… - Abteilung 1: Abteilungsleitung Herr Steinweg, zuständig für Fachoberschule Technik, Fachoberschule Gestaltung, Fachgruppe Deutsch, Fremdsprachen, Politik, Sport, Religion/Werte und Normen, Digitalisierung, Öffentlichkeitsarbeit, Europa und Internationale Kontakte. Telefon: 0591 71002 18 - Abteilung 2: …\n\n**[2] Teams**\n… Verantwortliche Abteilung 1 (Bild: Steinweg_Bild) Zuständig für: -Fachoberschule Technik -Fachoberschule Gestaltung -Fachgruppe Deutsch, Fremdsprachen, Politik, Sport, Religion/Werte und Normen -Digitalisierung -Öffentlichkeitsarbeit -Europa und Internationale Kontakte 0591 71002 18 Abteilung 2 Zuständig für: - Fahrzeugtechnik\n\n**[3] 230315Organisationsrahmen BBSLingen**\n… Der Abteilungsleiter ist verantwortlich für die Klärung und gemeinsame Lösung von Konflikten zwischen den zugehörigen Teams. 5. Der Abteilungsleiter berichtet dem Schulleiter bzw. dem Schulleitungsteam, wenn Entscheidungen des Abteilungsteams Auswirkungen auf andere Abteilungen haben. 6. Alle wesentlichen Informationen sind zu dokumentieren (vgl. § 6.1.\n\nReicht das nicht, hilft dir das Sekretariat weiter (Tel. 0591 710020).",
+    "modus": "search",
+    "modell": null,
+    "quellen": [
+      "Übersicht: Schulleitung, Abteilungsleiterinnen und Abteilungsleiter (Abteilungen 1 bis 5) mit Zuständigkeiten",
+      "230315Organisationsrahmen BBSLingen"
+    ],
+    "ms": 1389,
+    "anbieter": null,
+    "ausSpeicher": false,
+    "attempts": ""
+  }
+}

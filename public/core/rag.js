@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-21i';
+export const SEARCH_VERSION = 's2026-12-21j';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 /** Mindest-Ähnlichkeit, ab der ein reiner Bedeutungs-Treffer zählt (darunter: Plauderei/Unsinn → keine Quelle) */
@@ -48,7 +48,7 @@ export const SYNONYMS = {
   haare: 'friseur körperpflege', frisörin: 'friseur körperpflege', betriebselektriker: 'elektroniker betriebstechnik', elektroinstallateur: 'elektroniker energie gebäudetechnik',
   fernsehtechniker: 'informationselektroniker', radiotechniker: 'informationselektroniker', industrieelektriker: 'elektroniker betriebstechnik', stahlbauer: 'konstruktionsmechaniker metallbauer',
   industrielackierer: 'verfahrensmechaniker beschichtungstechnik', lackierer: 'fahrzeuglackierer maler lackierer farbtechnik', maschinenbautechniker: 'fachschule maschinentechnik techniker', bautechniker: 'fachschule bautechnik techniker',
-  elektrotechniker: 'fachschule elektrotechnik techniker', elternrat: 'schulelternrat elternvertretung', elternvertreter: 'schulelternrat elternvertretung', firmen: 'partner sponsoren betriebe', partnerfirmen: 'partner sponsoren',
+  elektrotechniker: 'fachschule elektrotechnik techniker', elternrat: 'schulelternrat elternvertretung vorsitzender', elternvertreter: 'schulelternrat elternvertretung', firmen: 'partner sponsoren betriebe', partnerfirmen: 'partner sponsoren',
   // Alltagsfragen
   vertretungsplan: 'stundenplan iserv infobildschirm vertretung', vertretung: 'stundenplan vertretungsplan', ausfällt: 'stundenplan vertretungsplan unterrichtsausfall', ausfall: 'stundenplan vertretungsplan unterrichtsausfall',
   schließfach: 'spind schloss schlösser', schliessfach: 'spind schloss schlösser', spind: 'schließfach schloss', fehlstunden: 'fehlzeiten webuntis', berichtsheft: 'tätigkeitsnachweis ausbildungsnachweis', wochenbericht: 'tätigkeitsnachweis',
@@ -104,7 +104,7 @@ export const SYNONYMS = {
   tagen: 'unterrichtstag schultage einschulung teilzeitberufsschule', schultag: 'unterrichtstag schultage einschulung',
   schultage: 'unterrichtstag einschulung teilzeitberufsschule', berufsschultag: 'unterrichtstag schultage einschulung',
   berufsschultage: 'unterrichtstag schultage einschulung', wochentag: 'unterrichtstag schultage', blockunterricht: 'unterrichtstag schultage block',
-  einschulung: 'unterrichtstag schultage erster schultag', schulbeginn: 'einschulung unterrichtstag',
+  einschulung: 'unterrichtstag schultage erster schultag', schulbeginn: 'einschulung unterrichtstag unterricht beginnt', sommerferien: 'unterricht beginnt einschulung', schulstart: 'einschulung unterricht beginnt',
   // Kurzformen der Berufsfelder
   elektro: 'elektrotechnik elektroniker', metall: 'metalltechnik', holz: 'holztechnik', bau: 'bautechnik',
   farbe: 'farbtechnik raumgestaltung', fahrzeug: 'fahrzeugtechnik', fahrzeuge: 'fahrzeugtechnik', autos: 'fahrzeugtechnik kfz',
