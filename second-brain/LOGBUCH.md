@@ -42,3 +42,4 @@
 - **21.12.2026 nachmittags** – Synonyme für „wie lange“, „versichert“, „Bücher“ ergänzt → Audit 750/775.
 - **21.12.2026 12:35 UTC** – Workers-AI-Kontingent wieder frei: Bedeutungs-Suche meldet Eichung 0,99, keine Fehler. Groq: noch 27/28 von 100 Anfragen je Modell.
 - **21.12.2026 nachmittags** – Andre entscheidet: Ferientermine bleiben drin.
+- **21.12.2026 nachmittags** – Recherche „Kontingent kostenfrei erhöhen“: keine neuen Gratis-Anbieter; Hebel im eigenen System (dauerhafter Antwortspeicher, sparsameres Workers-AI-Modell, SambaNova, Anfrage GWDG/KISSKI). Nachtrag in `docs/KI-ANBIETER-RECHERCHE.md`.

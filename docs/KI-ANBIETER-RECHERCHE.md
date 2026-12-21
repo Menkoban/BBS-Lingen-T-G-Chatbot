@@ -274,3 +274,22 @@ Empfehlung: eine **Funktionsadresse der Schule** (z. B. `chatbot@…` der BBS) v
 - GWDG/KISSKI: https://kisski.gwdg.de/leistungen/2-02-llm-service/ · https://kisski.gwdg.de/services/infrastructure/software/apikeys/ · https://docs.hpc.gwdg.de/services/saia/index.html
 - Gemini-EU-Einschränkung (Sekundär): https://www.zerolimitai.com/free-llm-api/gemini · https://pecollective.com/blog/free-llm-api-tiers-compared-2026/
 - Gemma 4 vs. gpt-oss: https://axiomi.si/guides/gpt-oss-vs-gemma-4
+
+---
+
+## Nachtrag 21.12.2026 – Kontingent kostenfrei erhöhen
+
+Nachrecherche (Websuche 21.12.): Cerebras, Mistral, GitHub Models, Gemini (EU) und Hugging Face (Gratis-Guthaben seit 15.10.2026 gestrichen) bleiben ohne dauerhaftes Gratis-Angebot. Neue Gratis-Anbieter, die für eine Schule infrage kommen, wurden nicht gefunden. Der größere Hebel liegt deshalb im eigenen System:
+
+| Nr. | Maßnahme | Erwarteter Gewinn | Aufwand / Risiko |
+|---|---|---|---|
+| 1 | **Dauerhafter Antwortspeicher** (Cloudflare KV, gratis: 100.000 Lesezugriffe und 1.000 Schreibzugriffe/Tag). Heute liegt der Speicher nur im Arbeitsspeicher des Servers und geht nach kurzer Zeit verloren. | Jede wiederholte Frage kostet keine KI mehr – bei einer Schule der größte Hebel | Claude; Antworten veralten erst mit dem nächsten Wissens-Update (Schlüssel enthält Versionsstand) |
+| 2 | **Workers AI: sparsameres Modell** (Gemma 4 26B / GLM-4.7-Flash statt Llama 3.3 70B). Llama kostet ca. 260 Neuronen je Antwort (≈ 38/Tag), Gemma ca. 68 (≈ 147/Tag). Bisher lieferten Gemma/GLM leere Antworten (Nachdenk-Modelle) → Parameter klären. | ca. +100 Antworten/Tag | Claude; braucht Test über einen GitHub-Lauf |
+| 3 | **SambaNova-Gratis-Konto** (2 Modelle × 20 Anfragen/Tag) | +40/Tag | Andre: Konto + Schlüssel als GitHub-Secret; Anbieter nennt es „nicht für Produktion“ |
+| 4 | **GWDG / KISSKI „Chat AI“** (öffentliche Wissenschafts-Infrastruktur in Göttingen): Gratis-Stufe laut KISSKI-Seite 10 Zugriffe/Minute, 3.000/Monat. Ob Schulen zugelassen sind, ist nicht belegt → Anfrage an kisski-support@gwdg.de. | ca. +100/Tag, datenschutzfreundlichste Lösung | Andre/Schule: Anfrage per E-Mail |
+| 5 | **Groq-Zwischenspeicher**: Laut Groq zählen zwischengespeicherte Prompt-Anfänge nicht aufs Limit (belegt für gpt-oss-120b). Der feste Regel-Teil (ca. 2.100 Token) steht bereits vorn. Ob das im Gratis-Tarif greift, ist nicht gemessen. | evtl. +50 % bei einem Groq-Modell | Claude: Messung einbauen |
+| 6 | Nicht gratis, aber einmalig: **10 $ bei OpenRouter** → 1.000 statt 50 Gratis-Anfragen/Tag | +950/Tag | widerspricht der Entscheidung „keine Einzahlung“ |
+
+Nicht empfohlen: mehrere Konten beim selben Anbieter (verstößt gegen die Nutzungsbedingungen), gpt-oss-20b zurück in die Kette (hat Angaben erfunden).
+
+Quellen: console.groq.com/docs/prompt-caching und /docs/rate-limits; kisski.gwdg.de/leistungen/2-02-llm-service; docs.ai.gwdg.de; inference-docs.cerebras.ai/support/rate-limits; help.mistral.ai (Experiment-Plan); ai.google.dev/gemini-api/docs/rate-limits; usagepricing.com (Hugging Face 15.10.2026).
