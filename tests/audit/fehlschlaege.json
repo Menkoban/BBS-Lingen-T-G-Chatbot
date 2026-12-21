@@ -1,17 +1,5 @@
 [
  {
-  "r": "fehl",
-  "frage": "wer war vor herrn korte der direktor",
-  "pfad": "00_stammdaten/geschichte.md",
-  "beleg": "OStD Hermann Jänen",
-  "abweichend": true,
-  "top": [
-   "01_schule/leitung-uebersicht.md",
-   "01_schule/unser-team.md",
-   "05_weiterbildung/steinbeis-transferzentrum.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "schulprogramm aktuelle fassung",
   "pfad": "01_schule/schulprogramm-2026-bbs-tg.md",
@@ -21,18 +9,6 @@
    "01_schule/schulprogramm-2026-bbs-tg.md",
    "01_schule/schulprogramm-2026-bbs-tg.md",
    "01_schule/schulprogramm-2026-bbs-tg.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wer ist chef vom elternrat",
-  "pfad": "01_schule/261123orgaplan2026.md",
-  "beleg": "Herr Thießen",
-  "abweichend": true,
-  "top": [
-   "01_schule/leitung-uebersicht.md",
-   "01_schule/unser-team.md",
-   "08_aktuelles/2026-05-21_der-kreiselternrat-emsland-stellt-seine-aktuelle-arbeit-themen-und-projekte-vor.md"
   ]
  },
  {
@@ -129,18 +105,6 @@
    "03_teilzeit_berufsschule/uebersicht.md",
    "03_teilzeit_berufsschule/uebersicht.md",
    "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wer unterstützt die schülersprecher bei ihrer arbeit",
-  "pfad": "06_schulleben/sv-beraterteam.md",
-  "beleg": "Serviceteam der SV-Berater",
-  "abweichend": true,
-  "top": [
-   "01_schule/schulprogramm-2026-bbs-tg.md",
-   "08_aktuelles/2026-05-21_der-kreiselternrat-emsland-stellt-seine-aktuelle-arbeit-themen-und-projekte-vor.md",
-   "07_service/dokumente/2026-02-04-erziehungsberechtigte-einfachere-sprache.md"
   ]
  },
  {
@@ -366,9 +330,9 @@
   "beleg": "zertifizierten Schulungsstätten der KNX-Association",
   "abweichend": true,
   "top": [
-   "04_vollzeit/bfs/vz-bfh.md",
-   "03_teilzeit_berufsschule/elektrotechnik/tz-eeg.md",
-   "04_vollzeit/bfs/vz-bfe.md"
+   "04_vollzeit/technikerschule/schueler-der-fachschule-elektrotechnik-erhalten-knx-zertifikate.md",
+   "04_vollzeit/technikerschule/workshop-in-der-fachschule-elektrotechnik.md",
+   "04_vollzeit/bfs/vz-bfh.md"
   ]
  },
  {
@@ -390,8 +354,8 @@
   "beleg": "**IServ-Messenger** schafft Abhilfe",
   "abweichend": true,
   "top": [
-   "07_service/dokumente/schreiben-ministerin-handyhandreichung-ma-leitung-schulen-12-11-2025.md",
    "07_service/e-learning.md",
+   "07_service/dokumente/schreiben-ministerin-handyhandreichung-ma-leitung-schulen-12-11-2025.md",
    "06_schulleben/sv-schuelervertretung.md"
   ]
  },
@@ -716,7 +680,7 @@
   "top": [
    "08_aktuelles/2026-02-12_anmeldeinfos.md",
    "02_anmeldung_beratung/anmeldungen2026.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
+   "08_aktuelles/2022-07-01_wasserspender-eingeweiht-sv-projekt-abgeschlossen.md"
   ]
  },
  {
@@ -825,17 +789,6 @@
    "03_teilzeit_berufsschule/metalltechnik/tz-maf.md",
    "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
    "04_vollzeit/bfs/vz-bfm.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "hab meine jacke in der schule verloren",
-  "pfad": "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-  "beleg": "Fundsachen werden vom Hausmeister gesammelt",
-  "top": [
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "07_service/dokumente/bfr-info-arbeitsmaterial-2026-neu.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
   ]
  },
  {

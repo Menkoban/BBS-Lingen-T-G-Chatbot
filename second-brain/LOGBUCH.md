@@ -31,3 +31,4 @@
 - **21.12.2026 früh** – KI-Reihenfolge umgestellt (OpenRouter vor Workers AI), damit das Cloudflare-Kontingent für die Bedeutungs-Suche reicht.
 - **21.12.2026 früh** – Ferientermine 2026/27 und 2027/28 (Ferienordnung Kultusministerium) als eigene Ergänzung ins Wissen aufgenommen; Synonyme für Ferien/Zeugnisse.
 - **21.12.2026 morgens** – Alle 78 Audit-Restfälle einzeln bewertet (38 ja / 20 teilweise / 20 nein) und die echten Lücken gezielt behoben (Krankmeldung, Datenschutz, Listen-Abbruch, Synonyme) → 91 %.
+- **21.12.2026 morgens** – Weitere Restfälle behoben (frühere Schulleiter, Elternrats-Vorsitz, SV-Berater, Fundsachen) → Audit 708/775.
