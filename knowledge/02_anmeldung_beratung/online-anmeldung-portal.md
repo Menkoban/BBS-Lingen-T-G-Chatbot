@@ -3,7 +3,7 @@ titel: "Online-Anmeldung: So funktioniert das Anmeldeportal (Vollzeit bewerben, 
 quelle: "https://bbs-lingen-tg.anmeldung.schule/index.php"
 typ: "Webseite"
 kategorie: "02_anmeldung_beratung"
-stand: "2026-12-20"
+stand: "2026-12-21"
 ---
 
 # Online-Anmeldung: So funktioniert das Anmeldeportal (Vollzeit bewerben, Berufsschule anmelden, Betriebe)
