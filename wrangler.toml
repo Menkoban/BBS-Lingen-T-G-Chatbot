@@ -21,7 +21,7 @@ binding = "CF_VERSION_METADATA"
 
 [vars]
 # Reihenfolge (Live-Test 20.12.2026): Groq zuerst (0,9 s, genaueste Antworten), dann Workers AI, dann OpenRouter-Gratis. Ohne Schlüssel → übersprungen.
-LLM_CHAIN = "ovh-eu,groq,workers-ai,openrouter,sambanova,ovh,pollinations"
+LLM_CHAIN = "ovh-eu,groq,openrouter,workers-ai,sambanova,ovh,pollinations"
 # Gesamtzeit-Budget pro Frage (ms): danach Suchmodus bzw. Ausweichweg über das Gerät.
 # 30 s, weil die OpenRouter-Gratis-Modelle für ausführliche Antworten oft 15–20 s brauchen.
 LLM_DEADLINE_MS = "30000"

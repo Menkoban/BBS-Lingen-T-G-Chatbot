@@ -28,3 +28,4 @@
 - **21.12.2026 früh** – Rest-Nachtest: Raum C 206 jetzt richtig; neuer Fehler BAföG (Fachschule → FOS übertragen) → Regel „nicht auf andere Schulform übertragen“. Erkenntnis: Groq-Grenzen zählen gleitend über 24 h, Cloudflare-Neuronen waren um 02:00 UTC noch nicht zurückgesetzt.
 - **21.12.2026 früh** – Alle 16 Fragen des Belegtests live richtig (nach drei neuen Regeln). Offen bleibt: Workers-AI-Kontingent im Cloudflare-Dashboard prüfen.
 - **21.12.2026 früh** – Audit 87 % → 90 %: größerer Kontext (9000 Zeichen/30 Treffer), Stundenplan-Regel, Synonyme. Kostet ca. 10 % mehr Tokens je Antwort.
+- **21.12.2026 früh** – KI-Reihenfolge umgestellt (OpenRouter vor Workers AI), damit das Cloudflare-Kontingent für die Bedeutungs-Suche reicht.
