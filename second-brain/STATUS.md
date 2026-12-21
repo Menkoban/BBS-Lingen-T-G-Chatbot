@@ -1,6 +1,6 @@
 # Status – Tegel
 
-**Stand:** 20.12.2026 spät nachts · **Phase:** ✅ Online · Wort- + Bedeutungs-Suche, Belegprüfung, Voll-Audit 60 % → 90 % · offen: Belegprüfung live nachtesten (Kontingent war aufgebraucht), Inhaltsmängel der Website melden, Abstimmung Schule
+**Stand:** 20.12.2026 spät nachts · **Phase:** ✅ Online · Wort- + Bedeutungs-Suche, Belegprüfung, Voll-Audit 60 % → 91 % · offen: Belegprüfung live nachtesten (Kontingent war aufgebraucht), Inhaltsmängel der Website melden, Abstimmung Schule
 
 ## Fertig
 - Crawler + Wissensbasis (373 Dokumente: Beiträge, Seiten, PDFs, Instagram), wöchentliches + tägliches Update eingerichtet

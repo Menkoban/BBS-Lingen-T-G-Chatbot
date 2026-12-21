@@ -60,6 +60,8 @@ const WORRY_RE = /stress|sorgen|kummer|mobbing|gemobbt|ärger (zu ?hause|daheim|
 const CONTACT_RE = /ansprechp|zuständig|verantwortlich|wen (kann|muss|soll|darf) (ich|man|wir)[^?]*(anrufen|fragen|ansprechen|kontaktieren|wenden)|an wen[^?]*(wenden|richten|schreiben)|wer (leitet|betreut|unterrichtet|kümmert)|kontakt(person|daten)?\b/i;
 const COST_RE = /\bkoste(t|n)\b|schulgeld|gebühr|umsonst|gratis|kostenlos|kostenfrei|was muss (ich|man) (be)?zahlen|teuer/i;
 const SCHOOLDAY_RE = /berufsschultag|schultag|unterrichtstag|an welche[nm] tag|welche[rn]? (wochen)?tag|wann (hat|habe|hab|haben|ist|muss|müssen)[^?]*(berufsschule|schule|unterricht)|wie oft[^?]*(schule|berufsschule)|block(unterricht|plan|wochen)?\b|in welchem raum/i;
+const ABSENCE_RE = /\bkrank|krankmeld|krankschreib|fehlzeit|fehltag|entschuldig|\battest|(schule|unterricht)[^?]*abmelden|abmelden[^?]*(schule|unterricht)|beurlaub|freistell|frei (bekommen|kriegen|nehmen)|schulvers\u00e4um/i;
+const PRIVACY_RE = /datenschutz|was (ihr|sie|die schule) über mich|über mich (speicher|gespeichert)|meine daten|daten (löschen|gelöscht|auskunft)|dsgvo/i;
 const TIMETABLE_RE = /stundenplan|vertretungs|wann (hab|habe|haben|hat)[^?]*\b(unterricht|schule)\b[^?]*(wo|steht|sehe|nachsehen|nachschauen)|(unterricht|stunde\w*|schule) (fällt|ausfällt|fallen)|fällt[^?]*\baus\b|ausfall|untis|infobildschirm/i;
 const HISTORY_RE = /seit wann (gibt|besteht|existiert)[^?]*(schule|bbs|euch)|wie alt ist die (schule|bbs)|wann wurde die (schule|bbs)[^?]*(gegründet|gebaut|eröffnet)|gründung|schulgeschichte|geschichte (der|eurer|unserer|von der) (schule|bbs)/i;
 const LEAD_FIRST_RE = /abteilungsleit|schulleit|\bleitung\b|wer leitet|hausmeister|personalrat|personalvertretung|gleichstellung|schulassisten|\bteam\b|\bchef(in)?\b|direktor|rektor/i;
@@ -124,6 +126,21 @@ export function selectContext(index, searchQ, q, hist, { budget = 9000, qvec = n
     if (dates.length) hits = [...dates, ...hits.filter((h) => !/08_aktuelles\/termine\.md$/.test(h.doc.path)).slice(0, 10)];
   }
   // Persönliche Sorgen → Seite „Beratung / Sozialarbeit“ mit den Ansprechpersonen vollständig mitgeben
+  // Krankmeldung/Fehlzeit/Beurlaubung: Der allgemeine Meldeweg steht in der Schulordnung (Anlage 5) und ging im Audit gegen
+  // Sonderregeln einzelner Bildungsgänge unter → diese Stelle (mit den folgenden Abschnitten) immer zuerst mitgeben.
+  if (ABSENCE_RE.test(qq) && index.docChunks) {
+    const all = index.docChunks('schulordnung-bbs-lingentg-v8-2025.md');
+    const at = all.findIndex((h) => /Schulvers\u00e4umnissen ist die Fehlzeit/.test(h.chunk.t));
+    if (at >= 0) {
+      const part = all.slice(at, at + 5);
+      hits = [...part, ...hits.filter((h) => !part.some((p) => p.chunk === h.chunk))];
+    }
+  }
+  // Datenschutz-Auskunft: Die Adresse der/des Datenschutzbeauftragten steht mitten in der langen Datenschutzerklärung.
+  if (PRIVACY_RE.test(qq) && index.docChunks) {
+    const dsb = index.docChunks('00_stammdaten/datenschutz.md').filter((h) => /datenschutzbeauftragte/i.test(h.chunk.t)).slice(0, 2);
+    if (dsb.length) hits = [...dsb, ...hits.filter((h) => !dsb.some((p) => p.chunk === h.chunk))];
+  }
   // Stundenplan/Vertretung/Ausfall: Die kurze Seite „Stundenplan“ (IServ → Infobildschirm) ging im Audit gegen die lange Schulordnung unter.
   if (TIMETABLE_RE.test(qq) && index.docChunks) {
     const plan = index.docChunks('07_service/stundenplan.md');

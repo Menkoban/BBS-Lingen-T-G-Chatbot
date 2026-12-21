@@ -34,6 +34,7 @@ function tidy(text) {
     .replace(/&shy;|\u00ad/g, '')
     .replace(/\s*(\\?\[ät\\?\]|\(ät\)|\[at\]|\(at\))\s*/gi, '@')
     .replace(/<\/?(td|tr|tbody|table|th|thead|span|div|p|br)\b[^>]*>/gi, ' ')
+    .replace(/(\d)\\\./g, '$1.')
     .replace(/[ \t]{2,}/g, ' ');
 }
 
@@ -93,7 +94,10 @@ function split(text) {
     let end = Math.min(text.length, start + MAX);
     if (end < text.length) {
       const window = text.slice(start, end);
-      const cut = Math.max(window.lastIndexOf('\n\n'), window.lastIndexOf('. '), window.lastIndexOf('\n'));
+      // Satzende, aber nicht hinter einer Aufzählungsziffer („1. Ausbildungsjahr: …“ blieb sonst als „1.“ am Abschnittsende hängen)
+      let dot = -1;
+      for (const m of window.matchAll(/(?<!\d)\. /g)) dot = m.index;
+      const cut = Math.max(window.lastIndexOf('\n\n'), dot, window.lastIndexOf('\n'));
       if (cut > MAX * 0.5) end = start + cut + 1;
     }
     parts.push(text.slice(start, end).trim());
