@@ -11,7 +11,7 @@ import { tokenize, SEARCH_VERSION } from './rag.js';
 
 /** Bei Änderungen an den KI-Regeln (Prompt) hochzählen, damit gespeicherte Antworten verfallen.
  *  Änderungen an der Suche zählen über SEARCH_VERSION (rag.js) automatisch mit. */
-export const ANSWER_RULES_VERSION = '2026-12-21d';
+export const ANSWER_RULES_VERSION = '2026-12-21e';
 
 const NEGATION = /(^|[^a-zäöüß])(nicht|kein|keine|keinen|keiner|keinem|keines|nie|niemals|ohne)(?=[^a-zäöüß]|$)/g;
 
