@@ -97,18 +97,6 @@
  },
  {
   "r": "fehl",
-  "frage": "welche lehrer unterrichten kosmetik und haare",
-  "pfad": "06_schulleben/fachgruppe-koerperpflege.md",
-  "beleg": "E. Thole, A. Windus",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "wie erreiche ich die schülervertretung",
   "pfad": "06_schulleben/sv-wahl-im-schuljahr-2022-2023.md",
   "beleg": "sv\\[ät\\]bbs-lingen-tg.eu",
@@ -117,18 +105,6 @@
    "06_schulleben/sv-schuelervertretung.md",
    "06_schulleben/schuelervertretung.md",
    "06_schulleben/sv-schuelervertretung.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "welche bauberufe kann man in lingen lernen",
-  "pfad": "03_teilzeit_berufsschule/bautechnik/fachgruppe-bautechnik.md",
-  "beleg": "Hochbaufacharbeiter(in)",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md"
   ]
  },
  {
@@ -189,30 +165,6 @@
    "03_teilzeit_berufsschule/uebersicht.md",
    "03_teilzeit_berufsschule/metalltechnik/tz-mm11.md",
    "03_teilzeit_berufsschule/bautechnik/tz-bma.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wie viele dreher haben 2024 ausgelernt",
-  "pfad": "03_teilzeit_berufsschule/metalltechnik/verabschiedung-der-neuen-facharbeiterinnen-und-facharbeiter-in-der-industrie.md",
-  "beleg": "11 Zerspanungsmechaniker",
-  "abweichend": true,
-  "top": [
-   "05_weiterbildung/steinbeis-transferzentrum.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-mze.md",
-   "07_service/dokumente/2026-02-04-sek-ii.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "abschlussfeier metall azubis krone",
-  "pfad": "03_teilzeit_berufsschule/metalltechnik/verabschiedung-der-neuen-facharbeiterinnen-und-facharbeiter-in-der-industrie.md",
-  "beleg": "Maschinenfabrik Bernard Krone GmbH, Spelle",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-mmk.md"
   ]
  },
  {
@@ -285,18 +237,6 @@
    "04_vollzeit/bita/vz-bita-2.md",
    "01_schule/wocken-it-partner.md",
    "04_vollzeit/bita/vz-bita-2.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "in welchen fächern wird man im fachabi geprüft",
-  "pfad": "04_vollzeit/pruefungsfaecher-fs-fot-fog.md",
-  "beleg": "Prüfungsfächer Fachschulen Fachoberschulen Sommer 2022",
-  "abweichend": true,
-  "top": [
-   "07_service/flyer/flyer-fog-2023.md",
-   "04_vollzeit/fos/vz-fot.md",
-   "04_vollzeit/fos/vz-fog.md"
   ]
  },
  {
@@ -480,18 +420,6 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "gibt es ein handyverbot an schulen in niedersachsen, info für eltern",
-  "pfad": "07_service/dokumente/schreiben-ministerin-handyhandreichung-erziehungsberechtigte-13-11-2025.md",
-  "beleg": "Handys und Smartwatches in die Schule mit",
-  "abweichend": true,
-  "top": [
-   "07_service/dokumente/schreiben-ministerin-handyhandreichung-erziehungsberechtigte-einfsprache-13-11-2.md",
-   "07_service/dokumente/schreiben-ministerin-handyhandreichung-erziehungsberechtigte-einfsprache-13-11-2.md",
-   "07_service/dokumente/2026-03-18-osterbrief-eltern-und-erziehungsberechtigte-einfachere-sprache.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "alkohol an karneval infos für eltern",
   "pfad": "07_service/dokumente/2026-elternbrief-karneval.md",
@@ -501,18 +429,6 @@
    "08_aktuelles/2026-02-04_tipps-zum-feiern-nicht-nur-an-karneval.md",
    "07_service/dokumente/2026-elternbrief-karneval.md",
    "07_service/dokumente/2026-elternbrief-karneval.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "saufen an fasching was muss ich als schüler wissen",
-  "pfad": "07_service/dokumente/2026-schuelerinfo-karneval.md",
-  "beleg": "Faktencheck (nicht nur) für die Karnevalstage",
-  "abweichend": true,
-  "top": [
-   "07_service/dokumente/fog-lernmittelleihe.md",
-   "08_aktuelles/2026-02-04_tipps-zum-feiern-nicht-nur-an-karneval.md",
-   "03_teilzeit_berufsschule/it_berufe/tz-it-2-4.md"
   ]
  },
  {
@@ -643,7 +559,7 @@
   "abweichend": true,
   "top": [
    "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md",
-   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
+   "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md",
    "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md"
   ]
  },
@@ -717,18 +633,6 @@
    "08_aktuelles/2024-04-17_aktionswoche-zur-hpv-impfung-10-14-juni-2024.md",
    "04_vollzeit/technikerschule/workshop-in-der-fachschule-elektrotechnik.md",
    "04_vollzeit/bfs/vz-bfc.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "gibt es infos für eltern wegen saufen an fasching",
-  "pfad": "08_aktuelles/2026-02-04_tipps-zum-feiern-nicht-nur-an-karneval.md",
-  "beleg": "kontrollierten Umgang mit Alkohol",
-  "abweichend": true,
-  "top": [
-   "07_service/dokumente/infos-eltern-2025.md",
-   "07_service/dokumente/infos-eltern-2025.md",
-   "07_service/dokumente/infos-eltern-2025.md"
   ]
  },
  {

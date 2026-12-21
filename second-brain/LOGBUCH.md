@@ -34,3 +34,4 @@
 - **21.12.2026 morgens** – Weitere Restfälle behoben (frühere Schulleiter, Elternrats-Vorsitz, SV-Berater, Fundsachen) → Audit 708/775.
 - **21.12.2026 07:05 UTC** – Krankmelde-Frage live bestätigt (vor der ersten Stunde, E-Mail an Klassenlehrkraft + Lehrkräfte des Tages, Azubis Ausbilder in CC, Attest nicht mehr verdreht). Workers-AI-Tageskontingent meldet weiter „aufgebraucht“ → Bedeutungs-Suche ruht, Wort-Suche + andere KI-Anbieter laufen.
 - **21.12.2026 vormittags** – Ursache für das leere Workers-AI-Kontingent eingegrenzt: Wettlauf startete Workers AI oft parallel mit. Abgestellt (`noHedge`); Kontrolle nach dem nächsten Zurücksetzen (00:00 UTC).
+- **21.12.2026 vormittags** – Weitere Synonyme für Alltagswörter (Karneval/Fasching, Firmenliste, ausgelernt, Bauberufe, Handyverbot …) → Audit 716/775 (92 %). Rest: fast nur Doppelungen (Auskunft kommt aus gleichwertiger Datei).
