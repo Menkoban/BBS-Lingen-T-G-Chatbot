@@ -276,18 +276,6 @@
   ]
  },
  {
-  "r": "datei",
-  "frage": "roboter workshop für schüler termine",
-  "pfad": "07_service/flyer/flyer-industrierobotik-herbst-2026.md",
-  "beleg": "am 17.11., 24.11. und 01.12.2026",
-  "abweichend": true,
-  "top": [
-   "08_aktuelles/termine.md",
-   "07_service/flyer/flyer-industrierobotik-herbst-2026.md",
-   "08_aktuelles/2026-06-30_workshopbbs.md"
-  ]
- },
- {
   "r": "fehl",
   "frage": "lingener modell wie wähle ich meine projekte aus",
   "pfad": "07_service/flyer/flyer-limo-rueckseite.md",

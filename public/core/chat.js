@@ -216,6 +216,21 @@ export function selectContext(index, searchQ, q, hist, { budget = 9000, qvec = n
     }
   }
   hits = mergeAdjacent(hits);
+  // Bleibt Budget frei (kurze Trefferliste), die übrigen Abschnitte der bestplatzierten kurzen Seiten anhängen:
+  // Termine, Kosten oder Kontakt stehen bei Flyern oft im letzten Abschnitt (Audit: Robotik-Workshop ohne Termine).
+  if (index.docChunks) {
+    const size = hits.reduce((n, h) => n + h.chunk.t.length, 0);
+    if (size < budget * 0.9) {
+      const extra = [];
+      for (const path of [...new Set(hits.slice(0, 4).map((h) => h.doc.path))]) {
+        const all = index.docChunks(path);
+        if (all.length > 8) continue;
+        const have = hits.filter((h) => h.doc.path === path).map((h) => h.chunk.t).join('\n');
+        for (const c of all) if (!have.includes(c.chunk.t.slice(-80))) extra.push(c);
+      }
+      hits = [...hits, ...mergeAdjacent(extra)];
+    }
+  }
   // Zeichen-Budget: lieber wenige vollständige Abschnitte als viele (Token-Grenze der Gratis-Modelle)
   let used = 0;
   const kept = [];
