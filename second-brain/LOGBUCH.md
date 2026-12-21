@@ -39,3 +39,4 @@
 - **21.12.2026 mittags** – Echten Fehler gefunden: Beim Zusammenfügen benachbarter Abschnitte ging die Überschrift des hinteren Abschnitts verloren (auf der Team-Seite stehen dort die Namen, z. B. beim Finanzmanagement) → Überschrift wird jetzt in den Text übernommen. Außerdem: „vom Chef“ (Betrieb) löst nicht mehr die Schulleitungs-Regel aus; gefragter Bereich der Team-Seite (Finanzen, Hausmeister, Sekretariat …) steht vorn. Audit **748/775 (97 %)**.
 - **21.12.2026 nachmittags** – Bleibt im Kontext Platz frei, werden die übrigen Abschnitte der bestplatzierten kurzen Seiten/Flyer angehängt (Termine stehen oft im letzten Abschnitt; Robotik-Workshop). Audit 749/775 (97 %).
 - **21.12.2026 nachmittags** – Versuch „verlinkte PDFs aus dem Wissen direkt mitgeben“ gemessen: kein Gewinn (744–749) → verworfen. Stand bleibt 749/775.
+- **21.12.2026 nachmittags** – Synonyme für „wie lange“, „versichert“, „Bücher“ ergänzt → Audit 750/775.

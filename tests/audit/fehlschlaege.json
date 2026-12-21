@@ -37,18 +37,6 @@
  },
  {
   "r": "datei",
-  "frage": "fernsehtechniker ausbildung wie lange",
-  "pfad": "03_teilzeit_berufsschule/elektrotechnik/tz-ein.md",
-  "beleg": "Die Regelausbildungszeit beträgt dreieinhalb Jahre",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-mfw.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md"
-  ]
- },
- {
-  "r": "datei",
   "frage": "schlosser lehre ansprechpartner",
   "pfad": "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
   "beleg": "Herr Bussmann",
@@ -60,15 +48,15 @@
   ]
  },
  {
-  "r": "datei",
+  "r": "fehl",
   "frage": "schlosser lehre wie lange",
   "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mmk.md",
   "beleg": "BFS wird als erstes Ausbildungsjahr, bei Erfolg, angerechnet",
   "abweichend": true,
   "top": [
    "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/metalltechnik/tz-mm11.md",
-   "03_teilzeit_berufsschule/bautechnik/tz-bma.md"
+   "03_teilzeit_berufsschule/chemietechnik/tz-cck.md",
+   "03_teilzeit_berufsschule/metalltechnik/tz-mm11.md"
   ]
  },
  {
@@ -114,8 +102,8 @@
   "beleg": "Die Berufsfachschule dauert",
   "abweichend": true,
   "top": [
-   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
    "03_teilzeit_berufsschule/elektrotechnik/tz-ein.md",
+   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
    "04_vollzeit/fos/vz-fog.md"
   ]
  },
@@ -162,8 +150,8 @@
   "beleg": "Arbeitsbuch Grundwissen LF 1-6",
   "abweichend": true,
   "top": [
-   "07_service/buecherlisten/buecherliste-kfz-bfs-2026.md",
    "07_service/flyer/flyer-bfs-holz.md",
+   "07_service/buecherlisten/buecherliste-kfz-bfs-2026.md",
    "07_service/buecherlisten/buecherliste-labau-bfs-2026.md"
   ]
  },
