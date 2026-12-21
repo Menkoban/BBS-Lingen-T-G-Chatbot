@@ -9,7 +9,7 @@
 - Vorschau auf Smartphone/Tablet/Laptop/PC (`docs/geraete/`), Einbau-Anleitung (`docs/EINBAU-ANLEITUNG.md`)
 
 ## Online (seit 20.12.2026)
-- **Server:** https://tegel.bbs-lingen-tg.workers.dev (Cloudflare-Konto menke@bbs-lingen-tg.eu) – KI-Kette: **Groq** (Qwen 3.8, ~1 s) → Workers AI (Llama 3.3) → OpenRouter-Gratis → Suchmodus; alle Schlüssel aktiv (20.12.)
+- **Server:** https://tegel.bbs-lingen-tg.workers.dev (Cloudflare-Konto menke@bbs-lingen-tg.eu) – KI-Kette: **Groq** (Qwen 3.8, ~1 s) → OpenRouter-Gratis → Workers AI (Llama 3.3, letzte Reserve) → Suchmodus; alle Schlüssel aktiv (20.12.)
 - **Demo zum Herzeigen:** https://tegel.bbs-lingen-tg.workers.dev/vorschau.html bzw. https://menkoban.github.io/BBS-Lingen-T-G-Chatbot/vorschau.html
 - **Antworttest 62/62** (`tests/TESTBERICHT.md`): Fakten, Zahlen, Dialoge, 5 Sprachen, Zuständigkeit ✓
 - Wissensbasis 403 Dokumente inkl. Texterkennung (Plakate, Scan-PDFs), Anmeldeportal, Wegweiser „Welche Schulform passt?“

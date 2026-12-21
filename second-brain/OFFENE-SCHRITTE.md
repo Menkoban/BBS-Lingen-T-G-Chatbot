@@ -20,6 +20,7 @@
 
 ## ✅ Schritt 3 – Antwortqualität (erledigt 20.12.2026, 45/45)
 - [x] Fremdsprachige Antworten wurden verworfen → behoben (20.12.)
+- [ ] **Andre:** Im Cloudflare-Konto unter „AI → Workers AI“ nachsehen, warum das Tageskontingent (10.000 Neuronen) am 21.12. auch 7 Stunden nach dem Zurücksetzen noch als aufgebraucht gemeldet wird (Verbrauchskurve ansehen). Solange es leer ist, arbeitet Tegel ohne Bedeutungs-Suche (nur Wort-Suche) – Antworten kommen trotzdem.
 - [ ] Gemma 4 / GLM bei Workers AI liefern leer (Nachdenk-Modelle) → Parameter prüfen, sonst Llama behalten
 - [x] `DEBUG` aus, `ALLOWED_ORIGINS` begrenzt (Schulseite + Demo-Seiten)
 - [x] FOS-Gestaltung-Frage: wird jetzt korrekt beantwortet (Realschulabschluss, Praktikum, Frist 15.02.)
