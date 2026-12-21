@@ -41,3 +41,4 @@
 - **21.12.2026 nachmittags** – Versuch „verlinkte PDFs aus dem Wissen direkt mitgeben“ gemessen: kein Gewinn (744–749) → verworfen. Stand bleibt 749/775.
 - **21.12.2026 nachmittags** – Synonyme für „wie lange“, „versichert“, „Bücher“ ergänzt → Audit 750/775.
 - **21.12.2026 12:35 UTC** – Workers-AI-Kontingent wieder frei: Bedeutungs-Suche meldet Eichung 0,99, keine Fehler. Groq: noch 27/28 von 100 Anfragen je Modell.
+- **21.12.2026 nachmittags** – Andre entscheidet: Ferientermine bleiben drin.
