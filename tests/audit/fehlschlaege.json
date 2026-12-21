@@ -12,18 +12,6 @@
   ]
  },
  {
-  "r": "datei",
-  "frage": "wer kümmert sich um die finanzen der schule",
-  "pfad": "01_schule/unser-team.md",
-  "beleg": "Niklas Laumann",
-  "abweichend": true,
-  "top": [
-   "01_schule/unser-team.md",
-   "07_service/dokumente/2026-02-04-schulen.md",
-   "07_service/dokumente/230315organisationsrahmen-bbslingen.md"
-  ]
- },
- {
   "r": "fehl",
   "frage": "welche ki programme werden an der schule verwendet",
   "pfad": "01_schule/unterrichttools.md",
@@ -157,30 +145,6 @@
  },
  {
   "r": "fehl",
-  "frage": "krieg ich frei vom chef für prüfungsvorbereitung technikerschule",
-  "pfad": "04_vollzeit/technikerschule/bildungsveranstaltungen-nach-dem-niedersaechsischen-bildungsurlaubsgesetz-nbildu.md",
-  "beleg": "nach dem Niedersächsischen Bildungsurlaubsgesetz",
-  "abweichend": true,
-  "top": [
-   "01_schule/leitung-uebersicht.md",
-   "01_schule/unser-team.md",
-   "04_vollzeit/technikerschule/vz-f2e.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "chatten mit lehrern statt mails schreiben geht das",
-  "pfad": "07_service/e-learning.md",
-  "beleg": "**IServ-Messenger** schafft Abhilfe",
-  "abweichend": true,
-  "top": [
-   "07_service/e-learning.md",
-   "07_service/dokumente/schreiben-ministerin-handyhandreichung-ma-leitung-schulen-12-11-2025.md",
-   "06_schulleben/sv-schuelervertretung.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "wo geb ich mein zeugnis ab für die kfz berufsfachschule",
   "pfad": "07_service/dokumente/bfr-info-arbeitsmaterial-2026-neu.md",
   "beleg": "in den Briefkasten der Schule einwerfen",
@@ -237,6 +201,18 @@
    "04_vollzeit/bfs/vz-bfsdual-2.md",
    "08_aktuelles/2026-02-25_bfsdual_aenderungen.md",
    "04_vollzeit/bfs/vz-bfr.md"
+  ]
+ },
+ {
+  "r": "fehl",
+  "frage": "ab wann gibt es die neue duale berufsfachschule",
+  "pfad": "07_service/dokumente/250909ueberblick-bfs-dual-traeger1.md",
+  "beleg": "Start: Schuljahr 2026/27",
+  "abweichend": true,
+  "top": [
+   "08_aktuelles/2026-02-25_bfsdual_aenderungen.md",
+   "04_vollzeit/bfs/vz-bfsdual-2.md",
+   "04_vollzeit/bfs/vz-bfsdual-2.md"
   ]
  },
  {

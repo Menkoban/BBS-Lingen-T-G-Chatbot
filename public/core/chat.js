@@ -64,7 +64,7 @@ const ABSENCE_RE = /\bkrank|krankmeld|krankschreib|fehlzeit|fehltag|entschuldig|
 const PRIVACY_RE = /datenschutz|was (ihr|sie|die schule) über mich|über mich (speicher|gespeichert)|meine daten|daten (löschen|gelöscht|auskunft)|dsgvo/i;
 const TIMETABLE_RE = /stundenplan|vertretungs|wann (hab|habe|haben|hat)[^?]*\b(unterricht|schule)\b[^?]*(wo|steht|sehe|nachsehen|nachschauen)|(unterricht|stunde\w*|schule) (fällt|ausfällt|fallen)|fällt[^?]*\baus\b|ausfall|untis|infobildschirm/i;
 const HISTORY_RE = /vorgänger|(wer war|früher\w*|ehemalig\w*)[^?]*(schulleiter|direktor|rektor)|vor (herrn?|frau) \w+ (der |die )?(schulleiter|direktor|chef)|seit wann (gibt|besteht|existiert)[^?]*(schule|bbs|euch)|wie alt ist die (schule|bbs)|wann wurde die (schule|bbs)[^?]*(gegründet|gebaut|eröffnet)|gründung|schulgeschichte|geschichte (der|eurer|unserer|von der) (schule|bbs)/i;
-const LEAD_FIRST_RE = /abteilungsleit|schulleit|\bleitung\b|wer leitet|hausmeister|personalrat|personalvertretung|gleichstellung|schulassisten|\bteam\b|\bchef(in)?\b|direktor|rektor/i;
+const LEAD_FIRST_RE = /abteilungsleit|schulleit|\bleitung\b|wer leitet|hausmeister|personalrat|personalvertretung|gleichstellung|schulassisten|\bteam\b|(?<!\b(?:vom|mein|meinem|meinen|meine|meiner|beim|dem) )\bchef(in)?\b|direktor|rektor|\bfinanzen\b|finanzmanagement|personalmanagement/i;
 const LEAD_RE = new RegExp(`${LEAD_FIRST_RE.source}|zuständig|verantwortlich|ansprechp`, 'i');
 const FIELD_RE = /elektr|metall|holz|bau|chemi|farb|maler|lack|fahrzeug|kfz|auto|it-|\bit\b|informat|friseur|körper|kosmet|mechatron|tischler|maurer|zimmer/i;
 
@@ -73,15 +73,19 @@ export function mergeAdjacent(hits) {
   const out = [];
   for (const h of hits) {
     const prev = out.find((o) => o.doc === h.doc && typeof o.i === 'number' && typeof h.i === 'number' && (h.i === o.last + 1 || h.i === o.first - 1));
-    if (!prev) { out.push({ ...h, first: h.i, last: h.i }); continue; }
+    if (!prev) { out.push({ ...h, first: h.i, last: h.i, hFirst: h.chunk.h, hLast: h.chunk.h }); continue; }
     const before = h.i === prev.first - 1;
     const [a, b] = before ? [h.chunk.t, prev.chunk.t] : [prev.chunk.t, h.chunk.t];
     // Überlappung der Abschnitte (bis ~200 Zeichen) nur einmal übernehmen
     let k = Math.min(220, a.length, b.length);
     while (k > 20 && !a.endsWith(b.slice(0, k))) k--;
-    const joined = k > 20 ? a + b.slice(k) : `${a}\n${b}`;
+    // Beginnt der hintere Abschnitt unter einer anderen Überschrift (z. B. ein Name auf der Team-Seite), gehört sie in den Text –
+    // sonst geht sie beim Zusammenfügen verloren (Audit: „Niklas Laumann“ fehlte beim Finanzmanagement)
+    const hA = before ? h.chunk.h : prev.hLast, hB = before ? prev.hFirst : h.chunk.h;
+    const label = hB && hB !== hA ? `\n\n**${String(hB).split(' › ').pop()}**\n` : '';
+    const joined = k > 20 ? a + label + b.slice(k) : `${a}\n${label}${b}`;
     prev.chunk = { ...(before ? h.chunk : prev.chunk), t: joined };
-    if (before) prev.first = h.i; else prev.last = h.i;
+    if (before) { prev.first = h.i; prev.hFirst = h.chunk.h; } else { prev.last = h.i; prev.hLast = h.chunk.h; }
   }
   return out;
 }
@@ -153,7 +157,10 @@ export function selectContext(index, searchQ, q, hist, { budget = 9000, qvec = n
   // Fragen nach Leitung/Abteilungsleitern/Zuständigen → Seite „Unser Team“ (Schulleitung, Abteilungen 1 bis 5, Hausmeister …) ganz mitgeben.
   // Dort heißen die Abteilungsleiter „Verantwortliche“, deshalb fand die Suche sie nicht (Praxistest: nur 2 von 5 genannt).
   if (index.docChunks && (LEAD_RE.test(qq) || (hist.length && LEAD_RE.test(prevUser) && q.split(' ').length < 4))) {
-    const team = [...index.docChunks('01_schule/leitung-uebersicht.md'), ...index.docChunks('01_schule/unser-team.md')];
+    let team = [...index.docChunks('01_schule/leitung-uebersicht.md'), ...index.docChunks('01_schule/unser-team.md')];
+    // Gezielt gefragter Bereich (Finanzen, Hausmeister, Sekretariat …) → dessen Abschnitt der langen Team-Seite zuerst, sonst fällt er aus dem Budget
+    const area = qq.match(/finanz|hausmeister|sekretariat|personalrat|gleichstellung|schulassisten|sozialarbeit/i)?.[0];
+    if (area) { const re = new RegExp(area, 'i'); const hit = (h) => re.test(`${h.chunk.h || ''}\n${h.chunk.t}`); team = [...team.filter(hit), ...team.filter((h) => !hit(h))]; }
     const rest = hits.filter((h) => !/01_schule\/(unser-team|leitung-uebersicht)\.md$/.test(h.doc.path));
     // „Ansprechpartner für Maler?“ meint meist die Person auf der Berufsseite → nur die kurze Leitungs-Übersicht ergänzen,
     // nicht die ganze Team-Seite (sie verdrängte im Audit die Berufsseiten)
