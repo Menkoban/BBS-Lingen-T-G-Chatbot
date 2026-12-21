@@ -40,3 +40,4 @@
 - **21.12.2026 nachmittags** – Bleibt im Kontext Platz frei, werden die übrigen Abschnitte der bestplatzierten kurzen Seiten/Flyer angehängt (Termine stehen oft im letzten Abschnitt; Robotik-Workshop). Audit 749/775 (97 %).
 - **21.12.2026 nachmittags** – Versuch „verlinkte PDFs aus dem Wissen direkt mitgeben“ gemessen: kein Gewinn (744–749) → verworfen. Stand bleibt 749/775.
 - **21.12.2026 nachmittags** – Synonyme für „wie lange“, „versichert“, „Bücher“ ergänzt → Audit 750/775.
+- **21.12.2026 12:35 UTC** – Workers-AI-Kontingent wieder frei: Bedeutungs-Suche meldet Eichung 0,99, keine Fehler. Groq: noch 27/28 von 100 Anfragen je Modell.
