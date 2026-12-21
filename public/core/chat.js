@@ -60,6 +60,7 @@ const WORRY_RE = /stress|sorgen|kummer|mobbing|gemobbt|ärger (zu ?hause|daheim|
 const CONTACT_RE = /ansprechp|zuständig|verantwortlich|wen (kann|muss|soll|darf) (ich|man|wir)[^?]*(anrufen|fragen|ansprechen|kontaktieren|wenden)|an wen[^?]*(wenden|richten|schreiben)|wer (leitet|betreut|unterrichtet|kümmert)|kontakt(person|daten)?\b/i;
 const COST_RE = /\bkoste(t|n)\b|schulgeld|gebühr|umsonst|gratis|kostenlos|kostenfrei|was muss (ich|man) (be)?zahlen|teuer/i;
 const SCHOOLDAY_RE = /berufsschultag|schultag|unterrichtstag|an welche[nm] tag|welche[rn]? (wochen)?tag|wann (hat|habe|hab|haben|ist|muss|müssen)[^?]*(berufsschule|schule|unterricht)|wie oft[^?]*(schule|berufsschule)|block(unterricht|plan|wochen)?\b|in welchem raum/i;
+const TIMETABLE_RE = /stundenplan|vertretungs|wann (hab|habe|haben|hat)[^?]*\b(unterricht|schule)\b[^?]*(wo|steht|sehe|nachsehen|nachschauen)|(unterricht|stunde\w*|schule) (fällt|ausfällt|fallen)|fällt[^?]*\baus\b|ausfall|untis|infobildschirm/i;
 const HISTORY_RE = /seit wann (gibt|besteht|existiert)[^?]*(schule|bbs|euch)|wie alt ist die (schule|bbs)|wann wurde die (schule|bbs)[^?]*(gegründet|gebaut|eröffnet)|gründung|schulgeschichte|geschichte (der|eurer|unserer|von der) (schule|bbs)/i;
 const LEAD_FIRST_RE = /abteilungsleit|schulleit|\bleitung\b|wer leitet|hausmeister|personalrat|personalvertretung|gleichstellung|schulassisten|\bteam\b|\bchef(in)?\b|direktor|rektor/i;
 const LEAD_RE = new RegExp(`${LEAD_FIRST_RE.source}|zuständig|verantwortlich|ansprechp`, 'i');
@@ -84,16 +85,16 @@ export function mergeAdjacent(hits) {
 }
 
 /** Abschnitte für die KI auswählen: Suche (mit Verlauf), bei Beratungsfragen der komplette Wegweiser, Zeichen-Budget. */
-export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = null, qvecHist = null } = {}) {
+export function selectContext(index, searchQ, q, hist, { budget = 9000, qvec = null, qvecHist = null } = {}) {
   const prevUser = [...hist].reverse().find((m) => m.role === 'user')?.content || '';
   // Muster auch an der (bei Fremdsprachen ins Deutsche übersetzten) Suchfrage prüfen, sonst greifen sie nur bei deutschen Fragen
   const qq = searchQ && searchQ !== q ? `${q} ${searchQ}` : q;
   const guidance = WEGWEISER_RE.test(qq) || askedGuidance(hist) || (WEGWEISER_RE.test(prevUser) && q.split(' ').length < 14);
   // Abschnitte sind ca. 600 Zeichen lang (benachbarte werden unten wieder zusammengefügt): 20 Kandidaten, bis zu 6 je Dokument.
   // Im Audit besser als größere Abschnitte (79 % → 82,5 %), weil mehr verschiedene Stellen ins Zeichen-Budget passen.
-  let hits = index.search(searchQ, { k: 20, perDoc: 6, qvec });
+  let hits = index.search(searchQ, { k: 30, perDoc: 6, qvec });
   if (prevUser && (q.split(' ').length < 8 || FOLLOWUP_RE.test(q) || guidance)) {
-    const merged = index.search(`${searchQ} ${prevUser}`, { k: 20, perDoc: 6, qvec: qvecHist || qvec });
+    const merged = index.search(`${searchQ} ${prevUser}`, { k: 30, perDoc: 6, qvec: qvecHist || qvec });
     const seen = new Set(hits.map((h) => h.chunk));
     // Kurze Folgefragen: Treffer mit Verlauf zuerst (die Frage allein ist zu unbestimmt)
     hits = q.split(' ').length < 5 || FOLLOWUP_RE.test(q)
@@ -123,6 +124,11 @@ export function selectContext(index, searchQ, q, hist, { budget = 7000, qvec = n
     if (dates.length) hits = [...dates, ...hits.filter((h) => !/08_aktuelles\/termine\.md$/.test(h.doc.path)).slice(0, 10)];
   }
   // Persönliche Sorgen → Seite „Beratung / Sozialarbeit“ mit den Ansprechpersonen vollständig mitgeben
+  // Stundenplan/Vertretung/Ausfall: Die kurze Seite „Stundenplan“ (IServ → Infobildschirm) ging im Audit gegen die lange Schulordnung unter.
+  if (TIMETABLE_RE.test(qq) && index.docChunks) {
+    const plan = index.docChunks('07_service/stundenplan.md');
+    if (plan.length) hits = [...plan, ...hits.filter((h) => !/07_service\/stundenplan\.md$/.test(h.doc.path))];
+  }
   if (WORRY_RE.test(qq) && index.docChunks) {
     const help = index.docChunks('02_anmeldung_beratung/beratung-sozialarbeit.md');
     if (help.length) hits = [...help, ...hits.filter((h) => !/beratung-sozialarbeit\.md$/.test(h.doc.path)).slice(0, 6)];

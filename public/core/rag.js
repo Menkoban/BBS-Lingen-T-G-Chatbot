@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-21j';
+export const SEARCH_VERSION = 's2026-12-21k';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 /** Mindest-Ähnlichkeit, ab der ein reiner Bedeutungs-Treffer zählt (darunter: Plauderei/Unsinn → keine Quelle) */
@@ -68,7 +68,7 @@ export const SYNONYMS = {
   technikerin: 'technikerschule fachschule', technikerschule: 'fachschule techniker staatlich geprüfte', technikerschul: 'fachschule techniker', bvj: 'berufsvorbereitungsjahr', bek: 'berufseinstiegsklasse',
   tz: 'teilzeit berufsschule', berufsschule: 'teilzeit ausbildungsberufe', azubi: 'auszubildende ausbildung berufsschule',
   azubis: 'auszubildende ausbildung berufsschule', lehre: 'ausbildung', lehrling: 'auszubildende ausbildung',
-  sv: 'schülervertretung', rdl: 'leitstelle', it: 'informationstechnik fachinformatiker',
+  sv: 'schülervertretung', friseure: 'friseur körperpflege fachgruppe', ki: 'künstliche intelligenz unterrichtstools tools', rassismus: 'vielfalt diskriminierung', diskriminierung: 'vielfalt', förderverein: 'förderung verein institut', rdl: 'leitstelle', it: 'informationstechnik fachinformatiker',
   fiae: 'fachinformatiker anwendungsentwicklung', fisi: 'fachinformatiker systemintegration',
   kfz: 'fahrzeugtechnik kraftfahrzeug mechatroniker', auto: 'fahrzeugtechnik kfz',
   friseur: 'körperpflege', friseurin: 'körperpflege', frisör: 'körperpflege friseur',

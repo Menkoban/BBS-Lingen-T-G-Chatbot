@@ -12,18 +12,6 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "kann ich nachmittags noch jemanden erreichen",
-  "pfad": "00_stammdaten/kontakt.md",
-  "beleg": "14:00 Uhr – 15:00 Uhr",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/technikerschule/bbs-meets-big-m.md",
-   "04_vollzeit/bvj/vz-bvj-koerperpflege.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/unterricht-am-feldhaecksler-krone-big-x-1180.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "ich bin krank, wie melde ich mich ab",
   "pfad": "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
@@ -69,30 +57,6 @@
    "01_schule/unser-team.md",
    "07_service/dokumente/2026-02-04-schulen.md",
    "07_service/dokumente/230315organisationsrahmen-bbslingen.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "welche ki programme werden an der schule verwendet",
-  "pfad": "01_schule/unterrichttools.md",
-  "beleg": "DeepSeek",
-  "abweichend": true,
-  "top": [
-   "01_schule/schulprogramm-2026-bbs-tg.md",
-   "01_schule/schulprogramm-2026-bbs-tg.md",
-   "07_service/dokumente/2026-03-18-osterbrief-eltern-und-erziehungsberechtigte-einfachere-sprache.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "tut die schule was gegen rassismus und mobbing",
-  "pfad": "01_schule/vielfalt.md",
-  "beleg": "diskriminierende Strukturen aktiv abzubauen",
-  "abweichend": true,
-  "top": [
-   "02_anmeldung_beratung/beratung-sozialarbeit.md",
-   "01_schule/schulprogramm-2026-bbs-tg.md",
-   "07_service/dokumente/qb-uebersicht.md"
   ]
  },
  {
@@ -144,18 +108,6 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "gibts einen förderverein für technik ausbildung",
-  "pfad": "05_weiterbildung/learning-institut.md",
-  "beleg": "Förderung der Ausbildung auf technisch-naturwissenschaftlichen Gebieten",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "welche lehrerfortbildungen gibts dieses schuljahr",
   "pfad": "05_weiterbildung/steinbeis-transferzentrum.md",
@@ -189,18 +141,6 @@
    "03_teilzeit_berufsschule/uebersicht.md",
    "03_teilzeit_berufsschule/uebersicht.md",
    "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "neuigkeiten von der sv",
-  "pfad": "06_schulleben/schuelervertretung.md",
-  "beleg": "SV Wahl im Schuljahr 2022/2023",
-  "abweichend": true,
-  "top": [
-   "06_schulleben/schuelervertretung.md",
-   "06_schulleben/sv-schuelervertretung.md",
-   "06_schulleben/neue-schuelervertretung.md"
   ]
  },
  {
@@ -259,7 +199,7 @@
   "abweichend": true,
   "top": [
    "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/bautechnik/tz-bma.md",
+   "03_teilzeit_berufsschule/uebersicht.md",
    "03_teilzeit_berufsschule/bautechnik/tz-bma.md"
   ]
  },
@@ -301,18 +241,6 @@
  },
  {
   "r": "datei",
-  "frage": "it systemkaufmann berufsschule lingen?",
-  "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-it-system-management.md",
-  "beleg": "ausschließlich für das 1. Ausbildungsjahr",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "schlosser lehre ansprechpartner",
   "pfad": "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
   "beleg": "Herr Bussmann",
@@ -321,18 +249,6 @@
    "03_teilzeit_berufsschule/metalltechnik/tz-mfk.md",
    "03_teilzeit_berufsschule/metalltechnik/tz-mm11.md",
    "04_vollzeit/bfs/vz-bfb.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "metallhelfer ausbildung wo prüfung",
-  "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mfk.md",
-  "beleg": "Prüfung bei der IHK und HWK",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/metalltechnik/tz-mmk.md",
-   "03_teilzeit_berufsschule/elektrotechnik/tz-eeg.md",
-   "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md"
   ]
  },
  {
@@ -372,7 +288,7 @@
   ]
  },
  {
-  "r": "fehl",
+  "r": "datei",
   "frage": "nach der 8. klasse ohne abschluss abgegangen was kann ich machen",
   "pfad": "04_vollzeit/bes/vz-bes1.md",
   "beleg": "aus der achten Klasse der Hauptschule",
@@ -441,18 +357,6 @@
    "03_teilzeit_berufsschule/elektrotechnik/tz-ems.md",
    "03_teilzeit_berufsschule/elektrotechnik/tz-ein.md",
    "04_vollzeit/fos/vz-fog.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "abi mit realschule?",
-  "pfad": "04_vollzeit/bg/vz-bg.md",
-  "beleg": "mit erweitertem Sekundarabschluss I",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/wegweiser.md",
-   "04_vollzeit/uebersicht.md",
-   "02_anmeldung_beratung/anmeldungen2026.md"
   ]
  },
  {
@@ -565,30 +469,6 @@
  },
  {
   "r": "fehl",
-  "frage": "wann hab ich morgen unterricht wo steht das",
-  "pfad": "07_service/stundenplan.md",
-  "beleg": "klicken Sie dort auf “Infobildschirm”",
-  "abweichend": true,
-  "top": [
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "01_schule/wocken-it-partner.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "brauch ich einen laptop als it assistent",
-  "pfad": "07_service/buecherlisten/buecherliste-bita-2026-2.md",
-  "beleg": "die Verwendung eines Notebooks",
-  "abweichend": true,
-  "top": [
-   "01_schule/wocken-it-partner.md",
-   "04_vollzeit/bita/vz-bita-2.md",
-   "04_vollzeit/technikerschule/vz-f2b.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "brauch ich arbeitsschuhe für die malerklasse",
   "pfad": "07_service/dokumente/2-brief-arbeitsmaterialien24-25.md",
   "beleg": "1 Paar Sicherheitsschuhe",
@@ -597,30 +477,6 @@
    "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fbm.md",
    "02_anmeldung_beratung/berufsschultage.md",
    "03_teilzeit_berufsschule/farbtechnik_raumgestaltung/tz-fml.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "erster schultag bfs fahrzeugtechnik uhrzeit",
-  "pfad": "07_service/dokumente/bfr-info-arbeitsmaterial-2026-neu.md",
-  "beleg": "Donnerstag, den 13. August 2026, um 07:55 Uhr",
-  "abweichend": true,
-  "top": [
-   "02_anmeldung_beratung/berufsschultage.md",
-   "04_vollzeit/bfs/vz-bfr.md",
-   "04_vollzeit/bfs/vz-bfr.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wo geb ich mein zeugnis ab für die kfz berufsfachschule",
-  "pfad": "07_service/dokumente/bfr-info-arbeitsmaterial-2026-neu.md",
-  "beleg": "in den Briefkasten der Schule einwerfen",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfr.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md"
   ]
  },
  {
@@ -685,18 +541,6 @@
  },
  {
   "r": "fehl",
-  "frage": "von wann bis wann ist das holz praktikum im frühjahr 2026",
-  "pfad": "07_service/dokumente/betriebliche-ausbildung2526-ostern.md",
-  "beleg": "09. März 2026 bis 20. März 2026",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfh.md",
-   "04_vollzeit/fos/vz-fos_praktikum.md",
-   "02_anmeldung_beratung/berufsschultage.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "ist der schüler im betrieb versichert bfs holz",
   "pfad": "07_service/dokumente/betriebliche-ausbildung2526-herbst.md",
   "beleg": "versicherungsrechtlich abgesichert",
@@ -745,18 +589,6 @@
  },
  {
   "r": "datei",
-  "frage": "kann ich in der bfs dual den realschulabschluss machen",
-  "pfad": "07_service/flyer/flyer-bfs-dual.md",
-  "beleg": "Deine Abschlussmöglichkeiten",
-  "abweichend": true,
-  "top": [
-   "07_service/flyer/flyer-bfs-dual.md",
-   "08_aktuelles/2026-02-25_bfsdual_aenderungen.md",
-   "08_aktuelles/2026-02-25_bfsdual_aenderungen.md"
-  ]
- },
- {
-  "r": "datei",
   "frage": "modulbeschreibung techniker maschinenbau",
   "pfad": "07_service/dokumente/2024-modulhandbuch-fachschule-maschinentechnik-online.md",
   "beleg": "Modulhandbuch für die zweijährige Fachschule",
@@ -765,18 +597,6 @@
    "07_service/stundentafeln/stundentafel-fsmt.md",
    "04_vollzeit/technikerschule/vz-f2e.md",
    "07_service/dokumente/2024-modulhandbuch-fachschule-maschinentechnik-online.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "handy im unterricht erlaubt?",
-  "pfad": "07_service/dokumente/schreiben-ministerin-handyhandreichung-sus-sekii-13-11-2025.md",
-  "beleg": "Regeln für den Umgang mit Handys und",
-  "abweichend": true,
-  "top": [
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "07_service/dokumente/schreiben-ministerin-handyhandreichung-erziehungsberechtigte-einfsprache-13-11-2.md",
-   "08_aktuelles/2025-11-13_briefe-der-ministerin.md"
   ]
  },
  {
@@ -789,18 +609,6 @@
    "07_service/dokumente/schreiben-ministerin-handyhandreichung-erziehungsberechtigte-einfsprache-13-11-2.md",
    "07_service/dokumente/schreiben-ministerin-handyhandreichung-erziehungsberechtigte-einfsprache-13-11-2.md",
    "07_service/dokumente/2026-03-18-osterbrief-eltern-und-erziehungsberechtigte-einfachere-sprache.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "bekommen schüler tablets vom land",
-  "pfad": "07_service/dokumente/2026-03-18-osterbrief-eltern-und-erziehungsberechtigte.md",
-  "beleg": "mit digitalen Endgeräten auszustatten",
-  "abweichend": true,
-  "top": [
-   "07_service/digitales-emsland-jugendticket.md",
-   "07_service/dokumente/2026-03-18-osterbrief-eltern-und-erziehungsberechtigte-einfachere-sprache.md",
-   "07_service/dokumente/2026-03-18-osterbrief-eltern-und-erziehungsberechtigte.md"
   ]
  },
  {
@@ -864,30 +672,6 @@
   ]
  },
  {
-  "r": "datei",
-  "frage": "welche berufsfelder gibt es an der bbs lingen tg",
-  "pfad": "07_service/dokumente/upload-bbs-schulpraesentationen-stand-24-02-1.md",
-  "beleg": "Wohin führt mein Weg an der",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "brauch ich einen nachweis von der berufsberatung für die anmeldung bfs mechatronik",
-  "pfad": "07_service/dokumente/schulfolder-neuelektrotechnikmechatronik.md",
-  "beleg": "Bescheinigung der Bundesagentur für Arbeit",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfem.md",
-   "04_vollzeit/bfs/vz-bfem.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md"
-  ]
- },
- {
   "r": "fehl",
   "frage": "wer leitet die bfs elektrotechnik mechatronik",
   "pfad": "07_service/dokumente/schulfolder-neuelektrotechnikmechatronik.md",
@@ -924,18 +708,6 @@
   ]
  },
  {
-  "r": "datei",
-  "frage": "welche noten brauch ich für die bita",
-  "pfad": "07_service/flyer/flyer-bita-2023.md",
-  "beleg": "mindestens befriedigende Leistungen",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bita/vz-bita-2.md",
-   "04_vollzeit/bita/vz-bita-2.md",
-   "04_vollzeit/bita/vz-bita-2.md"
-  ]
- },
- {
   "r": "fehl",
   "frage": "wie viele stunden praktikum fos gestaltung klasse 11",
   "pfad": "07_service/flyer/flyer-fog-2023.md",
@@ -957,18 +729,6 @@
    "04_vollzeit/fos/vz-fos_praktikum.md",
    "04_vollzeit/fos/vz-fot.md",
    "04_vollzeit/fos/vz-fos_praktikum.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "was kann ich nach der fos gestaltung studieren",
-  "pfad": "07_service/flyer/flyer-fog-2023.md",
-  "beleg": "Architektur, der Innenarchitektur und des Grafikdesigns",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/wegweiser.md",
-   "04_vollzeit/uebersicht.md",
-   "04_vollzeit/fos/vz-fog.md"
   ]
  },
  {
@@ -1032,18 +792,6 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "hat man robotik im maschinentechnik techniker",
-  "pfad": "07_service/stundentafeln/stundentafel-fsmt.md",
-  "beleg": "CNC Fertigungstechnik, Robotik",
-  "abweichend": false,
-  "top": [
-   "04_vollzeit/wegweiser.md",
-   "04_vollzeit/technikerschule/vz-f2m.md",
-   "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "gibt es in der schule kostenlos trinkwasser zum abfüllen",
   "pfad": "08_aktuelles/2022-07-01_wasserspender-eingeweiht-sv-projekt-abgeschlossen.md",
@@ -1065,18 +813,6 @@
    "07_service/dokumente/kean-a3-plakat-energiesparschule-druck-mitrahmen-060922.md",
    "07_service/dokumente/kean-a3-plakat-energiesparschule-druck-mitrahmen-060922.md",
    "08_aktuelles/2022-09-14_energie-sparen-klima-schuetzen.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wer hat 2023 den online vortrag für eltern über social media gehalten",
-  "pfad": "08_aktuelles/2023-04-26_whatsapp-instagram-und-tiktok-was-geht-uns-eltern-das-an.md",
-  "beleg": "Medienpädagoge Moritz Becker",
-  "abweichend": true,
-  "top": [
-   "07_service/dokumente/schreiben-ministerin-handyhandreichung-ma-leitung-schulen-12-11-2025.md",
-   "01_schule/schulprogramm-2026-bbs-tg.md",
-   "07_service/dokumente/schreiben-ministerin-handyhandreichung-ma-leitung-schulen-12-11-2025.md"
   ]
  },
  {
