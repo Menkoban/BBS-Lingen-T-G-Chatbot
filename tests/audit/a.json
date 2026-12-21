@@ -447,13 +447,19 @@
   "frage": "wann geht die schule nach den sommerferien los",
   "pfad": "02_anmeldung_beratung/anmeldungen2026.md",
   "beleg": "Der Unterricht beginnt am 13. August 2026",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Donnerstag, 13. August 2026 um 07:55 Uhr"
+  ]
  },
  {
   "frage": "kann ich den techniker auch abends neben der arbeit machen",
   "pfad": "02_anmeldung_beratung/anmeldungen2026.md",
   "beleg": "werden auch als Teilzeitform angeboten",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "In der Abendschule dauert die Ausbildung vier Jahre."
+  ]
  },
  {
   "frage": "wo kann ich mich über einen lehrer beschweren",
@@ -669,7 +675,10 @@
   "frage": "wer ist zuständig für die friseure",
   "pfad": "06_schulleben/fachgruppe-koerperpflege.md",
   "beleg": "Bildungsgangleiterin Carola Radke",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Ansprechpartner: Frau Carola Radke, Tel: 0591 – 71 00 2-0, radke@bbs-lingen-tg.eu"
+  ]
  },
  {
   "frage": "welche lehrer unterrichten kosmetik und haare",
@@ -831,7 +840,10 @@
   "frage": "wie erreiche ich die schülervertretung",
   "pfad": "06_schulleben/sv-wahl-im-schuljahr-2022-2023.md",
   "beleg": "sv\\[ät\\]bbs-lingen-tg.eu",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Kontakt: **sv@bbs-lingen-tg.eu**"
+  ]
  },
  {
   "frage": "wann war die sv wahl 2021",

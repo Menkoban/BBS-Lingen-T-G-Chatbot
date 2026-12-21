@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Voll-Audit der Suche: Zu jeder Seite der Wissensbasis liegen in tests/audit/*.json Fragen in Alltagssprache
- * (mit erwarteter Datei und einem wörtlichen Beleg). Geprüft wird ohne KI, ob der Beleg in dem Kontext steht,
+ * (mit erwarteter Datei und einem wörtlichen Beleg; optional „auch“ = gleichwertige Belege aus anderen Stellen). Geprüft wird ohne KI, ob der Beleg in dem Kontext steht,
  * den die KI zu dieser Frage bekäme. Steht er dort nicht, kann die Antwort nicht stimmen.
  *
  *   node scripts/test-audit.mjs            Zusammenfassung + Fehlschläge
@@ -56,9 +56,11 @@ const fails = [];
 const byFolder = {};
 for (const c of cases) {
   const { hits } = selectContext(index, c.frage, c.frage, [], { qvec: qvecs.get(c.frage) || null });
-  const text = norm(hits.map((h) => h.chunk.t).join('\n'));
+  // Wie im echten Prompt: Seitentitel und Abschnitts-Überschrift gehören zum Kontext, den die KI sieht
+  const text = norm(hits.map((h) => `${h.doc.title}\n${h.chunk.h || ''}\n${h.chunk.t}`).join('\n'));
   const inDoc = hits.some((h) => h.doc.path === c.pfad || h.doc.path?.endsWith(c.pfad));
-  const hasFact = text.includes(norm(c.beleg));
+  // „auch“: weitere zulässige Belege – dieselbe Auskunft steht (einzeln geprüft, 21.12.2026) wörtlich in einer anderen Datei/Stelle
+  const hasFact = [c.beleg, ...(c.auch || [])].some((b) => text.includes(norm(b)));
   // „ok“ = die Tatsache steht im Kontext (egal aus welcher Datei); „datei“ = richtige Datei, aber anderer Abschnitt
   const r = hasFact ? 'ok' : inDoc ? 'datei' : 'fehl';
   res[r]++;

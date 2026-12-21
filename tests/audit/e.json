@@ -69,7 +69,10 @@
   "frage": "gibt es in der schule kostenlos trinkwasser zum abfüllen",
   "pfad": "08_aktuelles/2022-07-01_wasserspender-eingeweiht-sv-projekt-abgeschlossen.md",
   "beleg": "Einweihung des Wasserspenders",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "steht dieser Wasserspender zum Wohle der Schülerinnen und Schüler jetzt in der Pausenhalle der BBS Lingen"
+  ]
  },
  {
   "frage": "wie viele azubis haben 2022 die fahrrad gesellenprüfung bestanden",
@@ -87,7 +90,10 @@
   "frage": "habt ihr ein plakat zum strom sparen in der schule",
   "pfad": "08_aktuelles/2022-09-14_energie-sparen-klima-schuetzen.md",
   "beleg": "Energie sparen – Klima schützen",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Energie sparen und Klima schützen"
+  ]
  },
  {
   "frage": "seit wann ist die bbs europaschule",
@@ -321,7 +327,10 @@
   "frage": "was ist mit b strang und f strang passiert",
   "pfad": "08_aktuelles/2026-02-25_bfsdual_aenderungen.md",
   "beleg": "Wegfall der bisherigen Y-Struktur",
-  "abweichend": false
+  "abweichend": false,
+  "auch": [
+   "Eine Entscheidung nach dem ersten Halbjahr entfällt künftig vollständig."
+  ]
  },
  {
   "frage": "wie erreiche ich die elternvertretung vom landkreis",
@@ -339,13 +348,19 @@
   "frage": "bus kommt ständig zu spät an wen können sich eltern wenden",
   "pfad": "08_aktuelles/2026-05-21_der-kreiselternrat-emsland-stellt-seine-aktuelle-arbeit-themen-und-projekte-vor.md",
   "beleg": "Schülerbeförderung & Schulwege",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Auch das Thema Schülerbeförderung beschäftigt den Kreiselternrat regelmäßig."
+  ]
  },
  {
   "frage": "mein sohn ist in der 9 und will mal programmieren ausprobieren geht das bei euch",
   "pfad": "08_aktuelles/2026-06-30_workshopbbs.md",
   "beleg": "Jahrgangsstufen 9 bis 12",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Jahrgangsstufen 9-12"
+  ]
  },
  {
   "frage": "um wieviel uhr sind die schnupper workshops im herbst",
@@ -357,7 +372,10 @@
   "frage": "kostet der 3d druck kurs für schüler was",
   "pfad": "08_aktuelles/2026-06-30_workshopbbs.md",
   "beleg": "Die Teilnahme ist kostenlos",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Die Teilnahme ist für dich kostenlos."
+  ]
  },
  {
   "frage": "wer wurde 2026 innungssieger bei den metallern",
@@ -375,7 +393,10 @@
   "frage": "wer ist ansprechpartner für maschinen und anlagenführer",
   "pfad": "08_aktuelles/2026-08-17_aktuelles-in-der-metalltechnik.md",
   "beleg": "schulte@bbs-lingen-tg.eu",
-  "abweichend": false
+  "abweichend": false,
+  "auch": [
+   "Herr Patrick Schulte, Telefon 0591-71 00 20"
+  ]
  },
  {
   "frage": "wann kriegen die gesellen im sommer ihr schulzeugnis",

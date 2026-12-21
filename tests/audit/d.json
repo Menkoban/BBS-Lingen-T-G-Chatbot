@@ -153,7 +153,10 @@
   "frage": "wie reserviere ich ein gespräch mit dem lehrer am sprechtag",
   "pfad": "07_service/sprechtag.md",
   "beleg": "Terminbuchung Sprechtag",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "[Bitte klicken Sie hier, um zum Buchungssystem zu gelangen.](https://bbs-lingen-tg.de/zbv/focke/sprechtag/"
+  ]
  },
  {
   "frage": "sprechtag anmelden link",
@@ -363,7 +366,10 @@
   "frage": "wann ist das betriebspraktikum bfs holztechnik",
   "pfad": "07_service/dokumente/einschulung-2526-holztechnik.md",
   "beleg": "1. Zeitraum: 29.09.25 bis 10.10.25",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "in der Zeit vom 29. September 2025 bis 10. Oktober 2025, an 10 Arbeitstagen zu je 8 Stunden"
+  ]
  },
  {
   "frage": "zeichenplatte ausleihen was kostet das",
@@ -441,7 +447,10 @@
   "frage": "wie lange praktikum in der bfs chemie",
   "pfad": "07_service/dokumente/infos-eltern-2025.md",
   "beleg": "ein insgesamt vierwöchiges betriebliches Praktikum",
-  "abweichend": false
+  "abweichend": false,
+  "auch": [
+   "findet vor den Herbstferien und vor den Osterferien für jeweils zwei Wochen eine praktische Ausbildung (Praktikum)"
+  ]
  },
  {
   "frage": "wann hat chemikant block",
@@ -645,7 +654,10 @@
   "frage": "modulbeschreibung techniker maschinenbau",
   "pfad": "07_service/dokumente/2024-modulhandbuch-fachschule-maschinentechnik-online.md",
   "beleg": "Modulhandbuch für die zweijährige Fachschule",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Konstruktion 1 – Achsen und Wellen o Maschinenelemente unterscheiden und berechnen (Achsen und Wellen)."
+  ]
  },
  {
   "frage": "in welchem semester schreibt man die abschlussarbeit als techniker",
@@ -723,7 +735,10 @@
   "frage": "alkohol an karneval infos für eltern",
   "pfad": "07_service/dokumente/2026-elternbrief-karneval.md",
   "beleg": "Elterninformation (nicht nur) für die Karnevalstage",
-  "abweichend": false
+  "abweichend": false,
+  "auch": [
+   "Daher möchten wir Ihnen als Eltern ein paar Informationen zukommen lassen, die in der Karnevalszeit"
+  ]
  },
  {
   "frage": "saufen an fasching was muss ich als schüler wissen",
@@ -765,7 +780,10 @@
   "frage": "seit wann gibt es die berufsschule in lingen",
   "pfad": "07_service/dokumente/190509-rz-bbs-lingen-es.md",
   "beleg": "1832 war die Geburtsstunde",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "### 1832Gewerbliche Sonntagsschulen zu Lingen"
+  ]
  },
  {
   "frage": "lehrplan chemikant berufsschule",
@@ -861,7 +879,10 @@
   "frage": "wer leitet die bfs elektrotechnik mechatronik",
   "pfad": "07_service/dokumente/schulfolder-neuelektrotechnikmechatronik.md",
   "beleg": "Herr Le Calvez, Bildungsgangleiter",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Ihr Ansprechpartner: Herr Le Calvez, Tel.: 0591 – 71 00 2-0 lecalvez@bbs-lingen-tg.eu"
+  ]
  },
  {
   "frage": "was kostet die technikerschule bau",
@@ -927,7 +948,10 @@
   "frage": "kann man an der bbs lingen technik abitur machen",
   "pfad": "07_service/flyer/flyer-berufliches-gymnasium-2025.md",
   "beleg": "erwirbst du die Allgemeine Hochschulreife",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "in drei Jahren die allgemeine Hochschulreife erlangen"
+  ]
  },
  {
   "frage": "voraussetzung berufliches gymnasium technik",
@@ -945,7 +969,10 @@
   "frage": "bis wann bewerben bfs kfz",
   "pfad": "07_service/flyer/flyer-bfs-fahrzeugtechnik-2022.md",
   "beleg": "in der Regel bis zum 15. Februar",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Der Anmeldeschluss für die Vollzeit-Schulformen ist in der Regel jedes Jahr der 15. Februar."
+  ]
  },
  {
   "frage": "wer ist zuständig für die berufsfachschule fahrzeugtechnik",
@@ -1089,7 +1116,10 @@
   "frage": "tipps für betriebe die schülerpraktikanten nehmen",
   "pfad": "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md",
   "beleg": "Ein Leitfaden für Betriebe",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Einfache, für den Ausbildungsberuf typische Aufgaben stellen ideale Arbeitsaufträge für Praktikanten dar."
+  ]
  },
  {
   "frage": "wie oft darf ich den praktikumsbetrieb wechseln fos gestaltung",
@@ -1119,7 +1149,10 @@
   "frage": "wo kann ich praktikum für fos gestaltung machen firmenliste",
   "pfad": "07_service/praktikum/fog-praktikumspartner.md",
   "beleg": "Mögliche Praktikumsbetriebe",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Für die Suche geeigneter Praktikumspartner steht Ihnen folgendes Dokument ergänzend zur Verfügung:"
+  ]
  },
  {
   "frage": "werbeagenturen für jahrespraktikum gestaltung",

@@ -57,7 +57,10 @@
   "frage": "hauptschulabschluss nachholen",
   "pfad": "04_vollzeit/bes/vz-bes2.md",
   "beleg": "erwirbt diesen mit dem erfolgreichen Besuch",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Hauptschulabschluss hat, erwirbt diesen mit dem erfolgreichen Abschluss der BES (vgl. §28 BbS-VO)."
+  ]
  },
  {
   "frage": "bes2 wie viele stunden pro woche",
@@ -729,7 +732,10 @@
   "frage": "smart home schulung gebäudeautomation techniker",
   "pfad": "04_vollzeit/technikerschule/schueler-der-fachschule-elektrotechnik-erhalten-knx-zertifikate.md",
   "beleg": "zertifizierten Schulungsstätten der KNX-Association",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Fachschule Elektrotechnik der BBS-Lingen Technik und Gestaltung auf die Zertifizierung der KNX-Association vor"
+  ]
  },
  {
   "frage": "umfrage für betriebe technikerschule link",

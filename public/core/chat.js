@@ -164,7 +164,7 @@ export function selectContext(index, searchQ, q, hist, { budget = 9000, qvec = n
   // Er steht meist ganz unten auf der Seite und fehlte sonst (Praxistest: falscher Name bei Land- und Baumaschinenmechatroniker).
   if (CONTACT_RE.test(qq) && index.docChunks) {
     const pages = [...new Set(hits.filter((h) => h.doc.type === 'Webseite' && !/unser-team|leitung-uebersicht/.test(h.doc.path)).map((h) => h.doc.path))].slice(0, 3);
-    const contacts = pages.flatMap((p) => index.docChunks(p).filter((h) => /ansprechpartner|ansprechperson|bildungsgangleit|fachgruppenleit|kontakt\b/i.test(h.chunk.t)).slice(0, 2));
+    const contacts = pages.flatMap((p) => index.docChunks(p).filter((h) => /ansprechpartner|ansprechperson|bildungsgangleit|fachgruppenleit|kontakt\b|informationen erteil|auskunft erteil/i.test(`${h.chunk.h || ''}\n${h.chunk.t}`)).slice(0, 2));
     if (contacts.length) hits = [...contacts, ...hits.filter((h) => !contacts.some((c) => c.chunk === h.chunk))];
   }
   // „Was kostet die Schule?“ ohne bestimmte Schulform → die allgemeine Aussage aus den Anmelde-Informationen zuerst
@@ -186,7 +186,11 @@ export function selectContext(index, searchQ, q, hist, { budget = 9000, qvec = n
       const exact = (l) => words.some((w) => new RegExp(`(^|[\\s/·:])${w}(?![a-zäöüß])`, 'i').test(l));
       lines.sort((a, b) => exact(b) - exact(a));
       const hit = { ...all[0], chunk: { ...all[0].chunk, t: `Auszug aus der Liste der Berufsschultage (Klasse, Beruf, Ausbildungsjahr, Unterrichtstag oder Block, Raum). Zeilen, deren Beruf genau zur Frage passt, stehen zuerst; nenne deren Tage bzw. „Blockunterricht“ für jedes Ausbildungsjahr und erwähne ähnliche Berufe nur kurz:\n${lines.join('\n')}` } };
-      hits = [hit, ...hits.filter((h) => !/berufsschultage\.md$/.test(h.doc.path)).slice(0, 10)];
+      // Der Kopf der Seite (Einschulung am ersten Tag, Treffpunkt Pausenhalle) gehört dazu – er fehlte sonst im Kontext
+      hits = [hit, all[0], ...hits.filter((h) => !/berufsschultage\.md$/.test(h.doc.path)).slice(0, 10)];
+    } else if (all.length) {
+      // Kein bestimmter Beruf genannt → wenigstens der Kopf der Liste (Einschulung, Treffpunkt) steht vorn
+      hits = [all[0], ...hits.filter((h) => h.chunk !== all[0].chunk)];
     }
   }
   // Fragen zur Schulgeschichte („seit wann gibt es die Schule?“) → die Chronik ganz mitgeben

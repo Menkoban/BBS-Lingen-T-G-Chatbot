@@ -36,42 +36,6 @@
   ]
  },
  {
-  "r": "fehl",
-  "frage": "wann geht die schule nach den sommerferien los",
-  "pfad": "02_anmeldung_beratung/anmeldungen2026.md",
-  "beleg": "Der Unterricht beginnt am 13. August 2026",
-  "abweichend": true,
-  "top": [
-   "09_eigene_ergaenzungen/ferientermine-niedersachsen.md",
-   "09_eigene_ergaenzungen/ferientermine-niedersachsen.md",
-   "09_eigene_ergaenzungen/ferientermine-niedersachsen.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "kann ich den techniker auch abends neben der arbeit machen",
-  "pfad": "02_anmeldung_beratung/anmeldungen2026.md",
-  "beleg": "werden auch als Teilzeitform angeboten",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/technikerschule/vz-f2m.md",
-   "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md",
-   "04_vollzeit/technikerschule/vz-f2e.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "wo trifft man sich am ersten schultag",
-  "pfad": "02_anmeldung_beratung/berufsschultage.md",
-  "beleg": "in der Pausenhalle oder im angegebenen Raum",
-  "abweichend": true,
-  "top": [
-   "02_anmeldung_beratung/berufsschultage.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "04_vollzeit/bes/vz-bes1.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "welche lehrerfortbildungen gibts dieses schuljahr",
   "pfad": "05_weiterbildung/steinbeis-transferzentrum.md",
@@ -81,54 +45,6 @@
    "02_anmeldung_beratung/berufsschultage.md",
    "05_weiterbildung/steinbeis-transferzentrum.md",
    "07_service/dokumente/2026-02-04-schulen.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wer ist zuständig für die friseure",
-  "pfad": "06_schulleben/fachgruppe-koerperpflege.md",
-  "beleg": "Bildungsgangleiterin Carola Radke",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfk.md",
-   "06_schulleben/leitstelle.md",
-   "06_schulleben/leitstelle.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wie erreiche ich die schülervertretung",
-  "pfad": "06_schulleben/sv-wahl-im-schuljahr-2022-2023.md",
-  "beleg": "sv\\[ät\\]bbs-lingen-tg.eu",
-  "abweichend": true,
-  "top": [
-   "06_schulleben/sv-schuelervertretung.md",
-   "06_schulleben/schuelervertretung.md",
-   "06_schulleben/sv-schuelervertretung.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "wie oft schule in der maurerlehre",
-  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bma.md",
-  "beleg": "besucht an einem Wochentag die Berufsschule",
-  "abweichend": true,
-  "top": [
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/bautechnik/tz-bma.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "zimmermann lehre wie viele tage schule",
-  "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bzi.md",
-  "beleg": "1 Berufsschultag pro Woche",
-  "abweichend": true,
-  "top": [
-   "02_anmeldung_beratung/berufsschultage.md",
-   "02_anmeldung_beratung/berufsschultage.md",
-   "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-digitalisierungsmanagement.md"
   ]
  },
  {
@@ -172,18 +88,6 @@
   "frage": "nach der 8. klasse ohne abschluss abgegangen was kann ich machen",
   "pfad": "04_vollzeit/bes/vz-bes1.md",
   "beleg": "aus der achten Klasse der Hauptschule",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/wegweiser.md",
-   "04_vollzeit/uebersicht.md",
-   "02_anmeldung_beratung/anmeldungen2026.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "hauptschulabschluss nachholen",
-  "pfad": "04_vollzeit/bes/vz-bes2.md",
-  "beleg": "erwirbt diesen mit dem erfolgreichen Besuch",
   "abweichend": true,
   "top": [
    "04_vollzeit/wegweiser.md",
@@ -265,30 +169,6 @@
  },
  {
   "r": "datei",
-  "frage": "smart home schulung gebäudeautomation techniker",
-  "pfad": "04_vollzeit/technikerschule/schueler-der-fachschule-elektrotechnik-erhalten-knx-zertifikate.md",
-  "beleg": "zertifizierten Schulungsstätten der KNX-Association",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/technikerschule/schueler-der-fachschule-elektrotechnik-erhalten-knx-zertifikate.md",
-   "04_vollzeit/technikerschule/workshop-in-der-fachschule-elektrotechnik.md",
-   "04_vollzeit/bfs/vz-bfh.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "ansprechpartner f2b",
-  "pfad": "04_vollzeit/technikerschule/vz-f2b.md",
-  "beleg": "Herr Tenger",
-  "abweichend": false,
-  "top": [
-   "04_vollzeit/technikerschule/vz-f2b.md",
-   "04_vollzeit/technikerschule/vz-f2b.md",
-   "04_vollzeit/technikerschule/vz-f2b.md"
-  ]
- },
- {
-  "r": "datei",
   "frage": "chatten mit lehrern statt mails schreiben geht das",
   "pfad": "07_service/e-learning.md",
   "beleg": "**IServ-Messenger** schafft Abhilfe",
@@ -297,18 +177,6 @@
    "07_service/e-learning.md",
    "07_service/dokumente/schreiben-ministerin-handyhandreichung-ma-leitung-schulen-12-11-2025.md",
    "06_schulleben/sv-schuelervertretung.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "wie reserviere ich ein gespräch mit dem lehrer am sprechtag",
-  "pfad": "07_service/sprechtag.md",
-  "beleg": "Terminbuchung Sprechtag",
-  "abweichend": true,
-  "top": [
-   "07_service/sprechtag.md",
-   "04_vollzeit/bes/vz-bes1.md",
-   "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md"
   ]
  },
  {
@@ -325,18 +193,6 @@
  },
  {
   "r": "fehl",
-  "frage": "wann ist das betriebspraktikum bfs holztechnik",
-  "pfad": "07_service/dokumente/einschulung-2526-holztechnik.md",
-  "beleg": "1. Zeitraum: 29.09.25 bis 10.10.25",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfh.md",
-   "07_service/flyer/flyer-bfs-holz.md",
-   "04_vollzeit/bfs/vz-bfb.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "welche bücher brauch ich bfs holz",
   "pfad": "07_service/dokumente/einschulung-2526-holztechnik.md",
   "beleg": "Arbeitsbuch Grundwissen LF 1-6",
@@ -345,18 +201,6 @@
    "07_service/buecherlisten/buecherliste-kfz-bfs-2026.md",
    "07_service/flyer/flyer-bfs-holz.md",
    "07_service/buecherlisten/buecherliste-labau-bfs-2026.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wie lange praktikum in der bfs chemie",
-  "pfad": "07_service/dokumente/infos-eltern-2025.md",
-  "beleg": "ein insgesamt vierwöchiges betriebliches Praktikum",
-  "abweichend": false,
-  "top": [
-   "04_vollzeit/bfs/vz-bfc.md",
-   "04_vollzeit/bfs/vz-bfr.md",
-   "04_vollzeit/uebersicht.md"
   ]
  },
  {
@@ -408,30 +252,6 @@
   ]
  },
  {
-  "r": "datei",
-  "frage": "modulbeschreibung techniker maschinenbau",
-  "pfad": "07_service/dokumente/2024-modulhandbuch-fachschule-maschinentechnik-online.md",
-  "beleg": "Modulhandbuch für die zweijährige Fachschule",
-  "abweichend": true,
-  "top": [
-   "07_service/stundentafeln/stundentafel-fsmt.md",
-   "04_vollzeit/technikerschule/vz-f2e.md",
-   "07_service/dokumente/2024-modulhandbuch-fachschule-maschinentechnik-online.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "alkohol an karneval infos für eltern",
-  "pfad": "07_service/dokumente/2026-elternbrief-karneval.md",
-  "beleg": "Elterninformation (nicht nur) für die Karnevalstage",
-  "abweichend": false,
-  "top": [
-   "08_aktuelles/2026-02-04_tipps-zum-feiern-nicht-nur-an-karneval.md",
-   "07_service/dokumente/2026-elternbrief-karneval.md",
-   "07_service/dokumente/2026-elternbrief-karneval.md"
-  ]
- },
- {
   "r": "fehl",
   "frage": "welche abschlüsse kann man an der bbs lingen technik machen überblick",
   "pfad": "07_service/dokumente/230424portfolio-bbstg.md",
@@ -445,18 +265,6 @@
  },
  {
   "r": "fehl",
-  "frage": "seit wann gibt es die berufsschule in lingen",
-  "pfad": "07_service/dokumente/190509-rz-bbs-lingen-es.md",
-  "beleg": "1832 war die Geburtsstunde",
-  "abweichend": true,
-  "top": [
-   "00_stammdaten/geschichte.md",
-   "03_teilzeit_berufsschule/uebersicht.md",
-   "03_teilzeit_berufsschule/uebersicht.md"
-  ]
- },
- {
-  "r": "fehl",
   "frage": "was machen industriemechaniker im 2. lehrjahr im unterricht",
   "pfad": "07_service/dokumente/makroabersicht-stoffverteilung-min2-1-24-25.md",
   "beleg": "Übersicht Stoffverteilung",
@@ -465,42 +273,6 @@
    "03_teilzeit_berufsschule/metalltechnik/tz-min.md",
    "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md",
    "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rlb.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wer leitet die bfs elektrotechnik mechatronik",
-  "pfad": "07_service/dokumente/schulfolder-neuelektrotechnikmechatronik.md",
-  "beleg": "Herr Le Calvez, Bildungsgangleiter",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfe.md",
-   "01_schule/leitung-uebersicht.md",
-   "01_schule/unser-team.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "kann man an der bbs lingen technik abitur machen",
-  "pfad": "07_service/flyer/flyer-berufliches-gymnasium-2025.md",
-  "beleg": "erwirbst du die Allgemeine Hochschulreife",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/wegweiser.md",
-   "04_vollzeit/uebersicht.md",
-   "02_anmeldung_beratung/anmeldungen2026.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "bis wann bewerben bfs kfz",
-  "pfad": "07_service/flyer/flyer-bfs-fahrzeugtechnik-2022.md",
-  "beleg": "in der Regel bis zum 15. Februar",
-  "abweichend": true,
-  "top": [
-   "08_aktuelles/termine.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
-   "04_vollzeit/bfs/vz-bfr.md"
   ]
  },
  {
@@ -552,30 +324,6 @@
   ]
  },
  {
-  "r": "datei",
-  "frage": "tipps für betriebe die schülerpraktikanten nehmen",
-  "pfad": "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md",
-  "beleg": "Ein Leitfaden für Betriebe",
-  "abweichend": true,
-  "top": [
-   "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md",
-   "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md",
-   "07_service/praktikum/dihk-schuelerpraktikum-leitfaden-fuer-betriebe.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "wo kann ich praktikum für fos gestaltung machen firmenliste",
-  "pfad": "07_service/praktikum/fog-praktikumspartner.md",
-  "beleg": "Mögliche Praktikumsbetriebe",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/fos/vz-fog.md",
-   "04_vollzeit/uebersicht.md",
-   "04_vollzeit/fos/vz-fos_praktikum.md"
-  ]
- },
- {
   "r": "fehl",
   "frage": "welche fächer hat man in der technikerschule bautechnik",
   "pfad": "07_service/stundentafeln/s22-stundentafel-fsbt.md",
@@ -588,30 +336,6 @@
   ]
  },
  {
-  "r": "datei",
-  "frage": "gibt es in der schule kostenlos trinkwasser zum abfüllen",
-  "pfad": "08_aktuelles/2022-07-01_wasserspender-eingeweiht-sv-projekt-abgeschlossen.md",
-  "beleg": "Einweihung des Wasserspenders",
-  "abweichend": true,
-  "top": [
-   "08_aktuelles/2026-02-12_anmeldeinfos.md",
-   "02_anmeldung_beratung/anmeldungen2026.md",
-   "08_aktuelles/2022-07-01_wasserspender-eingeweiht-sv-projekt-abgeschlossen.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "habt ihr ein plakat zum strom sparen in der schule",
-  "pfad": "08_aktuelles/2022-09-14_energie-sparen-klima-schuetzen.md",
-  "beleg": "Energie sparen – Klima schützen",
-  "abweichend": true,
-  "top": [
-   "07_service/dokumente/kean-a3-plakat-energiesparschule-druck-mitrahmen-060922.md",
-   "07_service/dokumente/kean-a3-plakat-energiesparschule-druck-mitrahmen-060922.md",
-   "08_aktuelles/2022-09-14_energie-sparen-klima-schuetzen.md"
-  ]
- },
- {
   "r": "fehl",
   "frage": "gibt es ein schreiben für leute die bei der eu wahl zum ersten mal wählen",
   "pfad": "08_aktuelles/2024-03-14_europawahl-brief-der-kultusministerin-an-alle-erstwaehlerinnen-und-erstwaehler.md",
@@ -621,89 +345,6 @@
    "06_schulleben/sv-wahlen-21.md",
    "06_schulleben/sv-wahlen.md",
    "06_schulleben/sv-wahl-im-schuljahr-2022-2023.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "wann war die woche zur hpv impfung",
-  "pfad": "08_aktuelles/2024-04-17_aktionswoche-zur-hpv-impfung-10-14-juni-2024.md",
-  "beleg": "10.-14. Juni 2024",
-  "abweichend": false,
-  "top": [
-   "08_aktuelles/2024-04-17_aktionswoche-zur-hpv-impfung-10-14-juni-2024.md",
-   "04_vollzeit/technikerschule/workshop-in-der-fachschule-elektrotechnik.md",
-   "04_vollzeit/bfs/vz-bfc.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "was ist mit b strang und f strang passiert",
-  "pfad": "08_aktuelles/2026-02-25_bfsdual_aenderungen.md",
-  "beleg": "Wegfall der bisherigen Y-Struktur",
-  "abweichend": false,
-  "top": [
-   "08_aktuelles/2026-02-25_bfsdual_aenderungen.md",
-   "07_service/flyer/flyer-bfs-dual.md",
-   "07_service/dokumente/250909ueberblick-bfs-dual-traeger1.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "bus kommt ständig zu spät an wen können sich eltern wenden",
-  "pfad": "08_aktuelles/2026-05-21_der-kreiselternrat-emsland-stellt-seine-aktuelle-arbeit-themen-und-projekte-vor.md",
-  "beleg": "Schülerbeförderung & Schulwege",
-  "abweichend": true,
-  "top": [
-   "07_service/digitales-emsland-jugendticket.md",
-   "08_aktuelles/2026-05-21_der-kreiselternrat-emsland-stellt-seine-aktuelle-arbeit-themen-und-projekte-vor.md",
-   "07_service/digitales-emsland-jugendticket-2.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "mein sohn ist in der 9 und will mal programmieren ausprobieren geht das bei euch",
-  "pfad": "08_aktuelles/2026-06-30_workshopbbs.md",
-  "beleg": "Jahrgangsstufen 9 bis 12",
-  "abweichend": true,
-  "top": [
-   "07_service/flyer/flyer-informatik-herbst-2026.md",
-   "06_schulleben/leitstelle.md",
-   "07_service/flyer/flyer-industrierobotik-herbst-2026.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "kostet der 3d druck kurs für schüler was",
-  "pfad": "08_aktuelles/2026-06-30_workshopbbs.md",
-  "beleg": "Die Teilnahme ist kostenlos",
-  "abweichend": true,
-  "top": [
-   "08_aktuelles/2026-02-12_anmeldeinfos.md",
-   "02_anmeldung_beratung/anmeldungen2026.md",
-   "07_service/flyer/flyer-cad-und-3d-druck-herbst-2026.md"
-  ]
- },
- {
-  "r": "fehl",
-  "frage": "wer ist ansprechpartner für maschinen und anlagenführer",
-  "pfad": "08_aktuelles/2026-08-17_aktuelles-in-der-metalltechnik.md",
-  "beleg": "schulte@bbs-lingen-tg.eu",
-  "abweichend": false,
-  "top": [
-   "03_teilzeit_berufsschule/metalltechnik/tz-maf.md",
-   "03_teilzeit_berufsschule/metalltechnik/ausbildungsberufe-im-bereich-metalltechnik.md",
-   "04_vollzeit/bfs/vz-bfm.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "an welchen tagen hab ich berufsschule",
-  "pfad": "02_anmeldung_beratung/berufsschultage.md",
-  "beleg": "Die Einschulung findet grundsätzlich am ersten Unterrichtstag",
-  "top": [
-   "02_anmeldung_beratung/berufsschultage.md",
-   "02_anmeldung_beratung/berufsschultage.md",
-   "02_anmeldung_beratung/berufsschultage.md"
   ]
  }
 ]

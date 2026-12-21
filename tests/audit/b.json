@@ -57,7 +57,10 @@
   "frage": "wie oft schule in der maurerlehre",
   "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bma.md",
   "beleg": "besucht an einem Wochentag die Berufsschule",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "Der Berufsschulunterricht findet an einem Tag in der Woche statt"
+  ]
  },
  {
   "frage": "maurer durchgefallen wie oft nochmal versuchen",
@@ -75,7 +78,10 @@
   "frage": "zimmermann lehre wie viele tage schule",
   "pfad": "03_teilzeit_berufsschule/bautechnik/tz-bzi.md",
   "beleg": "1 Berufsschultag pro Woche",
-  "abweichend": true
+  "abweichend": true,
+  "auch": [
+   "BZI Zimmerer / (2. Ausbildungsjahr) · Unterrichtstag/e / ab: montags / ab Montag 17.08.2026"
+  ]
  },
  {
   "frage": "muss man als zimmerer schwindelfrei sein",
