@@ -14,6 +14,8 @@ Wer möchte, dass Tegel diese Fragen beantwortet, hat zwei Wege:
 
 ## Zum Ausfüllen (alles in spitzen Klammern ersetzen oder die Zeile löschen)
 
+*(Erledigt am 21.12.2026: Die landesweiten Ferientermine 2026/2027 und 2027/2028 stehen schon in `knowledge/09_eigene_ergaenzungen/ferientermine-niedersachsen.md`. Hier nur noch schulinterne freie Tage und den ersten Schultag eintragen.)*
+
 **Ferien im Schuljahr <2026/2027>:** Herbstferien <Datum bis Datum>, Weihnachtsferien <…>, Halbjahresferien <…>, Osterferien <…>,
 Pfingstferien/Brückentage <…>, Sommerferien <…>. Erster Schultag nach den Sommerferien: <Datum>.
 

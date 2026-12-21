@@ -66,9 +66,9 @@
   "beleg": "Der Unterricht beginnt am 13. August 2026",
   "abweichend": true,
   "top": [
+   "09_eigene_ergaenzungen/ferientermine-niedersachsen.md",
    "04_vollzeit/fos/vz-fog.md",
-   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md",
-   "02_anmeldung_beratung/berufsschultage.md"
+   "01_schule/250707schulordnung-bbs-lingentg-v8-2025.md"
   ]
  },
  {
@@ -573,18 +573,6 @@
    "08_aktuelles/2026-02-25_bfsdual_aenderungen.md",
    "04_vollzeit/bfs/vz-bfsdual-2.md",
    "04_vollzeit/bfs/vz-bfsdual-2.md"
-  ]
- },
- {
-  "r": "datei",
-  "frage": "bfs dual wie viele tage schule und wie viele im betrieb",
-  "pfad": "07_service/flyer/flyer-bfs-dual.md",
-  "beleg": "drei Tage Betriebspraxis, zwei Tage Unterricht",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/bfs/vz-bfsdual-2.md",
-   "04_vollzeit/bfs/vz-bfsdual-2.md",
-   "02_anmeldung_beratung/berufsschultage.md"
   ]
  },
  {

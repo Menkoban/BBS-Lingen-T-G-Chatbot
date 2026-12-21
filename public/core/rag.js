@@ -28,7 +28,7 @@ hätte hätten wäre wären gern gerne beim bzw usw okay ok klar sagen sag erkl�
 /** Domänenspezifische Synonyme und Abkürzungen (Schlüssel = kleingeschriebenes Wort). */
 /** Bei JEDER Änderung an der Suche (Synonyme, Gewichte, Stoppwörter …) hochzählen – sonst liefert der Antwortspeicher
  *  bis zu 24 h lang noch Antworten, die mit der alten Suche entstanden sind. */
-export const SEARCH_VERSION = 's2026-12-21k';
+export const SEARCH_VERSION = 's2026-12-21l';
 
 /** Schulformen, Berufe und Alltagswörter der BBS Lingen T&G. Abkürzungen (siehe ABBREVIATIONS) zählen voll. */
 /** Mindest-Ähnlichkeit, ab der ein reiner Bedeutungs-Treffer zählt (darunter: Plauderei/Unsinn → keine Quelle) */
@@ -68,7 +68,7 @@ export const SYNONYMS = {
   technikerin: 'technikerschule fachschule', technikerschule: 'fachschule techniker staatlich geprüfte', technikerschul: 'fachschule techniker', bvj: 'berufsvorbereitungsjahr', bek: 'berufseinstiegsklasse',
   tz: 'teilzeit berufsschule', berufsschule: 'teilzeit ausbildungsberufe', azubi: 'auszubildende ausbildung berufsschule',
   azubis: 'auszubildende ausbildung berufsschule', lehre: 'ausbildung', lehrling: 'auszubildende ausbildung',
-  sv: 'schülervertretung', friseure: 'friseur körperpflege fachgruppe', ki: 'künstliche intelligenz unterrichtstools tools', rassismus: 'vielfalt diskriminierung', diskriminierung: 'vielfalt', förderverein: 'förderung verein institut', rdl: 'leitstelle', it: 'informationstechnik fachinformatiker',
+  sv: 'schülervertretung', osterferien: 'ferien ferientermine', herbstferien: 'ferien ferientermine', weihnachtsferien: 'ferien ferientermine', winterferien: 'halbjahresferien zeugnisferien ferien', zeugnisferien: 'halbjahresferien ferien', pfingstferien: 'ferien ferientermine', brückentag: 'himmelfahrt ferien unterrichtsfrei', schulfrei: 'ferien unterrichtsfrei', zeugnisse: 'halbjahreszeugnisse zeugnis', zeugnisausgabe: 'halbjahreszeugnisse ausgabe', friseure: 'friseur körperpflege fachgruppe', ki: 'künstliche intelligenz unterrichtstools tools', rassismus: 'vielfalt diskriminierung', diskriminierung: 'vielfalt', förderverein: 'förderung verein institut', rdl: 'leitstelle', it: 'informationstechnik fachinformatiker',
   fiae: 'fachinformatiker anwendungsentwicklung', fisi: 'fachinformatiker systemintegration',
   kfz: 'fahrzeugtechnik kraftfahrzeug mechatroniker', auto: 'fahrzeugtechnik kfz',
   friseur: 'körperpflege', friseurin: 'körperpflege', frisör: 'körperpflege friseur',
@@ -91,7 +91,7 @@ export const SYNONYMS = {
   bücher: 'bücherliste buecherliste arbeitsmaterial', buch: 'bücherliste', bücherliste: 'buecherliste',
   material: 'bücherliste arbeitsmaterial', mensa: 'speiseplan essen cafeteria', essen: 'mensa speiseplan cafeteria',
   stundenplan: 'stundenplan webuntis', praktikum: 'praktikumsvertrag praktikumsbestimmungen praktikumspartner',
-  termine: 'orgaplan termin veranstaltungen', infoveranstaltung: 'termine veranstaltungen infoveranstaltungen', infoveranstaltungen: 'termine veranstaltungen', infotag: 'termine infoveranstaltungen veranstaltungen', infoabend: 'termine infoveranstaltungen veranstaltungen', veranstaltung: 'termine veranstaltungen', veranstaltungen: 'termine', schnuppertag: 'termine infoveranstaltungen veranstaltungen', ferien: 'orgaplan ferien', krank: 'krankmeldung entschuldigung fehlzeiten',
+  termine: 'orgaplan termin veranstaltungen', infoveranstaltung: 'termine veranstaltungen infoveranstaltungen', infoveranstaltungen: 'termine veranstaltungen', infotag: 'termine infoveranstaltungen veranstaltungen', infoabend: 'termine infoveranstaltungen veranstaltungen', veranstaltung: 'termine veranstaltungen', veranstaltungen: 'termine', schnuppertag: 'termine infoveranstaltungen veranstaltungen', ferien: 'ferien ferientermine schulferien', krank: 'krankmeldung entschuldigung fehlzeiten',
   entschuldigung: 'fehlzeiten krankmeldung', handy: 'smartphone schulordnung', regeln: 'schulordnung',
   beratung: 'sozialarbeit beratungslehrkraft', probleme: 'beratung sozialarbeit', sorgen: 'beratung sozialarbeit', abteilungsleiter: 'abteilung verantwortliche zuständig', abteilungsleiterin: 'abteilung verantwortliche zuständig', abteilungsleitung: 'abteilung verantwortliche zuständig', schulleiter: 'schulleitung', schulleiterin: 'schulleitung', direktor: 'schulleiter schulleitung', rektor: 'schulleiter schulleitung', chef: 'schulleiter schulleitung', stress: 'beratung sozialarbeit probleme', ärger: 'beratung sozialarbeit probleme', mobbing: 'beratung sozialarbeit probleme', gemobbt: 'beratung sozialarbeit probleme', kummer: 'beratung sozialarbeit', streit: 'beratung sozialarbeit konflikten', reden: 'beratung einzelberatung', sozialarbeiter: 'schulsozialarbeiter sozialarbeit beratung', sozialarbeiterin: 'schulsozialarbeiterin sozialarbeit beratung', vertrauenslehrer: 'beratungslehrer beratung', beratungslehrer: 'beratung sozialarbeit', geschichte: 'schulgeschichte gegründet', gegründet: 'geschichte',
   ticket: 'jugendticket fahrkarte', bus: 'jugendticket schülerbeförderung', fahrkarte: 'jugendticket schülerbeförderung',
@@ -104,7 +104,7 @@ export const SYNONYMS = {
   tagen: 'unterrichtstag schultage einschulung teilzeitberufsschule', schultag: 'unterrichtstag schultage einschulung',
   schultage: 'unterrichtstag einschulung teilzeitberufsschule', berufsschultag: 'unterrichtstag schultage einschulung',
   berufsschultage: 'unterrichtstag schultage einschulung', wochentag: 'unterrichtstag schultage', blockunterricht: 'unterrichtstag schultage block',
-  einschulung: 'unterrichtstag schultage erster schultag', schulbeginn: 'einschulung unterrichtstag unterricht beginnt', sommerferien: 'unterricht beginnt einschulung', schulstart: 'einschulung unterricht beginnt',
+  einschulung: 'unterrichtstag schultage erster schultag', schulbeginn: 'einschulung unterrichtstag unterricht beginnt', sommerferien: 'ferien ferientermine unterricht beginnt', schulstart: 'einschulung unterricht beginnt',
   // Kurzformen der Berufsfelder
   elektro: 'elektrotechnik elektroniker', metall: 'metalltechnik', holz: 'holztechnik', bau: 'bautechnik',
   farbe: 'farbtechnik raumgestaltung', fahrzeug: 'fahrzeugtechnik', fahrzeuge: 'fahrzeugtechnik', autos: 'fahrzeugtechnik kfz',

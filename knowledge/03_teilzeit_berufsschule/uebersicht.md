@@ -3,7 +3,7 @@ titel: "Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS L
 quelle: "https://www.bbs-lingen-tg.de/bildungsangebote/"
 typ: "Übersicht"
 kategorie: "03_teilzeit_berufsschule"
-stand: "2026-12-20"
+stand: "2026-12-21"
 ---
 
 # Übersicht: Alle Ausbildungsberufe (Berufsschule, Teilzeit) an der BBS Lingen Technik und Gestaltung
