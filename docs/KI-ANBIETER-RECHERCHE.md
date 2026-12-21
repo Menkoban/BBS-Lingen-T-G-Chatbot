@@ -293,3 +293,39 @@ Nachrecherche (Websuche 21.12.): Cerebras, Mistral, GitHub Models, Gemini (EU) u
 Nicht empfohlen: mehrere Konten beim selben Anbieter (verstößt gegen die Nutzungsbedingungen), gpt-oss-20b zurück in die Kette (hat Angaben erfunden).
 
 Quellen: console.groq.com/docs/prompt-caching und /docs/rate-limits; kisski.gwdg.de/leistungen/2-02-llm-service; docs.ai.gwdg.de; inference-docs.cerebras.ai/support/rate-limits; help.mistral.ai (Experiment-Plan); ai.google.dev/gemini-api/docs/rate-limits; usagepricing.com (Hugging Face 15.10.2026).
+
+---
+
+## Nachtrag 2 vom 21.12.2026 – ausführliche Nachrecherche (alle Anbietergruppen)
+
+Vier Rechercheläufe mit offiziellen Quellen; Einzelberichte mit allen URLs in `docs/recherche-2026-12-21/` (inferenz, hersteller, plattformen, eu-bildung). Rechenbasis: ca. 5.000 Eingabe- + 500 Ausgabe-Token je Antwort.
+
+### Was sich gegenüber dem 18.12. ändert
+
+- **Groq:** Es greift das Token-Tageslimit (200.000/Tag je Modell), nicht die 100 Anfragen → nur ca. **36 Antworten/Tag je Modell**, zwei Modelle ≈ 72 (console.groq.com/docs/rate-limits).
+- **Workers AI:** Llama 3.3 70B schafft nur ca. **42 Antworten/Tag**. Sparsamer (developers.cloudflare.com/workers-ai/platform/pricing): Gemma 4 26B ≈ 169, GLM-4.7-Flash ≈ 219, qwen3-30b-a3b-fp8 ≈ 261. Leere Antworten bei Gemma vermutlich, weil das Nachdenken nicht abgeschaltet ist (`chat_template_kwargs: { enable_thinking: false }`) und die Antwort im Feld `choices[0].message.content` steht statt in `response` – ungetestet.
+- **OVHcloud:** 200-$-Startguthaben gilt nur 1 Monat und braucht Zahlungsmittel; Schlüssel ohne Zahlungsmittel funktionieren nicht. Anonym bleiben 2 Anfragen/Minute je IP und Modell.
+- **Google Gemini/Gemma:** Bedingungen verbieten Gratis-Nutzung für Endnutzer im EWR und zusätzlich Apps, die voraussichtlich von unter 18-Jährigen genutzt werden (aistudio.google.com/docs/terms). Achtung: Die `:free`-Gemma-Modelle bei OpenRouter laufen über Google AI Studio.
+- **Z.ai:** Verarbeitung in Singapur (nicht China), „nicht für unter 18-Jährige“.
+- **Mistral:** Doku sagt „keine API im Free-Modus“, Hilfe-Center widerspricht → nur ein Testaufruf klärt es.
+
+### Neue Funde
+
+| Anbieter | Gratis-Angebot | Vorbehalte | Beleg |
+|---|---|---|---|
+| **Munito AI** (Munito AI France SAS, Paris) | Dauerhafter Free-Tarif: 2 Mio. Token/Tag (DeepSeek V4.1 Flash, GLM-5.3-Flash) bzw. 4 Mio./Tag je anderes Chat-Modell (z. B. Gemma 4 12B, Qwen4-35B) → rechnerisch 360–720 Antworten/Tag je Modell. EU-Host `api.eu.munito.ai`, keine Speicherung, kein Training, AVV Teil der AGB. Keine Karte, Telefon-Prüfung. | Läuft auf Restkapazität mit niedriger Priorität (503 möglich), keine Verfügbarkeitszusage; sehr junge Firma (Stammkapital 1.000 €); Kontoinhaber 18+; Deutsch-Qualität und Ausfallrate **nicht getestet**; Datenschutzerklärung/Unterauftragnehmer noch nicht gelesen | offiziell: docs.munito.ai/rate-limits, /gdpr-data-residency, legal.munito.ai/terms (14.12.2026); zweimal unabhängig abgerufen |
+| **Requesty** (Gateway) | 200 Gratis-Anfragen/Tag, ohne Karte | Gratis-Modelle nur Gemma 4 31B (30 Tage Speicherung, Standort „global“) und NVIDIA-Nemotron (Training) | offiziell: docs.requesty.ai/features/free-models |
+| **CLōD** | 50 Anfragen / 200.000 Token/Tag | Datenstandort unbekannt | offiziell: clod.io/free-cheap-ai |
+| **GWDG „Chat AI Free“** | Schulen nicht ausgeschlossen; Limits widersprüchlich (400–800/Tag bzw. 3.000/Monat) | Gratis nur „for testing and evaluation“; öffentliche Anwendungen = bezahlter Vertrag (rechnerisch ca. 4–14 €/Monat) | offiziell: docs.ai.gwdg.de, kisski.gwdg.de |
+
+### Bestätigt ohne brauchbares Gratis-Angebot
+
+Cerebras, Together, Fireworks, Hyperbolic, DeepInfra, Novita, Nebius, Chutes, Featherless, Baseten, NVIDIA NIM (nur Prototyping), Cohere (keine Produktion, nicht für Minderjährige), OpenAI (Gratis-Token nur mit Guthaben und Trainingsfreigabe), Anthropic, xAI, DeepSeek, Alibaba (nur Singapur), Kimi, Meta, Microsoft/GitHub Models, AWS Bedrock, IBM (≈ 2 Antworten/Tag), Hugging Face, Ollama Cloud, Puter, Vercel, Oracle Always Free (zu langsam), Browser-KI. Cloudflare-Förderprogramme und Nonprofit-Programme von Microsoft/Google/AWS schließen staatliche Schulen aus; KI-Servicezentren (WestAI, hessian.AI) erlauben keinen Produktivbetrieb.
+
+### Empfohlene Reihenfolge
+
+1. **Workers AI auf sparsames Modell umstellen** (Gemma 4 26B oder qwen3-30b, Nachdenken aus) → +130 bis +220 Antworten/Tag, kein neues Konto.
+2. **Dauerhafter Antwortspeicher in Cloudflare KV** → wiederholte Fragen kosten nichts.
+3. **Munito AI testen** (Konto durch Andre, Schlüssel als Secret; zuerst hinten in der Kette, Qualität und Ausfälle messen) → möglicherweise +300 bis +700/Tag bei EU-Datenhaltung.
+4. **Groq-Zwischenspeicher messen** (evtl. +22/Tag), **SambaNova** (+40/Tag).
+5. **Anfragen stellen:** GWDG (API-Key mit ehrlicher Zweckangabe, schriftliche Erlaubnis für öffentlichen Chatbot) und NLQ/Kultusministerium (AIS.chat-API).

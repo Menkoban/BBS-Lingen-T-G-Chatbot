@@ -43,3 +43,4 @@
 - **21.12.2026 12:35 UTC** – Workers-AI-Kontingent wieder frei: Bedeutungs-Suche meldet Eichung 0,99, keine Fehler. Groq: noch 27/28 von 100 Anfragen je Modell.
 - **21.12.2026 nachmittags** – Andre entscheidet: Ferientermine bleiben drin.
 - **21.12.2026 nachmittags** – Recherche „Kontingent kostenfrei erhöhen“: keine neuen Gratis-Anbieter; Hebel im eigenen System (dauerhafter Antwortspeicher, sparsameres Workers-AI-Modell, SambaNova, Anfrage GWDG/KISSKI). Nachtrag in `docs/KI-ANBIETER-RECHERCHE.md`.
+- **21.12.2026 nachmittags** – Ausführliche Nachrecherche aller Anbietergruppen (4 Läufe, Berichte in `docs/recherche-2026-12-21/`). Neu: Munito AI (Paris, großer Gratis-Tarif, ungetestet), sparsamere Workers-AI-Modelle (169–261 statt 42 Antworten/Tag). Korrekturen: Groq real ≈ 36/Tag je Modell; Google schließt auch unter 18-Jährige aus.

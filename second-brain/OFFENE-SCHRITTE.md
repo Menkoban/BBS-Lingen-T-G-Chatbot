@@ -22,7 +22,7 @@
 - [x] Fremdsprachige Antworten wurden verworfen → behoben (20.12.)
 - [ ] Audit-Rest (25 von 775, Liste in `tests/audit/fehlschlaege.json`): echte Einzelfälle, z. B. Name beim Finanzmanagement, IServ-Messenger, Termine am Ende des Robotik-Flyers, Prüfungsfächer Fachschule (nur PDF-Link), Stundentafel-/Stoffverteilungs-PDFs. Versuch „kurze Seiten vollständig mitgeben“ brachte nichts (744–746, größer schlechter) → verworfen.
 - [x] Workers-AI-Kontingent: am 21.12. um 12:35 UTC wieder frei (Eichung 0,99). Ursache vermutlich paralleles Mitstarten im Wettlauf – seit 21.12. abgestellt. Kontrolle am 22.12. 06:00 UTC, ob es über den Tag hält.
-- [ ] **Kontingent kostenfrei erhöhen** (Plan, Details in `docs/KI-ANBIETER-RECHERCHE.md`, Nachtrag 21.12.): 1) dauerhafter Antwortspeicher in Cloudflare KV, 2) sparsameres Workers-AI-Modell, 3) 👤 SambaNova-Konto, 4) 👤 Anfrage an GWDG/KISSKI, 5) Groq-Zwischenspeicher messen – wartet auf Andres Auswahl
+- [ ] **Kontingent kostenfrei erhöhen** (Plan nach Nachrecherche 21.12., Details `docs/KI-ANBIETER-RECHERCHE.md` Nachtrag 2): 1) Workers AI auf sparsames Modell (Gemma 4 26B / qwen3-30b, Nachdenken aus) – Test über GitHub-Lauf, 2) dauerhafter Antwortspeicher in Cloudflare KV, 3) 👤 Munito-AI-Konto zum Testen (EU, ungetestet), 4) Groq-Zwischenspeicher messen, 👤 SambaNova, 5) 👤 Anfragen an GWDG und NLQ/MK (AIS.chat) – wartet auf Andres Auswahl
 - [ ] Gemma 4 / GLM bei Workers AI liefern leer (Nachdenk-Modelle) → Parameter prüfen, sonst Llama behalten
 - [x] `DEBUG` aus, `ALLOWED_ORIGINS` begrenzt (Schulseite + Demo-Seiten)
 - [x] FOS-Gestaltung-Frage: wird jetzt korrekt beantwortet (Realschulabschluss, Praktikum, Frist 15.02.)
