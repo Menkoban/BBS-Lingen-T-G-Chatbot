@@ -25,3 +25,4 @@
 - **20.12.2026 spät nachts** – Belegprüfung eingebaut (fängt erfundene Adressen/Nummern/Zahlen/Namen ab), offline an 106 echten Antworten ohne Fehlalarm gegen die Wissensbasis. Live nur einmal gesehen (WLAN-Passwort → ehrliche Auskunft), weil danach alle Tageskontingente aufgebraucht waren.
 - **20.12.2026 spät nachts** – PDF-Titel angereichert, Grunddaten immer im Kontext, Anzahl der Berufe je Feld in der Übersicht → Audit 87 %.
 - **21.12.2026 nachts** – Live-Nachtest Belegprüfung: 6 KI-Antworten (dann Kontingent leer), 1 Fehler gefunden (Raum C 206 zusammengereimt) → Regel „nichts verbinden“ ergänzt; Audit-Rest durchgesehen (meist Doppelungen).
+- **21.12.2026 früh** – Rest-Nachtest: Raum C 206 jetzt richtig; neuer Fehler BAföG (Fachschule → FOS übertragen) → Regel „nicht auf andere Schulform übertragen“. Erkenntnis: Groq-Grenzen zählen gleitend über 24 h, Cloudflare-Neuronen waren um 02:00 UTC noch nicht zurückgesetzt.
