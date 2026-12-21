@@ -100,6 +100,9 @@ export const PROVIDERS = {
     // Live-Test 20.12.2026: Gemma 4 / GLM 4.7 sind „Nachdenk-Modelle“ und lieferten mit 1.200 Token leere Antworten →
     // Llama 3.3 (zuverlässig, mehrsprachig) zuerst, Gemma 4 mit mehr Token-Spielraum als Reserve.
     models: ['@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/google/gemma-4-26b-a4b-it'],
+    // Teilt sich die 10.000 Neuronen/Tag mit der Bedeutungs-Suche → nie „auf Verdacht“ im Wettlauf starten,
+    // sondern nur, wenn die Anbieter davor wirklich gescheitert sind.
+    noHedge: true,
     modelMaxTokens: { '@cf/google/gemma-4-26b-a4b-it': 3000 },
   },
   // SambaNova Free – je Modell nur 20 Anfragen/Tag; laut Anbieter nicht für Produktivbetrieb → kleine Reserve.
@@ -466,7 +469,9 @@ export async function complete(messages, env = {}, opts = {}) {
 
   let winner = null;
   const running = new Map(); // Versuch → Promise
+  let hedgeBlocked = false;
   const start = (c) => {
+    hedgeBlocked = false;
     const pr = attempt(c, () => !!winner && winner !== c).then((r) => ({ c, r }), (e) => ({ c, e }));
     running.set(c, { pr, at: Date.now() });
   };
@@ -475,12 +480,16 @@ export async function complete(messages, env = {}, opts = {}) {
   while (running.size) {
     // Auf das erste Ergebnis warten – oder darauf, dass der jüngste Versuch zu lange ohne Text bleibt (→ Wettlauf)
     const newest = [...running.values()].pop();
-    const hedgeIn = hedgeMs && running.size < 2 && !owner ? Math.max(0, newest.at + hedgeMs - Date.now()) : null;
+    const hedgeIn = hedgeMs && running.size < 2 && !owner && !hedgeBlocked ? Math.max(0, newest.at + hedgeMs - Date.now()) : null;
     let hedgeTimer;
     const hedge = hedgeIn === null ? null : new Promise((res) => { hedgeTimer = setTimeout(() => res({ hedge: true }), hedgeIn); });
     const out = await Promise.race([...[...running.values()].map((x) => x.pr), ...(hedge ? [hedge] : [])]);
     clearTimeout(hedgeTimer);
-    if (out.hedge) { if (!owner && (c = next())) start(c); continue; }
+    if (out.hedge) {
+      // Anbieter mit knappem, geteiltem Kontingent (noHedge) nicht parallel starten – auf den laufenden Versuch warten
+      if (!owner) { if (queue[0] && PROVIDERS[queue[0].name]?.noHedge) hedgeBlocked = true; else if ((c = next())) start(c); }
+      continue;
+    }
     running.delete(out.c);
     if (out.r) { winner = out.c; return { ...out.r, attempts }; }
     if (!running.size && (c = next())) start(c);
