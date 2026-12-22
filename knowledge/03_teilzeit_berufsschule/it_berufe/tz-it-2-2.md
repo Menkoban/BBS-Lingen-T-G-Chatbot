@@ -12,6 +12,7 @@ bildungsgang: ""
 > **Hinweis (automatisch):** Diese Seite ist auf der Schulwebsite noch abrufbar, steht dort aber NICHT mehr in der Liste des aktuellen Bildungsangebots. Dieses Angebot deshalb nicht als aktuelles Angebot der Schule nennen; wer danach fragt, soll im Sekretariat nachfragen, ob es noch besteht.
 
 
+
 ### Ausbildungsberufe im Bereich IT- und Informatik
 an den BBS Lingen – Technik & Gestaltung
 
