@@ -35,6 +35,23 @@ function requirement(md) {
 }
 const wegweiser = [];
 
+// Aktuelles Angebot laut Website (scripts/angebot.mjs). Seiten zu Berufen/Schulformen, die die Website nicht mehr in ihren
+// Angebotslisten führt, kommen NICHT in die Übersichten und erhalten einen Warnhinweis im Text (Meldung 22.12.2026:
+// Tegel nannte Berufe, die es an der Schule nicht mehr gibt).
+const ANGEBOT_FILE = path.join(KB, 'angebot.json');
+const ANGEBOT = existsSync(ANGEBOT_FILE) ? JSON.parse(await readFile(ANGEBOT_FILE, 'utf8')) : null;
+const slash = (u = '') => (u.endsWith('/') ? u : `${u}/`).replace(/^http:/, 'https:');
+const aktuell = (url) => !ANGEBOT || ANGEBOT.seiten.includes(slash(url));
+const HINWEIS = '> **Hinweis (automatisch):** Diese Seite ist auf der Schulwebsite noch abrufbar, steht dort aber NICHT mehr in der Liste des aktuellen Bildungsangebots. Dieses Angebot deshalb nicht als aktuelles Angebot der Schule nennen; wer danach fragt, soll im Sekretariat nachfragen, ob es noch besteht.';
+const alt = [];
+/** Warnhinweis direkt unter der Überschrift setzen bzw. wieder entfernen (mehrfach ausführbar) */
+async function hinweis(file, an) {
+  const md = await readFile(file, 'utf8');
+  const ohne = md.replace(/\n> \*\*Hinweis \(automatisch\):\*\*[^\n]*\n/g, '\n');
+  const neu = an ? ohne.replace(/^(# .*\n)/m, `$1\n${HINWEIS}\n`) : ohne;
+  if (neu !== md) await writeFile(file, neu);
+}
+
 async function overview(folder, title, intro) {
   const dir = path.join(KB, folder);
   if (!existsSync(dir)) return;
@@ -48,13 +65,18 @@ async function overview(folder, title, intro) {
       if (folder.startsWith('04')) wegweiser.push({ bereich: NAMES[sub] || sub, titel: t, url: m.quelle, vor: requirement(md), file: f });
       // Nur Berufe bzw. Schulformen, keine Neuigkeiten aus derselben Kategorie
       const isEntry = /^(tz|vz)-/.test(f) || (folder.startsWith('03') ? BERUF : SCHULFORM).test(t);
-      if (t && !/^PDF:/.test(t) && isEntry && !NEWS.test(t) && t !== (NAMES[sub] || sub)) items.push(`  - ${t} (${m.quelle})`);
+      const entry = t && !/^PDF:/.test(t) && isEntry && !NEWS.test(t) && t !== (NAMES[sub] || sub);
+      // Nur Seiten mit Kürzel (tz-/vz-) oder Berufsbezeichnung prüfen – allgemeine Infoseiten bleiben unberührt
+      const veraltet = !!ANGEBOT && !aktuell(m.quelle) && (/^(tz|vz)-/.test(f) || (entry && folder.startsWith('03')));
+      await hinweis(path.join(dir, sub, f), veraltet);
+      if (veraltet) { alt.push(`${folder}/${sub}/${f} – ${t}`); continue; }
+      if (entry) items.push(`  - ${t} (${m.quelle})`);
     }
     if (items.length) {
       const name = NAMES[sub] || sub;
       // Eigene Überschrift je Bereich → eigener Suchabschnitt („Ausbildungsberufe im Berufsfeld Elektrotechnik“)
       lines.push('', folder.startsWith('03') ? `## Ausbildungsberufe im Berufsfeld ${name}` : `## ${name}`, '',
-        folder.startsWith('03') ? `Im Berufsfeld **${name}** werden an der BBS Lingen Technik und Gestaltung diese ${items.length} Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle ${items.length} nennen):` : '',
+        folder.startsWith('03') ? `Im Berufsfeld **${name}** werden an der BBS Lingen Technik und Gestaltung diese ${items.length} Ausbildungsberufe unterrichtet (Berufsschule; bei einer Aufzählung alle ${items.length} nennen; maßgeblich ist diese Liste laut den Angebotsseiten der Schulwebsite – Berufe, die nur in älteren Dokumenten, Flyern oder Beiträgen vorkommen, zählen NICHT zum aktuellen Angebot):` : '',
         ...items.map((x) => x.replace(/^  - /, '- ')));
     }
   }
@@ -70,9 +92,12 @@ await overview('03_teilzeit_berufsschule', 'Übersicht: Alle Ausbildungsberufe (
 await overview('04_vollzeit', 'Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung',
   'Diese Vollzeit-Schulformen bietet die BBS Lingen – Technik und Gestaltung an (vom Hauptschulabschluss bis zum Abitur und zum staatlich geprüften Techniker):');
 
+if (alt.length) console.log(`⚠ ${alt.length} Seiten nicht mehr im Angebot der Website (aus Übersichten genommen, Hinweis gesetzt):\n${alt.map((x) => `   - ${x}`).join('\n')}`);
+const ALT_FILES = new Set(alt.map((x) => x.split(' – ')[0].split('/').pop()));
+
 // Wegweiser „Welche Schulform passt zu mir?“ – Aufnahmevoraussetzungen je Schulform, wörtlich von den Seiten der Schule
 {
-  const rows = wegweiser.filter((w) => w.vor && !NEWS.test(w.titel) && (/^(tz|vz)-/.test(w.file) || SCHULFORM.test(w.titel)));
+  const rows = wegweiser.filter((w) => w.vor && !ALT_FILES.has(w.file) && !NEWS.test(w.titel) && (/^(tz|vz)-/.test(w.file) || SCHULFORM.test(w.titel)));
   if (rows.length) {
     const today = new Date().toISOString().slice(0, 10);
     const parts = rows.map((w) => `## ${w.titel}: Aufnahmevoraussetzungen\n\nSchulform: **${w.titel}** (${w.bereich}). Mehr: ${w.url}\n\n${w.vor}`);

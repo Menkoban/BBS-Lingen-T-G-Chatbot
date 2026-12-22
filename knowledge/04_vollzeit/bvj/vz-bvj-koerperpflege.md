@@ -9,6 +9,10 @@ bildungsgang: "projekte-ags,vz-bvj"
 
 # BVJ Körperpflege
 
+> **Hinweis (automatisch):** Diese Seite ist auf der Schulwebsite noch abrufbar, steht dort aber NICHT mehr in der Liste des aktuellen Bildungsangebots. Dieses Angebot deshalb nicht als aktuelles Angebot der Schule nennen; wer danach fragt, soll im Sekretariat nachfragen, ob es noch besteht.
+
+
+
 Das Berufsvorbereitungsjahr dient der Berufsorientierung und der Vorbereitung auf das Berufsleben. Es gibt keine Aufnahmevoraussetzungen. Nach erfolgreichem Besuch dieses Schuljahres kann sich das Berufsgrundbildungsjahr oder aber eine Berufsausbildung anschließen. Schwerpunkte der Arbeit in dieser Schulform liegen insbesondere im Aufarbeiten von Grundlagen in den allgemeinbildenden Fächern, einem intensiven Bewerbungstraining, Trainings zur Konflikt- und Teamfähigkeit, Betriebspraktikum und Beratungsgesprächen in Zusammenarbeit mit dem Arbeitsamt.
 
 Es werden neben den allgemeinbildenden Fächern Mathe, Deutsch, Religion, Politik und Sport die Theorie und Fachpraxis in dem Bereich Körperpflegevermittelt.

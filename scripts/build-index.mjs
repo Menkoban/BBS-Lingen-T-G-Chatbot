@@ -159,8 +159,11 @@ const chunks = [];
 for (const file of files) {
   const { meta, body } = parse(await readFile(file, 'utf8'));
   const d = docs.length;
+  // Seiten, die die Website nicht mehr in ihrem Angebot führt (Hinweis aus scripts/uebersichten.mjs): Der Zusatz im Titel
+  // steht bei JEDEM Abschnitt im Kontext der KI, nicht nur beim ersten
+  const altesAngebot = /\*\*Hinweis \(automatisch\):\*\*/.test(body) ? ' – ACHTUNG: nicht mehr im aktuellen Angebot der Schulwebsite' : '';
   docs.push({
-    title: describe(meta.titel || path.basename(file, '.md'), path.relative(KB, file)),
+    title: describe(meta.titel || path.basename(file, '.md'), path.relative(KB, file)) + altesAngebot,
     url: meta.quelle || '',
     type: meta.typ || 'Webseite',
     date: meta.stand || '',

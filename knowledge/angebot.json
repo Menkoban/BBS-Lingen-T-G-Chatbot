@@ -1,0 +1,222 @@
+{
+ "stand": "2026-12-22",
+ "quelle": "https://www.bbs-lingen-tg.de/bildungsangebote/",
+ "seiten": [
+  "https://www.bbs-lingen-tg.de/ahaus-digital-tobit-software/",
+  "https://www.bbs-lingen-tg.de/aktuelles-in-der-metalltechnik/",
+  "https://www.bbs-lingen-tg.de/ausbildungsberufe-im-bereich-farbtechnik-und-raumgestaltung/",
+  "https://www.bbs-lingen-tg.de/ausbildungsberufe-im-bereich-holztechnik/",
+  "https://www.bbs-lingen-tg.de/ausbildungsberufe-im-bereich-metalltechnik/",
+  "https://www.bbs-lingen-tg.de/bildungsangebote/vollzeit-schulformen/vz-f2t/",
+  "https://www.bbs-lingen-tg.de/bildungsangebote/vz-bes/vz-bes1-s/",
+  "https://www.bbs-lingen-tg.de/bildungsangebote/vz-bes/vz-bes1/",
+  "https://www.bbs-lingen-tg.de/bildungsangebote/vz-bes/vz-bes2/",
+  "https://www.bbs-lingen-tg.de/cisco-kurse-zum-selbstlernen/",
+  "https://www.bbs-lingen-tg.de/cisco-networking-academy/",
+  "https://www.bbs-lingen-tg.de/fachgerechte-fenstermontage-anschaulich-erklaert/",
+  "https://www.bbs-lingen-tg.de/fachgruppe-bautechnik/",
+  "https://www.bbs-lingen-tg.de/fahrzeuglackierer/",
+  "https://www.bbs-lingen-tg.de/fahrzeugtechniker-zu-gast-bei-isp-the-testing-institute/",
+  "https://www.bbs-lingen-tg.de/in-die-welt-der-impressionisten-eintauchen-kreatives-schreiben-zu-bildern/",
+  "https://www.bbs-lingen-tg.de/klasse-11-besucht-marketingvorlesung-am-campus-lingen/",
+  "https://www.bbs-lingen-tg.de/learning-institut/",
+  "https://www.bbs-lingen-tg.de/losprechung-industtrielle-metallberufe/",
+  "https://www.bbs-lingen-tg.de/lossprechung-der-kfz-mechatroniker/",
+  "https://www.bbs-lingen-tg.de/lossprechung-der-land-u-baumaschinenelektroniker/",
+  "https://www.bbs-lingen-tg.de/lossprechung-kfz-gesellen/",
+  "https://www.bbs-lingen-tg.de/oberflaechenbeschichter/",
+  "https://www.bbs-lingen-tg.de/pcircle-die-schuelergenossenschaft-gutech-eroeffnet-neuen-geschaeftszweig/",
+  "https://www.bbs-lingen-tg.de/pearsonvue-testcenter-lingen/",
+  "https://www.bbs-lingen-tg.de/pinion-getriebe-in-der-zweiradtechnik/",
+  "https://www.bbs-lingen-tg.de/produktionsfachkraft-chemie/",
+  "https://www.bbs-lingen-tg.de/radiosendung-bbs-live-am-himmelfahrtstag/",
+  "https://www.bbs-lingen-tg.de/rwe-uebergibt-einen-pruefungsaufbau-fuer-die-mechatroniker-ausbildung/",
+  "https://www.bbs-lingen-tg.de/schuelerfirma-gutech-erhaelt-preisgeld/",
+  "https://www.bbs-lingen-tg.de/schuelergenossenschaft-gutech-auf-der-schuelerfirmen-messe/",
+  "https://www.bbs-lingen-tg.de/tz-bbz/",
+  "https://www.bbs-lingen-tg.de/tz-bma/",
+  "https://www.bbs-lingen-tg.de/tz-bzi/",
+  "https://www.bbs-lingen-tg.de/tz-cck/",
+  "https://www.bbs-lingen-tg.de/tz-eau/",
+  "https://www.bbs-lingen-tg.de/tz-ebt/",
+  "https://www.bbs-lingen-tg.de/tz-eeg/",
+  "https://www.bbs-lingen-tg.de/tz-ein/",
+  "https://www.bbs-lingen-tg.de/tz-ema/",
+  "https://www.bbs-lingen-tg.de/tz-ems/",
+  "https://www.bbs-lingen-tg.de/tz-fbm/",
+  "https://www.bbs-lingen-tg.de/tz-fml/",
+  "https://www.bbs-lingen-tg.de/tz-hhp/",
+  "https://www.bbs-lingen-tg.de/tz-hti/",
+  "https://www.bbs-lingen-tg.de/tz-it-2-3/",
+  "https://www.bbs-lingen-tg.de/tz-it-2-4/",
+  "https://www.bbs-lingen-tg.de/tz-it-2-5/",
+  "https://www.bbs-lingen-tg.de/tz-it-2/",
+  "https://www.bbs-lingen-tg.de/tz-kfr/",
+  "https://www.bbs-lingen-tg.de/tz-maf/",
+  "https://www.bbs-lingen-tg.de/tz-mfk/",
+  "https://www.bbs-lingen-tg.de/tz-mfw/",
+  "https://www.bbs-lingen-tg.de/tz-min/",
+  "https://www.bbs-lingen-tg.de/tz-mm11/",
+  "https://www.bbs-lingen-tg.de/tz-mmk/",
+  "https://www.bbs-lingen-tg.de/tz-mze/",
+  "https://www.bbs-lingen-tg.de/tz-rkm/",
+  "https://www.bbs-lingen-tg.de/tz-rlb/",
+  "https://www.bbs-lingen-tg.de/tz-rzw/",
+  "https://www.bbs-lingen-tg.de/unterricht-am-feldhaecksler-krone-big-x-1180/",
+  "https://www.bbs-lingen-tg.de/verabschiedung-der-neuen-facharbeiterinnen-und-facharbeiter-in-der-industrie/",
+  "https://www.bbs-lingen-tg.de/vermessung-fachschule-bautechnik/",
+  "https://www.bbs-lingen-tg.de/volksbank-verleiht-preise-finanzielle-bildung-fuer-die-bbs/",
+  "https://www.bbs-lingen-tg.de/vz-bes1-s/",
+  "https://www.bbs-lingen-tg.de/vz-bes1/",
+  "https://www.bbs-lingen-tg.de/vz-bes2/",
+  "https://www.bbs-lingen-tg.de/vz-bfb/",
+  "https://www.bbs-lingen-tg.de/vz-bfc/",
+  "https://www.bbs-lingen-tg.de/vz-bfe/",
+  "https://www.bbs-lingen-tg.de/vz-bfh/",
+  "https://www.bbs-lingen-tg.de/vz-bfk/",
+  "https://www.bbs-lingen-tg.de/vz-bfm/",
+  "https://www.bbs-lingen-tg.de/vz-bfr/",
+  "https://www.bbs-lingen-tg.de/vz-bfsdual-2/",
+  "https://www.bbs-lingen-tg.de/vz-bg/",
+  "https://www.bbs-lingen-tg.de/vz-bita-2/",
+  "https://www.bbs-lingen-tg.de/vz-f2b/",
+  "https://www.bbs-lingen-tg.de/vz-f2e-2/",
+  "https://www.bbs-lingen-tg.de/vz-f2e/",
+  "https://www.bbs-lingen-tg.de/vz-f2m/",
+  "https://www.bbs-lingen-tg.de/vz-fog/",
+  "https://www.bbs-lingen-tg.de/vz-fos_praktikum/",
+  "https://www.bbs-lingen-tg.de/vz-fot/",
+  "https://www.bbs-lingen-tg.de/wir-sind-born-to-be-tischler/"
+ ],
+ "je_bereich": {
+  "/bildungsangebote/ausbildungsberufe/tz-bau/": [
+   "https://www.bbs-lingen-tg.de/fachgruppe-bautechnik/",
+   "https://www.bbs-lingen-tg.de/tz-bbz/",
+   "https://www.bbs-lingen-tg.de/tz-bma/",
+   "https://www.bbs-lingen-tg.de/tz-bzi/",
+   "https://www.bbs-lingen-tg.de/vermessung-fachschule-bautechnik/"
+  ],
+  "/bildungsangebote/ausbildungsberufe/tz-chemie/": [
+   "https://www.bbs-lingen-tg.de/produktionsfachkraft-chemie/",
+   "https://www.bbs-lingen-tg.de/tz-cck/"
+  ],
+  "/bildungsangebote/ausbildungsberufe/tz-elektro/": [
+   "https://www.bbs-lingen-tg.de/bildungsangebote/vollzeit-schulformen/vz-f2t/",
+   "https://www.bbs-lingen-tg.de/rwe-uebergibt-einen-pruefungsaufbau-fuer-die-mechatroniker-ausbildung/",
+   "https://www.bbs-lingen-tg.de/tz-eau/",
+   "https://www.bbs-lingen-tg.de/tz-ebt/",
+   "https://www.bbs-lingen-tg.de/tz-eeg/",
+   "https://www.bbs-lingen-tg.de/tz-ein/",
+   "https://www.bbs-lingen-tg.de/tz-ema/",
+   "https://www.bbs-lingen-tg.de/tz-ems/",
+   "https://www.bbs-lingen-tg.de/vz-fot/"
+  ],
+  "/bildungsangebote/ausbildungsberufe/tz-fahrzeug/": [
+   "https://www.bbs-lingen-tg.de/fahrzeugtechniker-zu-gast-bei-isp-the-testing-institute/",
+   "https://www.bbs-lingen-tg.de/lossprechung-der-kfz-mechatroniker/",
+   "https://www.bbs-lingen-tg.de/lossprechung-der-land-u-baumaschinenelektroniker/",
+   "https://www.bbs-lingen-tg.de/lossprechung-kfz-gesellen/",
+   "https://www.bbs-lingen-tg.de/pinion-getriebe-in-der-zweiradtechnik/",
+   "https://www.bbs-lingen-tg.de/tz-rkm/",
+   "https://www.bbs-lingen-tg.de/tz-rlb/",
+   "https://www.bbs-lingen-tg.de/tz-rzw/",
+   "https://www.bbs-lingen-tg.de/unterricht-am-feldhaecksler-krone-big-x-1180/"
+  ],
+  "/bildungsangebote/ausbildungsberufe/tz-farb-raum/": [
+   "https://www.bbs-lingen-tg.de/ausbildungsberufe-im-bereich-farbtechnik-und-raumgestaltung/",
+   "https://www.bbs-lingen-tg.de/fahrzeuglackierer/",
+   "https://www.bbs-lingen-tg.de/oberflaechenbeschichter/",
+   "https://www.bbs-lingen-tg.de/tz-fbm/",
+   "https://www.bbs-lingen-tg.de/tz-fml/"
+  ],
+  "/bildungsangebote/ausbildungsberufe/tz-kfr/": [
+   "https://www.bbs-lingen-tg.de/tz-kfr/"
+  ],
+  "/bildungsangebote/ausbildungsberufe/tz-holz/": [
+   "https://www.bbs-lingen-tg.de/ausbildungsberufe-im-bereich-holztechnik/",
+   "https://www.bbs-lingen-tg.de/fachgerechte-fenstermontage-anschaulich-erklaert/",
+   "https://www.bbs-lingen-tg.de/tz-hhp/",
+   "https://www.bbs-lingen-tg.de/tz-hti/",
+   "https://www.bbs-lingen-tg.de/wir-sind-born-to-be-tischler/"
+  ],
+  "/bildungsangebote/ausbildungsberufe/tz-it/": [
+   "https://www.bbs-lingen-tg.de/tz-it-2-3/",
+   "https://www.bbs-lingen-tg.de/tz-it-2-4/",
+   "https://www.bbs-lingen-tg.de/tz-it-2-5/",
+   "https://www.bbs-lingen-tg.de/tz-it-2/",
+   "https://www.bbs-lingen-tg.de/vz-bita-2/"
+  ],
+  "/bildungsangebote/ausbildungsberufe/tz-metall/": [
+   "https://www.bbs-lingen-tg.de/aktuelles-in-der-metalltechnik/",
+   "https://www.bbs-lingen-tg.de/ausbildungsberufe-im-bereich-metalltechnik/",
+   "https://www.bbs-lingen-tg.de/losprechung-industtrielle-metallberufe/",
+   "https://www.bbs-lingen-tg.de/tz-maf/",
+   "https://www.bbs-lingen-tg.de/tz-mfk/",
+   "https://www.bbs-lingen-tg.de/tz-mfw/",
+   "https://www.bbs-lingen-tg.de/tz-min/",
+   "https://www.bbs-lingen-tg.de/tz-mm11/",
+   "https://www.bbs-lingen-tg.de/tz-mmk/",
+   "https://www.bbs-lingen-tg.de/tz-mze/",
+   "https://www.bbs-lingen-tg.de/verabschiedung-der-neuen-facharbeiterinnen-und-facharbeiter-in-der-industrie/"
+  ],
+  "/bildungsangebote/vz-bes/": [
+   "https://www.bbs-lingen-tg.de/bildungsangebote/vz-bes/vz-bes1-s/",
+   "https://www.bbs-lingen-tg.de/bildungsangebote/vz-bes/vz-bes1/",
+   "https://www.bbs-lingen-tg.de/bildungsangebote/vz-bes/vz-bes2/",
+   "https://www.bbs-lingen-tg.de/vz-bes1-s/",
+   "https://www.bbs-lingen-tg.de/vz-bes1/",
+   "https://www.bbs-lingen-tg.de/vz-bes2/"
+  ],
+  "/bildungsangebote/vz-bfsdual/": [
+   "https://www.bbs-lingen-tg.de/vz-bfb/",
+   "https://www.bbs-lingen-tg.de/vz-bfc/",
+   "https://www.bbs-lingen-tg.de/vz-bfe/",
+   "https://www.bbs-lingen-tg.de/vz-bfh/",
+   "https://www.bbs-lingen-tg.de/vz-bfk/",
+   "https://www.bbs-lingen-tg.de/vz-bfm/",
+   "https://www.bbs-lingen-tg.de/vz-bfr/",
+   "https://www.bbs-lingen-tg.de/vz-bfsdual-2/"
+  ],
+  "/bildungsangebote/vz-bita/": [
+   "https://www.bbs-lingen-tg.de/ahaus-digital-tobit-software/",
+   "https://www.bbs-lingen-tg.de/tz-it-2-3/",
+   "https://www.bbs-lingen-tg.de/tz-it-2-4/",
+   "https://www.bbs-lingen-tg.de/tz-it-2-5/",
+   "https://www.bbs-lingen-tg.de/tz-it-2/",
+   "https://www.bbs-lingen-tg.de/vz-bita-2/"
+  ],
+  "/bildungsangebote/vz-fos/": [
+   "https://www.bbs-lingen-tg.de/vz-fog/",
+   "https://www.bbs-lingen-tg.de/vz-fos_praktikum/",
+   "https://www.bbs-lingen-tg.de/vz-fot/"
+  ],
+  "/bildungsangebote/vz-f2t/": [
+   "https://www.bbs-lingen-tg.de/vz-f2b/",
+   "https://www.bbs-lingen-tg.de/vz-f2e-2/",
+   "https://www.bbs-lingen-tg.de/vz-f2e/",
+   "https://www.bbs-lingen-tg.de/vz-f2m/"
+  ],
+  "/bildungsangebote/vz-bg/": [
+   "https://www.bbs-lingen-tg.de/ahaus-digital-tobit-software/",
+   "https://www.bbs-lingen-tg.de/in-die-welt-der-impressionisten-eintauchen-kreatives-schreiben-zu-bildern/",
+   "https://www.bbs-lingen-tg.de/klasse-11-besucht-marketingvorlesung-am-campus-lingen/",
+   "https://www.bbs-lingen-tg.de/pcircle-die-schuelergenossenschaft-gutech-eroeffnet-neuen-geschaeftszweig/",
+   "https://www.bbs-lingen-tg.de/radiosendung-bbs-live-am-himmelfahrtstag/",
+   "https://www.bbs-lingen-tg.de/schuelerfirma-gutech-erhaelt-preisgeld/",
+   "https://www.bbs-lingen-tg.de/schuelergenossenschaft-gutech-auf-der-schuelerfirmen-messe/",
+   "https://www.bbs-lingen-tg.de/volksbank-verleiht-preise-finanzielle-bildung-fuer-die-bbs/",
+   "https://www.bbs-lingen-tg.de/vz-bg/"
+  ],
+  "/bildungsangebote/cisco-networking-academy/": [
+   "https://www.bbs-lingen-tg.de/cisco-kurse-zum-selbstlernen/",
+   "https://www.bbs-lingen-tg.de/cisco-networking-academy/"
+  ],
+  "/bildungsangebote/perasonvue/": [
+   "https://www.bbs-lingen-tg.de/pearsonvue-testcenter-lingen/"
+  ],
+  "/bildungsangebote/steinbeis-transferzentrum/": [],
+  "/bildungsangebote/learning-institute/": [
+   "https://www.bbs-lingen-tg.de/learning-institut/"
+  ]
+ }
+}

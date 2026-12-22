@@ -9,6 +9,10 @@ bildungsgang: "vz-bfs"
 
 # BFEM – Berufsfachschule Mechatronik
 
+> **Hinweis (automatisch):** Diese Seite ist auf der Schulwebsite noch abrufbar, steht dort aber NICHT mehr in der Liste des aktuellen Bildungsangebots. Dieses Angebot deshalb nicht als aktuelles Angebot der Schule nennen; wer danach fragt, soll im Sekretariat nachfragen, ob es noch besteht.
+
+
+
 **Neues zur Einschulung 2026**, bitte beachten Sie 14 Tage vor den Herbstferien findet eine betriebliche Ausbildung statt (Praktikum), für das Sie selbst zu sorgen haben.
 
 _Hier erhalten Sie die [Bücherliste](https://www.bbs-lingen-tg.de/wp-content/uploads/2018/01/Buecherliste-BFSMechtronik-2026.pdf) und die [Liste der Sachen](https://www.bbs-lingen-tg.de/wp-content/uploads/2018/01/BFE-BFEM-Info-Arbeitsmaterial-2026.pdf), die Sie für den fachpraktischen Unterricht benötigen._

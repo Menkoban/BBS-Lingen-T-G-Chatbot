@@ -1,5 +1,17 @@
 [
  {
+  "r": "fehl",
+  "frage": "kann ich nachmittags noch jemanden erreichen",
+  "pfad": "00_stammdaten/kontakt.md",
+  "beleg": "14:00 Uhr – 15:00 Uhr",
+  "abweichend": true,
+  "top": [
+   "04_vollzeit/technikerschule/bbs-meets-big-m.md",
+   "04_vollzeit/bvj/vz-bvj-koerperpflege.md",
+   "03_teilzeit_berufsschule/fahrzeugtechnik/unterricht-am-feldhaecksler-krone-big-x-1180.md"
+  ]
+ },
+ {
   "r": "datei",
   "frage": "schulprogramm aktuelle fassung",
   "pfad": "01_schule/schulprogramm-2026-bbs-tg.md",
@@ -48,7 +60,7 @@
   ]
  },
  {
-  "r": "fehl",
+  "r": "datei",
   "frage": "schlosser lehre wie lange",
   "pfad": "03_teilzeit_berufsschule/metalltechnik/tz-mmk.md",
   "beleg": "BFS wird als erstes Ausbildungsjahr, bei Erfolg, angerechnet",
@@ -140,7 +152,7 @@
   "top": [
    "04_vollzeit/bfs/vz-bfr.md",
    "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md"
+   "04_vollzeit/bfs/vz-bfr.md"
   ]
  },
  {
@@ -237,6 +249,42 @@
    "03_teilzeit_berufsschule/metalltechnik/tz-min.md",
    "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md",
    "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rlb.md"
+  ]
+ },
+ {
+  "r": "datei",
+  "frage": "welche berufsfelder gibt es an der bbs lingen tg",
+  "pfad": "07_service/dokumente/upload-bbs-schulpraesentationen-stand-24-02-1.md",
+  "beleg": "Wohin führt mein Weg an der",
+  "abweichend": true,
+  "top": [
+   "03_teilzeit_berufsschule/uebersicht.md",
+   "03_teilzeit_berufsschule/uebersicht.md",
+   "03_teilzeit_berufsschule/uebersicht.md"
+  ]
+ },
+ {
+  "r": "fehl",
+  "frage": "brauch ich einen nachweis von der berufsberatung für die anmeldung bfs mechatronik",
+  "pfad": "07_service/dokumente/schulfolder-neuelektrotechnikmechatronik.md",
+  "beleg": "Bescheinigung der Bundesagentur für Arbeit",
+  "abweichend": true,
+  "top": [
+   "04_vollzeit/bfs/vz-bfem.md",
+   "04_vollzeit/bfs/vz-bfem.md",
+   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md"
+  ]
+ },
+ {
+  "r": "fehl",
+  "frage": "kann man an der bbs lingen technik abitur machen",
+  "pfad": "07_service/flyer/flyer-berufliches-gymnasium-2025.md",
+  "beleg": "erwirbst du die Allgemeine Hochschulreife",
+  "abweichend": true,
+  "top": [
+   "04_vollzeit/wegweiser.md",
+   "04_vollzeit/uebersicht.md",
+   "02_anmeldung_beratung/anmeldungen2026.md"
   ]
  },
  {

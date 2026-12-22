@@ -3,7 +3,7 @@ titel: "Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gest
 quelle: "https://www.bbs-lingen-tg.de/bildungsangebote/"
 typ: "Übersicht"
 kategorie: "04_vollzeit"
-stand: "2026-12-21"
+stand: "2026-12-22"
 ---
 
 # Übersicht: Alle Vollzeit-Schulformen an der BBS Lingen Technik und Gestaltung
@@ -25,7 +25,6 @@ Diese Vollzeit-Schulformen bietet die BBS Lingen – Technik und Gestaltung an (
 - BFS – Berufsfachschule Bautechnik (https://www.bbs-lingen-tg.de/vz-bfb/)
 - BFC – Berufsfachschule Chemietechnik (https://www.bbs-lingen-tg.de/vz-bfc/)
 - BFE – Berufsfachschule Elektrotechnik (https://www.bbs-lingen-tg.de/vz-bfe/)
-- BFEM – Berufsfachschule Mechatronik (https://www.bbs-lingen-tg.de/vz-bfem/)
 - BFH – Berufsfachschule Holztechnik (https://www.bbs-lingen-tg.de/vz-bfh/)
 - BFK – Berufsfachschule Körperpflege (https://www.bbs-lingen-tg.de/vz-bfk/)
 - BFM – Berufsfachschule Metalltechnik (https://www.bbs-lingen-tg.de/vz-bfm/)
@@ -41,11 +40,6 @@ Diese Vollzeit-Schulformen bietet die BBS Lingen – Technik und Gestaltung an (
 
 
 - BITA – Informationstechnische*r Assistent*in (https://www.bbs-lingen-tg.de/vz-bita-2/)
-
-## BVJ – Berufsvorbereitungsjahr
-
-
-- BVJ Körperpflege (https://www.bbs-lingen-tg.de/vz-bvj-koerperpflege/)
 
 ## FOS – Fachoberschule (Technik und Gestaltung)
 
