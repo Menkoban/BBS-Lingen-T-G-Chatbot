@@ -215,6 +215,13 @@ export function selectContext(index, searchQ, q, hist, { budget = 9000, qvec = n
       hits = [...whole, ...hits.filter((h) => h.doc !== hits[0].doc)];
     }
   }
+  // Seiten, die die Website nicht mehr in ihrem Angebot führt (Titelzusatz aus build-index): nur mitgeben, wenn gezielt danach
+  // gefragt wird (dann steht eine solche Seite ganz vorn) – bei allgemeinen Fragen („welche IT-Berufe gibt es?“) weglassen,
+  // damit alte Berufe nicht als aktuelles Angebot genannt werden (Meldung 22.12.2026).
+  {
+    const alt = (h) => /nicht mehr im aktuellen Angebot/.test(h.doc.title || '');
+    if (hits.length && !alt(hits[0])) hits = hits.filter((h) => !alt(h));
+  }
   hits = mergeAdjacent(hits);
   // Bleibt Budget frei (kurze Trefferliste), die übrigen Abschnitte der bestplatzierten kurzen Seiten anhängen:
   // Termine, Kosten oder Kontakt stehen bei Flyern oft im letzten Abschnitt (Audit: Robotik-Workshop ohne Termine).

@@ -1,17 +1,5 @@
 [
  {
-  "r": "fehl",
-  "frage": "kann ich nachmittags noch jemanden erreichen",
-  "pfad": "00_stammdaten/kontakt.md",
-  "beleg": "14:00 Uhr – 15:00 Uhr",
-  "abweichend": true,
-  "top": [
-   "04_vollzeit/technikerschule/bbs-meets-big-m.md",
-   "04_vollzeit/bvj/vz-bvj-koerperpflege.md",
-   "03_teilzeit_berufsschule/fahrzeugtechnik/unterricht-am-feldhaecksler-krone-big-x-1180.md"
-  ]
- },
- {
   "r": "datei",
   "frage": "schulprogramm aktuelle fassung",
   "pfad": "01_schule/schulprogramm-2026-bbs-tg.md",
@@ -45,6 +33,42 @@
    "02_anmeldung_beratung/berufsschultage.md",
    "05_weiterbildung/steinbeis-transferzentrum.md",
    "07_service/dokumente/2026-02-04-schulen.md"
+  ]
+ },
+ {
+  "r": "fehl",
+  "frage": "it systemkaufmann berufsschule lingen?",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/kaufmann-frau-it-system-management.md",
+  "beleg": "ausschließlich für das 1. Ausbildungsjahr",
+  "abweichend": true,
+  "top": [
+   "03_teilzeit_berufsschule/uebersicht.md",
+   "03_teilzeit_berufsschule/uebersicht.md",
+   "03_teilzeit_berufsschule/uebersicht.md"
+  ]
+ },
+ {
+  "r": "fehl",
+  "frage": "welche informatik ausbildungen gibt es bei euch",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-2.md",
+  "beleg": "sieben Ausbildungsberufe",
+  "abweichend": true,
+  "top": [
+   "03_teilzeit_berufsschule/uebersicht.md",
+   "03_teilzeit_berufsschule/uebersicht.md",
+   "01_schule/wocken-it-partner.md"
+  ]
+ },
+ {
+  "r": "fehl",
+  "frage": "wer unterrichtet it",
+  "pfad": "03_teilzeit_berufsschule/it_berufe/tz-it-2-2.md",
+  "beleg": "Herr Tattermusch",
+  "abweichend": true,
+  "top": [
+   "03_teilzeit_berufsschule/uebersicht.md",
+   "01_schule/wocken-it-partner.md",
+   "02_anmeldung_beratung/berufsschultage.md"
   ]
  },
  {
@@ -85,6 +109,30 @@
  },
  {
   "r": "fehl",
+  "frage": "bvj friseur voraussetzungen",
+  "pfad": "04_vollzeit/bvj/vz-bvj-koerperpflege.md",
+  "beleg": "Es gibt keine Aufnahmevoraussetzungen",
+  "abweichend": true,
+  "top": [
+   "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md",
+   "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md",
+   "04_vollzeit/bfs/vz-bfk.md"
+  ]
+ },
+ {
+  "r": "fehl",
+  "frage": "berufsvorbereitung haare und kosmetik was kommt danach",
+  "pfad": "04_vollzeit/bvj/vz-bvj-koerperpflege.md",
+  "beleg": "kann sich das Berufsgrundbildungsjahr",
+  "abweichend": true,
+  "top": [
+   "03_teilzeit_berufsschule/uebersicht.md",
+   "03_teilzeit_berufsschule/koerperpflege/tz-kfr.md",
+   "04_vollzeit/bfs/vz-bfk.md"
+  ]
+ },
+ {
+  "r": "fehl",
   "frage": "mechatroniker vollzeitschule ein jahr was brauche ich",
   "pfad": "04_vollzeit/bfs/vz-bfem.md",
   "beleg": "Hauptschulabschluss mit guten Leistungen",
@@ -93,6 +141,18 @@
    "04_vollzeit/wegweiser.md",
    "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
    "04_vollzeit/technikerschule/vz-f2m.md"
+  ]
+ },
+ {
+  "r": "fehl",
+  "frage": "bis wann anmelden bfs mechatronik",
+  "pfad": "04_vollzeit/bfs/vz-bfem.md",
+  "beleg": "bis zum 15. Februar",
+  "abweichend": false,
+  "top": [
+   "08_aktuelles/termine.md",
+   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rkm.md",
+   "03_teilzeit_berufsschule/fahrzeugtechnik/tz-rzw.md"
   ]
  },
  {
