@@ -14,6 +14,7 @@ bildungsgang: "projekte-ags,vz-bvj"
 
 
 
+
 Das Berufsvorbereitungsjahr dient der Berufsorientierung und der Vorbereitung auf das Berufsleben. Es gibt keine Aufnahmevoraussetzungen. Nach erfolgreichem Besuch dieses Schuljahres kann sich das Berufsgrundbildungsjahr oder aber eine Berufsausbildung anschließen. Schwerpunkte der Arbeit in dieser Schulform liegen insbesondere im Aufarbeiten von Grundlagen in den allgemeinbildenden Fächern, einem intensiven Bewerbungstraining, Trainings zur Konflikt- und Teamfähigkeit, Betriebspraktikum und Beratungsgesprächen in Zusammenarbeit mit dem Arbeitsamt.
 
 Es werden neben den allgemeinbildenden Fächern Mathe, Deutsch, Religion, Politik und Sport die Theorie und Fachpraxis in dem Bereich Körperpflegevermittelt.
