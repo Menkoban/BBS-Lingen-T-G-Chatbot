@@ -3,7 +3,7 @@ titel: "Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller 
 quelle: "https://www.bbs-lingen-tg.de/bildungsangebote/"
 typ: "Übersicht"
 kategorie: "04_vollzeit"
-stand: "2026-12-23"
+stand: "2026-12-24"
 ---
 
 # Wegweiser: Welche Schulform passt zu mir? Aufnahmevoraussetzungen aller Vollzeit-Schulformen
