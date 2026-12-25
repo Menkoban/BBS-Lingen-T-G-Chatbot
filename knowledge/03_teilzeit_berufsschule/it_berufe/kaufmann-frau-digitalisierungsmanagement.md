@@ -16,6 +16,7 @@ bildungsgang: ""
 
 
 
+
 Als Kaufmann für Digitalisierungsmanagement analysierst du Daten sowie bestehende Arbeits-, Geschäfts- und Wertschöpfungsprozesse und entwickelst diese digital weiter. Hierfür ermittelst du den Bedarf an IT-Produkten sowie Dienstleistungen, holst Angebote ein, beschaffst die benötigte Hard- und Software und führst diese im Unternehmen ein. Gibt es keine geeigneten Standardanwendungen, beteiligst du dich an der Entwicklung, Erstellung und Umsetzung individueller IT-Lösungen. Du analysierst die jeweiligen IT-Systeme, stellst Fehler fest und behebst sowie dokumentierst diese. Darüber hinaus informierst und berätst du Kunden und setzt Maßnahmen zur IT-Sicherheit sowie zum Datenschutz um.Als Dualpartner bieten wir den Berufsschulunterricht für die kaufmännischen IT-Berufe ausschließlich für das 1. Ausbildungsjahr an.
 
 ## Organisation der Ausbildung

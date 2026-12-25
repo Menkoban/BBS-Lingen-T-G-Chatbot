@@ -16,6 +16,7 @@ bildungsgang: ""
 
 
 
+
 Als IT-System-Elektroniker entwirfst, installierst und konfigurierst du Systeme, Komponenten und Netzwerke der Informationstechnologie (IT). Dazu beschaffst du die erforderliche Hard- und Software, passt diese an und installierst sie. Anschließend bindest du IT-Geräte und -Systeme an die Stromversorgung an und prüfst die elektrische Sicherheit, konfigurierst die Geräte und Systeme und nimmst diese in Betrieb. Du informierst und berätst Kunden über die Nutzungsmöglichkeiten von informations- und kommunikationstechnischen Geräten wie Computer, Telefonanlage, Drucker oder Scanner, aber auch zu Netzwerkinfrastrukturen und zu Themen wie IT-Sicherheit und Datenschutz. Außerdem wartest du die Kommunikationsinfrastruktur und behebst auftretende Störungen.Als Dualpartner bieten wir den Berufsschulunterricht für IT-Systemelektroniker ausschließlich für das 1. und 2. Ausbildungsjahr an.
 
 ## Organisation der Ausbildung
