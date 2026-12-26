@@ -3,12 +3,12 @@ titel: "Termine: Nächste Veranstaltungen, Infoveranstaltungen und Fristen an de
 quelle: "https://www.bbs-lingen-tg.de/"
 typ: "Übersicht"
 kategorie: "08_aktuelles"
-stand: "2026-12-25"
+stand: "2026-12-26"
 ---
 
 # Termine: Nächste Veranstaltungen, Infoveranstaltungen und Fristen an der BBS Lingen Technik und Gestaltung
 
-Diese kommenden Termine, Veranstaltungen und Fristen stehen in den aktuellen Beiträgen der Schule (zusammengestellt am 25. Dezember 2026, sortiert nach Datum). Weitere Termine wie Ferien und Zeugnisausgabe stehen im Organisationsplan.
+Diese kommenden Termine, Veranstaltungen und Fristen stehen in den aktuellen Beiträgen der Schule (zusammengestellt am 26. Dezember 2026, sortiert nach Datum). Weitere Termine wie Ferien und Zeugnisausgabe stehen im Organisationsplan.
 
 ## Termin: Try Your Future – Entdecke deine Möglichkeiten
 
