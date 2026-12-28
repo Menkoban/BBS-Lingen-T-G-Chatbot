@@ -3,7 +3,7 @@ titel: "FOS – Praktikum der Klasse 11"
 quelle: "https://www.bbs-lingen-tg.de/vz-fos_praktikum/"
 typ: "Webseite"
 kategorie: "04_vollzeit/fos"
-stand: "2026-05-12"
+stand: "2026-12-22"
 bildungsgang: "vz-fos"
 ---
 
@@ -25,7 +25,7 @@ Das Praktikum ist ein **verpflichtender Bestandteil der Fachoberschule Klasse 11
 
 Zum Download finden Sie hier die [Praktikumsbestimmungen](https://www.bbs-lingen-tg.de/wp-content/uploads/2026/05/FOS_Praktikumsbestimmungen.pdf) , [Praktikumsvertrag](https://www.bbs-lingen-tg.de/wp-content/uploads/2026/05/FOS_Praktikumsvertrag.pdf) sowie einen [Praktikumsplan](https://www.bbs-lingen-tg.de/wp-content/uploads/2026/03/FOS_Praktikumsplan.pdf).
 Begleitend ist im Praktikum ein [Tätigkeitsnachweis](https://www.bbs-lingen-tg.de/wp-content/uploads/2026/03/FOS_Taetigkeitsnachweis.pdf) _(hier als Vorlage und Muster)_ wöchentlich zu führen.
-Für die Suche geeigneter Praktikumspartner stehen Ihnen folgende Dokumente ergänzend zur Verfügung: [Praktikumspartner\_Technik](https://www.bbs-lingen-tg.de/wp-content/uploads/2026/05/Praktikumspartner_FOT.pdf) und [Praktikumspartner\_Gestaltung](https://www.bbs-lingen-tg.de/wp-content/uploads/2026/05/FOG_Praktikumspartner.pdf)
+Für die Suche geeigneter Praktikumspartner stehen Ihnen folgende Dokumente ergänzend zur Verfügung: [Praktikumspartner\_Technik](https://www.bbs-lingen-tg.de/wp-content/uploads/2026/12/FOT_Praktikumspartner.pdf) und [Praktikumspartner\_Gestaltung](https://www.bbs-lingen-tg.de/wp-content/uploads/2026/05/FOG_Praktikumspartner.pdf)
 
 * * *
 

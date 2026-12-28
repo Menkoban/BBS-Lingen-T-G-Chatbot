@@ -1,6 +1,6 @@
 # Crawl-Bericht
 
-Stand: 2026-12-21T12:00:05.769Z
+Stand: 2026-12-28T13:23:34.249Z
 
 | Quelle | Anzahl |
 |---|---|
