@@ -3,7 +3,7 @@ titel: "Übersicht: Schulleitung, Abteilungsleiterinnen und Abteilungsleiter (Ab
 quelle: "https://www.bbs-lingen-tg.de/unser-team/"
 typ: "Übersicht"
 kategorie: "01_schule"
-stand: "2026-12-30"
+stand: "2026-12-31"
 ---
 
 # Übersicht: Schulleitung, Abteilungsleiterinnen und Abteilungsleiter (Abteilungen 1 bis 5) mit Zuständigkeiten
