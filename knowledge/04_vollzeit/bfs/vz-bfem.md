@@ -15,6 +15,7 @@ bildungsgang: "vz-bfs"
 
 
 
+
 **Neues zur Einschulung 2026**, bitte beachten Sie 14 Tage vor den Herbstferien findet eine betriebliche Ausbildung statt (Praktikum), für das Sie selbst zu sorgen haben.
 
 _Hier erhalten Sie die [Bücherliste](https://www.bbs-lingen-tg.de/wp-content/uploads/2018/01/Buecherliste-BFSMechtronik-2026.pdf) und die [Liste der Sachen](https://www.bbs-lingen-tg.de/wp-content/uploads/2018/01/BFE-BFEM-Info-Arbeitsmaterial-2026.pdf), die Sie für den fachpraktischen Unterricht benötigen._

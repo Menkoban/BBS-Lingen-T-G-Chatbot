@@ -15,6 +15,7 @@ bildungsgang: ""
 
 
 
+
 Als Kaufmann für IT-System-Management berätst du Kunden bei der Planung und Anschaffung von IT-Systemen. Hierfür ermittelst du die speziellen Anforderungen der Kunden und entwickelst passende Konzepte für IT-Lösungen. Du präsentierst IT-Produkte und Dienstleistungen aus technischer und kaufmännischer Sicht, fertigst Kosten-Nutzen-Analysen an, erstellen Angebote, informierst Kunden über Finanzierungsmöglichkeiten, führst Vertragsverhandlungen und beschaffst die erforderliche Hard- und Software. Darüber hinaus setzt du Maßnahmen zur IT-Sicherheit und zum Datenschutz um und berätst Kunden. Zudem sind Kaufleute für IT-System-Management in den Bereichen Marketing und Vertrieb tätig: Sie wirken beispielsweise an der Durchführung von Absatzmarketingmaßnahmen mit und ermitteln Vertriebswege für unterschiedliche Produkt- und Zielgruppen.Als Dualpartner bieten wir den Berufsschulunterricht für die kaufmännischen IT-Berufe ausschließlich für das 1. Ausbildungsjahr an.
 
 ## Organisation der Ausbildung
